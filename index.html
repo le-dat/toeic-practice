@@ -22,7 +22,7 @@
     </script>
     <link rel="stylesheet" href="css/app.css">
 </head>
-<body class="bg-[#f8fafc] text-slate-800 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased transition-colors duration-200 min-h-screen flex flex-col overflow-x-hidden pb-20 sm:pb-0">
+<body class="bg-[#f8fafc] text-slate-800 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased transition-colors duration-200 min-h-screen flex flex-col overflow-x-hidden pb-20 lg:pb-0">
 
     <!-- ==================== TOP NAVIGATION BAR ==================== -->
     <header class="sticky top-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800">
@@ -63,16 +63,21 @@
             </div>
 
             <!-- Mode Switcher (Full-width row 2 on mobile, centered on desktop) -->
-            <div class="w-full sm:w-auto sm:order-2 grid grid-cols-3 sm:flex items-center bg-slate-100 dark:bg-slate-800 p-0.5 sm:p-1 rounded-xl border border-slate-200/60 dark:border-slate-700/60 shrink-0">
-                <button id="tab-practice" class="justify-center px-2 sm:px-3.5 py-1.5 rounded-lg text-[11px] sm:text-sm font-semibold transition-all bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm flex items-center gap-1.5">
+            <div class="w-full sm:w-auto sm:order-2 grid grid-cols-4 sm:flex items-center bg-slate-100 dark:bg-slate-800 p-0.5 sm:p-1 rounded-xl border border-slate-200/60 dark:border-slate-700/60 shrink-0">
+                <button id="tab-practice" class="justify-center px-1.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-sm font-semibold transition-all bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm flex items-center gap-1.5">
                     <span>Luyện tập</span>
                 </button>
-                <button id="tab-ets-rc" class="justify-center px-2 sm:px-3.5 py-1.5 rounded-lg text-[11px] sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white flex items-center gap-1.5">
-                    <i class="fa-solid fa-book-open text-[10px] sm:text-xs text-blue-600 dark:text-blue-400"></i>
-                    <span class="sm:hidden">ETS 2026</span>
-                    <span class="hidden sm:inline">ETS 2026 (10 Đề)</span>
+                <button id="tab-ets-lc" class="justify-center px-1.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white flex items-center gap-1">
+                    <i class="fa-solid fa-headphones text-[10px] sm:text-xs text-blue-600 dark:text-blue-400"></i>
+                    <span class="sm:hidden">ETS LC</span>
+                    <span class="hidden sm:inline">ETS Nghe (10)</span>
                 </button>
-                <button id="tab-test" class="justify-center px-2 sm:px-3.5 py-1.5 rounded-lg text-[11px] sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white flex items-center gap-1.5">
+                <button id="tab-ets-rc" class="justify-center px-1.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white flex items-center gap-1">
+                    <i class="fa-solid fa-book-open text-[10px] sm:text-xs text-blue-600 dark:text-blue-400"></i>
+                    <span class="sm:hidden">ETS RC</span>
+                    <span class="hidden sm:inline">ETS Đọc (10)</span>
+                </button>
+                <button id="tab-test" class="justify-center px-1.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white flex items-center gap-1">
                     <i class="fa-regular fa-clock text-[10px] sm:text-xs"></i>
                     <span>Thi 15p</span>
                 </button>
@@ -270,6 +275,9 @@
 
         <!-- 3. ETS 2026 READING HYBRID SPLIT-VIEW (10 Real Tests) -->
         <div id="ets-rc-container" class="hidden space-y-4"></div>
+
+        <!-- 4. ETS 2026 LISTENING HYBRID PLAYER + OMR (10 Real Tests + MP3 + Transcript) -->
+        <div id="ets-lc-container" class="hidden space-y-4"></div>
 
         <!-- 4. MINI TEST RESULT SUMMARY -->
         <div id="result-container" class="hidden max-w-4xl mx-auto">

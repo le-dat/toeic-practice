@@ -89,11 +89,13 @@ export class EtsRcController {
     }
 
     updateTimerBadge() {
-        const el = document.getElementById('ets-rc-timer');
-        if (!el) return;
         const mins = Math.floor(this.secondsLeft / 60);
         const secs = this.secondsLeft % 60;
-        el.textContent = `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+        const text = `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+        const el = document.getElementById('ets-rc-timer');
+        const elMob = document.getElementById('ets-rc-timer-mob');
+        if (el) el.textContent = text;
+        if (elMob) elMob.textContent = text;
     }
 
     setPage(pageNum) {
@@ -194,66 +196,85 @@ export class EtsRcController {
         }).join('');
 
         container.innerHTML = `
-            <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-3 sm:p-4 shadow-2xs space-y-3">
-                <div class="flex flex-wrap items-center justify-between gap-2.5">
-                    <div class="flex flex-wrap items-center gap-2 flex-1 min-w-0">
-                        <select id="ets-rc-test-select" aria-label="Chọn đề ETS 2026 Reading" class="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-xs sm:text-sm font-bold text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-2.5 sm:p-4 shadow-2xs space-y-2.5">
+                <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-2">
+                    <div class="flex flex-wrap items-center gap-2 min-w-0">
+                        <select id="ets-rc-test-select" aria-label="Chọn đề ETS 2026 Reading" class="w-full sm:w-auto rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-1.5 sm:py-2 text-xs sm:text-sm font-bold text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
                             ${testOptions}
                         </select>
 
-                        <div class="flex items-center bg-slate-100 dark:bg-slate-800 p-0.5 rounded-xl border border-slate-200/70 dark:border-slate-700/70 shrink-0">
-                            <button id="ets-mode-test" class="whitespace-nowrap px-2.5 py-1.5 rounded-lg text-xs font-semibold transition-all ${prog.mode === 'test' ? 'bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-2xs' : 'text-slate-600 dark:text-slate-300'}">
-                                Thi 75p
-                            </button>
-                            <button id="ets-mode-practice" class="whitespace-nowrap px-2.5 py-1.5 rounded-lg text-xs font-semibold transition-all ${prog.mode === 'practice' ? 'bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-2xs' : 'text-slate-600 dark:text-slate-300'}">
-                                Chấm từng câu
-                            </button>
+                        <div class="flex items-center justify-between w-full sm:w-auto gap-2">
+                            <div class="flex items-center bg-slate-100 dark:bg-slate-800 p-0.5 rounded-xl border border-slate-200/70 dark:border-slate-700/70 shrink-0">
+                                <button id="ets-mode-test" class="whitespace-nowrap px-2.5 py-1.5 rounded-lg text-xs font-semibold transition-all ${prog.mode === 'test' ? 'bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-2xs' : 'text-slate-600 dark:text-slate-300'}">
+                                    Thi 75p
+                                </button>
+                                <button id="ets-mode-practice" class="whitespace-nowrap px-2.5 py-1.5 rounded-lg text-xs font-semibold transition-all ${prog.mode === 'practice' ? 'bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-2xs' : 'text-slate-600 dark:text-slate-300'}">
+                                    Chấm từng câu
+                                </button>
+                            </div>
+
+                            <div class="flex lg:hidden items-center gap-1.5 shrink-0">
+                                ${prog.mode === 'test' ? `
+                                    <span id="ets-rc-timer-mob" class="font-mono font-bold text-xs text-amber-600 dark:text-amber-400 px-2 py-1.5 rounded-xl bg-amber-50 dark:bg-amber-950/50 border border-amber-200/70 dark:border-amber-800/60">
+                                        75:00
+                                    </span>
+                                ` : ''}
+                                ${prog.mode === 'test' && !prog.submitted ? `
+                                    <button id="ets-btn-submit-mob" class="px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold">
+                                        Nộp (${stats.answeredCount})
+                                    </button>
+                                ` : `
+                                    <button id="ets-btn-reset-mob" class="px-2.5 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200">
+                                        <i class="fa-solid fa-rotate-right"></i>
+                                    </button>
+                                `}
+                            </div>
                         </div>
                     </div>
 
-                    <div class="flex items-center gap-2 shrink-0">
+                    <div class="hidden lg:flex items-center justify-end gap-2 shrink-0">
                         ${prog.mode === 'test' ? `
-                            <span id="ets-rc-timer" class="font-mono font-bold text-xs sm:text-sm text-amber-600 dark:text-amber-400 px-2.5 py-1.5 rounded-xl bg-amber-50 dark:bg-amber-950/50 border border-amber-200/70 dark:border-amber-800/60">
+                            <span id="ets-rc-timer" class="font-mono font-bold text-sm text-amber-600 dark:text-amber-400 px-2.5 py-1.5 rounded-xl bg-amber-50 dark:bg-amber-950/50 border border-amber-200/70 dark:border-amber-800/60">
                                 75:00
                             </span>
                         ` : ''}
 
                         ${prog.mode === 'test' && !prog.submitted ? `
-                            <button id="ets-btn-submit" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold transition-colors">
+                            <button id="ets-btn-submit" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold transition-colors">
                                 Nộp bài (${stats.answeredCount}/100)
                             </button>
                         ` : `
-                            <button id="ets-btn-reset" class="px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 transition-colors">
+                            <button id="ets-btn-reset" class="px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-sm font-semibold text-slate-700 dark:text-slate-200 transition-colors">
                                 <i class="fa-solid fa-rotate-right mr-1"></i> Làm lại đề
                             </button>
                         `}
                     </div>
-                </div>
-
-                <!-- Mobile View Switcher -->
-                <div class="lg:hidden grid grid-cols-2 gap-2 pt-1">
-                    <button id="ets-mob-tab-doc" class="py-2 rounded-xl text-xs font-bold border transition-all ${this.mobileTab === 'doc' ? 'bg-blue-600 border-blue-600 text-white' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'}">
-                        <i class="fa-regular fa-file-image mr-1"></i> Đề thi (Trang ${this.currentPage}/28)
-                    </button>
-                    <button id="ets-mob-tab-omr" class="py-2 rounded-xl text-xs font-bold border transition-all ${this.mobileTab === 'omr' ? 'bg-blue-600 border-blue-600 text-white' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'}">
-                        <i class="fa-solid fa-list-check mr-1"></i> Phiếu đáp án (${stats.answeredCount}/100)
-                    </button>
                 </div>
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
                 <!-- LEFT: Document Image Viewer -->
                 <section id="ets-doc-pane" class="${this.mobileTab === 'doc' ? 'flex' : 'hidden'} lg:flex lg:col-span-7 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs lg:h-[calc(100vh-11.5rem)]">
-                    <div id="ets-doc-toolbar" class="p-2.5 sm:p-3 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-850 flex flex-wrap items-center justify-between gap-2 shrink-0"></div>
-                    <div id="ets-doc-stage" class="ets-page-stage flex-1 overflow-auto bg-slate-200/70 dark:bg-slate-950 p-2 sm:p-4 flex justify-center items-start"></div>
+                    <div id="ets-doc-toolbar" class="p-2 sm:p-3 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-850 flex flex-wrap items-center justify-between gap-2 shrink-0"></div>
+                    <div id="ets-doc-stage" class="ets-page-stage flex-1 overflow-auto bg-slate-200/70 dark:bg-slate-950 p-1.5 sm:p-4 flex justify-center items-start"></div>
                 </section>
 
                 <!-- RIGHT: Interactive OMR 101-200 -->
                 <section id="ets-omr-pane" class="${this.mobileTab === 'omr' ? 'flex' : 'hidden'} lg:flex lg:col-span-5 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs lg:h-[calc(100vh-11.5rem)]">
-                    <div id="ets-omr-header" class="p-3 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-850 space-y-2.5 shrink-0"></div>
-                    <div id="ets-omr-list" class="flex-1 overflow-y-auto p-3 space-y-2"></div>
+                    <div id="ets-omr-header" class="p-2.5 sm:p-3 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-850 space-y-2 shrink-0"></div>
+                    <div id="ets-omr-list" class="flex-1 overflow-y-auto p-2.5 sm:p-3 space-y-2"></div>
                 </section>
             </div>
+
+            <!-- Sticky Mobile Bottom Bar for ETS Reading -->
+            <nav class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-3 pt-2 pb-safe flex items-center gap-2 shadow-lg">
+                <button id="ets-mob-tab-doc" class="flex-1 h-11 rounded-xl text-xs font-bold border transition-all flex items-center justify-center gap-1.5 ${this.mobileTab === 'doc' ? 'bg-blue-600 border-blue-600 text-white' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'}">
+                    <i class="fa-regular fa-file-image"></i> <span>Đề (${this.currentPage}/28)</span>
+                </button>
+                <button id="ets-mob-tab-omr" class="flex-1 h-11 rounded-xl text-xs font-bold border transition-all flex items-center justify-center gap-1.5 ${this.mobileTab === 'omr' ? 'bg-blue-600 border-blue-600 text-white' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'}">
+                    <i class="fa-solid fa-list-check"></i> <span>OMR (${stats.answeredCount}/100)</span>
+                </button>
+            </nav>
         `;
 
         this.bindHeaderEvents(test, prog, stats);
@@ -284,20 +305,24 @@ export class EtsRcController {
             this.saveStore(this.store);
             this.render();
         });
-        document.getElementById('ets-btn-submit')?.addEventListener('click', () => {
+        const submitHandler = () => {
             this.onOpenConfirm(
                 'Nộp bài ETS Reading?',
                 `Bạn đã tô ${stats.answeredCount}/100 câu. Chấm điểm ngay theo đáp án gốc ETS 2026?`,
                 () => this.submitTest()
             );
-        });
-        document.getElementById('ets-btn-reset')?.addEventListener('click', () => {
+        };
+        const resetHandler = () => {
             this.onOpenConfirm(
                 'Làm lại đề này?',
                 'Toàn bộ đáp án đã tô cho đề này sẽ được xóa về 0 (điểm cao nhất vẫn được giữ lại).',
                 () => this.resetCurrentTest()
             );
-        });
+        };
+        document.getElementById('ets-btn-submit')?.addEventListener('click', submitHandler);
+        document.getElementById('ets-btn-submit-mob')?.addEventListener('click', submitHandler);
+        document.getElementById('ets-btn-reset')?.addEventListener('click', resetHandler);
+        document.getElementById('ets-btn-reset-mob')?.addEventListener('click', resetHandler);
         document.getElementById('ets-mob-tab-doc')?.addEventListener('click', () => {
             this.mobileTab = 'doc';
             this.render();
@@ -316,7 +341,7 @@ export class EtsRcController {
 
         const mobDocBtn = document.getElementById('ets-mob-tab-doc');
         if (mobDocBtn) {
-            mobDocBtn.innerHTML = `<i class="fa-regular fa-file-image mr-1"></i> Đề thi (Trang ${this.currentPage}/${test.pages.length})`;
+            mobDocBtn.innerHTML = `<i class="fa-regular fa-file-image"></i> <span>Đề (${this.currentPage}/${test.pages.length})</span>`;
         }
 
         const p5Active = this.currentPage >= 1 && this.currentPage <= 3;
@@ -377,10 +402,12 @@ export class EtsRcController {
 
         const mobOmrBtn = document.getElementById('ets-mob-tab-omr');
         if (mobOmrBtn) {
-            mobOmrBtn.innerHTML = `<i class="fa-solid fa-list-check mr-1"></i> Phiếu đáp án (${stats.answeredCount}/100)`;
+            mobOmrBtn.innerHTML = `<i class="fa-solid fa-list-check"></i> <span>OMR (${stats.answeredCount}/100)</span>`;
         }
         const submitBtn = document.getElementById('ets-btn-submit');
         if (submitBtn) submitBtn.textContent = `Nộp bài (${stats.answeredCount}/100)`;
+        const submitMobBtn = document.getElementById('ets-btn-submit-mob');
+        if (submitMobBtn) submitMobBtn.textContent = `Nộp (${stats.answeredCount})`;
 
         const scoreBanner = prog.submitted ? `
             <div class="p-3 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800/70 space-y-1.5">
@@ -473,12 +500,12 @@ export class EtsRcController {
                 : '';
 
             rows.push(`
-                <div class="flex items-center justify-between gap-2 px-2.5 py-2 rounded-xl border border-slate-100 dark:border-slate-800/80 hover:bg-slate-50 dark:hover:bg-slate-850/70">
-                    <button data-q-jump="${q}" class="w-10 text-left text-xs font-extrabold text-slate-700 dark:text-slate-200 hover:text-blue-600" title="Nhảy tới Part chứa câu ${q}">
+                <div class="flex items-center justify-between gap-1.5 sm:gap-2 px-2 sm:px-2.5 py-2 rounded-xl border border-slate-100 dark:border-slate-800/80 hover:bg-slate-50 dark:hover:bg-slate-850/70">
+                    <button data-q-jump="${q}" class="w-8 sm:w-10 text-left text-xs font-extrabold text-slate-700 dark:text-slate-200 hover:text-blue-600 shrink-0" title="Nhảy tới Part chứa câu ${q}">
                         ${q}
                     </button>
-                    <div class="flex items-center gap-2">${bubbles}</div>
-                    <div class="w-12 text-right shrink-0">${statusBadge}</div>
+                    <div class="flex items-center gap-1.5 sm:gap-2">${bubbles}</div>
+                    <div class="w-11 sm:w-12 text-right shrink-0">${statusBadge}</div>
                 </div>
             `);
         }

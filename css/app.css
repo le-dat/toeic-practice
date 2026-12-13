@@ -23,8 +23,14 @@ button, select, label, [role="button"] {
     transform: scale(0.94);
 }
 
+.ets-page-stage {
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-x pan-y pinch-zoom;
+    overscroll-behavior: contain;
+}
+
 .ets-page-stage img {
-    transform-origin: top center;
+    transform-origin: top left;
     transition: width 0.2s ease;
 }
 

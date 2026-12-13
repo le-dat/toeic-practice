@@ -1,0 +1,783 @@
+{
+  "id": "ets-2026-lc-03",
+  "title": "ETS 2026 Listening — Test 03",
+  "type": "hybrid-lc",
+  "durationMinutes": 45,
+  "questionRange": [
+    1,
+    100
+  ],
+  "parts": {
+    "1": {
+      "label": "Part 1 • Tranh",
+      "range": [
+        1,
+        6
+      ],
+      "startPage": 1,
+      "endPage": 4
+    },
+    "2": {
+      "label": "Part 2 • Hỏi-Đáp",
+      "range": [
+        7,
+        31
+      ],
+      "startPage": 5,
+      "endPage": 5
+    },
+    "3": {
+      "label": "Part 3 • Hội thoại",
+      "range": [
+        32,
+        70
+      ],
+      "startPage": 6,
+      "endPage": 9
+    },
+    "4": {
+      "label": "Part 4 • Bài nói",
+      "range": [
+        71,
+        100
+      ],
+      "startPage": 10,
+      "endPage": 12
+    }
+  },
+  "pages": [
+    "media/ets-2026-lc/pages/test-03/p01.webp",
+    "media/ets-2026-lc/pages/test-03/p02.webp",
+    "media/ets-2026-lc/pages/test-03/p03.webp",
+    "media/ets-2026-lc/pages/test-03/p04.webp",
+    "media/ets-2026-lc/pages/test-03/p05.webp",
+    "media/ets-2026-lc/pages/test-03/p06.webp",
+    "media/ets-2026-lc/pages/test-03/p07.webp",
+    "media/ets-2026-lc/pages/test-03/p08.webp",
+    "media/ets-2026-lc/pages/test-03/p09.webp",
+    "media/ets-2026-lc/pages/test-03/p10.webp",
+    "media/ets-2026-lc/pages/test-03/p11.webp",
+    "media/ets-2026-lc/pages/test-03/p12.webp"
+  ],
+  "transcriptPages": [
+    "media/ets-2026-lc/transcript/test-03/t01.webp",
+    "media/ets-2026-lc/transcript/test-03/t02.webp",
+    "media/ets-2026-lc/transcript/test-03/t03.webp",
+    "media/ets-2026-lc/transcript/test-03/t04.webp",
+    "media/ets-2026-lc/transcript/test-03/t05.webp",
+    "media/ets-2026-lc/transcript/test-03/t06.webp",
+    "media/ets-2026-lc/transcript/test-03/t07.webp",
+    "media/ets-2026-lc/transcript/test-03/t08.webp",
+    "media/ets-2026-lc/transcript/test-03/t09.webp",
+    "media/ets-2026-lc/transcript/test-03/t10.webp",
+    "media/ets-2026-lc/transcript/test-03/t11.webp",
+    "media/ets-2026-lc/transcript/test-03/t12.webp",
+    "media/ets-2026-lc/transcript/test-03/t13.webp",
+    "media/ets-2026-lc/transcript/test-03/t14.webp",
+    "media/ets-2026-lc/transcript/test-03/t15.webp",
+    "media/ets-2026-lc/transcript/test-03/t16.webp",
+    "media/ets-2026-lc/transcript/test-03/t17.webp",
+    "media/ets-2026-lc/transcript/test-03/t18.webp",
+    "media/ets-2026-lc/transcript/test-03/t19.webp",
+    "media/ets-2026-lc/transcript/test-03/t20.webp",
+    "media/ets-2026-lc/transcript/test-03/t21.webp",
+    "media/ets-2026-lc/transcript/test-03/t22.webp",
+    "media/ets-2026-lc/transcript/test-03/t23.webp",
+    "media/ets-2026-lc/transcript/test-03/t24.webp",
+    "media/ets-2026-lc/transcript/test-03/t25.webp",
+    "media/ets-2026-lc/transcript/test-03/t26.webp",
+    "media/ets-2026-lc/transcript/test-03/t27.webp",
+    "media/ets-2026-lc/transcript/test-03/t28.webp",
+    "media/ets-2026-lc/transcript/test-03/t29.webp"
+  ],
+  "tracks": [
+    {
+      "id": "01",
+      "label": "Câu 1",
+      "part": 1,
+      "questions": [
+        1
+      ],
+      "page": 2,
+      "audio": "media/ets-2026-lc/audio/test-03/01.mp3"
+    },
+    {
+      "id": "02",
+      "label": "Câu 2",
+      "part": 1,
+      "questions": [
+        2
+      ],
+      "page": 2,
+      "audio": "media/ets-2026-lc/audio/test-03/02.mp3"
+    },
+    {
+      "id": "03",
+      "label": "Câu 3",
+      "part": 1,
+      "questions": [
+        3
+      ],
+      "page": 3,
+      "audio": "media/ets-2026-lc/audio/test-03/03.mp3"
+    },
+    {
+      "id": "04",
+      "label": "Câu 4",
+      "part": 1,
+      "questions": [
+        4
+      ],
+      "page": 3,
+      "audio": "media/ets-2026-lc/audio/test-03/04.mp3"
+    },
+    {
+      "id": "05",
+      "label": "Câu 5",
+      "part": 1,
+      "questions": [
+        5
+      ],
+      "page": 4,
+      "audio": "media/ets-2026-lc/audio/test-03/05.mp3"
+    },
+    {
+      "id": "06",
+      "label": "Câu 6",
+      "part": 1,
+      "questions": [
+        6
+      ],
+      "page": 4,
+      "audio": "media/ets-2026-lc/audio/test-03/06.mp3"
+    },
+    {
+      "id": "07",
+      "label": "Câu 7",
+      "part": 2,
+      "questions": [
+        7
+      ],
+      "page": 5,
+      "audio": "media/ets-2026-lc/audio/test-03/07.mp3"
+    },
+    {
+      "id": "08",
+      "label": "Câu 8",
+      "part": 2,
+      "questions": [
+        8
+      ],
+      "page": 5,
+      "audio": "media/ets-2026-lc/audio/test-03/08.mp3"
+    },
+    {
+      "id": "09",
+      "label": "Câu 9",
+      "part": 2,
+      "questions": [
+        9
+      ],
+      "page": 5,
+      "audio": "media/ets-2026-lc/audio/test-03/09.mp3"
+    },
+    {
+      "id": "10",
+      "label": "Câu 10",
+      "part": 2,
+      "questions": [
+        10
+      ],
+      "page": 5,
+      "audio": "media/ets-2026-lc/audio/test-03/10.mp3"
+    },
+    {
+      "id": "11",
+      "label": "Câu 11",
+      "part": 2,
+      "questions": [
+        11
+      ],
+      "page": 5,
+      "audio": "media/ets-2026-lc/audio/test-03/11.mp3"
+    },
+    {
+      "id": "12",
+      "label": "Câu 12",
+      "part": 2,
+      "questions": [
+        12
+      ],
+      "page": 5,
+      "audio": "media/ets-2026-lc/audio/test-03/12.mp3"
+    },
+    {
+      "id": "13",
+      "label": "Câu 13",
+      "part": 2,
+      "questions": [
+        13
+      ],
+      "page": 5,
+      "audio": "media/ets-2026-lc/audio/test-03/13.mp3"
+    },
+    {
+      "id": "14",
+      "label": "Câu 14",
+      "part": 2,
+      "questions": [
+        14
+      ],
+      "page": 5,
+      "audio": "media/ets-2026-lc/audio/test-03/14.mp3"
+    },
+    {
+      "id": "15",
+      "label": "Câu 15",
+      "part": 2,
+      "questions": [
+        15
+      ],
+      "page": 5,
+      "audio": "media/ets-2026-lc/audio/test-03/15.mp3"
+    },
+    {
+      "id": "16",
+      "label": "Câu 16",
+      "part": 2,
+      "questions": [
+        16
+      ],
+      "page": 5,
+      "audio": "media/ets-2026-lc/audio/test-03/16.mp3"
+    },
+    {
+      "id": "17",
+      "label": "Câu 17",
+      "part": 2,
+      "questions": [
+        17
+      ],
+      "page": 5,
+      "audio": "media/ets-2026-lc/audio/test-03/17.mp3"
+    },
+    {
+      "id": "18",
+      "label": "Câu 18",
+      "part": 2,
+      "questions": [
+        18
+      ],
+      "page": 5,
+      "audio": "media/ets-2026-lc/audio/test-03/18.mp3"
+    },
+    {
+      "id": "19",
+      "label": "Câu 19",
+      "part": 2,
+      "questions": [
+        19
+      ],
+      "page": 5,
+      "audio": "media/ets-2026-lc/audio/test-03/19.mp3"
+    },
+    {
+      "id": "20",
+      "label": "Câu 20",
+      "part": 2,
+      "questions": [
+        20
+      ],
+      "page": 5,
+      "audio": "media/ets-2026-lc/audio/test-03/20.mp3"
+    },
+    {
+      "id": "21",
+      "label": "Câu 21",
+      "part": 2,
+      "questions": [
+        21
+      ],
+      "page": 5,
+      "audio": "media/ets-2026-lc/audio/test-03/21.mp3"
+    },
+    {
+      "id": "22",
+      "label": "Câu 22",
+      "part": 2,
+      "questions": [
+        22
+      ],
+      "page": 5,
+      "audio": "media/ets-2026-lc/audio/test-03/22.mp3"
+    },
+    {
+      "id": "23",
+      "label": "Câu 23",
+      "part": 2,
+      "questions": [
+        23
+      ],
+      "page": 5,
+      "audio": "media/ets-2026-lc/audio/test-03/23.mp3"
+    },
+    {
+      "id": "24",
+      "label": "Câu 24",
+      "part": 2,
+      "questions": [
+        24
+      ],
+      "page": 5,
+      "audio": "media/ets-2026-lc/audio/test-03/24.mp3"
+    },
+    {
+      "id": "25",
+      "label": "Câu 25",
+      "part": 2,
+      "questions": [
+        25
+      ],
+      "page": 5,
+      "audio": "media/ets-2026-lc/audio/test-03/25.mp3"
+    },
+    {
+      "id": "26",
+      "label": "Câu 26",
+      "part": 2,
+      "questions": [
+        26
+      ],
+      "page": 5,
+      "audio": "media/ets-2026-lc/audio/test-03/26.mp3"
+    },
+    {
+      "id": "27",
+      "label": "Câu 27",
+      "part": 2,
+      "questions": [
+        27
+      ],
+      "page": 5,
+      "audio": "media/ets-2026-lc/audio/test-03/27.mp3"
+    },
+    {
+      "id": "28",
+      "label": "Câu 28",
+      "part": 2,
+      "questions": [
+        28
+      ],
+      "page": 5,
+      "audio": "media/ets-2026-lc/audio/test-03/28.mp3"
+    },
+    {
+      "id": "29",
+      "label": "Câu 29",
+      "part": 2,
+      "questions": [
+        29
+      ],
+      "page": 5,
+      "audio": "media/ets-2026-lc/audio/test-03/29.mp3"
+    },
+    {
+      "id": "30",
+      "label": "Câu 30",
+      "part": 2,
+      "questions": [
+        30
+      ],
+      "page": 5,
+      "audio": "media/ets-2026-lc/audio/test-03/30.mp3"
+    },
+    {
+      "id": "31",
+      "label": "Câu 31",
+      "part": 2,
+      "questions": [
+        31
+      ],
+      "page": 5,
+      "audio": "media/ets-2026-lc/audio/test-03/31.mp3"
+    },
+    {
+      "id": "32-34",
+      "label": "Câu 32–34",
+      "part": 3,
+      "questions": [
+        32,
+        33,
+        34
+      ],
+      "page": 6,
+      "audio": "media/ets-2026-lc/audio/test-03/32-34.mp3"
+    },
+    {
+      "id": "35-37",
+      "label": "Câu 35–37",
+      "part": 3,
+      "questions": [
+        35,
+        36,
+        37
+      ],
+      "page": 6,
+      "audio": "media/ets-2026-lc/audio/test-03/35-37.mp3"
+    },
+    {
+      "id": "38-40",
+      "label": "Câu 38–40",
+      "part": 3,
+      "questions": [
+        38,
+        39,
+        40
+      ],
+      "page": 6,
+      "audio": "media/ets-2026-lc/audio/test-03/38-40.mp3"
+    },
+    {
+      "id": "41-43",
+      "label": "Câu 41–43",
+      "part": 3,
+      "questions": [
+        41,
+        42,
+        43
+      ],
+      "page": 6,
+      "audio": "media/ets-2026-lc/audio/test-03/41-43.mp3"
+    },
+    {
+      "id": "44-46",
+      "label": "Câu 44–46",
+      "part": 3,
+      "questions": [
+        44,
+        45,
+        46
+      ],
+      "page": 7,
+      "audio": "media/ets-2026-lc/audio/test-03/44-46.mp3"
+    },
+    {
+      "id": "47-49",
+      "label": "Câu 47–49",
+      "part": 3,
+      "questions": [
+        47,
+        48,
+        49
+      ],
+      "page": 7,
+      "audio": "media/ets-2026-lc/audio/test-03/47-49.mp3"
+    },
+    {
+      "id": "50-52",
+      "label": "Câu 50–52",
+      "part": 3,
+      "questions": [
+        50,
+        51,
+        52
+      ],
+      "page": 7,
+      "audio": "media/ets-2026-lc/audio/test-03/50-52.mp3"
+    },
+    {
+      "id": "53-55",
+      "label": "Câu 53–55",
+      "part": 3,
+      "questions": [
+        53,
+        54,
+        55
+      ],
+      "page": 7,
+      "audio": "media/ets-2026-lc/audio/test-03/53-55.mp3"
+    },
+    {
+      "id": "56-58",
+      "label": "Câu 56–58",
+      "part": 3,
+      "questions": [
+        56,
+        57,
+        58
+      ],
+      "page": 8,
+      "audio": "media/ets-2026-lc/audio/test-03/56-58.mp3"
+    },
+    {
+      "id": "59-61",
+      "label": "Câu 59–61",
+      "part": 3,
+      "questions": [
+        59,
+        60,
+        61
+      ],
+      "page": 8,
+      "audio": "media/ets-2026-lc/audio/test-03/59-61.mp3"
+    },
+    {
+      "id": "62-64",
+      "label": "Câu 62–64",
+      "part": 3,
+      "questions": [
+        62,
+        63,
+        64
+      ],
+      "page": 8,
+      "audio": "media/ets-2026-lc/audio/test-03/62-64.mp3"
+    },
+    {
+      "id": "65-67",
+      "label": "Câu 65–67",
+      "part": 3,
+      "questions": [
+        65,
+        66,
+        67
+      ],
+      "page": 8,
+      "audio": "media/ets-2026-lc/audio/test-03/65-67.mp3"
+    },
+    {
+      "id": "68-70",
+      "label": "Câu 68–70",
+      "part": 3,
+      "questions": [
+        68,
+        69,
+        70
+      ],
+      "page": 9,
+      "audio": "media/ets-2026-lc/audio/test-03/68-70.mp3"
+    },
+    {
+      "id": "71-73",
+      "label": "Câu 71–73",
+      "part": 4,
+      "questions": [
+        71,
+        72,
+        73
+      ],
+      "page": 10,
+      "audio": "media/ets-2026-lc/audio/test-03/71-73.mp3"
+    },
+    {
+      "id": "74-76",
+      "label": "Câu 74–76",
+      "part": 4,
+      "questions": [
+        74,
+        75,
+        76
+      ],
+      "page": 10,
+      "audio": "media/ets-2026-lc/audio/test-03/74-76.mp3"
+    },
+    {
+      "id": "77-79",
+      "label": "Câu 77–79",
+      "part": 4,
+      "questions": [
+        77,
+        78,
+        79
+      ],
+      "page": 10,
+      "audio": "media/ets-2026-lc/audio/test-03/77-79.mp3"
+    },
+    {
+      "id": "80-82",
+      "label": "Câu 80–82",
+      "part": 4,
+      "questions": [
+        80,
+        81,
+        82
+      ],
+      "page": 10,
+      "audio": "media/ets-2026-lc/audio/test-03/80-82.mp3"
+    },
+    {
+      "id": "83-85",
+      "label": "Câu 83–85",
+      "part": 4,
+      "questions": [
+        83,
+        84,
+        85
+      ],
+      "page": 11,
+      "audio": "media/ets-2026-lc/audio/test-03/83-85.mp3"
+    },
+    {
+      "id": "86-88",
+      "label": "Câu 86–88",
+      "part": 4,
+      "questions": [
+        86,
+        87,
+        88
+      ],
+      "page": 11,
+      "audio": "media/ets-2026-lc/audio/test-03/86-88.mp3"
+    },
+    {
+      "id": "89-91",
+      "label": "Câu 89–91",
+      "part": 4,
+      "questions": [
+        89,
+        90,
+        91
+      ],
+      "page": 11,
+      "audio": "media/ets-2026-lc/audio/test-03/89-91.mp3"
+    },
+    {
+      "id": "92-94",
+      "label": "Câu 92–94",
+      "part": 4,
+      "questions": [
+        92,
+        93,
+        94
+      ],
+      "page": 11,
+      "audio": "media/ets-2026-lc/audio/test-03/92-94.mp3"
+    },
+    {
+      "id": "95-97",
+      "label": "Câu 95–97",
+      "part": 4,
+      "questions": [
+        95,
+        96,
+        97
+      ],
+      "page": 12,
+      "audio": "media/ets-2026-lc/audio/test-03/95-97.mp3"
+    },
+    {
+      "id": "98-100",
+      "label": "Câu 98–100",
+      "part": 4,
+      "questions": [
+        98,
+        99,
+        100
+      ],
+      "page": 12,
+      "audio": "media/ets-2026-lc/audio/test-03/98-100.mp3"
+    }
+  ],
+  "answers": {
+    "1": "D",
+    "2": "A",
+    "3": "D",
+    "4": "B",
+    "5": "C",
+    "6": "A",
+    "7": "A",
+    "8": "B",
+    "9": "B",
+    "10": "B",
+    "11": "A",
+    "12": "A",
+    "13": "C",
+    "14": "C",
+    "15": "C",
+    "16": "B",
+    "17": "C",
+    "18": "B",
+    "19": "C",
+    "20": "C",
+    "21": "C",
+    "22": "B",
+    "23": "C",
+    "24": "A",
+    "25": "B",
+    "26": "B",
+    "27": "A",
+    "28": "A",
+    "29": "C",
+    "30": "C",
+    "31": "C",
+    "32": "B",
+    "33": "C",
+    "34": "B",
+    "35": "C",
+    "36": "A",
+    "37": "D",
+    "38": "B",
+    "39": "D",
+    "40": "C",
+    "41": "B",
+    "42": "B",
+    "43": "D",
+    "44": "C",
+    "45": "A",
+    "46": "D",
+    "47": "D",
+    "48": "B",
+    "49": "B",
+    "50": "C",
+    "51": "D",
+    "52": "C",
+    "53": "B",
+    "54": "C",
+    "55": "D",
+    "56": "D",
+    "57": "A",
+    "58": "C",
+    "59": "B",
+    "60": "C",
+    "61": "D",
+    "62": "A",
+    "63": "C",
+    "64": "D",
+    "65": "C",
+    "66": "A",
+    "67": "C",
+    "68": "A",
+    "69": "A",
+    "70": "C",
+    "71": "B",
+    "72": "C",
+    "73": "D",
+    "74": "A",
+    "75": "C",
+    "76": "B",
+    "77": "C",
+    "78": "D",
+    "79": "A",
+    "80": "B",
+    "81": "D",
+    "82": "A",
+    "83": "B",
+    "84": "D",
+    "85": "D",
+    "86": "B",
+    "87": "A",
+    "88": "B",
+    "89": "B",
+    "90": "C",
+    "91": "A",
+    "92": "C",
+    "93": "C",
+    "94": "A",
+    "95": "C",
+    "96": "B",
+    "97": "C",
+    "98": "A",
+    "99": "B",
+    "100": "C"
+  }
+}

@@ -7,6 +7,7 @@ function createDefaultStore() {
         version: 4,
         history: {},
         etsRc: {},
+        etsLc: {},
         flagged: []
     };
 }
@@ -20,6 +21,7 @@ export function loadStore() {
                 version: 4,
                 history: parsed?.history || {},
                 etsRc: parsed?.etsRc || {},
+                etsLc: parsed?.etsLc || {},
                 flagged: Array.isArray(parsed?.flagged) ? parsed.flagged : []
             };
         }
@@ -69,13 +71,14 @@ export async function parseImportedProgress(file) {
     const text = await file.text();
     const parsed = JSON.parse(text);
     const incoming = parsed?.data || parsed;
-    if (!incoming || (typeof incoming.history !== 'object' && typeof incoming.etsRc !== 'object')) {
+    if (!incoming || (typeof incoming.history !== 'object' && typeof incoming.etsRc !== 'object' && typeof incoming.etsLc !== 'object')) {
         throw new Error('File JSON không đúng định dạng sao lưu TOEIC Master.');
     }
     return {
         version: 4,
         history: incoming.history || {},
         etsRc: incoming.etsRc || {},
+        etsLc: incoming.etsLc || {},
         flagged: Array.isArray(incoming.flagged) ? incoming.flagged : []
     };
 }

@@ -1,5 +1,6 @@
-# Ignore large copyrighted source PDFs (337MB+)
+# Ignore large copyrighted source PDFs (337MB+) and raw Audio backup
 *.pdf
+Audio/
 
 # OS & Editor files
 .DS_Store

@@ -13,6 +13,7 @@ import {
     updateAudioControlsUI
 } from './renderer-practice.js';
 import { EtsRcController } from './renderer-ets-rc.js';
+import { EtsLcController } from './renderer-ets-lc.js';
 
 let store = loadStore();
 let manifest = null;
@@ -42,6 +43,12 @@ const audioPlayer = new AudioPlayer({
 });
 
 const etsRc = new EtsRcController({
+    store,
+    saveStore,
+    onOpenConfirm: openConfirmModal
+});
+
+const etsLc = new EtsLcController({
     store,
     saveStore,
     onOpenConfirm: openConfirmModal
@@ -271,12 +278,14 @@ function switchMode(newMode) {
         state.testTimerInterval = null;
     }
     if (newMode !== 'ets-rc') etsRc.stopTimer();
+    if (newMode !== 'ets-lc') etsLc.stopAllAudioAndTimers();
 
     state.mode = newMode;
     state.testSubmitted = false;
 
     const tabs = {
         practice: document.getElementById('tab-practice'),
+        'ets-lc': document.getElementById('tab-ets-lc'),
         'ets-rc': document.getElementById('tab-ets-rc'),
         test: document.getElementById('tab-test')
     };
@@ -285,8 +294,8 @@ function switchMode(newMode) {
         if (!el) return;
         const active = key === newMode;
         el.className = active
-            ? 'px-2.5 sm:px-3.5 py-1.5 rounded-lg text-[11px] sm:text-sm font-semibold transition-all bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm flex items-center gap-1.5'
-            : 'px-2.5 sm:px-3.5 py-1.5 rounded-lg text-[11px] sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white flex items-center gap-1.5';
+            ? 'justify-center px-1.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-sm font-semibold transition-all bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm flex items-center gap-1'
+            : 'justify-center px-1.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white flex items-center gap-1';
     });
 
     const subBarShell = document.getElementById('practice-subbar-shell');
@@ -296,23 +305,27 @@ function switchMode(newMode) {
     const workspace = document.getElementById('workspace-container');
     const readingSplit = document.getElementById('reading-json-split-container');
     const etsRcContainer = document.getElementById('ets-rc-container');
+    const etsLcContainer = document.getElementById('ets-lc-container');
     const resultView = document.getElementById('result-container');
     const mobBar = document.getElementById('mobile-bottom-bar');
 
     resultView.classList.add('hidden');
 
-    if (newMode === 'ets-rc') {
+    if (newMode === 'ets-rc' || newMode === 'ets-lc') {
         subBarShell.classList.add('hidden');
         workspace.classList.add('hidden');
         readingSplit.classList.add('hidden');
         mobBar.classList.add('hidden');
-        etsRcContainer.classList.remove('hidden');
-        etsRc.loadTest(etsRc.activeTestId);
+        etsRcContainer.classList.toggle('hidden', newMode !== 'ets-rc');
+        etsLcContainer.classList.toggle('hidden', newMode !== 'ets-lc');
+        if (newMode === 'ets-rc') etsRc.loadTest(etsRc.activeTestId);
+        else etsLc.loadTest(etsLc.activeTestId);
         return;
     }
 
     subBarShell.classList.remove('hidden');
     etsRcContainer.classList.add('hidden');
+    etsLcContainer.classList.add('hidden');
 
     if (newMode === 'practice') {
         document.getElementById('part-tabs-row').classList.remove('hidden');
@@ -504,12 +517,14 @@ function confirmResetProgress() {
         () => {
             store.history = {};
             store.etsRc = {};
+            store.etsLc = {};
             store.flagged = [];
             state.userAnswers = {};
             state.flaggedIds.clear();
             saveStore(store);
             updateHeaderStats();
             if (state.mode === 'ets-rc') etsRc.render();
+            else if (state.mode === 'ets-lc') etsLc.render();
             else applyFilters();
         }
     );
@@ -517,6 +532,7 @@ function confirmResetProgress() {
 
 function bindEvents() {
     document.getElementById('tab-practice')?.addEventListener('click', () => switchMode('practice'));
+    document.getElementById('tab-ets-lc')?.addEventListener('click', () => switchMode('ets-lc'));
     document.getElementById('tab-ets-rc')?.addEventListener('click', () => switchMode('ets-rc'));
     document.getElementById('tab-test')?.addEventListener('click', () => switchMode('test'));
     document.getElementById('btn-theme')?.addEventListener('click', toggleTheme);
@@ -584,11 +600,13 @@ function bindEvents() {
             const imported = await parseImportedProgress(file);
             store.history = imported.history;
             store.etsRc = imported.etsRc;
+            store.etsLc = imported.etsLc;
             store.flagged = imported.flagged;
             state.flaggedIds = new Set(store.flagged);
             saveStore(store);
             updateHeaderStats();
             if (state.mode === 'ets-rc') etsRc.render();
+            else if (state.mode === 'ets-lc') etsLc.render();
             else applyFilters();
         } catch (err) {
             openConfirmModal('Lỗi nhập dữ liệu', err.message, () => {});
@@ -602,6 +620,11 @@ function bindEvents() {
         if (state.mode === 'ets-rc') {
             if (e.key === 'ArrowRight' || e.key === ']') etsRc.setPage(etsRc.currentPage + 1);
             else if (e.key === 'ArrowLeft' || e.key === '[') etsRc.setPage(etsRc.currentPage - 1);
+            return;
+        }
+        if (state.mode === 'ets-lc') {
+            if (e.key === 'ArrowRight' || e.key === ']') etsLc.setPage((etsLc.docTab === 'transcript' ? etsLc.currentTranscriptPage : etsLc.currentPage) + 1);
+            else if (e.key === 'ArrowLeft' || e.key === '[') etsLc.setPage((etsLc.docTab === 'transcript' ? etsLc.currentTranscriptPage : etsLc.currentPage) - 1);
             return;
         }
         const q = state.filteredQuestions[state.currentIndex];
@@ -640,6 +663,7 @@ async function bootstrap() {
         baseData = await baseRes.json();
         allPracticeQuestions = [...baseData.LISTENING_BANK, ...baseData.PART5_BANK];
         etsRc.setManifestTests(manifest.etsRcTests || []);
+        etsLc.setManifestTests(manifest.etsLcTests || []);
 
         updatePartPillStyles();
         updateSubFilterVisibility();
@@ -648,8 +672,11 @@ async function bootstrap() {
         const params = new URLSearchParams(window.location.search);
         const initialMode = params.get('mode');
         const initialTest = params.get('test');
-        if (initialTest) etsRc.activeTestId = initialTest;
-        if (initialMode === 'ets-rc' || initialMode === 'test') {
+        if (initialTest) {
+            if (initialMode === 'ets-lc') etsLc.activeTestId = initialTest;
+            else etsRc.activeTestId = initialTest;
+        }
+        if (initialMode === 'ets-rc' || initialMode === 'ets-lc' || initialMode === 'test') {
             switchMode(initialMode);
         } else {
             applyFilters();
