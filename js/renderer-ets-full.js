@@ -1,3 +1,13 @@
+import {
+    estimateRcPage,
+    isMobileViewport,
+    renderCompactAudioDeck,
+    syncAudioDeckProgress,
+    bindCompactAudioDeck,
+    renderQuickFillMarkup,
+    bindQuickFillEvents
+} from './ets-shared.js';
+
 const LETTERS_4 = ['A', 'B', 'C', 'D'];
 const LETTERS_3 = ['A', 'B', 'C'];
 const FULL_TEST_SECONDS = 120 * 60;
@@ -25,11 +35,15 @@ export class EtsFullController {
         this.activeTestNum = 1;
 
         this.section = 'lc'; // 'lc' | 'rc'
+        this.lcDocTab = 'question'; // 'question' | 'transcript'
         this.lcPage = 1;
+        this.lcTranscriptPage = 1;
         this.rcPage = 1;
         this.zoomPercent = 100;
         this.omrFilter = 'section'; // 'section' | 'all' | 'unanswered' | 'wrong'
         this.mobileTab = 'doc'; // 'doc' | 'omr'
+        this.quickQ = 1;
+        this.quickFillCollapsed = false;
 
         this.currentTrackIdx = 0;
         this.autoAdvance = true;
@@ -61,6 +75,11 @@ export class EtsFullController {
         return this.store.etsFull[key];
     }
 
+    getCurrentPage() {
+        if (this.section === 'rc') return this.rcPage;
+        return this.lcDocTab === 'transcript' ? this.lcTranscriptPage : this.lcPage;
+    }
+
     async loadTest(testNum = this.activeTestNum) {
         this.stopAllAudioAndTimers();
         this.activeTestNum = Number(testNum) || 1;
@@ -79,9 +98,12 @@ export class EtsFullController {
 
         const prog = this.getProgress();
         this.section = 'lc';
+        this.lcDocTab = 'question';
         this.lcPage = 1;
+        this.lcTranscriptPage = 1;
         this.rcPage = 1;
         this.currentTrackIdx = 0;
+        this.quickQ = 1;
         this.omrFilter = 'section';
 
         if (!prog.submitted) {
@@ -135,9 +157,13 @@ export class EtsFullController {
 
     setSection(sec) {
         if (this.section === sec) return;
+        const pair = this.loadedPairs.get(this.activeTestNum);
         if (sec !== 'lc') {
             const audio = document.getElementById('ets-full-audio');
             if (audio && !audio.paused) audio.pause();
+            if (this.quickQ <= 100) this.quickQ = 101;
+        } else if (this.quickQ > 100) {
+            this.quickQ = pair?.lc?.tracks?.[this.currentTrackIdx]?.questions?.[0] || 1;
         }
         this.section = sec;
         this.omrFilter = 'section';
@@ -148,7 +174,11 @@ export class EtsFullController {
         const pair = this.loadedPairs.get(this.activeTestNum);
         if (!pair) return;
         if (this.section === 'lc') {
-            this.lcPage = Math.max(1, Math.min(pair.lc.pages.length, pageNum));
+            if (this.lcDocTab === 'transcript') {
+                this.lcTranscriptPage = Math.max(1, Math.min(pair.lc.transcriptPages.length, pageNum));
+            } else {
+                this.lcPage = Math.max(1, Math.min(pair.lc.pages.length, pageNum));
+            }
         } else {
             this.rcPage = Math.max(1, Math.min(pair.rc.pages.length, pageNum));
         }
@@ -160,7 +190,12 @@ export class EtsFullController {
         if (!pair || idx < 0 || idx >= pair.lc.tracks.length) return;
         this.currentTrackIdx = idx;
         const track = pair.lc.tracks[idx];
-        this.lcPage = track.page;
+        if (track.questions?.length && !track.questions.includes(this.quickQ)) {
+            this.quickQ = track.questions[0];
+        }
+        if (this.lcDocTab === 'question') {
+            this.lcPage = track.page;
+        }
         if (this.section !== 'lc') {
             this.section = 'lc';
             this.render();
@@ -171,6 +206,7 @@ export class EtsFullController {
         this.updateAudioBar(pair.lc, autoPlay);
         this.renderPageImageOnly();
         this.renderOmrOnly();
+        this.renderQuickFillOnly();
     }
 
     updateAudioBar(lcTest, autoPlay = false) {
@@ -182,7 +218,7 @@ export class EtsFullController {
         if (!track || !audio) return;
 
         if (label) {
-            label.textContent = `Track ${this.currentTrackIdx + 1}/${lcTest.tracks.length} • ${track.label} (P${track.part})`;
+            label.textContent = `T${this.currentTrackIdx + 1}/${lcTest.tracks.length} • ${track.label} (P${track.part})`;
         }
         if (prevBtn) prevBtn.disabled = this.currentTrackIdx === 0;
         if (nextBtn) nextBtn.disabled = this.currentTrackIdx === lcTest.tracks.length - 1;
@@ -190,6 +226,7 @@ export class EtsFullController {
         if (audio.getAttribute('src') !== track.audio) {
             audio.src = track.audio;
             audio.playbackRate = this.playbackRate;
+            syncAudioDeckProgress('ets-full', audio);
         }
         if (autoPlay) audio.play().catch(() => {});
     }
@@ -201,6 +238,7 @@ export class EtsFullController {
         this.saveStore(this.store);
         this.onProgressChange?.();
         this.renderOmrOnly();
+        this.renderQuickFillOnly();
     }
 
     submitTest() {
@@ -224,9 +262,12 @@ export class EtsFullController {
         prog.answers = {};
         prog.submitted = false;
         prog.elapsedSeconds = 0;
+        this.lcDocTab = 'question';
         this.lcPage = 1;
+        this.lcTranscriptPage = 1;
         this.rcPage = 1;
         this.currentTrackIdx = 0;
+        this.quickQ = this.section === 'lc' ? 1 : 101;
         this.secondsLeft = FULL_TEST_SECONDS;
         this.omrFilter = 'section';
         this.saveStore(this.store);
@@ -295,7 +336,7 @@ export class EtsFullController {
         }).join('');
 
         container.innerHTML = `
-            <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-2.5 sm:p-4 shadow-2xs space-y-2.5">
+            <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-2.5 sm:p-3.5 shadow-2xs space-y-2">
                 <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-2">
                     <div class="flex flex-wrap items-center gap-2 min-w-0">
                         <select id="ets-full-test-select" aria-label="Chọn Full Test ETS 2026" class="w-full sm:w-auto rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-1.5 sm:py-2 text-xs sm:text-sm font-bold text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
@@ -347,65 +388,43 @@ export class EtsFullController {
                     </div>
                 </div>
 
-                ${this.section === 'lc' ? `
-                    <div class="p-2 sm:p-3 rounded-xl bg-slate-50 dark:bg-slate-850 border border-slate-200/80 dark:border-slate-800 space-y-2">
-                        <div class="flex flex-wrap items-center justify-between gap-2">
-                            <div class="flex items-center gap-1.5 min-w-0">
-                                <button id="ets-full-track-prev" class="h-9 px-2.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-semibold disabled:opacity-40 hover:bg-slate-100">
-                                    <i class="fa-solid fa-backward-step"></i>
-                                </button>
-                                <button id="ets-full-track-play" class="h-9 px-3 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold flex items-center gap-1.5 shrink-0">
-                                    <i class="fa-solid fa-play"></i> <span>Phát</span>
-                                </button>
-                                <button id="ets-full-track-next" class="h-9 px-2.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-semibold disabled:opacity-40 hover:bg-slate-100">
-                                    <i class="fa-solid fa-forward-step"></i>
-                                </button>
-                                <span id="ets-full-track-label" class="ml-1 text-xs font-bold text-slate-800 dark:text-slate-100 truncate">
-                                    Track ${this.currentTrackIdx + 1}/${pair.lc.tracks.length} • ${activeTrack.label} (P${activeTrack.part})
-                                </span>
-                            </div>
-
-                            <div class="flex items-center gap-2 text-xs shrink-0">
-                                <label class="flex items-center gap-1.5 text-slate-600 dark:text-slate-300 font-medium cursor-pointer select-none">
-                                    <input id="ets-full-auto-next" type="checkbox" ${this.autoAdvance ? 'checked' : ''} class="rounded border-slate-300 text-blue-600 focus:ring-blue-500">
-                                    <span>Tự qua câu</span>
-                                </label>
-                                <select id="ets-full-speed" aria-label="Tốc độ audio" class="rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-1 text-xs font-semibold text-slate-700 dark:text-slate-200">
-                                    <option value="0.85" ${this.playbackRate === 0.85 ? 'selected' : ''}>0.85x</option>
-                                    <option value="1" ${this.playbackRate === 1 ? 'selected' : ''}>1.0x</option>
-                                    <option value="1.15" ${this.playbackRate === 1.15 ? 'selected' : ''}>1.15x</option>
-                                </select>
-                            </div>
-                        </div>
-                        <audio id="ets-full-audio" controls playsinline preload="none" src="${activeTrack.audio}" class="w-full h-9"></audio>
-                    </div>
-                ` : ''}
+                ${this.section === 'lc' ? renderCompactAudioDeck({
+                    idPrefix: 'ets-full',
+                    trackIdx: this.currentTrackIdx,
+                    totalTracks: pair.lc.tracks.length,
+                    track: activeTrack,
+                    autoAdvance: this.autoAdvance,
+                    playbackRate: this.playbackRate
+                }) : ''}
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
-                <section class="${this.mobileTab === 'doc' ? 'flex' : 'hidden'} lg:flex lg:col-span-7 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs ${this.section === 'lc' ? 'lg:h-[calc(100vh-16rem)]' : 'lg:h-[calc(100vh-11.5rem)]'}">
+                <section class="${this.mobileTab === 'doc' ? 'flex' : 'hidden'} lg:flex lg:col-span-7 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs ${this.section === 'lc' ? 'lg:h-[calc(100vh-13rem)]' : 'lg:h-[calc(100vh-10.5rem)]'}">
                     <div id="ets-full-doc-toolbar" class="p-2 sm:p-3 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-850 flex flex-wrap items-center justify-between gap-2 shrink-0"></div>
                     <div id="ets-full-doc-stage" class="ets-page-stage flex-1 overflow-auto bg-slate-200/70 dark:bg-slate-950 p-1.5 sm:p-4 flex justify-center items-start"></div>
                 </section>
 
-                <section class="${this.mobileTab === 'omr' ? 'flex' : 'hidden'} lg:flex lg:col-span-5 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs ${this.section === 'lc' ? 'lg:h-[calc(100vh-16rem)]' : 'lg:h-[calc(100vh-11.5rem)]'}">
+                <section class="${this.mobileTab === 'omr' ? 'flex' : 'hidden'} lg:flex lg:col-span-5 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs ${this.section === 'lc' ? 'lg:h-[calc(100vh-13rem)]' : 'lg:h-[calc(100vh-10.5rem)]'}">
                     <div id="ets-full-omr-header" class="p-2.5 sm:p-3 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-850 space-y-2 shrink-0"></div>
                     <div id="ets-full-omr-list" class="flex-1 overflow-y-auto p-2.5 sm:p-3 space-y-2"></div>
                 </section>
             </div>
 
-            <nav class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-3 pt-2 pb-safe flex items-center gap-2 shadow-lg">
-                ${this.section === 'lc' ? `
-                    <button id="ets-full-mob-play" class="h-11 px-3.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold flex items-center justify-center gap-1.5 shrink-0">
-                        <i class="fa-solid fa-play"></i> <span>Phát</span>
+            <nav class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 shadow-lg">
+                ${this.mobileTab === 'doc' ? '<div id="ets-full-qf-bar"></div>' : ''}
+                <div class="px-3 pt-1.5 pb-safe flex items-center gap-2">
+                    ${this.section === 'lc' ? `
+                        <button id="ets-full-mob-play" class="h-10 px-3.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold flex items-center justify-center gap-1.5 shrink-0">
+                            <i class="fa-solid fa-play"></i> <span>Phát</span>
+                        </button>
+                    ` : ''}
+                    <button id="ets-full-mob-doc" class="flex-1 h-10 rounded-xl text-xs font-bold border transition-all flex items-center justify-center gap-1 ${this.mobileTab === 'doc' ? 'bg-slate-900 dark:bg-slate-100 border-slate-900 dark:border-slate-100 text-white dark:text-slate-900' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'}">
+                        <i class="fa-regular fa-file-image"></i> <span>Đề (${this.getCurrentPage()}/${this.section === 'lc' ? (this.lcDocTab === 'transcript' ? pair.lc.transcriptPages.length : pair.lc.pages.length) : pair.rc.pages.length})</span>
                     </button>
-                ` : ''}
-                <button id="ets-full-mob-doc" class="flex-1 h-11 rounded-xl text-xs font-bold border transition-all flex items-center justify-center gap-1 ${this.mobileTab === 'doc' ? 'bg-slate-900 dark:bg-slate-100 border-slate-900 dark:border-slate-100 text-white dark:text-slate-900' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'}">
-                    <i class="fa-regular fa-file-image"></i> <span>Đề (${this.section === 'lc' ? `${this.lcPage}/12` : `${this.rcPage}/28`})</span>
-                </button>
-                <button id="ets-full-mob-omr" class="flex-1 h-11 rounded-xl text-xs font-bold border transition-all flex items-center justify-center gap-1 ${this.mobileTab === 'omr' ? 'bg-slate-900 dark:bg-slate-100 border-slate-900 dark:border-slate-100 text-white dark:text-slate-900' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'}">
-                    <i class="fa-solid fa-list-check"></i> <span>OMR (${stats.answeredCount}/200)</span>
-                </button>
+                    <button id="ets-full-mob-omr" class="flex-1 h-10 rounded-xl text-xs font-bold border transition-all flex items-center justify-center gap-1 ${this.mobileTab === 'omr' ? 'bg-slate-900 dark:bg-slate-100 border-slate-900 dark:border-slate-100 text-white dark:text-slate-900' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'}">
+                        <i class="fa-solid fa-list-check"></i> <span>OMR (${stats.answeredCount}/200)</span>
+                    </button>
+                </div>
             </nav>
         `;
 
@@ -414,6 +433,7 @@ export class EtsFullController {
         if (this.section === 'lc') this.updateAudioBar(pair.lc, false);
         this.renderPageImageOnly();
         this.renderOmrOnly();
+        this.renderQuickFillOnly();
     }
 
     bindEvents(pair, prog, stats) {
@@ -442,51 +462,26 @@ export class EtsFullController {
         document.getElementById('ets-full-btn-reset')?.addEventListener('click', resetHandler);
         document.getElementById('ets-full-btn-reset-mob')?.addEventListener('click', resetHandler);
 
-        document.getElementById('ets-full-track-prev')?.addEventListener('click', () => this.selectTrack(this.currentTrackIdx - 1, true));
-        document.getElementById('ets-full-track-next')?.addEventListener('click', () => this.selectTrack(this.currentTrackIdx + 1, true));
         const togglePlay = () => {
             const audio = document.getElementById('ets-full-audio');
             if (!audio) return;
             if (audio.paused) {
                 const track = pair.lc.tracks[this.currentTrackIdx];
-                if (track && this.lcPage !== track.page) this.setPage(track.page);
+                if (track && this.lcDocTab === 'question' && this.lcPage !== track.page) this.setPage(track.page);
                 audio.play().catch(() => {});
             } else {
                 audio.pause();
             }
         };
-        document.getElementById('ets-full-track-play')?.addEventListener('click', togglePlay);
-        document.getElementById('ets-full-mob-play')?.addEventListener('click', togglePlay);
 
-        document.getElementById('ets-full-auto-next')?.addEventListener('change', (e) => {
-            this.autoAdvance = e.target.checked;
-        });
-        document.getElementById('ets-full-speed')?.addEventListener('change', (e) => {
-            this.playbackRate = parseFloat(e.target.value);
-            const audio = document.getElementById('ets-full-audio');
-            if (audio) audio.playbackRate = this.playbackRate;
-        });
-
-        const audioEl = document.getElementById('ets-full-audio');
-        if (audioEl) {
-            audioEl.playbackRate = this.playbackRate;
-            audioEl.addEventListener('ended', () => {
-                if (this.autoAdvance && this.currentTrackIdx + 1 < pair.lc.tracks.length) {
-                    this.selectTrack(this.currentTrackIdx + 1, true);
-                }
+        if (this.section === 'lc') {
+            bindCompactAudioDeck({
+                idPrefix: 'ets-full',
+                controller: this,
+                totalTracks: pair.lc.tracks.length,
+                togglePlay
             });
-            audioEl.addEventListener('play', () => {
-                const b = document.getElementById('ets-full-track-play');
-                const m = document.getElementById('ets-full-mob-play');
-                if (b) b.innerHTML = '<i class="fa-solid fa-pause"></i> <span>Tạm dừng</span>';
-                if (m) m.innerHTML = '<i class="fa-solid fa-pause"></i> <span>Dừng</span>';
-            });
-            audioEl.addEventListener('pause', () => {
-                const b = document.getElementById('ets-full-track-play');
-                const m = document.getElementById('ets-full-mob-play');
-                if (b) b.innerHTML = '<i class="fa-solid fa-play"></i> <span>Phát</span>';
-                if (m) m.innerHTML = '<i class="fa-solid fa-play"></i> <span>Phát</span>';
-            });
+            document.getElementById('ets-full-mob-play')?.addEventListener('click', togglePlay);
         }
 
         document.getElementById('ets-full-mob-doc')?.addEventListener('click', () => {
@@ -499,6 +494,52 @@ export class EtsFullController {
         });
     }
 
+    renderQuickFillOnly() {
+        const bar = document.getElementById('ets-full-qf-bar');
+        const pair = this.loadedPairs.get(this.activeTestNum);
+        if (!bar || !pair || this.mobileTab !== 'doc') return;
+
+        const prog = this.getProgress();
+        const isLc = this.section === 'lc';
+        const minQ = isLc ? 1 : 101;
+        const maxQ = isLc ? 100 : 200;
+        const q = Math.max(minQ, Math.min(maxQ, this.quickQ));
+        this.quickQ = q;
+
+        const key = String(q);
+        const chosen = prog.answers[key];
+        const correct = q <= 100 ? pair.lc.answers[key] : pair.rc.answers[key];
+
+        bar.innerHTML = renderQuickFillMarkup({
+            idPrefix: 'ets-full',
+            qNum: q,
+            minQ,
+            maxQ,
+            chosen,
+            correct,
+            reveal: prog.submitted,
+            locked: prog.submitted,
+            lastFeedback: null,
+            collapsed: this.quickFillCollapsed
+        });
+
+        bindQuickFillEvents({
+            idPrefix: 'ets-full',
+            minQ,
+            maxQ,
+            controller: this,
+            onStep: (delta) => {
+                this.quickQ = Math.max(minQ, Math.min(maxQ, this.quickQ + delta));
+                this.renderQuickFillOnly();
+            },
+            onSelect: (letter) => {
+                if (prog.submitted) return;
+                this.quickQ = Math.min(maxQ, q + 1);
+                this.selectAnswer(q, letter);
+            }
+        });
+    }
+
     renderPageImageOnly() {
         const pair = this.loadedPairs.get(this.activeTestNum);
         const toolbar = document.getElementById('ets-full-doc-toolbar');
@@ -506,17 +547,25 @@ export class EtsFullController {
         if (!pair || !toolbar || !stage) return;
 
         const isLc = this.section === 'lc';
-        const list = isLc ? pair.lc.pages : pair.rc.pages;
-        const curPage = isLc ? this.lcPage : this.rcPage;
+        const isTr = isLc && this.lcDocTab === 'transcript';
+        const list = isLc ? (isTr ? pair.lc.transcriptPages : pair.lc.pages) : pair.rc.pages;
+        const curPage = isLc ? (isTr ? this.lcTranscriptPage : this.lcPage) : this.rcPage;
 
         const mobDoc = document.getElementById('ets-full-mob-doc');
-        if (mobDoc) mobDoc.innerHTML = `<i class="fa-regular fa-file-image"></i> <span>Đề (${curPage}/${list.length})</span>`;
+        if (mobDoc) {
+            mobDoc.innerHTML = `<i class="fa-regular fa-file-image"></i> <span>${isTr ? `Script (${curPage}/${list.length})` : `Đề (${curPage}/${list.length})`}</span>`;
+        }
 
         const partPills = isLc
-            ? `<button data-fj="2" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage <= 4 ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700'}">P1</button>
-               <button data-fj="5" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage === 5 ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700'}">P2</button>
-               <button data-fj="6" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage >= 6 && curPage <= 9 ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700'}">P3</button>
-               <button data-fj="10" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage >= 10 ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700'}">P4</button>`
+            ? (isTr
+                ? `<button data-fj="1" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage <= 2 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700'}">P1</button>
+                   <button data-fj="3" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage >= 3 && curPage <= 7 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700'}">P2</button>
+                   <button data-fj="8" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage >= 8 && curPage <= 19 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700'}">P3</button>
+                   <button data-fj="20" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage >= 20 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700'}">P4</button>`
+                : `<button data-fj="2" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage <= 4 ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700'}">P1</button>
+                   <button data-fj="5" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage === 5 ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700'}">P2</button>
+                   <button data-fj="6" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage >= 6 && curPage <= 9 ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700'}">P3</button>
+                   <button data-fj="10" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage >= 10 ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700'}">P4</button>`)
             : `<button data-fj="1" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage <= 3 ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700'}">P5</button>
                <button data-fj="4" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage >= 4 && curPage <= 7 ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700'}">P6</button>
                <button data-fj="8" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage >= 8 ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700'}">P7</button>`;
@@ -526,11 +575,17 @@ export class EtsFullController {
                 <button id="ets-full-prev-page" ${curPage <= 1 ? 'disabled' : ''} class="h-8 px-2.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-semibold disabled:opacity-40 hover:bg-slate-100">
                     <i class="fa-solid fa-chevron-left"></i>
                 </button>
-                <span class="px-2 text-xs font-bold text-slate-700 dark:text-slate-200">Trang ${curPage}/${list.length}</span>
+                <span class="px-2 text-xs font-bold text-slate-700 dark:text-slate-200">${isTr ? 'Script' : 'Trang'} ${curPage}/${list.length}</span>
                 <button id="ets-full-next-page" ${curPage >= list.length ? 'disabled' : ''} class="h-8 px-2.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-semibold disabled:opacity-40 hover:bg-slate-100">
                     <i class="fa-solid fa-chevron-right"></i>
                 </button>
             </div>
+            ${isLc ? `
+                <div class="flex items-center gap-1">
+                    <button id="ets-full-doc-q" class="px-2.5 py-1 rounded-lg text-[11px] font-bold ${!isTr ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">Đề thi</button>
+                    <button id="ets-full-doc-tr" class="px-2.5 py-1 rounded-lg text-[11px] font-bold ${isTr ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">Transcript</button>
+                </div>
+            ` : ''}
             <div class="flex items-center gap-1">${partPills}</div>
             <div class="flex items-center gap-1">
                 <button data-fz="100" class="px-2 py-1 rounded-lg text-[11px] font-semibold ${this.zoomPercent === 100 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700'}">Fit</button>
@@ -542,12 +597,29 @@ export class EtsFullController {
         const imgSrc = list[curPage - 1];
         const widthCls = this.zoomPercent === 100 ? 'w-full max-w-[780px]' : 'max-w-none';
         const inlineStyle = this.zoomPercent === 100 ? '' : `style="width: ${this.zoomPercent}%"`;
-        stage.innerHTML = `<img src="${imgSrc}" alt="Full Test ${this.activeTestNum} trang ${curPage}" class="${widthCls} h-auto rounded-lg shadow-md bg-white" ${inlineStyle}>`;
+        stage.innerHTML = `<img src="${imgSrc}" alt="Full Test ${this.activeTestNum} ${isTr ? 'transcript' : 'trang'} ${curPage}" class="${widthCls} h-auto rounded-lg shadow-md bg-white" ${inlineStyle}>`;
         stage.scrollTop = 0;
 
         document.getElementById('ets-full-prev-page')?.addEventListener('click', () => this.setPage(curPage - 1));
         document.getElementById('ets-full-next-page')?.addEventListener('click', () => this.setPage(curPage + 1));
-        toolbar.querySelectorAll('[data-fj]').forEach(b => b.addEventListener('click', () => this.setPage(parseInt(b.dataset.fj, 10))));
+        document.getElementById('ets-full-doc-q')?.addEventListener('click', () => {
+            this.lcDocTab = 'question';
+            this.renderPageImageOnly();
+        });
+        document.getElementById('ets-full-doc-tr')?.addEventListener('click', () => {
+            this.lcDocTab = 'transcript';
+            this.renderPageImageOnly();
+        });
+        toolbar.querySelectorAll('[data-fj]').forEach(b => b.addEventListener('click', () => {
+            const p = parseInt(b.dataset.fj, 10);
+            if (!isLc) {
+                if (p === 1 && this.quickQ > 130) this.quickQ = 101;
+                else if (p === 4 && (this.quickQ < 131 || this.quickQ > 146)) this.quickQ = 131;
+                else if (p === 8 && this.quickQ < 147) this.quickQ = 147;
+                this.renderQuickFillOnly();
+            }
+            this.setPage(p);
+        }));
         toolbar.querySelectorAll('[data-fz]').forEach(b => b.addEventListener('click', () => {
             this.zoomPercent = parseInt(b.dataset.fz, 10);
             this.renderPageImageOnly();
@@ -669,14 +741,38 @@ export class EtsFullController {
         listEl.querySelectorAll('[data-fq]').forEach(b => b.addEventListener('click', () => this.selectAnswer(b.dataset.fq, b.dataset.fl)));
         listEl.querySelectorAll('[data-fq-jump]').forEach(b => b.addEventListener('click', () => {
             const qNum = parseInt(b.dataset.fqJump, 10);
+            this.quickQ = qNum;
+            const mobile = isMobileViewport();
+
             if (qNum <= 100) {
                 const tIdx = pair.lc.tracks.findIndex(t => t.questions.includes(qNum));
-                if (tIdx !== -1) this.selectTrack(tIdx, true);
+                if (tIdx === -1) return;
+                const track = pair.lc.tracks[tIdx];
+                this.lcDocTab = 'question';
+                if (mobile && this.mobileTab !== 'doc') {
+                    this.section = 'lc';
+                    this.mobileTab = 'doc';
+                    this.currentTrackIdx = tIdx;
+                    this.lcPage = track.page;
+                    this.render();
+                    this.updateAudioBar(pair.lc, true);
+                } else {
+                    this.selectTrack(tIdx, true);
+                }
             } else {
-                if (this.section !== 'rc') this.setSection('rc');
-                if (qNum <= 130) this.setPage(1);
-                else if (qNum <= 146) this.setPage(4);
-                else this.setPage(8);
+                const targetPage = estimateRcPage(qNum);
+                if (this.section !== 'rc' || (mobile && this.mobileTab !== 'doc')) {
+                    const audio = document.getElementById('ets-full-audio');
+                    if (audio && !audio.paused) audio.pause();
+                    this.section = 'rc';
+                    this.rcPage = targetPage;
+                    this.omrFilter = 'section';
+                    if (mobile) this.mobileTab = 'doc';
+                    this.render();
+                } else {
+                    this.setPage(targetPage);
+                    this.renderQuickFillOnly();
+                }
             }
         }));
     }

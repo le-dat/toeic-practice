@@ -1,3 +1,10 @@
+import {
+    estimateRcPage,
+    isMobileViewport,
+    renderQuickFillMarkup,
+    bindQuickFillEvents
+} from './ets-shared.js';
+
 const LETTERS = ['A', 'B', 'C', 'D'];
 
 export class EtsRcController {
@@ -12,6 +19,9 @@ export class EtsRcController {
         this.zoomPercent = 100;
         this.omrFilter = 'all'; // 'all' | 'p5' | 'p6' | 'p7' | 'unanswered' | 'wrong'
         this.mobileTab = 'doc'; // 'doc' | 'omr'
+        this.quickQ = 101;
+        this.quickFillCollapsed = false;
+        this.lastQuickFeedback = null;
         this.timerInterval = null;
         this.secondsLeft = 75 * 60;
         this.startedAt = null;
@@ -53,6 +63,8 @@ export class EtsRcController {
         const prog = this.getProgress(testId);
         this.currentPage = prog.lastPage || 1;
         this.omrFilter = 'all';
+        this.quickQ = 101;
+        this.lastQuickFeedback = null;
 
         if (prog.mode === 'test' && !prog.submitted) {
             this.secondsLeft = Math.max(60, 75 * 60 - (prog.elapsedSeconds || 0));
@@ -125,6 +137,7 @@ export class EtsRcController {
         prog.answers[String(qNum)] = letter;
         this.saveStore(this.store);
         this.renderOmrOnly();
+        this.renderQuickFillOnly();
     }
 
     submitTest() {
@@ -149,6 +162,8 @@ export class EtsRcController {
         prog.elapsedSeconds = 0;
         prog.lastPage = 1;
         this.currentPage = 1;
+        this.quickQ = 101;
+        this.lastQuickFeedback = null;
         this.secondsLeft = 75 * 60;
         this.omrFilter = 'all';
         this.saveStore(this.store);
@@ -196,7 +211,7 @@ export class EtsRcController {
         }).join('');
 
         container.innerHTML = `
-            <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-2.5 sm:p-4 shadow-2xs space-y-2.5">
+            <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-2.5 sm:p-3.5 shadow-2xs space-y-2.5">
                 <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-2">
                     <div class="flex flex-wrap items-center gap-2 min-w-0">
                         <select id="ets-rc-test-select" aria-label="Chọn đề ETS 2026 Reading" class="w-full sm:w-auto rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-1.5 sm:py-2 text-xs sm:text-sm font-bold text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
@@ -254,26 +269,29 @@ export class EtsRcController {
 
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
                 <!-- LEFT: Document Image Viewer -->
-                <section id="ets-doc-pane" class="${this.mobileTab === 'doc' ? 'flex' : 'hidden'} lg:flex lg:col-span-7 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs lg:h-[calc(100vh-11.5rem)]">
+                <section id="ets-doc-pane" class="${this.mobileTab === 'doc' ? 'flex' : 'hidden'} lg:flex lg:col-span-7 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs lg:h-[calc(100vh-10.5rem)]">
                     <div id="ets-doc-toolbar" class="p-2 sm:p-3 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-850 flex flex-wrap items-center justify-between gap-2 shrink-0"></div>
                     <div id="ets-doc-stage" class="ets-page-stage flex-1 overflow-auto bg-slate-200/70 dark:bg-slate-950 p-1.5 sm:p-4 flex justify-center items-start"></div>
                 </section>
 
                 <!-- RIGHT: Interactive OMR 101-200 -->
-                <section id="ets-omr-pane" class="${this.mobileTab === 'omr' ? 'flex' : 'hidden'} lg:flex lg:col-span-5 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs lg:h-[calc(100vh-11.5rem)]">
+                <section id="ets-omr-pane" class="${this.mobileTab === 'omr' ? 'flex' : 'hidden'} lg:flex lg:col-span-5 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs lg:h-[calc(100vh-10.5rem)]">
                     <div id="ets-omr-header" class="p-2.5 sm:p-3 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-850 space-y-2 shrink-0"></div>
                     <div id="ets-omr-list" class="flex-1 overflow-y-auto p-2.5 sm:p-3 space-y-2"></div>
                 </section>
             </div>
 
-            <!-- Sticky Mobile Bottom Bar for ETS Reading -->
-            <nav class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-3 pt-2 pb-safe flex items-center gap-2 shadow-lg">
-                <button id="ets-mob-tab-doc" class="flex-1 h-11 rounded-xl text-xs font-bold border transition-all flex items-center justify-center gap-1.5 ${this.mobileTab === 'doc' ? 'bg-blue-600 border-blue-600 text-white' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'}">
-                    <i class="fa-regular fa-file-image"></i> <span>Đề (${this.currentPage}/28)</span>
-                </button>
-                <button id="ets-mob-tab-omr" class="flex-1 h-11 rounded-xl text-xs font-bold border transition-all flex items-center justify-center gap-1.5 ${this.mobileTab === 'omr' ? 'bg-blue-600 border-blue-600 text-white' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'}">
-                    <i class="fa-solid fa-list-check"></i> <span>OMR (${stats.answeredCount}/100)</span>
-                </button>
+            <!-- Sticky Mobile Bottom Dock for ETS Reading -->
+            <nav class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 shadow-lg">
+                ${this.mobileTab === 'doc' ? '<div id="ets-rc-qf-bar"></div>' : ''}
+                <div class="px-3 pt-1.5 pb-safe flex items-center gap-2">
+                    <button id="ets-mob-tab-doc" class="flex-1 h-10 rounded-xl text-xs font-bold border transition-all flex items-center justify-center gap-1.5 ${this.mobileTab === 'doc' ? 'bg-blue-600 border-blue-600 text-white' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'}">
+                        <i class="fa-regular fa-file-image"></i> <span>Đề (${this.currentPage}/28)</span>
+                    </button>
+                    <button id="ets-mob-tab-omr" class="flex-1 h-10 rounded-xl text-xs font-bold border transition-all flex items-center justify-center gap-1.5 ${this.mobileTab === 'omr' ? 'bg-blue-600 border-blue-600 text-white' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'}">
+                        <i class="fa-solid fa-list-check"></i> <span>OMR (${stats.answeredCount}/100)</span>
+                    </button>
+                </div>
             </nav>
         `;
 
@@ -281,6 +299,7 @@ export class EtsRcController {
         this.updateTimerBadge();
         this.renderPageImageOnly();
         this.renderOmrOnly();
+        this.renderQuickFillOnly();
         this.prefetchAdjacentPages(test, this.currentPage);
     }
 
@@ -291,6 +310,7 @@ export class EtsRcController {
         document.getElementById('ets-mode-test')?.addEventListener('click', () => {
             if (prog.mode === 'test') return;
             prog.mode = 'test';
+            this.lastQuickFeedback = null;
             this.saveStore(this.store);
             if (!prog.submitted) {
                 this.secondsLeft = Math.max(60, 75 * 60 - (prog.elapsedSeconds || 0));
@@ -330,6 +350,54 @@ export class EtsRcController {
         document.getElementById('ets-mob-tab-omr')?.addEventListener('click', () => {
             this.mobileTab = 'omr';
             this.render();
+        });
+    }
+
+    renderQuickFillOnly() {
+        const bar = document.getElementById('ets-rc-qf-bar');
+        const test = this.loadedTests.get(this.activeTestId);
+        if (!bar || !test || this.mobileTab !== 'doc') return;
+
+        const prog = this.getProgress();
+        const q = Math.max(101, Math.min(200, this.quickQ));
+        const key = String(q);
+        const chosen = prog.answers[key];
+        const correct = test.answers[key];
+        const reveal = (prog.mode === 'practice' && Boolean(chosen)) || prog.submitted;
+        const locked = prog.mode === 'test' && prog.submitted;
+
+        bar.innerHTML = renderQuickFillMarkup({
+            idPrefix: 'ets-rc',
+            qNum: q,
+            minQ: 101,
+            maxQ: 200,
+            chosen,
+            correct,
+            reveal,
+            locked,
+            lastFeedback: this.lastQuickFeedback,
+            collapsed: this.quickFillCollapsed
+        });
+
+        bindQuickFillEvents({
+            idPrefix: 'ets-rc',
+            minQ: 101,
+            maxQ: 200,
+            controller: this,
+            onStep: (delta) => {
+                this.quickQ = Math.max(101, Math.min(200, this.quickQ + delta));
+                this.renderQuickFillOnly();
+            },
+            onSelect: (letter) => {
+                if (locked) return;
+                if (prog.mode === 'practice') {
+                    this.lastQuickFeedback = { q, isRight: letter === correct, correct };
+                } else {
+                    this.lastQuickFeedback = null;
+                }
+                this.quickQ = Math.min(200, q + 1);
+                this.selectAnswer(q, letter);
+            }
         });
     }
 
@@ -373,7 +441,7 @@ export class EtsRcController {
         `;
 
         const imgSrc = test.pages[this.currentPage - 1];
-        const widthStyle = this.zoomPercent === 100 ? 'w-full max-w-[780px]' : `max-w-none`;
+        const widthStyle = this.zoomPercent === 100 ? 'w-full max-w-[780px]' : 'max-w-none';
         const inlineStyle = this.zoomPercent === 100 ? '' : `style="width: ${this.zoomPercent}%"`;
         stage.innerHTML = `<img src="${imgSrc}" alt="${test.title} trang ${this.currentPage}" class="${widthStyle} h-auto rounded-lg shadow-md bg-white" ${inlineStyle}>`;
         stage.scrollTop = 0;
@@ -381,7 +449,14 @@ export class EtsRcController {
         document.getElementById('ets-prev-page')?.addEventListener('click', () => this.setPage(this.currentPage - 1));
         document.getElementById('ets-next-page')?.addEventListener('click', () => this.setPage(this.currentPage + 1));
         toolbar.querySelectorAll('[data-jump-page]').forEach(btn => {
-            btn.addEventListener('click', () => this.setPage(parseInt(btn.dataset.jumpPage, 10)));
+            btn.addEventListener('click', () => {
+                const p = parseInt(btn.dataset.jumpPage, 10);
+                if (p === 1 && this.quickQ > 130) this.quickQ = 101;
+                else if (p === 4 && (this.quickQ < 131 || this.quickQ > 146)) this.quickQ = 131;
+                else if (p === 8 && this.quickQ < 147) this.quickQ = 147;
+                this.setPage(p);
+                this.renderQuickFillOnly();
+            });
         });
         toolbar.querySelectorAll('[data-zoom]').forEach(btn => {
             btn.addEventListener('click', () => {
@@ -475,13 +550,9 @@ export class EtsRcController {
                 let cls = 'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:border-blue-400';
 
                 if (reveal) {
-                    if (isRightAns) {
-                        cls = 'border-emerald-600 bg-emerald-600 text-white';
-                    } else if (isSelected) {
-                        cls = 'border-rose-600 bg-rose-600 text-white';
-                    } else {
-                        cls = 'border-slate-200/70 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 text-slate-400';
-                    }
+                    if (isRightAns) cls = 'border-emerald-600 bg-emerald-600 text-white';
+                    else if (isSelected) cls = 'border-rose-600 bg-rose-600 text-white';
+                    else cls = 'border-slate-200/70 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 text-slate-400';
                 } else if (isSelected) {
                     cls = 'border-blue-600 bg-blue-600 text-white';
                 }
@@ -501,7 +572,7 @@ export class EtsRcController {
 
             rows.push(`
                 <div class="flex items-center justify-between gap-1.5 sm:gap-2 px-2 sm:px-2.5 py-2 rounded-xl border border-slate-100 dark:border-slate-800/80 hover:bg-slate-50 dark:hover:bg-slate-850/70">
-                    <button data-q-jump="${q}" class="w-8 sm:w-10 text-left text-xs font-extrabold text-slate-700 dark:text-slate-200 hover:text-blue-600 shrink-0" title="Nhảy tới Part chứa câu ${q}">
+                    <button data-q-jump="${q}" class="w-8 sm:w-10 text-left text-xs font-extrabold text-slate-700 dark:text-slate-200 hover:text-blue-600 shrink-0" title="Mở trang chứa câu ${q}">
                         ${q}
                     </button>
                     <div class="flex items-center gap-1.5 sm:gap-2">${bubbles}</div>
@@ -523,9 +594,18 @@ export class EtsRcController {
         listEl.querySelectorAll('[data-q-jump]').forEach(btn => {
             btn.addEventListener('click', () => {
                 const qNum = parseInt(btn.dataset.qJump, 10);
-                if (qNum <= 130 && this.currentPage > 3) this.setPage(1);
-                else if (qNum >= 131 && qNum <= 146 && (this.currentPage < 4 || this.currentPage > 7)) this.setPage(4);
-                else if (qNum >= 147 && this.currentPage < 8) this.setPage(8);
+                this.quickQ = qNum;
+                const targetPage = estimateRcPage(qNum);
+                if (isMobileViewport() && this.mobileTab !== 'doc') {
+                    this.currentPage = targetPage;
+                    prog.lastPage = targetPage;
+                    this.saveStore(this.store);
+                    this.mobileTab = 'doc';
+                    this.render();
+                } else {
+                    this.setPage(targetPage);
+                    this.renderQuickFillOnly();
+                }
             });
         });
     }

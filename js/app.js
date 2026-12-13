@@ -138,8 +138,11 @@ function updateHeaderStats() {
 
     const lcDone = Object.values(store.etsLc || {}).filter(p => p?.submitted).length;
     const rcDone = Object.values(store.etsRc || {}).filter(p => p?.submitted).length;
+    const fullDone = Object.values(store.etsFull || {}).filter(p => p?.submitted).length;
     const etsEl = document.getElementById('hdr-ets-done');
-    if (etsEl) etsEl.textContent = `${lcDone + rcDone}/20 đề`;
+    if (etsEl) etsEl.textContent = `${lcDone + rcDone}/20`;
+    const fullEl = document.getElementById('hdr-full-done');
+    if (fullEl) fullEl.textContent = `${fullDone}/10`;
     updateWrongCountOptions();
 }
 
@@ -683,7 +686,7 @@ function bindEvents() {
             return;
         }
         if (state.mode === 'ets-full') {
-            const cur = etsFull.section === 'lc' ? etsFull.lcPage : etsFull.rcPage;
+            const cur = etsFull.getCurrentPage();
             if (e.key === 'ArrowRight' || e.key === ']') etsFull.setPage(cur + 1);
             else if (e.key === 'ArrowLeft' || e.key === '[') etsFull.setPage(cur - 1);
             return;

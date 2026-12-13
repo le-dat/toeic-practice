@@ -1,3 +1,12 @@
+import {
+    isMobileViewport,
+    renderCompactAudioDeck,
+    syncAudioDeckProgress,
+    bindCompactAudioDeck,
+    renderQuickFillMarkup,
+    bindQuickFillEvents
+} from './ets-shared.js';
+
 const LETTERS_4 = ['A', 'B', 'C', 'D'];
 const LETTERS_3 = ['A', 'B', 'C'];
 
@@ -16,6 +25,9 @@ export class EtsLcController {
         this.zoomPercent = 100;
         this.omrFilter = 'all'; // 'all' | 'p1' | 'p2' | 'p3' | 'p4' | 'unanswered' | 'wrong'
         this.mobileTab = 'doc'; // 'doc' | 'omr'
+        this.quickQ = 1;
+        this.quickFillCollapsed = false;
+        this.lastQuickFeedback = null;
 
         this.currentTrackIdx = 0;
         this.autoAdvance = true;
@@ -59,12 +71,15 @@ export class EtsLcController {
             this.loadedTests.set(testId, await resp.json());
         }
 
+        const test = this.loadedTests.get(testId);
         const prog = this.getProgress(testId);
         this.currentPage = prog.lastPage || 1;
         this.currentTrackIdx = prog.lastTrackIdx || 0;
         this.currentTranscriptPage = 1;
         this.docTab = 'question';
         this.omrFilter = 'all';
+        this.quickQ = test?.tracks?.[this.currentTrackIdx]?.questions?.[0] || 1;
+        this.lastQuickFeedback = null;
 
         if (prog.mode === 'test' && !prog.submitted) {
             this.secondsLeft = Math.max(60, 45 * 60 - (prog.elapsedSeconds || 0));
@@ -149,6 +164,9 @@ export class EtsLcController {
         const track = test.tracks[idx];
         const prog = this.getProgress();
         prog.lastTrackIdx = idx;
+        if (track.questions?.length && !track.questions.includes(this.quickQ)) {
+            this.quickQ = track.questions[0];
+        }
         if (this.docTab === 'question') {
             this.currentPage = track.page;
             prog.lastPage = track.page;
@@ -158,6 +176,7 @@ export class EtsLcController {
         this.updateAudioBar(test, autoPlay);
         this.renderPageImageOnly();
         this.renderOmrOnly();
+        this.renderQuickFillOnly();
     }
 
     updateAudioBar(test, autoPlay = false) {
@@ -169,7 +188,7 @@ export class EtsLcController {
         if (!track || !audio) return;
 
         if (label) {
-            label.textContent = `Track ${this.currentTrackIdx + 1}/${test.tracks.length} • ${track.label} (Part ${track.part})`;
+            label.textContent = `T${this.currentTrackIdx + 1}/${test.tracks.length} • ${track.label} (P${track.part})`;
         }
         if (prevBtn) prevBtn.disabled = this.currentTrackIdx === 0;
         if (nextBtn) nextBtn.disabled = this.currentTrackIdx === test.tracks.length - 1;
@@ -177,6 +196,7 @@ export class EtsLcController {
         if (audio.getAttribute('src') !== track.audio) {
             audio.src = track.audio;
             audio.playbackRate = this.playbackRate;
+            syncAudioDeckProgress('ets-lc', audio);
         }
         if (autoPlay) {
             audio.play().catch(() => {});
@@ -189,6 +209,7 @@ export class EtsLcController {
         prog.answers[String(qNum)] = letter;
         this.saveStore(this.store);
         this.renderOmrOnly();
+        this.renderQuickFillOnly();
     }
 
     submitTest() {
@@ -215,6 +236,8 @@ export class EtsLcController {
         prog.lastTrackIdx = 0;
         this.currentPage = 1;
         this.currentTrackIdx = 0;
+        this.quickQ = 1;
+        this.lastQuickFeedback = null;
         this.secondsLeft = 45 * 60;
         this.omrFilter = 'all';
         this.saveStore(this.store);
@@ -269,7 +292,7 @@ export class EtsLcController {
         const activeTrack = test.tracks[this.currentTrackIdx] || test.tracks[0];
 
         container.innerHTML = `
-            <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-2.5 sm:p-4 shadow-2xs space-y-2.5">
+            <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-2.5 sm:p-3.5 shadow-2xs space-y-2">
                 <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-2">
                     <div class="flex flex-wrap items-center gap-2 min-w-0">
                         <select id="ets-lc-test-select" aria-label="Chọn đề ETS 2026 Listening" class="w-full sm:w-auto rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-1.5 sm:py-2 text-xs sm:text-sm font-bold text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
@@ -324,66 +347,44 @@ export class EtsLcController {
                     </div>
                 </div>
 
-                <!-- Real MP3 Audio Deck -->
-                <div class="p-2 sm:p-3 rounded-xl bg-slate-50 dark:bg-slate-850 border border-slate-200/80 dark:border-slate-800 space-y-2">
-                    <div class="flex flex-wrap items-center justify-between gap-2">
-                        <div class="flex items-center gap-1.5 min-w-0">
-                            <button id="ets-lc-track-prev" class="h-9 px-2.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-semibold disabled:opacity-40 hover:bg-slate-100" title="Track trước">
-                                <i class="fa-solid fa-backward-step"></i>
-                            </button>
-                            <button id="ets-lc-track-play" class="h-9 px-3 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold flex items-center gap-1.5 shrink-0">
-                                <i class="fa-solid fa-play"></i> <span>Phát</span>
-                            </button>
-                            <button id="ets-lc-track-next" class="h-9 px-2.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-semibold disabled:opacity-40 hover:bg-slate-100" title="Track tiếp">
-                                <i class="fa-solid fa-forward-step"></i>
-                            </button>
-                            <span id="ets-lc-track-label" class="ml-1 text-xs font-bold text-slate-800 dark:text-slate-100 truncate">
-                                Track ${this.currentTrackIdx + 1}/${test.tracks.length} • ${activeTrack.label} (Part ${activeTrack.part})
-                            </span>
-                        </div>
-
-                        <div class="flex items-center gap-2 text-xs shrink-0">
-                            <label class="flex items-center gap-1.5 text-slate-600 dark:text-slate-300 font-medium cursor-pointer select-none">
-                                <input id="ets-lc-auto-next" type="checkbox" ${this.autoAdvance ? 'checked' : ''} class="rounded border-slate-300 text-blue-600 focus:ring-blue-500">
-                                <span>Tự qua câu</span>
-                            </label>
-                            <select id="ets-lc-speed" aria-label="Tốc độ audio" class="rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-2 py-1 text-xs font-semibold text-slate-700 dark:text-slate-200">
-                                <option value="0.85" ${this.playbackRate === 0.85 ? 'selected' : ''}>0.85x</option>
-                                <option value="1" ${this.playbackRate === 1 ? 'selected' : ''}>1.0x</option>
-                                <option value="1.15" ${this.playbackRate === 1.15 ? 'selected' : ''}>1.15x</option>
-                            </select>
-                        </div>
-                    </div>
-
-                    <audio id="ets-lc-audio" controls playsinline preload="none" src="${activeTrack.audio}" class="w-full h-9"></audio>
-                </div>
+                ${renderCompactAudioDeck({
+                    idPrefix: 'ets-lc',
+                    trackIdx: this.currentTrackIdx,
+                    totalTracks: test.tracks.length,
+                    track: activeTrack,
+                    autoAdvance: this.autoAdvance,
+                    playbackRate: this.playbackRate
+                })}
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
                 <!-- LEFT: Question / Transcript Viewer -->
-                <section id="ets-lc-doc-pane" class="${this.mobileTab === 'doc' ? 'flex' : 'hidden'} lg:flex lg:col-span-7 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs lg:h-[calc(100vh-16rem)]">
+                <section id="ets-lc-doc-pane" class="${this.mobileTab === 'doc' ? 'flex' : 'hidden'} lg:flex lg:col-span-7 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs lg:h-[calc(100vh-13rem)]">
                     <div id="ets-lc-doc-toolbar" class="p-2 sm:p-3 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-850 flex flex-wrap items-center justify-between gap-2 shrink-0"></div>
                     <div id="ets-lc-doc-stage" class="ets-page-stage flex-1 overflow-auto bg-slate-200/70 dark:bg-slate-950 p-1.5 sm:p-4 flex justify-center items-start"></div>
                 </section>
 
                 <!-- RIGHT: Interactive OMR 1-100 -->
-                <section id="ets-lc-omr-pane" class="${this.mobileTab === 'omr' ? 'flex' : 'hidden'} lg:flex lg:col-span-5 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs lg:h-[calc(100vh-16rem)]">
+                <section id="ets-lc-omr-pane" class="${this.mobileTab === 'omr' ? 'flex' : 'hidden'} lg:flex lg:col-span-5 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs lg:h-[calc(100vh-13rem)]">
                     <div id="ets-lc-omr-header" class="p-2.5 sm:p-3 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-850 space-y-2 shrink-0"></div>
                     <div id="ets-lc-omr-list" class="flex-1 overflow-y-auto p-2.5 sm:p-3 space-y-2"></div>
                 </section>
             </div>
 
-            <!-- Sticky Mobile Bottom Bar for ETS Listening (Thumb-friendly Audio + Tab Switch) -->
-            <nav class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-3 pt-2 pb-safe flex items-center gap-2 shadow-lg">
-                <button id="ets-lc-mob-play" class="h-11 px-3.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold flex items-center justify-center gap-1.5 shrink-0" aria-label="Phát hoặc tạm dừng audio">
-                    <i class="fa-solid fa-play"></i> <span>Phát</span>
-                </button>
-                <button id="ets-lc-mob-doc" class="flex-1 h-11 rounded-xl text-xs font-bold border transition-all flex items-center justify-center gap-1 ${this.mobileTab === 'doc' ? 'bg-slate-900 dark:bg-slate-100 border-slate-900 dark:border-slate-100 text-white dark:text-slate-900' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'}">
-                    <i class="fa-regular fa-file-image"></i> <span>${this.docTab === 'transcript' ? `Script (${this.currentTranscriptPage})` : `Đề (${this.currentPage}/12)`}</span>
-                </button>
-                <button id="ets-lc-mob-omr" class="flex-1 h-11 rounded-xl text-xs font-bold border transition-all flex items-center justify-center gap-1 ${this.mobileTab === 'omr' ? 'bg-slate-900 dark:bg-slate-100 border-slate-900 dark:border-slate-100 text-white dark:text-slate-900' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'}">
-                    <i class="fa-solid fa-list-check"></i> <span>OMR (${stats.answeredCount}/100)</span>
-                </button>
+            <!-- Sticky Mobile Bottom Dock for ETS Listening -->
+            <nav class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 shadow-lg">
+                ${this.mobileTab === 'doc' ? '<div id="ets-lc-qf-bar"></div>' : ''}
+                <div class="px-3 pt-1.5 pb-safe flex items-center gap-2">
+                    <button id="ets-lc-mob-play" class="h-10 px-3.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold flex items-center justify-center gap-1.5 shrink-0" aria-label="Phát hoặc tạm dừng audio">
+                        <i class="fa-solid fa-play"></i> <span>Phát</span>
+                    </button>
+                    <button id="ets-lc-mob-doc" class="flex-1 h-10 rounded-xl text-xs font-bold border transition-all flex items-center justify-center gap-1 ${this.mobileTab === 'doc' ? 'bg-slate-900 dark:bg-slate-100 border-slate-900 dark:border-slate-100 text-white dark:text-slate-900' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'}">
+                        <i class="fa-regular fa-file-image"></i> <span>${this.docTab === 'transcript' ? `Script (${this.currentTranscriptPage})` : `Đề (${this.currentPage}/12)`}</span>
+                    </button>
+                    <button id="ets-lc-mob-omr" class="flex-1 h-10 rounded-xl text-xs font-bold border transition-all flex items-center justify-center gap-1 ${this.mobileTab === 'omr' ? 'bg-slate-900 dark:bg-slate-100 border-slate-900 dark:border-slate-100 text-white dark:text-slate-900' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'}">
+                        <i class="fa-solid fa-list-check"></i> <span>OMR (${stats.answeredCount}/100)</span>
+                    </button>
+                </div>
             </nav>
         `;
 
@@ -392,6 +393,7 @@ export class EtsLcController {
         this.updateAudioBar(test, false);
         this.renderPageImageOnly();
         this.renderOmrOnly();
+        this.renderQuickFillOnly();
         this.prefetchAdjacentPages(test);
     }
 
@@ -403,6 +405,7 @@ export class EtsLcController {
         document.getElementById('ets-lc-mode-test')?.addEventListener('click', () => {
             if (prog.mode === 'test') return;
             prog.mode = 'test';
+            this.lastQuickFeedback = null;
             this.saveStore(this.store);
             if (!prog.submitted) {
                 this.secondsLeft = Math.max(60, 45 * 60 - (prog.elapsedSeconds || 0));
@@ -438,12 +441,6 @@ export class EtsLcController {
         document.getElementById('ets-lc-btn-reset')?.addEventListener('click', resetHandler);
         document.getElementById('ets-lc-btn-reset-mob')?.addEventListener('click', resetHandler);
 
-        document.getElementById('ets-lc-track-prev')?.addEventListener('click', () => {
-            this.selectTrack(this.currentTrackIdx - 1, true);
-        });
-        document.getElementById('ets-lc-track-next')?.addEventListener('click', () => {
-            this.selectTrack(this.currentTrackIdx + 1, true);
-        });
         const togglePlay = () => {
             const audio = document.getElementById('ets-lc-audio');
             if (!audio) return;
@@ -457,39 +454,14 @@ export class EtsLcController {
                 audio.pause();
             }
         };
-        document.getElementById('ets-lc-track-play')?.addEventListener('click', togglePlay);
+
+        bindCompactAudioDeck({
+            idPrefix: 'ets-lc',
+            controller: this,
+            totalTracks: test.tracks.length,
+            togglePlay
+        });
         document.getElementById('ets-lc-mob-play')?.addEventListener('click', togglePlay);
-
-        document.getElementById('ets-lc-auto-next')?.addEventListener('change', (e) => {
-            this.autoAdvance = e.target.checked;
-        });
-        document.getElementById('ets-lc-speed')?.addEventListener('change', (e) => {
-            this.playbackRate = parseFloat(e.target.value);
-            const audio = document.getElementById('ets-lc-audio');
-            if (audio) audio.playbackRate = this.playbackRate;
-        });
-
-        const audioEl = document.getElementById('ets-lc-audio');
-        if (audioEl) {
-            audioEl.playbackRate = this.playbackRate;
-            audioEl.addEventListener('ended', () => {
-                if (this.autoAdvance && this.currentTrackIdx + 1 < test.tracks.length) {
-                    this.selectTrack(this.currentTrackIdx + 1, true);
-                }
-            });
-            audioEl.addEventListener('play', () => {
-                const btn = document.getElementById('ets-lc-track-play');
-                const mobBtn = document.getElementById('ets-lc-mob-play');
-                if (btn) btn.innerHTML = '<i class="fa-solid fa-pause"></i> <span>Tạm dừng</span>';
-                if (mobBtn) mobBtn.innerHTML = '<i class="fa-solid fa-pause"></i> <span>Dừng</span>';
-            });
-            audioEl.addEventListener('pause', () => {
-                const btn = document.getElementById('ets-lc-track-play');
-                const mobBtn = document.getElementById('ets-lc-mob-play');
-                if (btn) btn.innerHTML = '<i class="fa-solid fa-play"></i> <span>Phát</span>';
-                if (mobBtn) mobBtn.innerHTML = '<i class="fa-solid fa-play"></i> <span>Phát</span>';
-            });
-        }
 
         document.getElementById('ets-lc-mob-doc')?.addEventListener('click', () => {
             this.mobileTab = 'doc';
@@ -498,6 +470,55 @@ export class EtsLcController {
         document.getElementById('ets-lc-mob-omr')?.addEventListener('click', () => {
             this.mobileTab = 'omr';
             this.render();
+        });
+    }
+
+    renderQuickFillOnly() {
+        const bar = document.getElementById('ets-lc-qf-bar');
+        const test = this.loadedTests.get(this.activeTestId);
+        if (!bar || !test || this.mobileTab !== 'doc') return;
+
+        const prog = this.getProgress();
+        const q = Math.max(1, Math.min(100, this.quickQ));
+        const key = String(q);
+        const chosen = prog.answers[key];
+        const correct = test.answers[key];
+        const reveal = (prog.mode === 'practice' && Boolean(chosen)) || prog.submitted;
+        const locked = prog.mode === 'test' && prog.submitted;
+
+        bar.innerHTML = renderQuickFillMarkup({
+            idPrefix: 'ets-lc',
+            qNum: q,
+            minQ: 1,
+            maxQ: 100,
+            chosen,
+            correct,
+            reveal,
+            locked,
+            lastFeedback: this.lastQuickFeedback,
+            collapsed: this.quickFillCollapsed
+        });
+
+        bindQuickFillEvents({
+            idPrefix: 'ets-lc',
+            minQ: 1,
+            maxQ: 100,
+            controller: this,
+            onStep: (delta) => {
+                this.quickQ = Math.max(1, Math.min(100, this.quickQ + delta));
+                this.renderQuickFillOnly();
+            },
+            onSelect: (letter) => {
+                if (locked) return;
+                if (prog.mode === 'practice') {
+                    this.lastQuickFeedback = { q, isRight: letter === correct, correct };
+                } else {
+                    this.lastQuickFeedback = null;
+                }
+                const nextQ = Math.min(100, q + 1);
+                this.quickQ = nextQ;
+                this.selectAnswer(q, letter);
+            }
         });
     }
 
@@ -693,7 +714,7 @@ export class EtsLcController {
 
             rows.push(`
                 <div class="flex items-center justify-between gap-1.5 sm:gap-2 px-2 sm:px-2.5 py-2 rounded-xl border ${rowRing}">
-                    <button data-lc-q-play="${q}" class="w-8 sm:w-10 text-left text-xs font-extrabold text-slate-700 dark:text-slate-200 hover:text-blue-600 shrink-0" title="Nghe audio câu ${q}">
+                    <button data-lc-q-play="${q}" class="w-8 sm:w-10 text-left text-xs font-extrabold text-slate-700 dark:text-slate-200 hover:text-blue-600 shrink-0" title="Nghe & mở trang câu ${q}">
                         ${q}
                     </button>
                     <div class="flex items-center gap-1.5 sm:gap-2">${bubbles}</div>
@@ -716,7 +737,24 @@ export class EtsLcController {
             btn.addEventListener('click', () => {
                 const qNum = parseInt(btn.dataset.lcQPlay, 10);
                 const tIdx = test.tracks.findIndex(t => t.questions.includes(qNum));
-                if (tIdx !== -1) this.selectTrack(tIdx, true);
+                if (tIdx === -1) return;
+
+                this.quickQ = qNum;
+                if (isMobileViewport() && this.mobileTab !== 'doc') {
+                    const track = test.tracks[tIdx];
+                    this.currentTrackIdx = tIdx;
+                    this.mobileTab = 'doc';
+                    this.docTab = 'question';
+                    this.currentPage = track.page;
+                    prog.lastTrackIdx = tIdx;
+                    prog.lastPage = track.page;
+                    this.saveStore(this.store);
+                    this.render();
+                    this.updateAudioBar(test, true);
+                } else {
+                    this.selectTrack(tIdx, true);
+                    this.renderQuickFillOnly();
+                }
             });
         });
     }
