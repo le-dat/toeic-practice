@@ -582,7 +582,7 @@ export class EtsFullController {
                     LC: <strong>${stats.lcScaled}/495</strong> (${stats.lcCorrect}/100) • RC: <strong>${stats.rcScaled}/495</strong> (${stats.rcCorrect}/100)
                 </div>
                 <div class="text-[10px] text-slate-500 dark:text-slate-400">
-                    P1: ${stats.parts[1].right}/6 • P2: ${stats.parts[2].right}/25 • P3: ${stats.parts[3].right}/39 • P4: ${stats.parts[4].right}/30 • P5: ${stats.parts[5].right}/30 • P6: ${stats.parts[6].right}/16 • P7: ${stats.parts[7].right}/54 (Điểm quy đổi tham khảo)
+                    P1: ${stats.parts[1].right}/6 • P2: ${stats.parts[2].right}/25 • P3: ${stats.parts[3].right}/39 • P4: ${stats.parts[4].right}/30 • P5: ${stats.parts[5].right}/30 • P6: ${stats.parts[6].right}/16 • P7: ${stats.parts[7].right}/54
                 </div>
             </div>
         ` : '';
@@ -597,8 +597,8 @@ export class EtsFullController {
         headerEl.innerHTML = `
             ${scoreBanner}
             <div class="flex items-center justify-between text-xs">
-                <span class="font-bold text-slate-800 dark:text-white">Phiếu Full Test 1–200</span>
-                <span class="font-semibold text-blue-600 dark:text-blue-400">Đã tô ${stats.answeredCount}/200</span>
+                <span class="font-bold text-slate-800 dark:text-white">OMR 1–200</span>
+                <span class="font-semibold text-blue-600 dark:text-blue-400">${stats.answeredCount}/200</span>
             </div>
             <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
                 ${filters.map(([key, label]) => `

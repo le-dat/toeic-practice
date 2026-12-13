@@ -21,6 +21,37 @@ let manifest = null;
 let baseData = null;
 let allPracticeQuestions = [];
 
+function shuffleQuestionOptions(q) {
+    if (!q || !Array.isArray(q.options) || q.options.length < 2) return q;
+    // Keep A/B/C/D fixed for Part 1 & Part 2 so options match the spoken audio order.
+    if (q.part === 1 || q.part === 2 || /^Phương án \([A-D]\)$/i.test(q.options[0])) {
+        return q;
+    }
+    const order = q.options.map((_, i) => i);
+    for (let i = order.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [order[i], order[j]] = [order[j], order[i]];
+    }
+    return {
+        ...q,
+        options: order.map(idx => q.options[idx]),
+        optionNotes: Array.isArray(q.optionNotes) ? order.map(idx => q.optionNotes[idx]) : q.optionNotes,
+        correct: order.indexOf(q.correct)
+    };
+}
+
+function randomizePracticeBank(raw) {
+    return {
+        ...raw,
+        LISTENING_BANK: raw.LISTENING_BANK.map(shuffleQuestionOptions),
+        PART5_BANK: raw.PART5_BANK.map(shuffleQuestionOptions),
+        READING_GROUPS: (raw.READING_GROUPS || []).map(group => ({
+            ...group,
+            questions: group.questions.map(shuffleQuestionOptions)
+        }))
+    };
+}
+
 const state = {
     mode: 'practice', // 'practice' | 'ets-rc' | 'test'
     currentPart: 1,   // 1..7
@@ -374,15 +405,15 @@ function startSelectedTestSet() {
     if (setVal === 'mini_mix') {
         const p1 = baseData.LISTENING_BANK.filter(q => q.part === 1).slice(0, 3);
         const p2 = baseData.LISTENING_BANK.filter(q => q.part === 2).slice(0, 6);
-        const p3 = baseData.LISTENING_BANK.filter(q => q.part === 3).slice(0, 3);
-        const p4 = baseData.LISTENING_BANK.filter(q => q.part === 4).slice(0, 3);
-        const p5 = [...baseData.PART5_BANK].sort(() => Math.random() - 0.5).slice(0, 10);
+        const p3 = baseData.LISTENING_BANK.filter(q => q.part === 3).slice(0, 3).map(shuffleQuestionOptions);
+        const p4 = baseData.LISTENING_BANK.filter(q => q.part === 4).slice(0, 3).map(shuffleQuestionOptions);
+        const p5 = [...baseData.PART5_BANK].sort(() => Math.random() - 0.5).slice(0, 10).map(shuffleQuestionOptions);
         state.filteredQuestions = [...p1, ...p2, ...p3, ...p4, ...p5];
     } else if (setVal === 'random') {
-        state.filteredQuestions = [...baseData.PART5_BANK].sort(() => Math.random() - 0.5).slice(0, 30);
+        state.filteredQuestions = [...baseData.PART5_BANK].sort(() => Math.random() - 0.5).slice(0, 30).map(shuffleQuestionOptions);
     } else {
         const setNum = parseInt(setVal, 10);
-        state.filteredQuestions = baseData.PART5_BANK.filter(q => q.set === setNum);
+        state.filteredQuestions = baseData.PART5_BANK.filter(q => q.set === setNum).map(shuffleQuestionOptions);
     }
 
     state.currentIndex = 0;
@@ -690,7 +721,7 @@ async function bootstrap() {
             throw new Error('Không thể tải dữ liệu JSON. Hãy mở trang qua HTTP server (ví dụ: python3 -m http.server).');
         }
         manifest = await manifestRes.json();
-        baseData = await baseRes.json();
+        baseData = randomizePracticeBank(await baseRes.json());
         allPracticeQuestions = [...baseData.LISTENING_BANK, ...baseData.PART5_BANK];
         etsRc.setManifestTests(manifest.etsRcTests || []);
         etsLc.setManifestTests(manifest.etsLcTests || []);

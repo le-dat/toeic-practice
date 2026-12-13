@@ -630,8 +630,8 @@ export class EtsLcController {
         headerEl.innerHTML = `
             ${scoreBanner}
             <div class="flex items-center justify-between text-xs">
-                <span class="font-bold text-slate-800 dark:text-white">Phiếu Listening 1–100 <span class="text-slate-400 font-normal">(Bấm số câu để nghe)</span></span>
-                <span class="font-semibold text-blue-600 dark:text-blue-400">Đã tô ${stats.answeredCount}/100</span>
+                <span class="font-bold text-slate-800 dark:text-white">OMR 1–100</span>
+                <span class="font-semibold text-blue-600 dark:text-blue-400">${stats.answeredCount}/100</span>
             </div>
             <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
                 ${filters.map(([key, label]) => `
