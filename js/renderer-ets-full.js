@@ -9,7 +9,7 @@ import {
     bindCompactAudioDeck,
     renderQuickFillMarkup,
     bindQuickFillEvents
-} from './ets-shared.js';
+} from './ets-shared.js?v=20261213e';
 
 const LETTERS_4 = ['A', 'B', 'C', 'D'];
 const LETTERS_3 = ['A', 'B', 'C'];

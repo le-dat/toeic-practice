@@ -5,16 +5,16 @@ import {
     parseImportedProgress,
     getSavedTheme,
     setSavedTheme
-} from './storage.js';
-import { AudioPlayer } from './audio-player.js';
+} from './storage.js?v=20261213e';
+import { AudioPlayer } from './audio-player.js?v=20261213e';
 import {
     renderPracticeQuestionCard,
     renderReadingJsonSplit,
     updateAudioControlsUI
-} from './renderer-practice.js';
-import { EtsRcController } from './renderer-ets-rc.js';
-import { EtsLcController } from './renderer-ets-lc.js';
-import { EtsFullController } from './renderer-ets-full.js';
+} from './renderer-practice.js?v=20261213e';
+import { EtsRcController } from './renderer-ets-rc.js?v=20261213e';
+import { EtsLcController } from './renderer-ets-lc.js?v=20261213e';
+import { EtsFullController } from './renderer-ets-full.js?v=20261213e';
 
 let store = loadStore();
 let manifest = null;
