@@ -1,0 +1,19 @@
+# Ignore large copyrighted source PDFs (337MB+)
+*.pdf
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+
+# Temporary media/build artifacts
+tmp/
+*.tmp

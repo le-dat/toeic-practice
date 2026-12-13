@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "practiceBase": {
+    "id": "practice-base",
+    "title": "Kho Luyện Tập Nền Tảng (Parts 1–7)",
+    "path": "data/practice-base.json"
+  },
+  "etsRcTests": [
+    { "id": "ets-2026-rc-01", "testNumber": 1, "title": "ETS 2026 Reading — Test 01", "questions": 100, "durationMinutes": 75, "path": "data/ets-2026-rc/test-01.json" },
+    { "id": "ets-2026-rc-02", "testNumber": 2, "title": "ETS 2026 Reading — Test 02", "questions": 100, "durationMinutes": 75, "path": "data/ets-2026-rc/test-02.json" },
+    { "id": "ets-2026-rc-03", "testNumber": 3, "title": "ETS 2026 Reading — Test 03", "questions": 100, "durationMinutes": 75, "path": "data/ets-2026-rc/test-03.json" },
+    { "id": "ets-2026-rc-04", "testNumber": 4, "title": "ETS 2026 Reading — Test 04", "questions": 100, "durationMinutes": 75, "path": "data/ets-2026-rc/test-04.json" },
+    { "id": "ets-2026-rc-05", "testNumber": 5, "title": "ETS 2026 Reading — Test 05", "questions": 100, "durationMinutes": 75, "path": "data/ets-2026-rc/test-05.json" },
+    { "id": "ets-2026-rc-06", "testNumber": 6, "title": "ETS 2026 Reading — Test 06", "questions": 100, "durationMinutes": 75, "path": "data/ets-2026-rc/test-06.json" },
+    { "id": "ets-2026-rc-07", "testNumber": 7, "title": "ETS 2026 Reading — Test 07", "questions": 100, "durationMinutes": 75, "path": "data/ets-2026-rc/test-07.json" },
+    { "id": "ets-2026-rc-08", "testNumber": 8, "title": "ETS 2026 Reading — Test 08", "questions": 100, "durationMinutes": 75, "path": "data/ets-2026-rc/test-08.json" },
+    { "id": "ets-2026-rc-09", "testNumber": 9, "title": "ETS 2026 Reading — Test 09", "questions": 100, "durationMinutes": 75, "path": "data/ets-2026-rc/test-09.json" },
+    { "id": "ets-2026-rc-10", "testNumber": 10, "title": "ETS 2026 Reading — Test 10", "questions": 100, "durationMinutes": 75, "path": "data/ets-2026-rc/test-10.json" }
+  ],
+  "etsLcTests": []
+}

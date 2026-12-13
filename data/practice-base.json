@@ -1,0 +1,4221 @@
+{
+  "PART1_SCENES": {
+    "office_meeting": "<svg viewBox=\"0 0 640 240\" class=\"w-full max-h-60 object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n                <rect width=\"640\" height=\"240\" fill=\"#e2e8f0\"/>\n                <rect x=\"40\" y=\"25\" width=\"220\" height=\"110\" rx=\"8\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"3\"/>\n                <polyline points=\"65,110 110,80 155,92 210,48 240,56\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n                <rect x=\"120\" y=\"165\" width=\"400\" height=\"55\" rx=\"10\" fill=\"#cbd5e1\" stroke=\"#64748b\" stroke-width=\"2\"/>\n                <circle cx=\"310\" cy=\"95\" r=\"22\" fill=\"#334155\"/><path d=\"M275,165 C275,130 345,130 345,165\" fill=\"#1e293b\"/>\n                <line x1=\"280\" y1=\"125\" x2=\"225\" y2=\"85\" stroke=\"#1e293b\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n                <circle cx=\"430\" cy=\"105\" r=\"20\" fill=\"#475569\"/><path d=\"M400,165 C400,134 460,134 460,165\" fill=\"#0f172a\"/>\n                <rect x=\"380\" y=\"148\" width=\"44\" height=\"17\" rx=\"3\" fill=\"#64748b\"/>\n            </svg>",
+    "warehouse_boxes": "<svg viewBox=\"0 0 640 240\" class=\"w-full max-h-60 object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n                <rect width=\"640\" height=\"240\" fill=\"#f1f5f9\"/>\n                <line x1=\"0\" y1=\"205\" x2=\"640\" y2=\"205\" stroke=\"#94a3b8\" stroke-width=\"4\"/>\n                <rect x=\"70\" y=\"45\" width=\"160\" height=\"160\" fill=\"none\" stroke=\"#475569\" stroke-width=\"5\"/>\n                <line x1=\"70\" y1=\"100\" x2=\"230\" y2=\"100\" stroke=\"#475569\" stroke-width=\"4\"/>\n                <line x1=\"70\" y1=\"152\" x2=\"230\" y2=\"152\" stroke=\"#475569\" stroke-width=\"4\"/>\n                <rect x=\"85\" y=\"62\" width=\"55\" height=\"36\" fill=\"#d97706\" rx=\"3\"/><rect x=\"152\" y=\"62\" width=\"60\" height=\"36\" fill=\"#b45309\" rx=\"3\"/>\n                <rect x=\"85\" y=\"114\" width=\"62\" height=\"36\" fill=\"#b45309\" rx=\"3\"/><rect x=\"158\" y=\"114\" width=\"55\" height=\"36\" fill=\"#d97706\" rx=\"3\"/>\n                <rect x=\"85\" y=\"164\" width=\"128\" height=\"39\" fill=\"#d97706\" rx=\"3\"/>\n                <rect x=\"330\" y=\"135\" width=\"110\" height=\"14\" rx=\"4\" fill=\"#334155\"/>\n                <circle cx=\"348\" cy=\"195\" r=\"10\" fill=\"#1e293b\"/><circle cx=\"422\" cy=\"195\" r=\"10\" fill=\"#1e293b\"/>\n                <line x1=\"435\" y1=\"135\" x2=\"450\" y2=\"85\" stroke=\"#334155\" stroke-width=\"5\"/>\n                <rect x=\"345\" y=\"95\" width=\"75\" height=\"40\" fill=\"#d97706\" rx=\"3\"/>\n            </svg>",
+    "cafe_patio": "<svg viewBox=\"0 0 640 240\" class=\"w-full max-h-60 object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n                <rect width=\"640\" height=\"240\" fill=\"#e0f2fe\"/>\n                <rect x=\"0\" y=\"185\" width=\"640\" height=\"55\" fill=\"#cbd5e1\"/>\n                <line x1=\"200\" y1=\"55\" x2=\"200\" y2=\"185\" stroke=\"#475569\" stroke-width=\"5\"/>\n                <path d=\"M105,65 Q200,15 295,65 Z\" fill=\"#0284c7\"/>\n                <rect x=\"155\" y=\"132\" width=\"90\" height=\"8\" rx=\"3\" fill=\"#64748b\"/>\n                <rect x=\"115\" y=\"145\" width=\"32\" height=\"40\" rx=\"4\" fill=\"#94a3b8\"/>\n                <rect x=\"255\" y=\"145\" width=\"32\" height=\"40\" rx=\"4\" fill=\"#94a3b8\"/>\n                <circle cx=\"450\" cy=\"120\" r=\"35\" fill=\"#16a34a\" opacity=\"0.85\"/>\n                <rect x=\"432\" y=\"150\" width=\"36\" height=\"35\" rx=\"4\" fill=\"#b45309\"/>\n            </svg>",
+    "lab_technician": "<svg viewBox=\"0 0 640 240\" class=\"w-full max-h-60 object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n                <rect width=\"640\" height=\"240\" fill=\"#f8fafc\"/>\n                <rect x=\"90\" y=\"155\" width=\"460\" height=\"65\" rx=\"6\" fill=\"#cbd5e1\"/>\n                <circle cx=\"260\" cy=\"88\" r=\"22\" fill=\"#334155\"/>\n                <path d=\"M225,155 C225,118 295,118 295,155\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"2\"/>\n                <rect x=\"246\" y=\"80\" width=\"28\" height=\"10\" rx=\"2\" fill=\"#38bdf8\" opacity=\"0.75\"/>\n                <rect x=\"350\" y=\"102\" width=\"85\" height=\"53\" rx=\"4\" fill=\"#1e293b\"/>\n                <rect x=\"356\" y=\"108\" width=\"73\" height=\"41\" fill=\"#0ea5e9\" opacity=\"0.3\"/>\n                <path d=\"M165,155 L175,120 L185,120 L195,155 Z\" fill=\"#38bdf8\" opacity=\"0.6\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n            </svg>",
+    "library_desk": "<svg viewBox=\"0 0 640 240\" class=\"w-full max-h-60 object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n                <rect width=\"640\" height=\"240\" fill=\"#f1f5f9\"/>\n                <rect x=\"45\" y=\"30\" width=\"130\" height=\"175\" fill=\"#78350f\" rx=\"4\"/>\n                <rect x=\"55\" y=\"45\" width=\"110\" height=\"32\" fill=\"#fef3c7\"/><rect x=\"55\" y=\"92\" width=\"110\" height=\"32\" fill=\"#fde68a\"/><rect x=\"55\" y=\"140\" width=\"110\" height=\"32\" fill=\"#fef3c7\"/>\n                <rect x=\"230\" y=\"152\" width=\"350\" height=\"53\" rx=\"6\" fill=\"#94a3b8\"/>\n                <circle cx=\"405\" cy=\"92\" r=\"21\" fill=\"#334155\"/>\n                <path d=\"M370,152 C370,118 440,118 440,152\" fill=\"#2563eb\"/>\n                <polygon points=\"355,152 395,140 435,152\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"2\"/>\n                <rect x=\"465\" y=\"138\" width=\"48\" height=\"14\" rx=\"2\" fill=\"#475569\"/>\n            </svg>",
+    "lobby_stairs": "<svg viewBox=\"0 0 640 240\" class=\"w-full max-h-60 object-cover\" xmlns=\"http://www.w3.org/2000/svg\">\n                <rect width=\"640\" height=\"240\" fill=\"#e2e8f0\"/>\n                <polygon points=\"160,210 340,210 340,65 160,65\" fill=\"#cbd5e1\"/>\n                <line x1=\"160\" y1=\"210\" x2=\"340\" y2=\"65\" stroke=\"#475569\" stroke-width=\"6\"/>\n                <line x1=\"160\" y1=\"175\" x2=\"340\" y2=\"30\" stroke=\"#334155\" stroke-width=\"4\"/>\n                <rect x=\"420\" y=\"45\" width=\"140\" height=\"130\" rx=\"6\" fill=\"#bae6fd\" stroke=\"#64748b\" stroke-width=\"4\"/>\n                <rect x=\"85\" y=\"168\" width=\"55\" height=\"36\" rx=\"10\" fill=\"#0f766e\"/>\n                <rect x=\"440\" y=\"168\" width=\"95\" height=\"36\" rx=\"10\" fill=\"#0f766e\"/>\n            </svg>"
+  },
+  "TOPIC_NAMES": {
+    "part1": "Part 1 • Mô tả tranh",
+    "part2": "Part 2 • Hỏi - Đáp",
+    "part3": "Part 3 • Hội thoại công sở",
+    "part4": "Part 4 • Bài nói ngắn",
+    "word_forms": "Từ loại (Word Forms)",
+    "tenses_sva": "Thì & Hòa hợp Chủ - Vị",
+    "inversion_cond": "Câu đảo ngữ & Điều kiện",
+    "prep_conj": "Giới từ & Liên từ",
+    "pronouns_det": "Đại từ & Từ hạn định",
+    "relative_part": "Mệnh đề quan hệ & Rút gọn",
+    "vocab_2026": "Từ vựng & Collocations 2026",
+    "part6": "Part 6 • Điền đoạn văn",
+    "part7": "Part 7 • Đọc hiểu đa đoạn"
+  },
+  "GRAMMAR_GUIDES": {
+    "word_forms": {
+      "title": "Cẩm nang Từ loại (Word Forms) — Nhận diện trong 3 giây",
+      "howToSpot": "Nhìn 4 đáp án có cùng gốc từ nhưng khác đuôi (-tion, -tive, -tively, -ate...). Bạn KHÔNG cần dịch cả câu, chỉ cần nhìn từ đứng ngay TRƯỚC và SAU chỗ trống.",
+      "cases": [
+        {
+          "label": "Trường hợp 1: Cần DANH TỪ (Noun)",
+          "formula": "a / an / the / this / my / sở hữu cách ('s) / Giới từ + [DANH TỪ]",
+          "example": "Strict <strong>adherence</strong> (N) to regulations... (Sự tuân thủ nghiêm ngặt)"
+        },
+        {
+          "label": "Trường hợp 2: Cần TÍNH TỪ (Adjective)",
+          "formula": "a/an/the + [TÍNH TỪ] + Danh từ  |  be / seem / remain / become + [TÍNH TỪ]",
+          "example": "provides <strong>comprehensive</strong> (Adj) insights (N) / remain <strong>optimistic</strong> (Adj)"
+        },
+        {
+          "label": "Trường hợp 3: Cần TRẠNG TỪ (Adverb - đuôi -ly)",
+          "formula": "Động từ thường + [TRẠNG TỪ]  |  [TRẠNG TỪ] + Tính từ / V3-ed",
+          "example": "spoke <strong>persuasively</strong> (Adv) / <strong>strategically</strong> (Adv) located"
+        },
+        {
+          "label": "Trường hợp 4: Cần ĐỘNG TỪ (Verb)",
+          "formula": "Chủ ngữ (S) + [ĐỘNG TỪ CHIA THÌ] + Tân ngữ (O)",
+          "example": "The team <strong>completed</strong> (V) the project on time."
+        }
+      ]
+    },
+    "tenses_sva": {
+      "title": "Cẩm nang Thì & Hòa hợp Chủ - Vị — Mẹo mất gốc lấy điểm",
+      "howToSpot": "4 đáp án là các dạng chia thì/số ít-nhiều khác nhau của cùng 1 động từ. Bước 1: Chốt chủ ngữ số ít hay số nhiều. Bước 2: Tìm từ khóa chỉ thời gian.",
+      "cases": [
+        {
+          "label": "Trường hợp 1: Mốc \"By + tương lai\" / \"By the time\"",
+          "formula": "By + mốc tương lai (next week/2027) → will have + V3/ed (Tương lai hoàn thành)",
+          "example": "By next quarter, the team <strong>will have completed</strong> the migration."
+        },
+        {
+          "label": "Trường hợp 2: Mốc \"Since\" / \"For the past + thời gian\"",
+          "formula": "Since + quá khứ / For the past + thời gian → has/have + V3/ed (Hiện tại hoàn thành)",
+          "example": "Since last year, GlobalTech <strong>has expanded</strong> its market share."
+        },
+        {
+          "label": "Trường hợp 3: Bẫy mệnh đề thời gian (When / Before / After)",
+          "formula": "When / Before / After / As soon as + S + V(Hiện tại đơn) — CẤM dùng \"will\"",
+          "example": "When the director <strong>arrives</strong> (không dùng will arrive) tomorrow..."
+        },
+        {
+          "label": "Trường hợp 4: Hòa hợp Chủ - Vị (Số ít vs Số nhiều)",
+          "formula": "N1 + giới từ + N2 → chia theo N1  |  Neither A nor B → chia theo B  |  Every/Each → luôn số ít",
+          "example": "A comprehensive <strong>audit</strong> (số ít) of the branches <strong>is</strong> underway."
+        }
+      ]
+    },
+    "inversion_cond": {
+      "title": "Cẩm nang Câu Đảo Ngữ & Điều Kiện — Công thức 3 bước",
+      "howToSpot": "Đầu câu KHÔNG có \"If\" mà bắt đầu bằng Should / Had / Were, hoặc mở đầu bằng từ phủ định (Never, Rarely, Not only, Only after, Little, Under no circumstances).",
+      "cases": [
+        {
+          "label": "Trường hợp 1: Đảo ngữ Điều kiện loại 1 (Có thể xảy ra)",
+          "formula": "Should + S + V(nguyên mẫu), S + will/can + V (hoặc câu mệnh lệnh Please + V)",
+          "example": "<strong>Should</strong> you require assistance, please contact us."
+        },
+        {
+          "label": "Trường hợp 2: Đảo ngữ Điều kiện loại 2 (Giả định hiện tại)",
+          "formula": "Were + S + to V(nguyên mẫu) / Danh từ, S + would/could + V",
+          "example": "<strong>Were</strong> the company to lose its supplier, backup vendors could help."
+        },
+        {
+          "label": "Trường hợp 3: Đảo ngữ Điều kiện loại 3 (Trái quá khứ)",
+          "formula": "Had + S + (been) + V3/ed, S + would/could have + V3/ed",
+          "example": "<strong>Had</strong> the patch been deployed earlier, the outage could have been prevented."
+        },
+        {
+          "label": "Trường hợp 4: Đảo ngữ từ phủ định & \"Only\" đứng đầu câu",
+          "formula": "Never / Rarely / Not only / Little / Only after + Trợ động từ (do/does/did/has/will) + S + V",
+          "example": "Never before <strong>has the company witnessed</strong> such strong demand."
+        }
+      ]
+    },
+    "prep_conj": {
+      "title": "Cẩm nang Giới từ & Liên từ — Phân biệt cực dễ",
+      "howToSpot": "Nhìn cụm từ đứng ngay sau chỗ trống: nếu có [Chủ ngữ + Động từ chia thì] thì chọn LIÊN TỪ; nếu chỉ là [Cụm danh từ / V-ing] thì chọn GIỚI TỪ.",
+      "cases": [
+        {
+          "label": "Trường hợp 1: Nhóm chỉ sự TƯƠNG PHẢN (Mặc dù)",
+          "formula": "Despite / In spite of / Notwithstanding + Noun/V-ing  ≠  Although / Even though + S + V",
+          "example": "<strong>Despite</strong> the severe disruptions (cụm N), orders arrived on time."
+        },
+        {
+          "label": "Trường hợp 2: Nhóm chỉ NGUYÊN NHÂN (Bởi vì)",
+          "formula": "Because of / Due to / Owing to + Noun/V-ing  ≠  Because / Since / Now that + S + V",
+          "example": "<strong>Now that</strong> the regulations go into effect (S + V), firms must label items."
+        },
+        {
+          "label": "Trường hợp 3: Nhóm chỉ THỜI GIAN & ĐIỀU KIỆN",
+          "formula": "Prior to / Upon + Noun/V-ing  |  Once / In case / Provided that / Unless + S + V",
+          "example": "<strong>Prior to</strong> operating (V-ing) machinery / <strong>In case</strong> emergencies arise (S + V)."
+        },
+        {
+          "label": "Trường hợp 4: Cặp liên từ TƯƠNG QUAN đi theo bộ",
+          "formula": "No sooner + had + S + V3/ed + THAN  |  Both A AND B  |  Neither A NOR B",
+          "example": "<strong>No sooner</strong> had the speech begun <strong>than</strong> the projector failed."
+        }
+      ]
+    },
+    "pronouns_det": {
+      "title": "Cẩm nang Đại từ & Từ hạn định — Không bao giờ nhầm",
+      "howToSpot": "4 đáp án xoay quanh các biến thể của đại từ (they, them, their, theirs, themselves) hoặc từ chỉ số lượng (another, other, neither, none, each).",
+      "cases": [
+        {
+          "label": "Trường hợp 1: Đại từ nhân xưng & Sở hữu",
+          "formula": "Đầu câu làm chủ ngữ: S (they) | Trước danh từ: Tính từ sở hữu (their + N) | Đứng một mình: Đại từ sở hữu (theirs)",
+          "example": "Employees must lock <strong>their</strong> (TTSH) workstations (N)."
+        },
+        {
+          "label": "Trường hợp 2: Đại từ phản thân (-self / -selves)",
+          "formula": "Chủ ngữ và tân ngữ là 1 người/vật  |  Cụm cố định: by oneself (tự làm), pride oneself on",
+          "example": "The firm prides <strong>itself</strong> on delivering quality strategies."
+        },
+        {
+          "label": "Trường hợp 3: Phân biệt Another / Other / Others",
+          "formula": "Another + N(số ít) / one  |  Other + N(số nhiều)  |  Others = Other + N(số nhiều)",
+          "example": "The designers built <strong>another</strong> one (số ít) using lighter alloys."
+        },
+        {
+          "label": "Trường hợp 4: Phân biệt số lượng 2 vs từ 3 trở lên",
+          "formula": "2 đối tượng: Both / Either / Neither / Each other  |  Từ 3 trở lên: All / None / Any / One another",
+          "example": "Both vendors submitted bids, but <strong>neither</strong> (0/2) met all criteria."
+        }
+      ]
+    },
+    "relative_part": {
+      "title": "Cẩm nang Mệnh đề Quan hệ & Rút gọn — Chìa khóa ăn điểm 700+",
+      "howToSpot": "Câu đã có sẵn 1 động từ chính chia thì, nhưng giữa câu lại có thêm chỗ trống chứa động từ (V-ing, V3/ed, V) hoặc đại từ (who, whom, whose, which).",
+      "cases": [
+        {
+          "label": "Trường hợp 1: Đại từ quan hệ chỉ NGƯỜI vs VẬT",
+          "formula": "Người + who + V  |  Người + whom + S + V  |  Vật + which + V/S+V  |  Cấm dùng \"that\" sau dấu phẩy (,)",
+          "example": "The coordinator <strong>whom</strong> we hired  |  The newsletter, <strong>which</strong> is distributed..."
+        },
+        {
+          "label": "Trường hợp 2: Đại từ quan hệ sở hữu WHOSE",
+          "formula": "Danh từ (Người/Vật) + WHOSE + Danh từ (của người/vật đó)",
+          "example": "a coordinator <strong>whose</strong> fluency (sự thông thạo của người đó) will help..."
+        },
+        {
+          "label": "Trường hợp 3: Rút gọn mệnh đề quan hệ CHỦ ĐỘNG (V-ing)",
+          "formula": "Danh từ + [V-ing] (khi chủ thể tự thực hiện hành động, câu đã có động từ chính)",
+          "example": "Passengers <strong>checking in</strong> (tự làm thủ tục) should arrive early."
+        },
+        {
+          "label": "Trường hợp 4: Rút gọn mệnh đề quan hệ BỊ ĐỘNG (V3/ed)",
+          "formula": "Danh từ + [V3/ed] (khi vật/việc chịu tác động)  |  [V3/ed]..., S + V (rút gọn đầu câu bị động)",
+          "example": "All proposals <strong>submitted</strong> (được nộp) after Friday will be rejected."
+        }
+      ]
+    },
+    "vocab_2026": {
+      "title": "Cẩm nang Từ vựng & Cụm từ cố định (Collocations 2026)",
+      "howToSpot": "4 đáp án là 4 từ khác hẳn nhau về nghĩa nhưng cùng từ loại. Hãy ghép từ ở chỗ trống với danh từ/giới từ đứng ngay cạnh để tạo thành cụm tự nhiên.",
+      "cases": [
+        {
+          "label": "Trường hợp 1: Cụm từ Văn phòng & Nhân sự",
+          "formula": "resolve inquiries/complaints (giải quyết thắc mắc) | retrieve forms/data (truy xuất dữ liệu) | be reimbursed for (được hoàn tiền)",
+          "example": "AI agents help <strong>resolve</strong> routine inquiries in seconds."
+        },
+        {
+          "label": "Trường hợp 2: Cụm từ Hợp đồng & Pháp lý",
+          "formula": "regulatory approval (phê duyệt quản lý) | comply with laws (tuân thủ luật) | binding contract (hợp đồng ràng buộc)",
+          "example": "ensure they <strong>comply with</strong> advertising laws."
+        },
+        {
+          "label": "Trường hợp 3: Cụm từ Kinh doanh & Công nghệ 4.0",
+          "formula": "carbon footprint (lượng khí thải) | favorable pricing (giá thuận lợi) | at regular intervals (định kỳ)",
+          "example": "reduced its <strong>carbon footprint</strong> to meet 2026 targets."
+        },
+        {
+          "label": "Trường hợp 4: Mẹo loại đáp án nhiễu khi thiếu từ vựng",
+          "formula": "Kiểm tra giới từ sau chỗ trống: nếu không có giới từ → loại các nội động từ (comply, refrain, fluctuate, collaborate)",
+          "example": "unanimously <strong>endorsed</strong> the proposal (không cần giới từ)."
+        }
+      ]
+    }
+  },
+  "LISTENING_BANK": [
+    {
+      "id": 1001,
+      "part": 1,
+      "topic": "part1",
+      "scene": "office_meeting",
+      "prompt": "Nghe 4 câu mô tả bức tranh và chọn phương án mô tả chính xác nhất.",
+      "transcript": [
+        {
+          "speaker": "A",
+          "en": "(A) A presenter is pointing toward a chart on the wall.",
+          "vi": "Một người thuyết trình đang chỉ tay về phía biểu đồ trên tường."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) All of the employees are standing around the conference table.",
+          "vi": "Tất cả nhân viên đang đứng xung quanh bàn hội nghị."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) A projector is being repaired by a technician.",
+          "vi": "Một chiếc máy chiếu đang được kỹ thuật viên sửa chữa."
+        },
+        {
+          "speaker": "D",
+          "en": "(D) The meeting room is completely unoccupied.",
+          "vi": "Phòng họp hoàn toàn không có người."
+        }
+      ],
+      "translation": "Đáp án đúng (A): Một người thuyết trình đang chỉ tay về phía biểu đồ trên tường.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)",
+        "Phương án (D)"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "Đúng: Người đứng thuyết trình đang giơ tay chỉ lên bảng biểu đồ treo tường.",
+        "Sai: Người còn lại đang ngồi tại bàn chứ không phải tất cả đều đứng.",
+        "Sai: Không có máy chiếu hay kỹ thuật viên sửa chữa trong tranh.",
+        "Sai: Phòng họp đang có 2 người làm việc."
+      ],
+      "rule": "Part 1 tranh có người: Bắt đúng động từ chỉ hành động chính của tay và hướng nhìn (pointing toward a chart)."
+    },
+    {
+      "id": 1002,
+      "part": 1,
+      "topic": "part1",
+      "scene": "warehouse_boxes",
+      "prompt": "Nghe 4 câu mô tả bức tranh và chọn phương án mô tả chính xác nhất.",
+      "transcript": [
+        {
+          "speaker": "A",
+          "en": "(A) Workers are loading crates onto a delivery truck.",
+          "vi": "Các công nhân đang chất thùng hàng lên xe tải giao hàng."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) Cardboard boxes have been stacked on metal shelving units.",
+          "vi": "Các thùng các-tông đã được xếp chồng lên kệ kim loại."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) A handcart is being pushed down a crowded hallway.",
+          "vi": "Một chiếc xe đẩy tay đang được đẩy dọc hành lang đông đúc."
+        },
+        {
+          "speaker": "D",
+          "en": "(D) Some tools are scattered across the warehouse floor.",
+          "vi": "Một vài dụng cụ nằm rải rác trên sàn nhà kho."
+        }
+      ],
+      "translation": "Đáp án đúng (B): Các thùng các-tông đã được xếp chồng lên kệ kim loại.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)",
+        "Phương án (D)"
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: Tranh không có người (tránh bẫy thì hiện tại tiếp diễn chỉ hành động của người).",
+        "Đúng: Dùng thì hiện tại hoàn thành bị động (have been stacked) mô tả trạng thái các thùng hàng trên kệ.",
+        "Sai: Xe đẩy đang đứng yên và không có người đẩy (bẫy \"is being pushed\").",
+        "Sai: Sàn nhà kho trống trơn, không có dụng cụ rải rác."
+      ],
+      "rule": "Part 1 tranh không người: Loại ngay các câu có \"is/are being + V3/ed\" (đang bị ai đó tác động), ưu tiên \"have/has been + V3/ed\" mô tả trạng thái."
+    },
+    {
+      "id": 1003,
+      "part": 1,
+      "topic": "part1",
+      "scene": "cafe_patio",
+      "prompt": "Nghe 4 câu mô tả bức tranh và chọn phương án mô tả chính xác nhất.",
+      "transcript": [
+        {
+          "speaker": "A",
+          "en": "(A) Customers are seated at an outdoor café table.",
+          "vi": "Khách hàng đang ngồi tại một chiếc bàn cà phê ngoài trời."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) A waiter is wiping down the patio chairs.",
+          "vi": "Một người phục vụ đang lau sạch những chiếc ghế ngoài sân."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) An umbrella is shading an unoccupied outdoor table.",
+          "vi": "Một chiếc ô đang che mát cho chiếc bàn ngoài trời không có người ngồi."
+        },
+        {
+          "speaker": "D",
+          "en": "(D) Potted plants are hanging from the ceiling.",
+          "vi": "Các chậu cây đang được treo từ trần nhà xuống."
+        }
+      ],
+      "translation": "Đáp án đúng (C): Một chiếc ô đang che mát cho chiếc bàn ngoài trời không có người ngồi.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)",
+        "Phương án (D)"
+      ],
+      "correct": 2,
+      "optionNotes": [
+        "Sai: Không có khách hàng nào ngồi ở bàn trong tranh.",
+        "Sai: Không có nhân viên phục vụ xuất hiện trong khung hình.",
+        "Đúng: Chiếc ô lớn màu xanh đang che phía trên bàn ghế ngoài trời trống người.",
+        "Sai: Chậu cây đặt trên mặt đất chứ không treo trên trần."
+      ],
+      "rule": "Chú ý tính từ mô tả trạng thái thường gặp ở Part 1: unoccupied / empty / vacant (trống, không có người)."
+    },
+    {
+      "id": 1004,
+      "part": 1,
+      "topic": "part1",
+      "scene": "lab_technician",
+      "prompt": "Nghe 4 câu mô tả bức tranh và chọn phương án mô tả chính xác nhất.",
+      "transcript": [
+        {
+          "speaker": "A",
+          "en": "(A) A researcher is wearing protective eyewear in a laboratory.",
+          "vi": "Một nhà nghiên cứu đang đeo kính bảo hộ trong phòng thí nghiệm."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) Two scientists are examining samples under a microscope.",
+          "vi": "Hai nhà khoa học đang kiểm tra mẫu vật dưới kính hiển vi."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) Laboratory glassware is being washed in a sink.",
+          "vi": "Dụng cụ thủy tinh phòng thí nghiệm đang được rửa trong bồn."
+        },
+        {
+          "speaker": "D",
+          "en": "(D) A technician is unplugging a computer monitor.",
+          "vi": "Một kỹ thuật viên đang rút phích cắm màn hình máy tính."
+        }
+      ],
+      "translation": "Đáp án đúng (A): Một nhà nghiên cứu đang đeo kính bảo hộ trong phòng thí nghiệm.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)",
+        "Phương án (D)"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "Đúng: \"wearing protective eyewear\" (đeo kính bảo hộ) mô tả chính xác trạng thái trang phục của nhân vật.",
+        "Sai: Chỉ có 1 người trong phòng thí nghiệm, không phải hai người.",
+        "Sai: Không có bồn rửa hay hành động rửa dụng cụ.",
+        "Sai: Không có hành động rút dây cắm màn hình."
+      ],
+      "rule": "Động từ \"wear\" (wearing glasses / protective eyewear / a lab coat) mô tả trạng thái đang mặc/đeo trên người."
+    },
+    {
+      "id": 1005,
+      "part": 1,
+      "topic": "part1",
+      "scene": "library_desk",
+      "prompt": "Nghe 4 câu mô tả bức tranh và chọn phương án mô tả chính xác nhất.",
+      "transcript": [
+        {
+          "speaker": "A",
+          "en": "(A) A woman is reaching for a book on a high shelf.",
+          "vi": "Một người phụ nữ đang với tay lấy sách trên kệ cao."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) Several patrons are lined up at the checkout counter.",
+          "vi": "Một vài độc giả đang xếp hàng tại quầy mượn trả sách."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) A person is reading an open book at a desk near a bookcase.",
+          "vi": "Một người đang đọc cuốn sách mở trên bàn gần tủ sách."
+        },
+        {
+          "speaker": "D",
+          "en": "(D) Books are piled up on the floor beside a chair.",
+          "vi": "Sách được chất thành đống trên sàn bên cạnh chiếc ghế."
+        }
+      ],
+      "translation": "Đáp án đúng (C): Một người đang đọc cuốn sách mở trên bàn gần tủ sách.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)",
+        "Phương án (D)"
+      ],
+      "correct": 2,
+      "optionNotes": [
+        "Sai: Nhân vật đang ngồi tại bàn, không đứng với tay lên kệ.",
+        "Sai: Chỉ có 1 người ngồi đọc sách, không có hàng người xếp hàng.",
+        "Đúng: Mô tả khớp hoàn toàn với người ngồi đọc sách mở trên bàn bên cạnh giá sách.",
+        "Sai: Không có đống sách nào trên sàn nhà."
+      ],
+      "rule": "Kết hợp quan sát cả hành động của chủ thể (reading an open book) và bối cảnh xung quanh (near a bookcase)."
+    },
+    {
+      "id": 1006,
+      "part": 1,
+      "topic": "part1",
+      "scene": "lobby_stairs",
+      "prompt": "Nghe 4 câu mô tả bức tranh và chọn phương án mô tả chính xác nhất.",
+      "transcript": [
+        {
+          "speaker": "A",
+          "en": "(A) Guests are ascending a staircase in a hotel lobby.",
+          "vi": "Khách đang bước lên cầu thang ở sảnh khách sạn."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) Cushioned seating has been arranged in a waiting area.",
+          "vi": "Ghế ngồi có đệm đã được bố trí trong khu vực chờ."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) Curtains have been drawn across a large window.",
+          "vi": "Rèm cửa đã được kéo che kín khung cửa sổ lớn."
+        },
+        {
+          "speaker": "D",
+          "en": "(D) A receptionist is greeting visitors near the entrance.",
+          "vi": "Nhân viên lễ tân đang chào đón khách gần lối vào."
+        }
+      ],
+      "translation": "Đáp án đúng (B): Ghế ngồi có đệm đã được bố trí trong khu vực chờ.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)",
+        "Phương án (D)"
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: Cầu thang trống hoàn toàn, không có khách bước lên.",
+        "Đúng: Hai ghế sofa đệm màu xanh được bố trí gọn gàng ở sảnh chờ.",
+        "Sai: Cửa sổ kính để trống, không có rèm kéo.",
+        "Sai: Không có nhân viên lễ tân hay khách trong tranh."
+      ],
+      "rule": "Động từ kinh điển cho tranh nội thất không người: \"has/have been arranged / placed / positioned\"."
+    },
+    {
+      "id": 2001,
+      "part": 2,
+      "topic": "part2",
+      "prompt": "Nghe câu hỏi và 3 phản hồi (A), (B), (C) để chọn câu trả lời tự nhiên nhất.",
+      "transcript": [
+        {
+          "speaker": "Q",
+          "en": "Question: When will the revised marketing budget be approved?",
+          "vi": "Câu hỏi: Khi nào ngân sách tiếp thị sửa đổi sẽ được phê duyệt?"
+        },
+        {
+          "speaker": "A",
+          "en": "(A) By Friday afternoon at the latest.",
+          "vi": "Muộn nhất là vào chiều thứ Sáu."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) Yes, the marketing team worked hard on it.",
+          "vi": "Vâng, đội tiếp thị đã làm việc rất chăm chỉ cho nó."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) In the main conference room.",
+          "vi": "Ở trong phòng hội nghị chính."
+        }
+      ],
+      "translation": "Hỏi: Khi nào ngân sách tiếp thị sửa đổi sẽ được phê duyệt? → Đáp: Muộn nhất là chiều thứ Sáu.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "Đúng: Trả lời trực tiếp mốc thời gian cho câu hỏi \"When\".",
+        "Sai: Câu hỏi Wh- (\"When\") không trả lời bằng \"Yes/No\" và lặp từ \"marketing\".",
+        "Sai: Trả lời địa điểm (\"Where\") thay vì thời gian."
+      ],
+      "rule": "Câu hỏi \"When\": Loại ngay đáp án bắt đầu bằng Yes/No và đáp án chỉ địa điểm."
+    },
+    {
+      "id": 2002,
+      "part": 2,
+      "topic": "part2",
+      "prompt": "Nghe câu hỏi và 3 phản hồi (A), (B), (C) để chọn câu trả lời tự nhiên nhất.",
+      "transcript": [
+        {
+          "speaker": "Q",
+          "en": "Question: Where should I store the extra printer cartridges?",
+          "vi": "Câu hỏi: Tôi nên cất các hộp mực máy in dự phòng ở đâu?"
+        },
+        {
+          "speaker": "A",
+          "en": "(A) About fifty dollars each.",
+          "vi": "Khoảng năm mươi đô la mỗi hộp."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) On the top shelf of the supply closet.",
+          "vi": "Ở ngăn trên cùng của tủ đựng văn phòng phẩm."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) No, the printer is working fine now.",
+          "vi": "Không, máy in hiện giờ đang hoạt động tốt."
+        }
+      ],
+      "translation": "Hỏi: Tôi nên cất các hộp mực dự phòng ở đâu? → Đáp: Ở ngăn trên cùng của tủ văn phòng phẩm.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)"
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: Trả lời giá tiền (\"How much\") thay vì vị trí.",
+        "Đúng: Chỉ rõ vị trí cất đồ (\"On the top shelf of the supply closet\").",
+        "Sai: Bẫy lặp từ \"printer\" và dùng \"No\" cho câu hỏi Where."
+      ],
+      "rule": "Câu hỏi \"Where\": Tìm cụm giới từ chỉ nơi chốn (in, on, at, next to, inside...)."
+    },
+    {
+      "id": 2003,
+      "part": 2,
+      "topic": "part2",
+      "prompt": "Nghe câu hỏi và 3 phản hồi (A), (B), (C) để chọn câu trả lời tự nhiên nhất.",
+      "transcript": [
+        {
+          "speaker": "Q",
+          "en": "Question: Who is leading the orientation session for new hires?",
+          "vi": "Câu hỏi: Ai sẽ chủ trì buổi định hướng cho nhân viên mới?"
+        },
+        {
+          "speaker": "A",
+          "en": "(A) At nine o’clock sharp.",
+          "vi": "Vào đúng chín giờ."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) The human resources director will.",
+          "vi": "Giám đốc nhân sự sẽ phụ trách."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) Actually, I prefer the leather one.",
+          "vi": "Thực ra, tôi thích cái bằng da hơn."
+        }
+      ],
+      "translation": "Hỏi: Ai sẽ chủ trì buổi định hướng cho nhân viên mới? → Đáp: Giám đốc nhân sự sẽ phụ trách.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)"
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: Trả lời giờ giấc (\"When\").",
+        "Đúng: Nêu chức danh người phụ trách cho câu hỏi \"Who\".",
+        "Sai: Đáp án lạc đề hoàn toàn."
+      ],
+      "rule": "Câu hỏi \"Who\": Đáp án thường là tên riêng, chức danh phòng ban hoặc \"I haven’t checked the schedule yet\"."
+    },
+    {
+      "id": 2004,
+      "part": 2,
+      "topic": "part2",
+      "prompt": "Nghe câu hỏi và 3 phản hồi (A), (B), (C) để chọn câu trả lời tự nhiên nhất.",
+      "transcript": [
+        {
+          "speaker": "Q",
+          "en": "Question: Didn’t Ms. Sato already submit the travel expense report?",
+          "vi": "Câu hỏi: Chẳng phải cô Sato đã nộp báo cáo chi phí công tác rồi sao?"
+        },
+        {
+          "speaker": "A",
+          "en": "(A) No, she’s waiting for one more receipt.",
+          "vi": "Chưa, cô ấy vẫn đang đợi thêm một hóa đơn nữa."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) To the Tokyo branch office.",
+          "vi": "Tới văn phòng chi nhánh Tokyo."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) It was an expensive hotel.",
+          "vi": "Đó là một khách sạn đắt tiền."
+        }
+      ],
+      "translation": "Hỏi: Chẳng phải cô Sato đã nộp báo cáo chi phí rồi sao? → Đáp: Chưa, cô ấy vẫn đang đợi thêm một hóa đơn nữa.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "Đúng: Trả lời trực tiếp thực tế là cô ấy chưa nộp vì thiếu hóa đơn.",
+        "Sai: Trả lời điểm đến (\"Where\").",
+        "Sai: Bẫy từ gần âm \"expense\" — \"expensive\"."
+      ],
+      "rule": "Câu hỏi phủ định (\"Didn’t...\"): Bỏ qua \"Didn’t\", tập trung vào nội dung chính và lý do thực tế."
+    },
+    {
+      "id": 2005,
+      "part": 2,
+      "topic": "part2",
+      "prompt": "Nghe câu hỏi và 3 phản hồi (A), (B), (C) để chọn câu trả lời tự nhiên nhất.",
+      "transcript": [
+        {
+          "speaker": "Q",
+          "en": "Question: Why don’t we postpone the client call until tomorrow morning?",
+          "vi": "Câu hỏi: Tại sao chúng ta không hoãn cuộc gọi với khách hàng sang sáng mai nhỉ?"
+        },
+        {
+          "speaker": "A",
+          "en": "(A) Because the phone line was busy.",
+          "vi": "Bởi vì đường dây điện thoại bị bận."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) That sounds like a much better plan.",
+          "vi": "Nghe có vẻ là một kế hoạch tốt hơn nhiều đấy."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) Yes, I called him yesterday.",
+          "vi": "Vâng, tôi đã gọi cho anh ấy hôm qua."
+        }
+      ],
+      "translation": "Hỏi: Tại sao ta không hoãn cuộc gọi sang sáng mai nhỉ? → Đáp: Nghe có vẻ là kế hoạch tốt hơn nhiều đấy.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)"
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: Bẫy bắt đầu bằng \"Because\" dù \"Why don’t we...\" là câu đề xuất chứ không phải hỏi lý do.",
+        "Đúng: Đồng tình với lời đề xuất (\"That sounds like a much better plan\").",
+        "Sai: Sai thì quá khứ và lặp từ \"called\"."
+      ],
+      "rule": "Cấu trúc \"Why don’t we / you + V?\": Là lời gợi ý/đề xuất, KHÔNG trả lời bằng \"Because...\"."
+    },
+    {
+      "id": 2006,
+      "part": 2,
+      "topic": "part2",
+      "prompt": "Nghe câu hỏi và 3 phản hồi (A), (B), (C) để chọn câu trả lời tự nhiên nhất.",
+      "transcript": [
+        {
+          "speaker": "Q",
+          "en": "Question: Would you prefer to review the digital draft or a printed copy?",
+          "vi": "Câu hỏi: Bạn muốn xem bản nháp kỹ thuật số hay bản in giấy hơn?"
+        },
+        {
+          "speaker": "A",
+          "en": "(A) Yes, I reviewed it thoroughly.",
+          "vi": "Vâng, tôi đã xem xét nó rất kỹ."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) Either one works for me.",
+          "vi": "Cái nào cũng được với tôi."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) The printer is out of paper.",
+          "vi": "Máy in hết giấy rồi."
+        }
+      ],
+      "translation": "Hỏi: Bạn muốn xem bản kỹ thuật số hay bản in giấy hơn? → Đáp: Cái nào cũng được với tôi.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)"
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: Câu hỏi lựa chọn (\"or\") không trả lời bằng \"Yes/No\".",
+        "Đúng: \"Either one works for me\" (Cái nào cũng ổn) là phản hồi chuẩn xác cho câu hỏi A or B.",
+        "Sai: Bẫy lặp gốc từ \"printed\" — \"printer\"."
+      ],
+      "rule": "Câu hỏi lựa chọn (A or B): Không bao giờ trả lời Yes/No; đáp án hay dùng Either / Neither / chọn 1 trong 2."
+    },
+    {
+      "id": 2007,
+      "part": 2,
+      "topic": "part2",
+      "prompt": "Nghe câu hỏi và 3 phản hồi (A), (B), (C) để chọn câu trả lời tự nhiên nhất.",
+      "transcript": [
+        {
+          "speaker": "Q",
+          "en": "Question: How long does the express train take to reach the airport?",
+          "vi": "Câu hỏi: Tàu tốc hành mất bao lâu để đến sân bay?"
+        },
+        {
+          "speaker": "A",
+          "en": "(A) Every twenty minutes.",
+          "vi": "Cứ hai mươi phút một chuyến."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) Roughly thirty-five minutes.",
+          "vi": "Khoảng ba mươi lăm phút."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) At Terminal Two.",
+          "vi": "Ở Nhà ga số Hai."
+        }
+      ],
+      "translation": "Hỏi: Tàu tốc hành mất bao lâu để đến sân bay? → Đáp: Khoảng ba mươi lăm phút.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)"
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: \"Every twenty minutes\" trả lời cho tần suất (\"How often\"), không phải thời lượng (\"How long\").",
+        "Đúng: \"Roughly thirty-five minutes\" nêu đúng khoảng thời gian di chuyển.",
+        "Sai: Trả lời địa điểm (\"Where\")."
+      ],
+      "rule": "Phân biệt \"How long\" (bao lâu → khoảng thời gian) và \"How often\" (bao lâu một lần → every + thời gian)."
+    },
+    {
+      "id": 2008,
+      "part": 2,
+      "topic": "part2",
+      "prompt": "Nghe câu hỏi và 3 phản hồi (A), (B), (C) để chọn câu trả lời tự nhiên nhất.",
+      "transcript": [
+        {
+          "speaker": "Q",
+          "en": "Question: The quarterly sales figures look very promising, don’t they?",
+          "vi": "Câu hỏi: Số liệu doanh số hàng quý trông rất khả quan, phải không?"
+        },
+        {
+          "speaker": "A",
+          "en": "(A) Yes, they exceeded our projections.",
+          "vi": "Đúng vậy, chúng đã vượt dự báo của chúng ta."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) Turn left at the next corner.",
+          "vi": "Rẽ trái ở góc đường tiếp theo."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) He’s a very talented designer.",
+          "vi": "Anh ấy là một nhà thiết kế rất tài năng."
+        }
+      ],
+      "translation": "Hỏi: Số liệu doanh số quý trông rất khả quan phải không? → Đáp: Đúng vậy, chúng vượt dự báo của ta.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "Đúng: Đồng tình trực tiếp với nhận định tích cực về doanh số.",
+        "Sai: Chỉ đường, không liên quan.",
+        "Sai: Nhầm chủ ngữ sang người (\"He\")."
+      ],
+      "rule": "Câu hỏi đuôi (Tag Question): Bỏ qua phần đuôi \"...don’t they?\", tập trung trả lời ý chính của vế đầu."
+    },
+    {
+      "id": 2009,
+      "part": 2,
+      "topic": "part2",
+      "prompt": "Nghe câu hỏi và 3 phản hồi (A), (B), (C) để chọn câu trả lời tự nhiên nhất.",
+      "transcript": [
+        {
+          "speaker": "Q",
+          "en": "Question: Do you know if the keynote speaker has arrived at the hotel yet?",
+          "vi": "Câu hỏi: Bạn có biết diễn giả chính đã tới khách sạn chưa?"
+        },
+        {
+          "speaker": "A",
+          "en": "(A) Let me check with the front desk.",
+          "vi": "Để tôi kiểm tra lại với quầy lễ tân."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) Yes, I enjoyed his speech.",
+          "vi": "Vâng, tôi rất thích bài phát biểu của ông ấy."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) For three nights.",
+          "vi": "Trong ba đêm."
+        }
+      ],
+      "translation": "Hỏi: Bạn có biết diễn giả chính đã tới khách sạn chưa? → Đáp: Để tôi kiểm tra lại với quầy lễ tân.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "Đúng: Phản hồi gián tiếp tự nhiên khi chưa nắm chắc thông tin (\"Let me check...\").",
+        "Sai: Sai thì quá khứ — sự kiện chưa diễn ra.",
+        "Sai: Trả lời cho \"How long\"."
+      ],
+      "rule": "Câu hỏi gián tiếp (\"Do you know if... / Could you tell me...\"): Rất hay đi kèm đáp án \"I’m not sure / Let me check...\"."
+    },
+    {
+      "id": 2010,
+      "part": 2,
+      "topic": "part2",
+      "prompt": "Nghe câu hỏi và 3 phản hồi (A), (B), (C) để chọn câu trả lời tự nhiên nhất.",
+      "transcript": [
+        {
+          "speaker": "Q",
+          "en": "Question: We still haven’t received the shipment of ergonomic chairs.",
+          "vi": "Câu trần thuật: Chúng tôi vẫn chưa nhận được lô ghế công thái học."
+        },
+        {
+          "speaker": "A",
+          "en": "(A) Please have a seat over there.",
+          "vi": "Mời bạn ngồi ở đằng kia."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) I’ll track the package right away.",
+          "vi": "Tôi sẽ kiểm tra hành trình kiện hàng ngay lập tức."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) They are very comfortable.",
+          "vi": "Chúng rất thoải mái."
+        }
+      ],
+      "translation": "Trần thuật: Chúng tôi vẫn chưa nhận được lô ghế. → Đáp: Tôi sẽ kiểm tra hành trình kiện hàng ngay.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)"
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: Bẫy liên tưởng từ \"chairs\" sang \"have a seat\".",
+        "Đúng: Đưa ra hành động giải quyết vấn đề giao hàng chậm.",
+        "Sai: Lô hàng chưa tới nơi nên không thể nhận xét ghế thoải mái."
+      ],
+      "rule": "Câu trần thuật nêu vấn đề: Đáp án đúng thường là lời đề nghị hỗ trợ hoặc giải pháp xử lý."
+    },
+    {
+      "id": 2011,
+      "part": 2,
+      "topic": "part2",
+      "prompt": "Nghe câu hỏi và 3 phản hồi (A), (B), (C) để chọn câu trả lời tự nhiên nhất.",
+      "transcript": [
+        {
+          "speaker": "Q",
+          "en": "Question: Would you mind proofing this press release before I send it out?",
+          "vi": "Câu hỏi: Bạn có phiền hiệu đính thông cáo báo chí này trước khi tôi gửi đi không?"
+        },
+        {
+          "speaker": "A",
+          "en": "(A) Not at all, forward it to my inbox.",
+          "vi": "Không hề gì, cứ chuyển tiếp vào hộp thư của tôi."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) Yes, I sent it this morning.",
+          "vi": "Vâng, tôi đã gửi nó sáng nay."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) On the front page.",
+          "vi": "Ở trang nhất."
+        }
+      ],
+      "translation": "Hỏi: Bạn có phiền hiệu đính thông cáo này giúp tôi không? → Đáp: Không hề gì, cứ chuyển vào hộp thư của tôi.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "Đúng: Với \"Would you mind...\", đồng ý giúp nghĩa là \"Không phiền\" (\"Not at all / Of course not\").",
+        "Sai: Nhầm người gửi và thì quá khứ.",
+        "Sai: Trả lời vị trí (\"Where\")."
+      ],
+      "rule": "Câu nhờ vả \"Would you mind + V-ing?\": Đồng ý giúp sẽ trả lời \"Not at all / No problem / Sure\"."
+    },
+    {
+      "id": 2012,
+      "part": 2,
+      "topic": "part2",
+      "prompt": "Nghe câu hỏi và 3 phản hồi (A), (B), (C) để chọn câu trả lời tự nhiên nhất.",
+      "transcript": [
+        {
+          "speaker": "Q",
+          "en": "Question: Whose tablet was left on the reception counter?",
+          "vi": "Câu hỏi: Máy tính bảng của ai bị bỏ quên trên quầy lễ tân vậy?"
+        },
+        {
+          "speaker": "A",
+          "en": "(A) Take two tablets after meals.",
+          "vi": "Uống hai viên thuốc sau bữa ăn."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) It belongs to David in accounting.",
+          "vi": "Nó thuộc về David ở phòng kế toán."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) Around noon today.",
+          "vi": "Vào khoảng trưa nay."
+        }
+      ],
+      "translation": "Hỏi: Máy tính bảng của ai bị bỏ quên trên quầy lễ tân? → Đáp: Nó thuộc về David ở phòng kế toán.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)"
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: Bẫy từ đa nghĩa \"tablet\" (viên thuốc vs máy tính bảng).",
+        "Đúng: \"It belongs to + tên người\" trả lời chính xác cho câu hỏi sở hữu \"Whose\".",
+        "Sai: Trả lời thời gian (\"When\")."
+      ],
+      "rule": "Câu hỏi \"Whose\": Đáp án thường dùng sở hữu cách ('s), đại từ sở hữu (mine/hers) hoặc \"It belongs to...\"."
+    },
+    {
+      "id": 2013,
+      "part": 2,
+      "topic": "part2",
+      "prompt": "Nghe câu hỏi và 3 phản hồi (A), (B), (C) để chọn câu trả lời tự nhiên nhất.",
+      "transcript": [
+        {
+          "speaker": "Q",
+          "en": "Question: Why was the factory tour canceled this afternoon?",
+          "vi": "Câu hỏi: Tại sao chuyến tham quan nhà máy chiều nay bị hủy vậy?"
+        },
+        {
+          "speaker": "A",
+          "en": "(A) Due to unexpected maintenance work.",
+          "vi": "Do công việc bảo trì đột xuất."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) About twenty visitors.",
+          "vi": "Khoảng hai mươi khách tham quan."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) Yes, I’ve been there twice.",
+          "vi": "Vâng, tôi đã đến đó hai lần rồi."
+        }
+      ],
+      "translation": "Hỏi: Tại sao chuyến tham quan nhà máy bị hủy? → Đáp: Do công việc bảo trì đột xuất.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "Đúng: \"Due to...\" nêu nguyên nhân trực tiếp cho câu hỏi \"Why\".",
+        "Sai: Trả lời số lượng (\"How many\").",
+        "Sai: Câu hỏi Why không trả lời Yes/No."
+      ],
+      "rule": "Câu hỏi \"Why\": Ngoài \"Because\", đáp án rất hay mở đầu bằng \"Due to / Because of / To + V (để...)\"."
+    },
+    {
+      "id": 2014,
+      "part": 2,
+      "topic": "part2",
+      "prompt": "Nghe câu hỏi và 3 phản hồi (A), (B), (C) để chọn câu trả lời tự nhiên nhất.",
+      "transcript": [
+        {
+          "speaker": "Q",
+          "en": "Question: How can I access the company’s cloud storage from home?",
+          "vi": "Câu hỏi: Làm sao tôi có thể truy cập kho lưu trữ đám mây của công ty từ nhà?"
+        },
+        {
+          "speaker": "A",
+          "en": "(A) You’ll need to log in through the VPN portal.",
+          "vi": "Bạn sẽ cần đăng nhập thông qua cổng VPN."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) It’s a bit cloudy outside today.",
+          "vi": "Hôm nay bên ngoài trời hơi nhiều mây."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) Near the subway station.",
+          "vi": "Gần ga tàu điện ngầm."
+        }
+      ],
+      "translation": "Hỏi: Làm sao để truy cập kho lưu trữ đám mây từ nhà? → Đáp: Bạn cần đăng nhập qua cổng VPN.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "Đúng: Hướng dẫn cách thức thực hiện cho câu hỏi \"How\".",
+        "Sai: Bẫy từ đồng âm/liên tưởng \"cloud\" — \"cloudy\".",
+        "Sai: Trả lời địa điểm (\"Where\")."
+      ],
+      "rule": "Câu hỏi \"How + can/do...\": Đáp án chỉ phương tiện, quy trình hoặc cách thức thao tác."
+    },
+    {
+      "id": 2015,
+      "part": 2,
+      "topic": "part2",
+      "prompt": "Nghe câu hỏi và 3 phản hồi (A), (B), (C) để chọn câu trả lời tự nhiên nhất.",
+      "transcript": [
+        {
+          "speaker": "Q",
+          "en": "Question: Should we cater lunch for the workshop participants?",
+          "vi": "Câu hỏi: Chúng ta có nên đặt tiệc trưa cho người tham gia hội thảo không?"
+        },
+        {
+          "speaker": "A",
+          "en": "(A) A two-hour workshop.",
+          "vi": "Một buổi hội thảo kéo dài hai tiếng."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) Yes, I already ordered sandwiches and salads.",
+          "vi": "Có, tôi đã đặt bánh mì kẹp và sa-lát rồi."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) On the second floor.",
+          "vi": "Ở trên tầng hai."
+        }
+      ],
+      "translation": "Hỏi: Chúng ta có nên đặt tiệc trưa cho hội thảo không? → Đáp: Có, tôi đã đặt bánh mì kẹp và sa-lát rồi.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)"
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: Lặp từ \"workshop\" và chỉ trả lời thời lượng.",
+        "Đúng: Xác nhận \"Yes\" kèm thông tin đã đặt món ăn xong.",
+        "Sai: Trả lời vị trí."
+      ],
+      "rule": "Câu hỏi Yes/No bắt đầu bằng trợ động từ (\"Should we...\"): Chú ý thông tin giải thích đi kèm sau Yes/No."
+    },
+    {
+      "id": 2016,
+      "part": 2,
+      "topic": "part2",
+      "prompt": "Nghe câu hỏi và 3 phản hồi (A), (B), (C) để chọn câu trả lời tự nhiên nhất.",
+      "transcript": [
+        {
+          "speaker": "Q",
+          "en": "Question: Which department is responsible for updating the employee handbook?",
+          "vi": "Câu hỏi: Phòng ban nào chịu trách nhiệm cập nhật sổ tay nhân viên?"
+        },
+        {
+          "speaker": "A",
+          "en": "(A) Every January.",
+          "vi": "Vào mỗi tháng Giêng."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) Legal and Compliance handles that.",
+          "vi": "Phòng Pháp chế và Tuân thủ phụ trách việc đó."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) Yes, it’s a very useful book.",
+          "vi": "Vâng, đó là một cuốn sách rất hữu ích."
+        }
+      ],
+      "translation": "Hỏi: Phòng ban nào chịu trách nhiệm cập nhật sổ tay nhân viên? → Đáp: Phòng Pháp chế và Tuân thủ phụ trách.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)"
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: Trả lời tần suất (\"When / How often\").",
+        "Đúng: Nêu tên phòng ban phụ trách.",
+        "Sai: Câu hỏi \"Which\" không trả lời bằng Yes/No."
+      ],
+      "rule": "Câu hỏi \"Which + danh từ\": Chọn đúng đối tượng cụ thể thuộc nhóm danh từ được hỏi."
+    },
+    {
+      "id": 2017,
+      "part": 2,
+      "topic": "part2",
+      "prompt": "Nghe câu hỏi và 3 phản hồi (A), (B), (C) để chọn câu trả lời tự nhiên nhất.",
+      "transcript": [
+        {
+          "speaker": "Q",
+          "en": "Question: Have you had a chance to test the updated mobile app?",
+          "vi": "Câu hỏi: Bạn đã có cơ hội thử nghiệm ứng dụng di động cập nhật chưa?"
+        },
+        {
+          "speaker": "A",
+          "en": "(A) Not yet, I’ve been in meetings all day.",
+          "vi": "Chưa, tôi họp suốt cả ngày nay rồi."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) By credit card or cash.",
+          "vi": "Bằng thẻ tín dụng hoặc tiền mặt."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) The test results were positive.",
+          "vi": "Kết quả kiểm tra rất khả quan."
+        }
+      ],
+      "translation": "Hỏi: Bạn đã có dịp thử nghiệm ứng dụng cập nhật chưa? → Đáp: Chưa, tôi họp suốt cả ngày nay rồi.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "Đúng: \"Not yet\" + lý do bận họp cả ngày là phản hồi tự nhiên nhất.",
+        "Sai: Trả lời phương thức thanh toán.",
+        "Sai: Bẫy lặp từ \"test\" và sai ngữ cảnh (hỏi trải nghiệm cá nhân)."
+      ],
+      "rule": "Câu hỏi \"Have you... yet?\": Rất hay đi kèm \"Not yet / Yes, I tried it earlier\"."
+    },
+    {
+      "id": 2018,
+      "part": 2,
+      "topic": "part2",
+      "prompt": "Nghe câu hỏi và 3 phản hồi (A), (B), (C) để chọn câu trả lời tự nhiên nhất.",
+      "transcript": [
+        {
+          "speaker": "Q",
+          "en": "Question: Where is the annual shareholders’ conference being held this year?",
+          "vi": "Câu hỏi: Hội nghị cổ đông thường niên năm nay được tổ chức ở đâu?"
+        },
+        {
+          "speaker": "A",
+          "en": "(A) At the Grand Harbor Convention Center.",
+          "vi": "Tại Trung tâm Hội nghị Grand Harbor."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) Over four hundred attendees.",
+          "vi": "Hơn bốn trăm người tham dự."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) Next Tuesday and Wednesday.",
+          "vi": "Thứ Ba và thứ Tư tuần tới."
+        }
+      ],
+      "translation": "Hỏi: Hội nghị cổ đông năm nay tổ chức ở đâu? → Đáp: Tại Trung tâm Hội nghị Grand Harbor.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "Đúng: Nêu địa điểm tổ chức sự kiện.",
+        "Sai: Trả lời số lượng người (\"How many\").",
+        "Sai: Trả lời thời gian (\"When\")."
+      ],
+      "rule": "Câu hỏi \"Where\": Bắt khóa địa danh hoặc cụm từ chỉ nơi tổ chức (At the... Center / Hotel)."
+    },
+    {
+      "id": 2019,
+      "part": 2,
+      "topic": "part2",
+      "prompt": "Nghe câu hỏi và 3 phản hồi (A), (B), (C) để chọn câu trả lời tự nhiên nhất.",
+      "transcript": [
+        {
+          "speaker": "Q",
+          "en": "Question: Could someone help me carry these display banners upstairs?",
+          "vi": "Câu hỏi: Có ai giúp tôi mang những tấm băng rôn trưng bày này lên lầu được không?"
+        },
+        {
+          "speaker": "A",
+          "en": "(A) I’d be glad to give you a hand.",
+          "vi": "Tôi rất sẵn lòng giúp bạn một tay."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) The stairs are being painted.",
+          "vi": "Cầu thang đang được sơn."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) Three different colors.",
+          "vi": "Ba màu sắc khác nhau."
+        }
+      ],
+      "translation": "Hỏi: Có ai giúp tôi mang băng rôn lên lầu không? → Đáp: Tôi rất sẵn lòng giúp bạn một tay.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "Đúng: \"give you a hand\" = giúp một tay, phản hồi trực tiếp lời nhờ giúp đỡ.",
+        "Sai: Bẫy liên tưởng từ \"upstairs\" — \"stairs\".",
+        "Sai: Không liên quan."
+      ],
+      "rule": "Thành ngữ nghe TOEIC Part 2: \"give someone a hand\" = help someone (giúp đỡ ai)."
+    },
+    {
+      "id": 2020,
+      "part": 2,
+      "topic": "part2",
+      "prompt": "Nghe câu hỏi và 3 phản hồi (A), (B), (C) để chọn câu trả lời tự nhiên nhất.",
+      "transcript": [
+        {
+          "speaker": "Q",
+          "en": "Question: What time does the last shuttle bus leave for the train station?",
+          "vi": "Câu hỏi: Chuyến xe buýt trung chuyển cuối cùng đi ga tàu khởi hành lúc mấy giờ?"
+        },
+        {
+          "speaker": "A",
+          "en": "(A) Platform number four.",
+          "vi": "Sân ga số bốn."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) At six-fifteen P.M.",
+          "vi": "Vào lúc 6 giờ 15 phút tối."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) Yes, take the express shuttle.",
+          "vi": "Vâng, hãy đi xe buýt nhanh."
+        }
+      ],
+      "translation": "Hỏi: Chuyến xe trung chuyển cuối cùng khởi hành lúc mấy giờ? → Đáp: Vào lúc 6 giờ 15 phút tối.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)"
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: Trả lời vị trí (\"Where\").",
+        "Đúng: Nêu giờ cụ thể cho câu hỏi \"What time\".",
+        "Sai: Bẫy lặp từ \"shuttle\" và dùng \"Yes\" sai."
+      ],
+      "rule": "Câu hỏi \"What time\": Đáp án luôn chỉ mốc giờ đồng hồ (At 6:15 / Around noon...)."
+    },
+    {
+      "id": 2021,
+      "part": 2,
+      "topic": "part2",
+      "prompt": "Nghe câu hỏi và 3 phản hồi (A), (B), (C) để chọn câu trả lời tự nhiên nhất.",
+      "transcript": [
+        {
+          "speaker": "Q",
+          "en": "Question: Why did Mr. Park turn down the promotion offer?",
+          "vi": "Câu hỏi: Tại sao ông Park lại từ chối lời đề nghị thăng chức vậy?"
+        },
+        {
+          "speaker": "A",
+          "en": "(A) Turn down the volume, please.",
+          "vi": "Làm ơn vặn nhỏ âm lượng xuống."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) He didn’t want to relocate to another city.",
+          "vi": "Ông ấy không muốn chuyển đến thành phố khác sinh sống."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) Congratulations on your promotion!",
+          "vi": "Chúc mừng bạn được thăng chức!"
+        }
+      ],
+      "translation": "Hỏi: Tại sao ông Park lại từ chối lời đề nghị thăng chức? → Đáp: Ông ấy không muốn chuyển sang thành phố khác.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)"
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: Bẫy cụm động từ đa nghĩa \"turn down\" (từ chối vs vặn nhỏ âm thanh).",
+        "Đúng: Giải thích lý do từ chối vị trí mới.",
+        "Sai: Bẫy lặp từ \"promotion\"."
+      ],
+      "rule": "Cụm từ vựng hay gặp: \"turn down an offer\" = reject/decline an offer (từ chối lời đề nghị)."
+    },
+    {
+      "id": 2022,
+      "part": 2,
+      "topic": "part2",
+      "prompt": "Nghe câu hỏi và 3 phản hồi (A), (B), (C) để chọn câu trả lời tự nhiên nhất.",
+      "transcript": [
+        {
+          "speaker": "Q",
+          "en": "Question: Are you taking any vacation days next month?",
+          "vi": "Câu hỏi: Tháng tới bạn có nghỉ phép ngày nào không?"
+        },
+        {
+          "speaker": "A",
+          "en": "(A) Just a long weekend in mid-July.",
+          "vi": "Chỉ một kỳ nghỉ cuối tuần dài vào giữa tháng Bảy thôi."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) By airplane.",
+          "vi": "Bằng máy bay."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) The flight was delayed.",
+          "vi": "Chuyến bay đã bị hoãn."
+        }
+      ],
+      "translation": "Hỏi: Tháng tới bạn có nghỉ phép ngày nào không? → Đáp: Chỉ một kỳ nghỉ cuối tuần dài vào giữa tháng Bảy.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "Đúng: Trả lời cụ thể kế hoạch nghỉ phép trong tháng tới.",
+        "Sai: Trả lời phương tiện (\"How\").",
+        "Sai: Sai thì quá khứ."
+      ],
+      "rule": "Câu hỏi kế hoạch tương lai dùng thì hiện tại tiếp diễn (\"Are you taking...\"): Trả lời kế hoạch cụ thể."
+    },
+    {
+      "id": 2023,
+      "part": 2,
+      "topic": "part2",
+      "prompt": "Nghe câu hỏi và 3 phản hồi (A), (B), (C) để chọn câu trả lời tự nhiên nhất.",
+      "transcript": [
+        {
+          "speaker": "Q",
+          "en": "Question: I heard the downtown branch is moving to a larger building.",
+          "vi": "Câu trần thuật: Tôi nghe nói chi nhánh trung tâm sắp chuyển sang tòa nhà lớn hơn."
+        },
+        {
+          "speaker": "A",
+          "en": "(A) Yes, our current space is way too cramped.",
+          "vi": "Đúng vậy, không gian hiện tại của chúng tôi chật chội quá rồi."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) It’s a five-story building.",
+          "vi": "Đó là một tòa nhà năm tầng."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) I moved here two years ago.",
+          "vi": "Tôi chuyển đến đây hai năm trước."
+        }
+      ],
+      "translation": "Trần thuật: Tôi nghe nói chi nhánh trung tâm sắp chuyển sang tòa nhà lớn hơn. → Đáp: Đúng vậy, chỗ hiện tại chật quá rồi.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "Đúng: Xác nhận thông tin và bổ sung lý do hợp lý.",
+        "Sai: Bẫy lặp từ \"building\".",
+        "Sai: Bẫy lặp từ \"moved\" và sai chủ ngữ."
+      ],
+      "rule": "Câu trần thuật \"I heard...\": Người nghe thường xác nhận đúng/sai và đưa thêm bình luận liên quan."
+    },
+    {
+      "id": 2024,
+      "part": 2,
+      "topic": "part2",
+      "prompt": "Nghe câu hỏi và 3 phản hồi (A), (B), (C) để chọn câu trả lời tự nhiên nhất.",
+      "transcript": [
+        {
+          "speaker": "Q",
+          "en": "Question: How many copies of the agenda should I print out?",
+          "vi": "Câu hỏi: Tôi nên in ra bao nhiêu bản chương trình nghị sự?"
+        },
+        {
+          "speaker": "A",
+          "en": "(A) Twenty-five should be plenty.",
+          "vi": "Hai mươi lăm bản là dư dả rồi."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) In color, please.",
+          "vi": "In màu nhé."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) On the agenda for Monday.",
+          "vi": "Nằm trong chương trình họp thứ Hai."
+        }
+      ],
+      "translation": "Hỏi: Tôi nên in bao nhiêu bản chương trình họp? → Đáp: Hai mươi lăm bản là dư dả rồi.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "Đúng: Nêu con số cụ thể (\"Twenty-five\") cho câu hỏi \"How many\".",
+        "Sai: Trả lời cách thức (\"How\") thay vì số lượng.",
+        "Sai: Bẫy lặp từ \"agenda\"."
+      ],
+      "rule": "Câu hỏi \"How many\": Tìm con số cụ thể hoặc cụm từ ước lượng số lượng."
+    },
+    {
+      "id": 2025,
+      "part": 2,
+      "topic": "part2",
+      "prompt": "Nghe câu hỏi và 3 phản hồi (A), (B), (C) để chọn câu trả lời tự nhiên nhất.",
+      "transcript": [
+        {
+          "speaker": "Q",
+          "en": "Question: Who authorized this software subscription purchase?",
+          "vi": "Câu hỏi: Ai đã phê duyệt việc mua gói đăng ký phần mềm này?"
+        },
+        {
+          "speaker": "A",
+          "en": "(A) It was signed off by the IT manager.",
+          "vi": "Nó đã được trưởng phòng CNTT ký duyệt."
+        },
+        {
+          "speaker": "B",
+          "en": "(B) An annual subscription.",
+          "vi": "Gói đăng ký hàng năm."
+        },
+        {
+          "speaker": "C",
+          "en": "(C) Yes, the software is easy to use.",
+          "vi": "Vâng, phần mềm này rất dễ sử dụng."
+        }
+      ],
+      "translation": "Hỏi: Ai đã phê duyệt việc mua gói phần mềm này? → Đáp: Nó đã được trưởng phòng CNTT ký duyệt.",
+      "options": [
+        "Phương án (A)",
+        "Phương án (B)",
+        "Phương án (C)"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "Đúng: \"signed off by the IT manager\" nêu đúng người phê duyệt.",
+        "Sai: Bẫy lặp từ \"subscription\".",
+        "Sai: Câu hỏi \"Who\" không trả lời bằng \"Yes\"."
+      ],
+      "rule": "Từ đồng nghĩa hay gặp ở Part 2: \"authorize / approve\" = \"sign off on\" (ký duyệt, phê chuẩn)."
+    },
+    {
+      "id": 3001,
+      "part": 3,
+      "topic": "part3",
+      "prompt": "What problem does the woman mention about the upcoming product launch?",
+      "transcript": [
+        {
+          "speaker": "Woman",
+          "en": "Hi Marcus, have you seen the latest shipping update from our packaging vendor?",
+          "vi": "Chào Marcus, anh đã xem cập nhật vận chuyển mới nhất từ nhà cung cấp bao bì chưa?"
+        },
+        {
+          "speaker": "Man",
+          "en": "Not yet. Is everything on schedule for Friday’s product launch?",
+          "vi": "Chưa. Mọi thứ vẫn đúng tiến độ cho buổi ra mắt sản phẩm thứ Sáu chứ?"
+        },
+        {
+          "speaker": "Woman",
+          "en": "Actually, severe weather delayed their cargo ship, so the custom boxes won’t arrive until Monday.",
+          "vi": "Thực ra, thời tiết xấu đã làm chậm tàu chở hàng của họ, nên hộp thiết kế riêng phải thứ Hai mới tới."
+        },
+        {
+          "speaker": "Man",
+          "en": "That’s a problem. Let’s use our standard unbranded boxes for the press samples on Friday.",
+          "vi": "Căng đấy. Ta hãy dùng tạm hộp tiêu chuẩn không in nhãn cho mẫu gửi báo chí vào thứ Sáu vậy."
+        }
+      ],
+      "translation": "Người phụ nữ đề cập vấn đề gì? → Lô hàng bao bì bị trễ do thời tiết xấu.",
+      "options": [
+        "A shipment of packaging materials has been delayed.",
+        "The venue for the launch event is double-booked.",
+        "Several journalists canceled their attendance.",
+        "The product samples failed quality inspection."
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "Đúng: Cô ấy nói \"severe weather delayed their cargo ship, so the custom boxes won’t arrive until Monday\".",
+        "Sai: Không đề cập việc đặt trùng địa điểm.",
+        "Sai: Không có nhà báo nào hủy tham dự.",
+        "Sai: Không có lỗi kiểm định chất lượng."
+      ],
+      "rule": "Part 3 câu hỏi tìm vấn đề (What problem...): Lắng nghe ngay sau từ chuyển ý \"Actually / Unfortunately / The thing is...\"."
+    },
+    {
+      "id": 3002,
+      "part": 3,
+      "topic": "part3",
+      "prompt": "What does the man suggest doing for Friday’s event?",
+      "transcript": [
+        {
+          "speaker": "Woman",
+          "en": "Hi Marcus, have you seen the latest shipping update from our packaging vendor?",
+          "vi": "Chào Marcus, anh đã xem cập nhật vận chuyển mới nhất từ nhà cung cấp bao bì chưa?"
+        },
+        {
+          "speaker": "Man",
+          "en": "Not yet. Is everything on schedule for Friday’s product launch?",
+          "vi": "Chưa. Mọi thứ vẫn đúng tiến độ cho buổi ra mắt sản phẩm thứ Sáu chứ?"
+        },
+        {
+          "speaker": "Woman",
+          "en": "Actually, severe weather delayed their cargo ship, so the custom boxes won’t arrive until Monday.",
+          "vi": "Thực ra, thời tiết xấu đã làm chậm tàu chở hàng của họ, nên hộp thiết kế riêng phải thứ Hai mới tới."
+        },
+        {
+          "speaker": "Man",
+          "en": "That’s a problem. Let’s use our standard unbranded boxes for the press samples on Friday.",
+          "vi": "Căng đấy. Ta hãy dùng tạm hộp tiêu chuẩn không in nhãn cho mẫu gửi báo chí vào thứ Sáu vậy."
+        }
+      ],
+      "translation": "Người đàn ông đề xuất làm gì cho sự kiện thứ Sáu? → Sử dụng hộp tiêu chuẩn có sẵn.",
+      "options": [
+        "Postponing the event until next Monday",
+        "Using standard packaging that is already in stock",
+        "Hiring a different shipping carrier",
+        "Sending digital brochures instead of samples"
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: Họ vẫn giữ lịch thứ Sáu cho báo chí.",
+        "Đúng: Diễn đạt lại cụm \"use our standard unbranded boxes\".",
+        "Sai: Không thuê đơn vị vận chuyển khác.",
+        "Sai: Vẫn gửi mẫu sản phẩm thật cho báo chí."
+      ],
+      "rule": "Câu hỏi đề xuất (What does X suggest): Bắt tín hiệu sau \"Let’s / Why don’t we / We could...\"."
+    },
+    {
+      "id": 3003,
+      "part": 3,
+      "topic": "part3",
+      "graphicHtml": "<div class=\"text-xs\"><div class=\"font-bold text-slate-700 dark:text-slate-200 mb-2\">Conference Room Relocation Notice</div><table class=\"w-full text-left border-collapse\"><thead><tr class=\"border-b border-slate-300 dark:border-slate-700\"><th class=\"py-1.5\">Session</th><th class=\"py-1.5\">Original Room</th><th class=\"py-1.5\">Updated Room</th></tr></thead><tbody class=\"divide-y divide-slate-200 dark:divide-slate-800\"><tr><td class=\"py-1.5\">AI Security</td><td>Room 201</td><td>Room 305</td></tr><tr><td class=\"py-1.5 font-semibold text-blue-600 dark:text-blue-400\">Green Logistics</td><td>Room 204</td><td class=\"font-semibold text-blue-600 dark:text-blue-400\">Auditorium B</td></tr><tr><td class=\"py-1.5\">Cloud Finance</td><td>Room 208</td><td>Room 402</td></tr></tbody></table></div>",
+      "prompt": "Look at the graphic. Which session is the woman planning to attend?",
+      "transcript": [
+        {
+          "speaker": "Woman",
+          "en": "Excuse me, I’m looking for Room 204, but the door is locked.",
+          "vi": "Xin lỗi, tôi đang tìm Phòng 204, nhưng cửa đã khóa."
+        },
+        {
+          "speaker": "Man",
+          "en": "Oh, there was a last-minute room change because so many people registered for that workshop.",
+          "vi": "Ồ, có sự thay đổi phòng vào phút chót vì có quá nhiều người đăng ký buổi hội thảo đó."
+        },
+        {
+          "speaker": "Woman",
+          "en": "Really? Where has it been moved to?",
+          "vi": "Thật sao? Nó đã được chuyển sang đâu vậy?"
+        },
+        {
+          "speaker": "Man",
+          "en": "All sessions originally scheduled for Room 204 are now taking place in Auditorium B downstairs.",
+          "vi": "Tất cả các phiên ban đầu xếp ở Phòng 204 giờ diễn ra tại Hội trường B ở tầng dưới."
+        }
+      ],
+      "translation": "Nhìn vào bảng biểu: Người phụ nữ dự định tham dự phiên thảo luận nào? → Green Logistics (Phòng gốc 204 → Auditorium B).",
+      "options": [
+        "AI Security",
+        "Green Logistics",
+        "Cloud Finance",
+        "Keynote Address"
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: AI Security ở phòng gốc 201.",
+        "Đúng: Cô ấy tìm Room 204; đối chiếu bảng thì Room 204 ứng với phiên \"Green Logistics\".",
+        "Sai: Cloud Finance ở phòng gốc 208.",
+        "Sai: Không có trong bảng."
+      ],
+      "rule": "Câu hỏi kết hợp biểu đồ (Look at the graphic): Nghe một thông tin mỏ neo trong bài (\"Room 204\") rồi dò chéo sang cột còn lại trên bảng."
+    },
+    {
+      "id": 3004,
+      "part": 3,
+      "topic": "part3",
+      "graphicHtml": "<div class=\"text-xs\"><div class=\"font-bold text-slate-700 dark:text-slate-200 mb-2\">Conference Room Relocation Notice</div><table class=\"w-full text-left border-collapse\"><thead><tr class=\"border-b border-slate-300 dark:border-slate-700\"><th class=\"py-1.5\">Session</th><th class=\"py-1.5\">Original Room</th><th class=\"py-1.5\">Updated Room</th></tr></thead><tbody class=\"divide-y divide-slate-200 dark:divide-slate-800\"><tr><td class=\"py-1.5\">AI Security</td><td>Room 201</td><td>Room 305</td></tr><tr><td class=\"py-1.5 font-semibold text-blue-600 dark:text-blue-400\">Green Logistics</td><td>Room 204</td><td class=\"font-semibold text-blue-600 dark:text-blue-400\">Auditorium B</td></tr><tr><td class=\"py-1.5\">Cloud Finance</td><td>Room 208</td><td>Room 402</td></tr></tbody></table></div>",
+      "prompt": "Why was the workshop moved to a different location?",
+      "transcript": [
+        {
+          "speaker": "Woman",
+          "en": "Excuse me, I’m looking for Room 204, but the door is locked.",
+          "vi": "Xin lỗi, tôi đang tìm Phòng 204, nhưng cửa đã khóa."
+        },
+        {
+          "speaker": "Man",
+          "en": "Oh, there was a last-minute room change because so many people registered for that workshop.",
+          "vi": "Ồ, có sự thay đổi phòng vào phút chót vì có quá nhiều người đăng ký buổi hội thảo đó."
+        },
+        {
+          "speaker": "Woman",
+          "en": "Really? Where has it been moved to?",
+          "vi": "Thật sao? Nó đã được chuyển sang đâu vậy?"
+        },
+        {
+          "speaker": "Man",
+          "en": "All sessions originally scheduled for Room 204 are now taking place in Auditorium B downstairs.",
+          "vi": "Tất cả các phiên ban đầu xếp ở Phòng 204 giờ diễn ra tại Hội trường B ở tầng dưới."
+        }
+      ],
+      "translation": "Tại sao buổi hội thảo được chuyển sang địa điểm khác? → Vì số lượng người đăng ký cao hơn dự kiến.",
+      "options": [
+        "The air conditioning in Room 204 broke down.",
+        "Registration numbers were higher than expected.",
+        "The presenter requested better audio equipment.",
+        "Construction noise disrupted the second floor."
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: Không nhắc tới điều hòa.",
+        "Đúng: Paraphrase câu \"because so many people registered for that workshop\".",
+        "Sai: Không nhắc tới thiết bị âm thanh.",
+        "Sai: Không có tiếng ồn xây dựng."
+      ],
+      "rule": "Kỹ thuật Paraphrase ETS: \"so many people registered\" = \"Registration numbers were higher than expected\"."
+    },
+    {
+      "id": 3005,
+      "part": 3,
+      "topic": "part3",
+      "prompt": "What position are the speakers discussing?",
+      "transcript": [
+        {
+          "speaker": "Man",
+          "en": "Have you finished reviewing the applications for the senior data analyst role?",
+          "vi": "Chị đã xem xong hồ sơ ứng tuyển cho vị trí chuyên viên phân tích dữ liệu cấp cao chưa?"
+        },
+        {
+          "speaker": "Woman",
+          "en": "Yes, I shortlisted four candidates who have strong experience with predictive modeling.",
+          "vi": "Rồi, tôi đã chọn lọc được bốn ứng viên có kinh nghiệm vững vàng về mô hình dự báo."
+        },
+        {
+          "speaker": "Man",
+          "en": "Great. Let’s invite them for panel interviews next Wednesday afternoon.",
+          "vi": "Tuyệt. Hãy mời họ tham gia phỏng vấn hội đồng vào chiều thứ Tư tuần tới nhé."
+        },
+        {
+          "speaker": "Woman",
+          "en": "I’ll email the interview schedule to HR right after lunch.",
+          "vi": "Tôi sẽ gửi email lịch phỏng vấn cho bộ phận Nhân sự ngay sau bữa trưa."
+        }
+      ],
+      "translation": "Hai người nói đang thảo luận về vị trí công việc nào? → Chuyên viên phân tích dữ liệu cấp cao.",
+      "options": [
+        "Human resources coordinator",
+        "Senior data analyst",
+        "Software quality tester",
+        "Marketing account executive"
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: HR chỉ là bộ phận nhận lịch phỏng vấn.",
+        "Đúng: Câu mở đầu nêu rõ \"applications for the senior data analyst role\".",
+        "Sai: Không đề cập.",
+        "Sai: Không đề cập."
+      ],
+      "rule": "Câu hỏi bối cảnh/chủ đề chung thường xuất hiện ngay 1–2 câu đầu tiên của đoạn hội thoại."
+    },
+    {
+      "id": 3006,
+      "part": 3,
+      "topic": "part3",
+      "prompt": "What will the woman do right after lunch?",
+      "transcript": [
+        {
+          "speaker": "Man",
+          "en": "Have you finished reviewing the applications for the senior data analyst role?",
+          "vi": "Chị đã xem xong hồ sơ ứng tuyển cho vị trí chuyên viên phân tích dữ liệu cấp cao chưa?"
+        },
+        {
+          "speaker": "Woman",
+          "en": "Yes, I shortlisted four candidates who have strong experience with predictive modeling.",
+          "vi": "Rồi, tôi đã chọn lọc được bốn ứng viên có kinh nghiệm vững vàng về mô hình dự báo."
+        },
+        {
+          "speaker": "Man",
+          "en": "Great. Let’s invite them for panel interviews next Wednesday afternoon.",
+          "vi": "Tuyệt. Hãy mời họ tham gia phỏng vấn hội đồng vào chiều thứ Tư tuần tới nhé."
+        },
+        {
+          "speaker": "Woman",
+          "en": "I’ll email the interview schedule to HR right after lunch.",
+          "vi": "Tôi sẽ gửi email lịch phỏng vấn cho bộ phận Nhân sự ngay sau bữa trưa."
+        }
+      ],
+      "translation": "Người phụ nữ sẽ làm gì ngay sau bữa trưa? → Gửi lịch phỏng vấn cho bộ phận Nhân sự.",
+      "options": [
+        "Conduct a phone screening",
+        "Send an interview schedule to Human Resources",
+        "Update the job posting online",
+        "Book a conference room"
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: Họ tổ chức phỏng vấn hội đồng vào thứ Tư tới.",
+        "Đúng: Khớp nguyên văn câu cuối \"email the interview schedule to HR right after lunch\".",
+        "Sai: Đã xong bước nhận hồ sơ.",
+        "Sai: Không nhắc tới đặt phòng."
+      ],
+      "rule": "Câu hỏi hành động tiếp theo (What will X do next): Luôn tập trung vào lời thoại cuối cùng của nhân vật đó."
+    },
+    {
+      "id": 3007,
+      "part": 3,
+      "topic": "part3",
+      "prompt": "Where most likely are the speakers?",
+      "transcript": [
+        {
+          "speaker": "Woman",
+          "en": "Welcome to Bayside Dental Clinic. How can I assist you today?",
+          "vi": "Chào mừng anh đến với Phòng khám Nha khoa Bayside. Hôm nay tôi có thể giúp gì cho anh?"
+        },
+        {
+          "speaker": "Man",
+          "en": "Hi, I have a two-thirty appointment with Dr. Lin for a routine checkup.",
+          "vi": "Chào chị, tôi có lịch hẹn lúc hai giờ rưỡi với bác sĩ Lin để khám định kỳ."
+        },
+        {
+          "speaker": "Woman",
+          "en": "Let me check you in. Since it’s your first visit this year, please update your insurance form on this tablet.",
+          "vi": "Để tôi làm thủ tục cho anh. Vì đây là lần khám đầu tiên trong năm của anh, vui lòng cập nhật mẫu bảo hiểm trên máy tính bảng này."
+        },
+        {
+          "speaker": "Man",
+          "en": "Sure, I have my insurance card right here in my wallet.",
+          "vi": "Vâng, tôi có sẵn thẻ bảo hiểm ngay trong ví đây rồi."
+        }
+      ],
+      "translation": "Hai người nói có khả năng cao đang ở đâu? → Tại một phòng khám nha khoa.",
+      "options": [
+        "At a pharmacy",
+        "At a dental clinic",
+        "At an insurance agency",
+        "At a bank branch"
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: Không phải hiệu thuốc.",
+        "Đúng: Câu chào đầu tiên nêu rõ \"Welcome to Bayside Dental Clinic\".",
+        "Sai: Bẫy lặp từ \"insurance\".",
+        "Sai: Không phải ngân hàng."
+      ],
+      "rule": "Câu hỏi địa điểm (Where are the speakers): Nghe danh từ chỉ nơi chốn và từ vựng đặc trưng nghề nghiệp (appointment, doctor, checkup)."
+    },
+    {
+      "id": 3008,
+      "part": 3,
+      "topic": "part3",
+      "prompt": "What does the woman ask the man to do?",
+      "transcript": [
+        {
+          "speaker": "Woman",
+          "en": "Welcome to Bayside Dental Clinic. How can I assist you today?",
+          "vi": "Chào mừng anh đến với Phòng khám Nha khoa Bayside. Hôm nay tôi có thể giúp gì cho anh?"
+        },
+        {
+          "speaker": "Man",
+          "en": "Hi, I have a two-thirty appointment with Dr. Lin for a routine checkup.",
+          "vi": "Chào chị, tôi có lịch hẹn lúc hai giờ rưỡi với bác sĩ Lin để khám định kỳ."
+        },
+        {
+          "speaker": "Woman",
+          "en": "Let me check you in. Since it’s your first visit this year, please update your insurance form on this tablet.",
+          "vi": "Để tôi làm thủ tục cho anh. Vì đây là lần khám đầu tiên trong năm của anh, vui lòng cập nhật mẫu bảo hiểm trên máy tính bảng này."
+        },
+        {
+          "speaker": "Man",
+          "en": "Sure, I have my insurance card right here in my wallet.",
+          "vi": "Vâng, tôi có sẵn thẻ bảo hiểm ngay trong ví đây rồi."
+        }
+      ],
+      "translation": "Người phụ nữ yêu cầu người đàn ông làm gì? → Cập nhật thông tin bảo hiểm trên thiết bị điện tử.",
+      "options": [
+        "Pay a consultation fee in advance",
+        "Update his insurance information on a tablet",
+        "Reschedule his afternoon appointment",
+        "Wait in the upstairs lounge"
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: Không yêu cầu trả phí trước.",
+        "Đúng: Bắt chính xác câu \"please update your insurance form on this tablet\".",
+        "Sai: Lịch hẹn vẫn diễn ra bình thường.",
+        "Sai: Không nhắc tới phòng chờ tầng trên."
+      ],
+      "rule": "Câu hỏi yêu cầu/đề nghị (What does X ask Y to do): Nghe ngay sau từ \"please / could you...\"."
+    },
+    {
+      "id": 4001,
+      "part": 4,
+      "topic": "part4",
+      "prompt": "Who most likely is the intended audience for this announcement?",
+      "transcript": [
+        {
+          "speaker": "Speaker",
+          "en": "Attention all flight attendants on Flight 408 bound for Seoul. Boarding will begin at Gate B12 in twenty minutes. Before passengers enter the cabin, please verify that all overhead bins are empty and safety brochures are placed in every seat pocket.",
+          "vi": "Xin lưu ý tất cả tiếp viên hàng không trên chuyến bay 408 đi Seoul. Việc lên máy bay sẽ bắt đầu tại Cổng B12 trong hai mươi phút nữa. Trước khi hành khách vào khoang, vui lòng kiểm tra đảm bảo mọi ngăn hành lý phía trên đều trống và tờ hướng dẫn an toàn đã được đặt vào từng túi ghế."
+        }
+      ],
+      "translation": "Đối tượng nghe của thông báo này là ai? → Tiếp viên hàng không.",
+      "options": [
+        "Airline passengers",
+        "Flight attendants",
+        "Airport security officers",
+        "Baggage handlers"
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: Hành khách là đối tượng được nhắc tới (\"Before passengers enter\"), không phải người nghe.",
+        "Đúng: Câu mở đầu gọi trực tiếp \"Attention all flight attendants\".",
+        "Sai: Không nhắc tới an ninh sân bay.",
+        "Sai: Không nhắc tới nhân viên bốc xếp hành lý."
+      ],
+      "rule": "Part 4 câu hỏi đối tượng nghe (Who is the audience): Nghe ngay cụm từ xưng hô ở câu đầu tiên (\"Attention all... / Welcome, new...\")."
+    },
+    {
+      "id": 4002,
+      "part": 4,
+      "topic": "part4",
+      "prompt": "What are the listeners instructed to check before boarding begins?",
+      "transcript": [
+        {
+          "speaker": "Speaker",
+          "en": "Attention all flight attendants on Flight 408 bound for Seoul. Boarding will begin at Gate B12 in twenty minutes. Before passengers enter the cabin, please verify that all overhead bins are empty and safety brochures are placed in every seat pocket.",
+          "vi": "Xin lưu ý tất cả tiếp viên hàng không trên chuyến bay 408 đi Seoul. Việc lên máy bay sẽ bắt đầu tại Cổng B12 trong hai mươi phút nữa. Trước khi hành khách vào khoang, vui lòng kiểm tra đảm bảo mọi ngăn hành lý phía trên đều trống và tờ hướng dẫn an toàn đã được đặt vào từng túi ghế."
+        }
+      ],
+      "translation": "Người nghe được yêu cầu kiểm tra gì trước khi hành khách lên máy bay? → Các ngăn hành lý phía trên và tài liệu an toàn.",
+      "options": [
+        "Passengers’ passports and boarding passes",
+        "Overhead storage compartments and safety materials",
+        "Catering supplies in the rear galley",
+        "Weather conditions at the destination"
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: Không nhắc tới kiểm tra hộ chiếu.",
+        "Đúng: Paraphrase cụm \"overhead bins are empty and safety brochures are placed in every seat pocket\".",
+        "Sai: Không nhắc tới suất ăn.",
+        "Sai: Không nhắc tới thời tiết."
+      ],
+      "rule": "Từ đồng nghĩa chuẩn ETS: \"overhead bins\" = \"overhead storage compartments\"; \"safety brochures\" = \"safety materials\"."
+    },
+    {
+      "id": 4003,
+      "part": 4,
+      "topic": "part4",
+      "graphicHtml": "<div class=\"text-xs\"><div class=\"font-bold text-slate-700 dark:text-slate-200 mb-2\">Metro Express Maintenance Schedule (Sunday)</div><table class=\"w-full text-left border-collapse\"><thead><tr class=\"border-b border-slate-300 dark:border-slate-700\"><th class=\"py-1.5\">Line</th><th class=\"py-1.5\">Closed Section</th><th class=\"py-1.5\">Replacement Bus</th></tr></thead><tbody class=\"divide-y divide-slate-200 dark:divide-slate-800\"><tr><td class=\"py-1.5\">Blue Line</td><td>Central – Oak St</td><td>Route 12</td></tr><tr><td class=\"py-1.5 font-semibold text-blue-600 dark:text-blue-400\">Green Line</td><td>Harbor – Tech Park</td><td class=\"font-semibold text-blue-600 dark:text-blue-400\">Route 45</td></tr><tr><td class=\"py-1.5\">Red Line</td><td>North – Airport</td><td>Route 88</td></tr></tbody></table></div>",
+      "prompt": "Look at the graphic. Which replacement bus route should Green Line commuters take on Sunday?",
+      "transcript": [
+        {
+          "speaker": "Speaker",
+          "en": "Good morning, commuters. This is a service alert from Metro Express. This Sunday, track upgrades will temporarily close the Green Line between Harbor Station and Tech Park. Free shuttle buses will run every ten minutes along that corridor. Please board the designated replacement bus route shown on the station advisory board.",
+          "vi": "Chào buổi sáng quý hành khách. Đây là thông báo dịch vụ từ Metro Express. Chủ nhật này, việc nâng cấp đường ray sẽ tạm đóng cửa Tuyến Xanh Lá từ Ga Harbor đến Tech Park. Xe buýt trung chuyển miễn phí sẽ chạy mỗi 10 phút dọc tuyến đó. Vui lòng lên đúng tuyến xe buýt thay thế hiển thị trên bảng thông báo nhà ga."
+        }
+      ],
+      "translation": "Nhìn vào bảng biểu: Hành khách Tuyến Xanh Lá nên đi tuyến xe buýt thay thế nào vào Chủ nhật? → Route 45.",
+      "options": [
+        "Route 12",
+        "Route 45",
+        "Route 88",
+        "Route 10"
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: Route 12 dành cho Blue Line.",
+        "Đúng: Bài nói nhắc tới \"Green Line between Harbor Station and Tech Park\" → đối chiếu bảng là Route 45.",
+        "Sai: Route 88 dành cho Red Line.",
+        "Sai: 10 phút là tần suất chạy xe (\"every ten minutes\"), không phải số hiệu tuyến."
+      ],
+      "rule": "Cẩn thận bẫy số trong Part 4: \"every ten minutes\" (tần suất) khác hoàn toàn với số hiệu tuyến xe trên bảng biểu."
+    },
+    {
+      "id": 4004,
+      "part": 4,
+      "topic": "part4",
+      "graphicHtml": "<div class=\"text-xs\"><div class=\"font-bold text-slate-700 dark:text-slate-200 mb-2\">Metro Express Maintenance Schedule (Sunday)</div><table class=\"w-full text-left border-collapse\"><thead><tr class=\"border-b border-slate-300 dark:border-slate-700\"><th class=\"py-1.5\">Line</th><th class=\"py-1.5\">Closed Section</th><th class=\"py-1.5\">Replacement Bus</th></tr></thead><tbody class=\"divide-y divide-slate-200 dark:divide-slate-800\"><tr><td class=\"py-1.5\">Blue Line</td><td>Central – Oak St</td><td>Route 12</td></tr><tr><td class=\"py-1.5 font-semibold text-blue-600 dark:text-blue-400\">Green Line</td><td>Harbor – Tech Park</td><td class=\"font-semibold text-blue-600 dark:text-blue-400\">Route 45</td></tr><tr><td class=\"py-1.5\">Red Line</td><td>North – Airport</td><td>Route 88</td></tr></tbody></table></div>",
+      "prompt": "Why is the train section being closed on Sunday?",
+      "transcript": [
+        {
+          "speaker": "Speaker",
+          "en": "Good morning, commuters. This is a service alert from Metro Express. This Sunday, track upgrades will temporarily close the Green Line between Harbor Station and Tech Park. Free shuttle buses will run every ten minutes along that corridor. Please board the designated replacement bus route shown on the station advisory board.",
+          "vi": "Chào buổi sáng quý hành khách. Đây là thông báo dịch vụ từ Metro Express. Chủ nhật này, việc nâng cấp đường ray sẽ tạm đóng cửa Tuyến Xanh Lá từ Ga Harbor đến Tech Park. Xe buýt trung chuyển miễn phí sẽ chạy mỗi 10 phút dọc tuyến đó. Vui lòng lên đúng tuyến xe buýt thay thế hiển thị trên bảng thông báo nhà ga."
+        }
+      ],
+      "translation": "Tại sao đoạn đường tàu lại đóng cửa vào Chủ nhật? → Để tiến hành nâng cấp đường ray.",
+      "options": [
+        "To conduct track upgrade work",
+        "To accommodate a city marathon",
+        "Because of severe flooding",
+        "Due to a power outage"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "Đúng: Khớp trực tiếp cụm \"track upgrades will temporarily close...\".",
+        "Sai: Không nhắc tới giải chạy marathon.",
+        "Sai: Không nhắc tới lũ lụt.",
+        "Sai: Không nhắc tới mất điện."
+      ],
+      "rule": "Tìm chủ ngữ gây ra hành động đóng cửa: \"track upgrades will temporarily close...\"."
+    },
+    {
+      "id": 4005,
+      "part": 4,
+      "topic": "part4",
+      "prompt": "What is the main topic of the radio news report?",
+      "transcript": [
+        {
+          "speaker": "Speaker",
+          "en": "In business news today, local solar manufacturer Helion Energy announced plans to open a new battery recycling facility in Austin next spring. The plant is expected to create over three hundred green-tech jobs and recover ninety-five percent of lithium from used industrial batteries.",
+          "vi": "Trong bản tin kinh doanh hôm nay, nhà sản xuất năng lượng mặt trời địa phương Helion Energy đã công bố kế hoạch mở một cơ sở tái chế pin mới tại Austin vào mùa xuân tới. Nhà máy dự kiến sẽ tạo ra hơn ba trăm việc làm công nghệ xanh và thu hồi chín mươi lăm phần trăm lượng lithium từ pin công nghiệp đã qua sử dụng."
+        }
+      ],
+      "translation": "Chủ đề chính của bản tin phát thanh là gì? → Việc xây dựng một nhà máy tái chế pin mới.",
+      "options": [
+        "A decline in solar panel prices",
+        "The opening of a new battery recycling plant",
+        "New government regulations on electric cars",
+        "A merger between two energy companies"
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: Không nhắc tới giá tấm pin giảm.",
+        "Đúng: Paraphrase câu \"announced plans to open a new battery recycling facility\".",
+        "Sai: Không nhắc tới quy định chính phủ.",
+        "Sai: Không nhắc tới sáp nhập doanh nghiệp."
+      ],
+      "rule": "Câu hỏi ý chính bản tin (Main topic): Nằm ngay câu giới thiệu đầu tiên sau \"In business news today...\"."
+    },
+    {
+      "id": 4006,
+      "part": 4,
+      "topic": "part4",
+      "prompt": "According to the speaker, what is one benefit of the new facility?",
+      "transcript": [
+        {
+          "speaker": "Speaker",
+          "en": "In business news today, local solar manufacturer Helion Energy announced plans to open a new battery recycling facility in Austin next spring. The plant is expected to create over three hundred green-tech jobs and recover ninety-five percent of lithium from used industrial batteries.",
+          "vi": "Trong bản tin kinh doanh hôm nay, nhà sản xuất năng lượng mặt trời địa phương Helion Energy đã công bố kế hoạch mở một cơ sở tái chế pin mới tại Austin vào mùa xuân tới. Nhà máy dự kiến sẽ tạo ra hơn ba trăm việc làm công nghệ xanh và thu hồi chín mươi lăm phần trăm lượng lithium từ pin công nghiệp đã qua sử dụng."
+        }
+      ],
+      "translation": "Theo người nói, một lợi ích của cơ sở mới này là gì? → Nó sẽ tạo ra hơn 300 việc làm mới.",
+      "options": [
+        "It will reduce local electricity bills.",
+        "It will generate more than 300 jobs.",
+        "It will manufacture electric buses.",
+        "It will offer free battery replacements."
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: Không nhắc tới hóa đơn tiền điện.",
+        "Đúng: \"create over three hundred green-tech jobs\" = \"generate more than 300 jobs\".",
+        "Sai: Không sản xuất xe buýt điện.",
+        "Sai: Không thay pin miễn phí."
+      ],
+      "rule": "Từ đồng nghĩa chuẩn ETS: \"create over 300 jobs\" = \"generate more than 300 jobs\"."
+    },
+    {
+      "id": 4007,
+      "part": 4,
+      "topic": "part4",
+      "prompt": "Why is the caller leaving this voicemail message?",
+      "transcript": [
+        {
+          "speaker": "Speaker",
+          "en": "Hello Ms. Alvarez, this is Kenji calling from Apex Office Interiors. I’m following up on the custom standing desks you ordered for your downtown office. They’ve just cleared customs and are ready for delivery. Please call me back at 555-0194 to confirm whether Thursday morning works for our installation crew.",
+          "vi": "Xin chào cô Alvarez, tôi là Kenji gọi từ Nội thất Văn phòng Apex. Tôi gọi để cập nhật về lô bàn đứng đặt làm riêng mà cô đã đặt cho văn phòng trung tâm. Chúng vừa thông quan xong và đã sẵn sàng giao hàng. Vui lòng gọi lại cho tôi theo số 555-0194 để xác nhận xem sáng thứ Năm có thuận tiện cho đội lắp đặt của chúng tôi không."
+        }
+      ],
+      "translation": "Tại sao người gọi để lại tin nhắn thoại này? → Để sắp xếp lịch giao hàng và lắp đặt nội thất.",
+      "options": [
+        "To request payment for an overdue invoice",
+        "To arrange the delivery and installation of furniture",
+        "To apologize for a manufacturing defect",
+        "To cancel an office renovation contract"
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: Không nhắc tới hóa đơn quá hạn.",
+        "Đúng: Bàn đã thông quan (\"ready for delivery\") và cần xác nhận lịch cho đội lắp đặt (\"installation crew\").",
+        "Sai: Không có lỗi sản xuất.",
+        "Sai: Không hủy hợp đồng."
+      ],
+      "rule": "Tin nhắn thoại (Voicemail): Mục đích cuộc gọi luôn nằm ngay sau cụm \"I’m calling to / I’m following up on...\"."
+    },
+    {
+      "id": 4008,
+      "part": 4,
+      "topic": "part4",
+      "prompt": "What is Ms. Alvarez asked to do?",
+      "transcript": [
+        {
+          "speaker": "Speaker",
+          "en": "Hello Ms. Alvarez, this is Kenji calling from Apex Office Interiors. I’m following up on the custom standing desks you ordered for your downtown office. They’ve just cleared customs and are ready for delivery. Please call me back at 555-0194 to confirm whether Thursday morning works for our installation crew.",
+          "vi": "Xin chào cô Alvarez, tôi là Kenji gọi từ Nội thất Văn phòng Apex. Tôi gọi để cập nhật về lô bàn đứng đặt làm riêng mà cô đã đặt cho văn phòng trung tâm. Chúng vừa thông quan xong và đã sẵn sàng giao hàng. Vui lòng gọi lại cho tôi theo số 555-0194 để xác nhận xem sáng thứ Năm có thuận tiện cho đội lắp đặt của chúng tôi không."
+        }
+      ],
+      "translation": "Cô Alvarez được yêu cầu làm gì? → Gọi lại để xác nhận khung giờ lắp đặt.",
+      "options": [
+        "Visit the showroom to pick out desk colors",
+        "Return the call to confirm an installation time",
+        "Sign a customs clearance document online",
+        "Clear out the downtown office before Wednesday"
+      ],
+      "correct": 1,
+      "optionNotes": [
+        "Sai: Bàn đã sản xuất xong và thông quan rồi.",
+        "Đúng: Khớp nguyên văn câu cuối \"Please call me back... to confirm whether Thursday morning works\".",
+        "Sai: Hàng đã thông quan xong (\"cleared customs\").",
+        "Sai: Không yêu cầu dọn văn phòng trước thứ Tư."
+      ],
+      "rule": "Câu hỏi hành động yêu cầu ở cuối tin nhắn thoại: Bắt tín hiệu sau \"Please call me back / Let me know...\"."
+    }
+  ],
+  "PART5_BANK": [
+    {
+      "id": 1,
+      "part": 5,
+      "set": 1,
+      "topic": "word_forms",
+      "sentence": "The new AI analytics platform provides _______ insights into regional consumer purchasing habits.",
+      "translation": "Nền tảng phân tích AI mới cung cấp những hiểu biết toàn diện về thói quen mua sắm của người tiêu dùng trong khu vực.",
+      "options": [
+        "comprehensive",
+        "comprehensively",
+        "comprehend",
+        "comprehension"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Tính từ): toàn diện, bao quát — bổ nghĩa chuẩn xác cho danh từ \"insights\".",
+        "(Trạng từ): một cách toàn diện — không đứng trực tiếp trước danh từ để bổ nghĩa.",
+        "(Động từ): hiểu, lĩnh hội — sai vị trí từ loại sau ngoại động từ \"provides\".",
+        "(Danh từ): sự hiểu biết — không dùng danh từ ghép ở đây khi cần tính từ mô tả tính chất."
+      ],
+      "rule": "Trước danh từ (\"insights\") và sau động từ (\"provides\") cần một Tính từ để bổ nghĩa."
+    },
+    {
+      "id": 2,
+      "part": 5,
+      "set": 1,
+      "topic": "tenses_sva",
+      "sentence": "Neither the regional managers nor the branch director _______ aware of the sudden policy change.",
+      "translation": "Cả các quản lý khu vực lẫn giám đốc chi nhánh đều không hay biết về sự thay đổi chính sách đột ngột.",
+      "options": [
+        "was",
+        "were",
+        "have been",
+        "are being"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Động từ số ít, quá khứ): hòa hợp chuẩn xác với chủ ngữ gần nhất \"the branch director\" (số ít).",
+        "(Động từ số nhiều): sai quy tắc hòa hợp vì chủ ngữ đứng ngay trước động từ là số ít.",
+        "(Hiện tại hoàn thành số nhiều): sai số ít/nhiều.",
+        "(Hiện tại tiếp diễn số nhiều): tính từ \"aware\" không chia ở thể tiếp diễn."
+      ],
+      "rule": "Cấu trúc \"Neither A nor B\": Động từ chia theo chủ ngữ B đứng gần động từ nhất (\"the branch director\" → số ít)."
+    },
+    {
+      "id": 3,
+      "part": 5,
+      "set": 1,
+      "topic": "prep_conj",
+      "sentence": "_______ the severe supply chain disruptions, Nexa Logistics delivered all holiday orders on schedule.",
+      "translation": "Mặc cho sự gián đoạn chuỗi cung ứng nghiêm trọng, Nexa Logistics vẫn giao tất cả đơn hàng dịp lễ đúng tiến độ.",
+      "options": [
+        "Despite",
+        "Although",
+        "However",
+        "Whereas"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Giới từ): mặc dù — theo sau là cụm danh từ \"the severe supply chain disruptions\".",
+        "(Liên từ): mặc dù — bắt buộc theo sau là một mệnh đề có Chủ ngữ + Động từ.",
+        "(Trạng từ liên kết): tuy nhiên — thường đứng giữa hai dấu câu (, however,).",
+        "(Liên từ): trong khi đó — cần mệnh đề S + V theo sau."
+      ],
+      "rule": "Sau chỗ trống chỉ là cụm danh từ (không có động từ chia thì) → dùng Giới từ \"Despite / In spite of\"."
+    },
+    {
+      "id": 4,
+      "part": 5,
+      "set": 1,
+      "topic": "pronouns_det",
+      "sentence": "Employees are reminded to lock _______ workstations before leaving the office for the evening.",
+      "translation": "Nhân viên được nhắc nhở khóa máy trạm của họ trước khi rời văn phòng vào buổi tối.",
+      "options": [
+        "their",
+        "theirs",
+        "them",
+        "themselves"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Tính từ sở hữu): của họ — đứng trước danh từ số nhiều \"workstations\".",
+        "(Đại từ sở hữu): cái của họ — đứng độc lập, không theo sau bởi danh từ.",
+        "(Đại từ tân ngữ): họ — không đứng trước danh từ chỉ sự sở hữu.",
+        "(Đại từ phản thân): chính họ — dùng để nhấn mạnh hoặc khi chủ ngữ và tân ngữ là một."
+      ],
+      "rule": "Trước danh từ (\"workstations\") cần Tính từ sở hữu (\"their\") thay thế cho chủ ngữ số nhiều \"Employees\"."
+    },
+    {
+      "id": 5,
+      "part": 5,
+      "set": 1,
+      "topic": "tenses_sva",
+      "sentence": "By the end of next quarter, the engineering team _______ the migration to the cloud server.",
+      "translation": "Tính đến cuối quý tới, đội ngũ kỹ thuật sẽ đã hoàn tất việc chuyển đổi sang máy chủ đám mây.",
+      "options": [
+        "will have completed",
+        "has completed",
+        "completes",
+        "was completing"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Tương lai hoàn thành): diễn tả hành động hoàn tất trước một mốc tương lai (\"By the end of next quarter\").",
+        "(Hiện tại hoàn thành): dùng cho hành động đã xảy ra tính đến hiện tại.",
+        "(Hiện tại đơn): không diễn tả sự hoàn tất trước mốc thời gian tương lai.",
+        "(Quá khứ tiếp diễn): sai hoàn toàn mốc thời gian \"next quarter\"."
+      ],
+      "rule": "Dấu hiệu vàng: \"By + mốc thời gian tương lai\" → chia thì Tương lai hoàn thành (\"will have + V3/ed\")."
+    },
+    {
+      "id": 6,
+      "part": 5,
+      "set": 1,
+      "topic": "relative_part",
+      "sentence": "All proposals _______ after the Friday 5:00 P.M. deadline will not be considered by the committee.",
+      "translation": "Tất cả các bản đề xuất được nộp sau hạn chót 5:00 chiều thứ Sáu sẽ không được ủy ban xem xét.",
+      "options": [
+        "submitted",
+        "submitting",
+        "submit",
+        "submission"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Quá khứ phân từ - rút gọn bị động): rút gọn từ \"which are submitted\" (các đề xuất được nộp).",
+        "(Hiện tại phân từ - rút gọn chủ động): đề xuất không thể tự nộp chính nó.",
+        "(Động từ nguyên mẫu): câu đã có động từ chính \"will not be considered\".",
+        "(Danh từ): không đứng trực tiếp sau danh từ \"proposals\" để bổ nghĩa như vậy."
+      ],
+      "rule": "Rút gọn mệnh đề quan hệ mang nghĩa bị động (vật + được làm gì): dùng trực tiếp V3/ed (\"submitted\")."
+    },
+    {
+      "id": 7,
+      "part": 5,
+      "set": 1,
+      "topic": "vocab_2026",
+      "sentence": "To meet our 2026 sustainability targets, the factory has significantly reduced its carbon _______.",
+      "translation": "Để đạt được các mục tiêu bền vững năm 2026, nhà máy đã giảm đáng kể lượng khí thải các-bon.",
+      "options": [
+        "footprint",
+        "blueprint",
+        "milestone",
+        "inventory"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Danh từ): dấu chân / lượng phát thải — cụm cố định \"carbon footprint\" (lượng khí thải các-bon).",
+        "(Danh từ): bản thiết kế chi tiết — không đi với \"carbon\".",
+        "(Danh từ): cột mốc quan trọng — không hợp ngữ cảnh giảm thiểu.",
+        "(Danh từ): hàng tồn kho — sai nghĩa."
+      ],
+      "rule": "Collocation chủ đề Môi trường/ESG 2026: \"carbon footprint\" (lượng phát thải các-bon)."
+    },
+    {
+      "id": 8,
+      "part": 5,
+      "set": 1,
+      "topic": "word_forms",
+      "sentence": "Ms. Vance spoke so _______ during the keynote address that the entire audience remained engaged.",
+      "translation": "Cô Vance đã phát biểu thuyết phục đến mức toàn bộ khán giả đều bị cuốn hút trong suốt bài diễn văn chính.",
+      "options": [
+        "persuasively",
+        "persuasive",
+        "persuade",
+        "persuasion"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Trạng từ): một cách đầy thuyết phục — bổ nghĩa cho động từ thường \"spoke\".",
+        "(Tính từ): có tính thuyết phục — không bổ nghĩa cho động từ hành động \"spoke\".",
+        "(Động từ): thuyết phục — sai cấu trúc sau \"spoke so\".",
+        "(Danh từ): sự thuyết phục — sai từ loại."
+      ],
+      "rule": "Cấu trúc \"Động từ thường (spoke) + so + Trạng từ + that\": dùng Trạng từ (\"persuasively\")."
+    },
+    {
+      "id": 9,
+      "part": 5,
+      "set": 1,
+      "topic": "prep_conj",
+      "sentence": "Please review the attached safety guidelines _______ operating any heavy machinery in the warehouse.",
+      "translation": "Vui lòng xem lại hướng dẫn an toàn đính kèm trước khi vận hành bất kỳ máy móc hạng nặng nào trong nhà kho.",
+      "options": [
+        "prior to",
+        "in addition",
+        "as a result",
+        "on behalf of"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Giới từ): trước khi (= before) — theo sau là danh động từ V-ing (\"operating\").",
+        "(Thiếu \"to\"): phải là \"in addition to\" mới đi với V-ing.",
+        "(Thiếu \"of\"): phải là \"as a result of\" mới đi với danh từ/V-ing.",
+        "(Giới từ): thay mặt cho — sai nghĩa trong ngữ cảnh an toàn lao động."
+      ],
+      "rule": "\"prior to + Noun / V-ing\" = \"before + Noun / V-ing\" (trước khi làm gì)."
+    },
+    {
+      "id": 10,
+      "part": 5,
+      "set": 1,
+      "topic": "inversion_cond",
+      "sentence": "_______ the software patch been deployed earlier, the network outage could have been prevented.",
+      "translation": "Giá như bản vá phần mềm được triển khai sớm hơn, sự cố sập mạng đã có thể được ngăn chặn.",
+      "options": [
+        "Had",
+        "Should",
+        "Were",
+        "If"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Đảo ngữ điều kiện loại 3): \"Had + S + been + V3/ed\" tương đương \"If + S + had been + V3/ed\".",
+        "(Đảo ngữ loại 1): đi với động từ nguyên mẫu, vế sau dùng \"will/can + V\".",
+        "(Đảo ngữ loại 2): không đi trực tiếp với \"been deployed\" khi vế sau là \"could have been prevented\".",
+        "(Liên từ): nếu dùng \"If\" thì câu phải là \"If the software patch had been deployed...\"."
+      ],
+      "rule": "Đảo ngữ điều kiện loại 3: Đầu câu không có \"If\", thấy \"S + been + V3/ed\" và vế sau \"could/would have + V3/ed\" → chọn \"Had\"."
+    },
+    {
+      "id": 11,
+      "part": 5,
+      "set": 1,
+      "topic": "vocab_2026",
+      "sentence": "The board of directors unanimously _______ the proposal to expand operations into Southeast Asia.",
+      "translation": "Hội đồng quản trị đã nhất trí phê chuẩn đề xuất mở rộng hoạt động sang khu vực Đông Nam Á.",
+      "options": [
+        "endorsed",
+        "complied",
+        "refrained",
+        "fluctuated"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Ngoại động từ): tán thành, phê chuẩn — đi trực tiếp với tân ngữ \"the proposal\".",
+        "(Nội động từ): tuân thủ — phải đi kèm giới từ \"with\" (\"complied with\").",
+        "(Nội động từ): kiềm chế — phải đi kèm giới từ \"from\".",
+        "(Nội động từ): dao động — không nhận tân ngữ \"the proposal\"."
+      ],
+      "rule": "Cần một ngoại động từ (không cần giới từ) mang nghĩa phê chuẩn/ủng hộ đề xuất → \"endorsed\"."
+    },
+    {
+      "id": 12,
+      "part": 5,
+      "set": 1,
+      "topic": "pronouns_det",
+      "sentence": "Of the three architectural designs presented today, _______ appears to be the most cost-effective.",
+      "translation": "Trong số ba thiết kế kiến trúc được trình bày hôm nay, cái thứ hai có vẻ là tiết kiệm chi phí nhất.",
+      "options": [
+        "the second",
+        "another",
+        "other",
+        "every"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Số thứ tự làm đại từ): cái thứ hai — xác định rõ 1 trong 3 phương án đã nêu.",
+        "(Từ hạn định): một cái khác (trong nhóm không xác định) — thường đứng trước danh từ số ít.",
+        "(Từ hạn định): những cái khác — không đứng một mình làm chủ ngữ số ít.",
+        "(Từ hạn định): mỗi — bắt buộc có danh từ đếm được số ít theo sau."
+      ],
+      "rule": "Khi nhắc đến một nhóm có số lượng cụ thể (\"Of the three...\"), dùng \"the first / the second / the last\" làm đại từ."
+    },
+    {
+      "id": 13,
+      "part": 5,
+      "set": 1,
+      "topic": "word_forms",
+      "sentence": "Strict _______ to data privacy regulations is mandatory for all third-party contractors.",
+      "translation": "Việc tuân thủ nghiêm ngặt các quy định về quyền riêng tư dữ liệu là bắt buộc đối với mọi nhà thầu bên thứ ba.",
+      "options": [
+        "adherence",
+        "adhere",
+        "adherent",
+        "adhering"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Danh từ không đếm được): sự tuân thủ — đứng sau tính từ \"Strict\" và đi với giới từ \"to\".",
+        "(Động từ): tuân thủ — không đứng sau tính từ \"Strict\".",
+        "(Danh từ đếm được): người ủng hộ — sai nghĩa và thiếu mạo từ nếu dùng số ít.",
+        "(Danh động từ): không đi trực tiếp sau tính từ \"Strict\"."
+      ],
+      "rule": "Cấu trúc \"Tính từ (Strict) + Danh từ + to\": \"adherence to\" = sự tuân thủ nghiêm ngặt đối với."
+    },
+    {
+      "id": 14,
+      "part": 5,
+      "set": 1,
+      "topic": "relative_part",
+      "sentence": "We are looking for a bilingual coordinator _______ fluency in Japanese will help bridge communication gaps.",
+      "translation": "Chúng tôi đang tìm một điều phối viên song ngữ mà sự thông thạo tiếng Nhật của người đó sẽ giúp thu hẹp khoảng cách giao tiếp.",
+      "options": [
+        "whose",
+        "who",
+        "whom",
+        "which"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Đại từ quan hệ sở hữu): của người mà — đứng trước danh từ \"fluency\" (sự thông thạo của cô/anh ấy).",
+        "(Đại từ quan hệ chủ ngữ): không đứng trực tiếp trước danh từ \"fluency\".",
+        "(Đại từ quan hệ tân ngữ): không chỉ sự sở hữu.",
+        "(Đại từ quan hệ chỉ vật): không dùng thay thế cho người (\"coordinator\")."
+      ],
+      "rule": "Cấu trúc \"Danh từ chỉ người + whose + Danh từ\": chỉ sự sở hữu (\"coordinator whose fluency\")."
+    },
+    {
+      "id": 15,
+      "part": 5,
+      "set": 1,
+      "topic": "prep_conj",
+      "sentence": "The new billing software automates invoice generation _______ minimizing manual entry errors.",
+      "translation": "Phần mềm thanh toán mới tự động hóa việc tạo hóa đơn đồng thời giảm thiểu lỗi nhập liệu thủ công.",
+      "options": [
+        "while",
+        "during",
+        "unless",
+        "until"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Liên từ rút gọn): trong khi / đồng thời — đi trực tiếp với V-ing (\"minimizing\").",
+        "(Giới từ): trong suốt — chỉ đi với cụm danh từ chỉ khoảng thời gian, không đi với V-ing.",
+        "(Liên từ): trừ khi — sai nghĩa phủ định.",
+        "(Liên từ/Giới từ): cho đến khi — sai nghĩa."
+      ],
+      "rule": "Rút gọn mệnh đề trạng ngữ cùng chủ ngữ: \"while + V-ing\" (trong khi làm gì)."
+    },
+    {
+      "id": 16,
+      "part": 5,
+      "set": 1,
+      "topic": "tenses_sva",
+      "sentence": "A comprehensive audit of the regional branches _______ currently being conducted by external accountants.",
+      "translation": "Một cuộc kiểm toán toàn diện đối với các chi nhánh khu vực hiện đang được thực hiện bởi các kế toán viên bên ngoài.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have been"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Động từ số ít, hiện tại): chia theo chủ ngữ chính số ít \"A comprehensive audit\".",
+        "(Động từ số nhiều): bẫy nhìn nhầm danh từ số nhiều \"branches\" đứng gần động từ.",
+        "(Quá khứ số nhiều): sai số ít và sai trạng từ \"currently\".",
+        "(Hiện tại hoàn thành số nhiều): sai thể bị động tiếp diễn \"...being conducted\"."
+      ],
+      "rule": "Cấu trúc \"N1 + giới từ + N2\": Động từ luôn chia theo danh từ N1 đứng đầu (\"A comprehensive audit\" → số ít)."
+    },
+    {
+      "id": 17,
+      "part": 5,
+      "set": 1,
+      "topic": "vocab_2026",
+      "sentence": "Customers who experience technical difficulties may request a full _______ within thirty days of purchase.",
+      "translation": "Khách hàng gặp sự cố kỹ thuật có thể yêu cầu hoàn tiền đầy đủ trong vòng ba mươi ngày kể từ ngày mua.",
+      "options": [
+        "reimbursement",
+        "installment",
+        "supplement",
+        "amendment"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Danh từ): sự hoàn trả tiền / bồi hoàn — hợp nghĩa hoàn tiền mua hàng.",
+        "(Danh từ): khoản trả góp — không hợp với \"full ... within 30 days\".",
+        "(Danh từ): phần bổ sung — sai ngữ cảnh.",
+        "(Danh từ): sự sửa đổi (luật/hợp đồng) — sai nghĩa."
+      ],
+      "rule": "Từ vựng thương mại: \"request a full reimbursement / refund\" (yêu cầu hoàn tiền 100%)."
+    },
+    {
+      "id": 18,
+      "part": 5,
+      "set": 1,
+      "topic": "inversion_cond",
+      "sentence": "_______ you require further clarification regarding the merger terms, please contact our legal counsel.",
+      "translation": "Nếu quý vị cần làm rõ thêm về các điều khoản sáp nhập, vui lòng liên hệ với cố vấn pháp lý của chúng tôi.",
+      "options": [
+        "Should",
+        "Had",
+        "Were",
+        "Would"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Đảo ngữ câu điều kiện loại 1): \"Should + S + V(nguyên mẫu)\" = \"If + S + V(hiện tại)\".",
+        "(Đảo ngữ loại 3): đòi hỏi động từ chính ở dạng V3/ed (\"required\").",
+        "(Đảo ngữ loại 2): không đi với động từ nguyên mẫu \"require\".",
+        "(Trợ động từ): không dùng \"Would\" mở đầu mệnh đề điều kiện."
+      ],
+      "rule": "Mệnh đề chính dùng câu mệnh lệnh (\"please contact...\") + động từ mệnh đề phụ nguyên mẫu (\"require\") → Đảo ngữ loại 1 với \"Should\"."
+    },
+    {
+      "id": 19,
+      "part": 5,
+      "set": 1,
+      "topic": "word_forms",
+      "sentence": "The renovated downtown flagship store is scheduled to open _______ next month.",
+      "translation": "Cửa hàng chủ lực ở trung tâm thành phố sau khi cải tạo dự kiến sẽ chính thức khai trương vào tháng tới.",
+      "options": [
+        "officially",
+        "official",
+        "officials",
+        "officialdom"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Trạng từ): một cách chính thức — bổ nghĩa cho động từ \"open\".",
+        "(Tính từ): chính thức — không bổ nghĩa cho nội động từ \"open\".",
+        "(Danh từ số nhiều): các quan chức — sai vị trí ngữ pháp.",
+        "(Danh từ): giới quan chức — sai nghĩa."
+      ],
+      "rule": "Bổ nghĩa cho động từ hành động (\"open\") cần Trạng từ (\"officially\")."
+    },
+    {
+      "id": 20,
+      "part": 5,
+      "set": 1,
+      "topic": "prep_conj",
+      "sentence": "All visitor badges must be returned to the security desk _______ departure from the research facility.",
+      "translation": "Tất cả thẻ khách tham quan phải được trả lại cho bàn bảo vệ ngay khi rời khỏi cơ sở nghiên cứu.",
+      "options": [
+        "upon",
+        "among",
+        "besides",
+        "throughout"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Giới từ): ngay khi (= on) — đi với danh từ chỉ hành động \"departure\".",
+        "(Giới từ): ở giữa (từ 3 đối tượng trở lên) — sai nghĩa.",
+        "(Giới từ): bên cạnh đó — sai nghĩa.",
+        "(Giới từ): trong suốt — không đi với danh từ chỉ thời điểm \"departure\"."
+      ],
+      "rule": "\"upon + Noun / V-ing\" (upon arrival / upon departure / upon request) = ngay khi làm gì."
+    },
+    {
+      "id": 21,
+      "part": 5,
+      "set": 1,
+      "topic": "pronouns_det",
+      "sentence": "Because the initial prototype had minor defects, the designers built _______ one using lighter alloys.",
+      "translation": "Vì nguyên mẫu ban đầu có những khiếm khuyết nhỏ, các nhà thiết kế đã chế tạo một chiếc khác bằng hợp kim nhẹ hơn.",
+      "options": [
+        "another",
+        "other",
+        "others",
+        "the others"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Từ hạn định/Đại từ): một cái khác (số ít) — đi chuẩn xác với đại từ số ít \"one\".",
+        "(Từ hạn định): những cái khác — không đi với \"one\" số ít (trừ khi có \"the other one\" trong cặp 2 vật xác định).",
+        "(Đại từ số nhiều): không đứng trước \"one\".",
+        "(Đại từ số nhiều): những cái còn lại — sai số ít."
+      ],
+      "rule": "\"another + danh từ số ít / one\" = một cái khác (bổ sung thêm)."
+    },
+    {
+      "id": 22,
+      "part": 5,
+      "set": 1,
+      "topic": "relative_part",
+      "sentence": "The seminar _______ at the Grand Harbor Hotel will focus on sustainable urban architecture.",
+      "translation": "Buổi hội thảo được tổ chức tại Khách sạn Grand Harbor sẽ tập trung vào kiến trúc đô thị bền vững.",
+      "options": [
+        "taking place",
+        "takes place",
+        "took place",
+        "is taking place"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Hiện tại phân từ - rút gọn chủ động): rút gọn từ \"which takes place\" (diễn ra).",
+        "(Động từ chia thì): câu đã có động từ chính \"will focus\".",
+        "(Quá khứ đơn): thừa động từ chia thì trong một mệnh đề đơn.",
+        "(Hiện tại tiếp diễn): câu đã có động từ chính ở cuối."
+      ],
+      "rule": "Cụm động từ \"take place\" (diễn ra) luôn chia chủ động → khi rút gọn mệnh đề quan hệ luôn dùng \"taking place\"."
+    },
+    {
+      "id": 23,
+      "part": 5,
+      "set": 1,
+      "topic": "vocab_2026",
+      "sentence": "Thanks to automated inventory tracking, warehouse order fulfillment has become remarkably _______.",
+      "translation": "Nhờ hệ thống theo dõi tồn kho tự động, việc hoàn tất đơn hàng tại kho đã trở nên hiệu quả đáng kinh ngạc.",
+      "options": [
+        "efficient",
+        "reluctant",
+        "fragile",
+        "obsolete"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Tính từ): hiệu quả, năng suất — hợp nghĩa tích cực sau \"Thanks to automated...\".",
+        "(Tính từ): miễn cưỡng — chỉ dùng cho người.",
+        "(Tính từ): dễ vỡ — không mô tả quy trình hoàn tất đơn hàng.",
+        "(Tính từ): lỗi thời — trái ngược với nghĩa tích cực của câu."
+      ],
+      "rule": "Liên từ \"Thanks to...\" báo hiệu kết quả tích cực ở mệnh đề chính → chọn tính từ tích cực \"efficient\"."
+    },
+    {
+      "id": 24,
+      "part": 5,
+      "set": 1,
+      "topic": "tenses_sva",
+      "sentence": "Since acquiring two European startups last year, GlobalTech _______ its market share by 18 percent.",
+      "translation": "Kể từ khi mua lại hai công ty khởi nghiệp châu Âu vào năm ngoái, GlobalTech đã mở rộng thị phần thêm 18 phần trăm.",
+      "options": [
+        "has expanded",
+        "expanded",
+        "expands",
+        "will expand"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Hiện tại hoàn thành): diễn tả kết quả kéo dài từ mốc quá khứ (\"Since acquiring... last year\") đến hiện tại.",
+        "(Quá khứ đơn): bẫy nhìn thấy \"last year\" mà bỏ qua từ \"Since\" đứng đầu câu.",
+        "(Hiện tại đơn): không dùng với mệnh đề \"Since + quá khứ\".",
+        "(Tương lai đơn): sai mốc thời gian."
+      ],
+      "rule": "Cấu trúc \"Since + mốc quá khứ / V-ing (quá khứ), S + Hiện tại hoàn thành (has/have + V3/ed)\"."
+    },
+    {
+      "id": 25,
+      "part": 5,
+      "set": 1,
+      "topic": "word_forms",
+      "sentence": "The new ergonomic chairs were specifically designed to maximize employee comfort and _______.",
+      "translation": "Những chiếc ghế công thái học mới được thiết kế đặc biệt để tối đa hóa sự thoải mái và năng suất của nhân viên.",
+      "options": [
+        "productivity",
+        "productive",
+        "productively",
+        "produce"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Danh từ): năng suất làm việc — song song từ loại với danh từ \"comfort\" qua liên từ \"and\".",
+        "(Tính từ): có năng suất — phá vỡ cấu trúc song song với danh từ \"comfort\".",
+        "(Trạng từ): một cách hiệu quả — sai từ loại.",
+        "(Động từ/Danh từ nông sản): sai nghĩa và từ loại."
+      ],
+      "rule": "Cấu trúc song song với liên từ \"and\": Danh từ (\"comfort\") + and + Danh từ (\"productivity\")."
+    },
+    {
+      "id": 26,
+      "part": 5,
+      "set": 1,
+      "topic": "prep_conj",
+      "sentence": "The IT help desk remains available 24 hours a day _______ technical emergencies arise.",
+      "translation": "Bộ phận hỗ trợ CNTT luôn sẵn sàng 24 giờ mỗi ngày phòng khi phát sinh các trường hợp khẩn cấp về kỹ thuật.",
+      "options": [
+        "in case",
+        "even though",
+        "so that",
+        "as long as"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Liên từ): phòng khi, trong trường hợp — diễn tả sự chuẩn bị sẵn sàng cho tình huống có thể xảy ra.",
+        "(Liên từ): mặc dù — sai logic nghĩa.",
+        "(Liên từ): để mà — thường đi với modal verbs (can/could/will).",
+        "(Liên từ): miễn là — diễn tả điều kiện bắt buộc, không hợp ngữ cảnh trực tổng đài 24/7."
+      ],
+      "rule": "\"in case + S + V(hiện tại đơn)\" = phòng khi điều gì đó xảy ra."
+    },
+    {
+      "id": 27,
+      "part": 5,
+      "set": 1,
+      "topic": "inversion_cond",
+      "sentence": "Never before _______ such strong demand for electric commercial vehicles in this region.",
+      "translation": "Chưa bao giờ trước đây công ty chứng kiến nhu cầu mạnh mẽ đến vậy đối với xe thương mại chạy điện tại khu vực này.",
+      "options": [
+        "has the company witnessed",
+        "the company has witnessed",
+        "witnessed the company",
+        "the company witnessed"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Đảo ngữ chuẩn): từ phủ định \"Never before\" đầu câu → đảo trợ động từ \"has\" lên trước chủ ngữ \"the company\".",
+        "(Trật tự câu thường): sai vì không đảo trợ động từ sau \"Never before\".",
+        "(Đảo động từ chính): thiếu trợ động từ \"has/did\".",
+        "(Quá khứ đơn không đảo ngữ): sai ngữ pháp."
+      ],
+      "rule": "Từ phủ định đứng đầu câu (\"Never / Never before / Rarely / Seldom\") → Trợ động từ + Chủ ngữ + Động từ chính."
+    },
+    {
+      "id": 28,
+      "part": 5,
+      "set": 1,
+      "topic": "vocab_2026",
+      "sentence": "Applicants must submit a portfolio that clearly _______ their proficiency in user interface design.",
+      "translation": "Ứng viên phải nộp một hồ sơ năng lực thể hiện rõ ràng sự thành thạo của họ trong thiết kế giao diện người dùng.",
+      "options": [
+        "demonstrates",
+        "speculates",
+        "compensates",
+        "negotiates"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Động từ): chứng minh, thể hiện rõ — hợp với tân ngữ \"their proficiency\".",
+        "(Động từ): suy đoán — sai nghĩa.",
+        "(Động từ): bồi thường — thường đi với \"for\".",
+        "(Động từ): đàm phán — sai ngữ cảnh."
+      ],
+      "rule": "Collocation công sở: \"demonstrate proficiency / skills / expertise\" (thể hiện năng lực/sự thành thạo)."
+    },
+    {
+      "id": 29,
+      "part": 5,
+      "set": 1,
+      "topic": "pronouns_det",
+      "sentence": "Every department head is expected to submit _______ quarterly budget forecast by Tuesday.",
+      "translation": "Mỗi trưởng bộ phận được kỳ vọng sẽ nộp dự báo ngân sách hàng quý của mình trước thứ Ba.",
+      "options": [
+        "his or her",
+        "their own of",
+        "ours",
+        "itself"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Tính từ sở hữu số ít): của anh ấy hoặc cô ấy — chuẩn ngữ pháp quy chiếu cho chủ ngữ số ít \"Every department head\".",
+        "(Sai cấu trúc): thừa giới từ \"of\".",
+        "(Đại từ sở hữu): không đứng trước danh từ.",
+        "(Đại từ phản thân chỉ vật): không dùng thay cho người (\"department head\")."
+      ],
+      "rule": "Chủ ngữ có \"Every / Each + danh từ số ít chỉ người\" → quy chiếu chuẩn trong đề ETS dùng \"his or her\"."
+    },
+    {
+      "id": 30,
+      "part": 5,
+      "set": 1,
+      "topic": "word_forms",
+      "sentence": "Customer satisfaction ratings have risen _______ since the launch of our loyalty rewards program.",
+      "translation": "Điểm đánh giá mức độ hài lòng của khách hàng đã tăng đều đặn kể từ khi ra mắt chương trình khách hàng thân thiết.",
+      "options": [
+        "steadily",
+        "steady",
+        "steadiness",
+        "steadied"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Trạng từ): một cách đều đặn — bổ nghĩa cho động từ \"have risen\".",
+        "(Tính từ): đều đặn — không đứng sau nội động từ \"risen\" để bổ nghĩa.",
+        "(Danh từ): sự ổn định — sai từ loại.",
+        "(Động từ quá khứ): làm cho vững — sai cấu trúc."
+      ],
+      "rule": "Sau nội động từ chỉ sự tăng/giảm (\"risen / fallen / grown\") dùng Trạng từ (\"steadily / significantly / sharply\")."
+    },
+    {
+      "id": 31,
+      "part": 5,
+      "set": 2,
+      "topic": "vocab_2026",
+      "sentence": "The new generative AI assistant helps customer service agents _______ routine inquiries in seconds.",
+      "translation": "Trợ lý AI tạo sinh mới giúp các nhân viên chăm sóc khách hàng giải quyết các thắc mắc thường gặp chỉ trong vài giây.",
+      "options": [
+        "resolve",
+        "impose",
+        "expire",
+        "postpone"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Động từ): giải quyết, xử lý — đi chuẩn với \"inquiries / issues / complaints\".",
+        "(Động từ): áp đặt (thuế/luật) — sai nghĩa.",
+        "(Động từ): hết hạn — nội động từ, không nhận tân ngữ.",
+        "(Động từ): trì hoãn — trái nghĩa với \"in seconds\"."
+      ],
+      "rule": "Collocation chăm sóc khách hàng: \"resolve inquiries / complaints / disputes\" (giải quyết thắc mắc/khiếu nại)."
+    },
+    {
+      "id": 32,
+      "part": 5,
+      "set": 2,
+      "topic": "word_forms",
+      "sentence": "Financial analysts remain _______ about the company’s revenue growth in the upcoming fiscal year.",
+      "translation": "Các nhà phân tích tài chính vẫn lạc quan về mức tăng trưởng doanh thu của công ty trong năm tài chính tới.",
+      "options": [
+        "optimistic",
+        "optimistically",
+        "optimism",
+        "optimize"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Tính từ): lạc quan — đứng sau động từ nối (linking verb) \"remain\".",
+        "(Trạng từ): một cách lạc quan — không dùng sau động từ nối \"remain\" để mô tả chủ ngữ.",
+        "(Danh từ): sự lạc quan — sai từ loại.",
+        "(Động từ): tối ưu hóa — sai cấu trúc."
+      ],
+      "rule": "Sau các động từ nối (remain, become, seem, appear, stay) dùng Tính từ (\"optimistic\")."
+    },
+    {
+      "id": 33,
+      "part": 5,
+      "set": 2,
+      "topic": "prep_conj",
+      "sentence": "_______ the new remote-work policy takes effect next month, staff may work from home up to three days a week.",
+      "translation": "Một khi chính sách làm việc từ xa mới có hiệu lực vào tháng tới, nhân viên có thể làm việc tại nhà tối đa ba ngày một tuần.",
+      "options": [
+        "Once",
+        "Whereas",
+        "During",
+        "Unless"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Liên từ): một khi, ngay khi — nối hai mệnh đề chỉ mốc điều kiện thời gian.",
+        "(Liên từ): trong khi đó — chỉ sự đối lập, sai nghĩa.",
+        "(Giới từ): trong suốt — không đi với mệnh đề S + V.",
+        "(Liên từ): trừ khi — sai logic nghĩa."
+      ],
+      "rule": "\"Once + S + V(hiện tại đơn), S + may/will/can + V\" = Một khi điều gì xảy ra thì..."
+    },
+    {
+      "id": 34,
+      "part": 5,
+      "set": 2,
+      "topic": "tenses_sva",
+      "sentence": "Every one of the newly installed solar panels _______ tested before being connected to the main grid.",
+      "translation": "Mỗi một trong số các tấm pin mặt trời mới lắp đặt đều đã được kiểm tra trước khi kết nối vào lưới điện chính.",
+      "options": [
+        "was",
+        "were",
+        "are",
+        "have been"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Động từ số ít, quá khứ): chủ ngữ \"Every one of + danh từ số nhiều\" luôn chia động từ số ít.",
+        "(Động từ số nhiều): bẫy nhìn danh từ số nhiều \"panels\" ở gần.",
+        "(Hiện tại số nhiều): sai số ít và sai ngữ cảnh đã kiểm tra trước khi nối lưới.",
+        "(Hiện tại hoàn thành số nhiều): sai số ít."
+      ],
+      "rule": "Cấu trúc \"Every one of / Each of + Danh từ số nhiều\" → Động từ LUÔN chia số ít (\"was\")."
+    },
+    {
+      "id": 35,
+      "part": 5,
+      "set": 2,
+      "topic": "relative_part",
+      "sentence": "Passengers _______ for international flights should arrive at the terminal at least three hours early.",
+      "translation": "Hành khách làm thủ tục cho các chuyến bay quốc tế nên đến nhà ga sớm ít nhất ba tiếng.",
+      "options": [
+        "checking in",
+        "checked in",
+        "check in",
+        "to check in"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Hiện tại phân từ - rút gọn chủ động): rút gọn từ \"who are checking in\" (hành khách tự làm thủ tục).",
+        "(Quá khứ phân từ): sai nghĩa bị động.",
+        "(Động từ nguyên mẫu): câu đã có động từ chính \"should arrive\".",
+        "(Động từ nguyên mẫu có to): không dùng để bổ nghĩa trực tiếp sau danh từ ở đây."
+      ],
+      "rule": "Rút gọn mệnh đề quan hệ mang nghĩa chủ động (người làm hành động gì): dùng trực tiếp V-ing (\"checking in\")."
+    },
+    {
+      "id": 36,
+      "part": 5,
+      "set": 2,
+      "topic": "inversion_cond",
+      "sentence": "Not only _______ production costs by 20 percent, but the new machinery also improved product durability.",
+      "translation": "Máy móc mới không chỉ cắt giảm 20% chi phí sản xuất mà còn cải thiện độ bền của sản phẩm.",
+      "options": [
+        "did it reduce",
+        "it reduced",
+        "reduced it",
+        "it did reduce"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Đảo ngữ chuẩn): \"Not only\" đứng đầu câu → đảo trợ động từ \"did\" lên trước chủ ngữ \"it\" + V nguyên mẫu.",
+        "(Không đảo ngữ): sai ngữ pháp khi \"Not only\" đứng đầu câu.",
+        "(Đảo động từ thường): sai cấu trúc thì quá khứ đơn.",
+        "(Sai trật tự): trợ động từ phải đứng trước chủ ngữ."
+      ],
+      "rule": "Cấu trúc \"Not only + Trợ động từ + S + V(nguyên mẫu), but S + also + V\"."
+    },
+    {
+      "id": 37,
+      "part": 5,
+      "set": 2,
+      "topic": "pronouns_det",
+      "sentence": "The consulting firm pride _______ on delivering customized digital transformation strategies.",
+      "translation": "Công ty tư vấn tự hào về việc cung cấp các chiến lược chuyển đổi số được thiết kế riêng.",
+      "options": [
+        "itself",
+        "it",
+        "its",
+        "them"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Đại từ phản thân): chính nó — cụm cố định \"pride oneself on + V-ing\" (tự hào về việc gì).",
+        "(Đại từ tân ngữ): không dùng khi chủ ngữ và tân ngữ là cùng một thực thể.",
+        "(Tính từ sở hữu): thiếu danh từ theo sau.",
+        "(Đại từ số nhiều): \"The consulting firm\" là danh từ số ít."
+      ],
+      "rule": "Cụm cố định: \"pride oneself on + Noun/V-ing\" (tự hào về điều gì)."
+    },
+    {
+      "id": 38,
+      "part": 5,
+      "set": 2,
+      "topic": "vocab_2026",
+      "sentence": "Because the conference room has limited seating, early registration is strongly _______.",
+      "translation": "Vì phòng hội nghị có số lượng chỗ ngồi hạn chế, việc đăng ký sớm được đặc biệt khuyến khích.",
+      "options": [
+        "advised",
+        "hesitated",
+        "detected",
+        "withdrawn"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Động từ): khuyên, khuyến khích — cụm phổ biến \"strongly advised / recommended\".",
+        "(Động từ): do dự — sai nghĩa.",
+        "(Động từ): phát hiện — sai ngữ cảnh.",
+        "(Động từ): rút lui / thu hồi — sai nghĩa."
+      ],
+      "rule": "Collocation thông báo sự kiện: \"early registration is strongly advised / encouraged\"."
+    },
+    {
+      "id": 39,
+      "part": 5,
+      "set": 2,
+      "topic": "word_forms",
+      "sentence": "The merger will create a _______ competitive enterprise capable of serving global clients.",
+      "translation": "Vụ sáp nhập sẽ tạo ra một doanh nghiệp có sức cạnh tranh cao, đủ khả năng phục vụ khách hàng toàn cầu.",
+      "options": [
+        "highly",
+        "high",
+        "height",
+        "heighten"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Trạng từ): ở mức độ cao, rất — bổ nghĩa cho tính từ \"competitive\".",
+        "(Tính từ): cao — không dùng để bổ nghĩa cho tính từ \"competitive\".",
+        "(Danh từ): chiều cao — sai từ loại.",
+        "(Động từ): nâng cao — sai từ loại."
+      ],
+      "rule": "Trước Tính từ (\"competitive\") cần Trạng từ chỉ mức độ (\"highly competitive\" = cạnh tranh cao)."
+    },
+    {
+      "id": 40,
+      "part": 5,
+      "set": 2,
+      "topic": "prep_conj",
+      "sentence": "All full-time employees are eligible for annual bonuses _______ their length of service with the company.",
+      "translation": "Tất cả nhân viên toàn thời gian đều đủ điều kiện nhận thưởng hàng năm bất kể thâm niên làm việc tại công ty của họ.",
+      "options": [
+        "regardless of",
+        "in case of",
+        "according to",
+        "owing to"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Giới từ): bất kể, không phân biệt — hợp nghĩa \"All full-time employees\" đều được hưởng.",
+        "(Giới từ): trong trường hợp — sai nghĩa.",
+        "(Giới từ): theo như — mâu thuẫn với từ \"All\" ở đầu câu.",
+        "(Giới từ): do bởi — sai nghĩa."
+      ],
+      "rule": "\"regardless of + Noun\" = bất kể điều gì (thường đi với câu khẳng định quyền lợi cho tất cả mọi người)."
+    },
+    {
+      "id": 41,
+      "part": 5,
+      "set": 2,
+      "topic": "tenses_sva",
+      "sentence": "When the regional director _______ at the plant tomorrow morning, the safety inspection will already be underway.",
+      "translation": "Khi giám đốc khu vực đến nhà máy vào sáng mai, cuộc kiểm tra an toàn sẽ đã đang được tiến hành rồi.",
+      "options": [
+        "arrives",
+        "will arrive",
+        "arrived",
+        "has arrived"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Hiện tại đơn): mệnh đề trạng ngữ chỉ thời gian bắt đầu bằng \"When\" không chia thì tương lai, dùng hiện tại đơn thay thế.",
+        "(Tương lai đơn): bẫy nhìn thấy \"tomorrow morning\" — tuyệt đối không dùng \"will\" sau \"When / Before / After / As soon as\".",
+        "(Quá khứ đơn): sai mốc thời gian tương lai.",
+        "(Hiện tại hoàn thành): không dùng cho hành động sắp tới vào sáng mai."
+      ],
+      "rule": "Quy tắc vàng TOEIC: Trong mệnh đề thời gian (\"When / Before / After / Until / As soon as\"), dùng Hiện tại đơn để chỉ tương lai."
+    },
+    {
+      "id": 42,
+      "part": 5,
+      "set": 2,
+      "topic": "vocab_2026",
+      "sentence": "The pharmaceutical company received regulatory _______ to begin clinical trials of the new vaccine.",
+      "translation": "Công ty dược phẩm đã nhận được sự chấp thuận từ cơ quan quản lý để bắt đầu thử nghiệm lâm sàng vắc-xin mới.",
+      "options": [
+        "approval",
+        "hesitation",
+        "disruption",
+        "deduction"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Danh từ): sự phê duyệt, chấp thuận — cụm cố định \"regulatory approval\".",
+        "(Danh từ): sự do dự — sai nghĩa.",
+        "(Danh từ): sự gián đoạn — sai nghĩa.",
+        "(Danh từ): khoản khấu trừ — sai ngữ cảnh."
+      ],
+      "rule": "Collocation ngành dược/pháp lý: \"receive regulatory approval\" (nhận được phê duyệt của cơ quan quản lý)."
+    },
+    {
+      "id": 43,
+      "part": 5,
+      "set": 2,
+      "topic": "relative_part",
+      "sentence": "The quarterly newsletter, _______ is distributed electronically to over 50,000 subscribers, features industry trends.",
+      "translation": "Bản tin hàng quý, thứ được phát hành điện tử tới hơn 50.000 người đăng ký, giới thiệu các xu hướng trong ngành.",
+      "options": [
+        "which",
+        "that",
+        "what",
+        "where"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Đại từ quan hệ): thay thế cho danh từ chỉ vật \"The quarterly newsletter\" sau dấu phẩy.",
+        "(Đại từ quan hệ): TUYỆT ĐỐI KHÔNG dùng \"that\" sau dấu phẩy trong mệnh đề quan hệ không xác định.",
+        "(Đại từ quan hệ): không dùng để bổ nghĩa cho danh từ đứng trước.",
+        "(Trạng từ quan hệ chỉ nơi chốn): thiếu chủ ngữ cho động từ \"is distributed\"."
+      ],
+      "rule": "Bẫy kinh điển ETS: Sau dấu phẩy (,), chỉ dùng \"which\" (cho vật) hoặc \"who/whom\" (cho người), cấm dùng \"that\"."
+    },
+    {
+      "id": 44,
+      "part": 5,
+      "set": 2,
+      "topic": "word_forms",
+      "sentence": "Please ensure that all confidential client files are stored _______ in locked cabinets.",
+      "translation": "Vui lòng đảm bảo rằng tất cả hồ sơ bảo mật của khách hàng được lưu trữ an toàn trong các tủ có khóa.",
+      "options": [
+        "securely",
+        "secure",
+        "security",
+        "securing"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Trạng từ): một cách an toàn — bổ nghĩa cho động từ bị động \"are stored\".",
+        "(Tính từ): an toàn — không đứng sau \"are stored\" để bổ nghĩa cho hành động lưu trữ.",
+        "(Danh từ): sự an ninh — sai từ loại.",
+        "(Danh động từ): sai cấu trúc."
+      ],
+      "rule": "Cấu trúc bị động \"be + V3/ed (stored) + Trạng từ (securely)\"."
+    },
+    {
+      "id": 45,
+      "part": 5,
+      "set": 2,
+      "topic": "pronouns_det",
+      "sentence": "_______ who wishes to attend the leadership workshop must obtain supervisor approval first.",
+      "translation": "Bất cứ ai muốn tham dự hội thảo lãnh đạo đều phải xin phê duyệt của người giám sát trước.",
+      "options": [
+        "Anyone",
+        "Those",
+        "Whomever",
+        "Each"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Đại từ bất định số ít): bất kỳ ai — hòa hợp hoàn hảo với động từ chia số ít \"wishes\".",
+        "(Đại từ số nhiều): nếu dùng \"Those who\" thì động từ phải là số nhiều (\"wish\").",
+        "(Đại từ tân ngữ): không làm chủ ngữ cho động từ \"wishes\".",
+        "(Từ hạn định): không đi trực tiếp với đại từ quan hệ \"who\" mà không có \"one\" (\"Each one who\")."
+      ],
+      "rule": "\"Anyone who + V(số ít)\" = \"Those who + V(số nhiều)\" (Bất kỳ ai mà...)."
+    },
+    {
+      "id": 46,
+      "part": 5,
+      "set": 2,
+      "topic": "prep_conj",
+      "sentence": "The downtown subway extension will remain closed _______ further notice due to track maintenance.",
+      "translation": "Tuyến tàu điện ngầm mở rộng ở trung tâm sẽ tiếp tục đóng cửa cho đến khi có thông báo mới do bảo trì đường ray.",
+      "options": [
+        "until",
+        "within",
+        "beside",
+        "except"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Giới từ): cho đến khi — cụm thông báo cố định \"until further notice\".",
+        "(Giới từ): trong vòng — không đi với \"further notice\".",
+        "(Giới từ): bên cạnh — sai nghĩa.",
+        "(Giới từ): ngoại trừ — sai nghĩa."
+      ],
+      "rule": "Cụm thông báo công cộng kinh điển: \"until further notice\" (cho đến khi có thông báo mới)."
+    },
+    {
+      "id": 47,
+      "part": 5,
+      "set": 2,
+      "topic": "inversion_cond",
+      "sentence": "_______ the company to lose its primary supplier, backup vendors in Vietnam could fulfill the orders.",
+      "translation": "Giả sử công ty có mất đi nhà cung cấp chính, các nhà cung cấp dự phòng tại Việt Nam vẫn có thể hoàn thành đơn hàng.",
+      "options": [
+        "Were",
+        "Had",
+        "Should",
+        "If"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Đảo ngữ điều kiện loại 2): \"Were + S + to V(nguyên mẫu)\" = \"If + S + were to V\" (giả định khó xảy ra).",
+        "(Đảo ngữ loại 3): không đi với \"to lose\".",
+        "(Đảo ngữ loại 1): đi với động từ nguyên mẫu không \"to\" (\"Should the company lose...\").",
+        "(Liên từ): nếu dùng \"If\" thì phải là \"If the company were to lose...\"."
+      ],
+      "rule": "Nhìn thấy cấu trúc \"___ + Chủ ngữ + to V(nguyên mẫu)\" ở đầu câu → chọn ngay đảo ngữ loại 2 \"Were\"."
+    },
+    {
+      "id": 48,
+      "part": 5,
+      "set": 2,
+      "topic": "vocab_2026",
+      "sentence": "Our customer support team is committed to providing _______ responses to all technical support tickets.",
+      "translation": "Đội ngũ hỗ trợ khách hàng của chúng tôi cam kết cung cấp các phản hồi kịp thời cho mọi yêu cầu hỗ trợ kỹ thuật.",
+      "options": [
+        "prompt",
+        "vacant",
+        "lenient",
+        "abrupt"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Tính từ): nhanh chóng, kịp thời — đi chuẩn với \"responses / reply / delivery\".",
+        "(Tính từ): trống (ghế/vị trí) — sai nghĩa.",
+        "(Tính từ): khoan dung, nhẹ tay — sai ngữ cảnh.",
+        "(Tính từ): đột ngột, cộc lốc — mang nghĩa tiêu cực."
+      ],
+      "rule": "Collocation dịch vụ khách hàng: \"prompt response / attention / service\" (phản hồi nhanh chóng, kịp thời)."
+    },
+    {
+      "id": 49,
+      "part": 5,
+      "set": 2,
+      "topic": "word_forms",
+      "sentence": "The new warehouse facility is _______ located near two major interstate highways and an international port.",
+      "translation": "Cơ sở nhà kho mới tọa lạc ở vị trí chiến lược gần hai tuyến đường cao tốc liên bang lớn và một cảng quốc tế.",
+      "options": [
+        "strategically",
+        "strategic",
+        "strategy",
+        "strategize"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Trạng từ): một cách chiến lược — bổ nghĩa cho phân từ tính từ \"located\".",
+        "(Tính từ): mang tính chiến lược — không bổ nghĩa cho \"located\".",
+        "(Danh từ): chiến lược — sai từ loại.",
+        "(Động từ): vạch chiến lược — sai cấu trúc."
+      ],
+      "rule": "Cấu trúc mô tả địa điểm kinh điển: \"be + strategically / conveniently / centrally + located\"."
+    },
+    {
+      "id": 50,
+      "part": 5,
+      "set": 2,
+      "topic": "tenses_sva",
+      "sentence": "A series of interactive workshops _______ scheduled to take place throughout the upcoming tech summit.",
+      "translation": "Một chuỗi các buổi hội thảo tương tác được lên lịch diễn ra trong suốt hội nghị thượng đỉnh công nghệ sắp tới.",
+      "options": [
+        "is",
+        "are",
+        "were",
+        "have"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Động từ số ít): cụm \"A series of + danh từ số nhiều\" luôn lấy động từ chia số ít theo \"A series\".",
+        "(Động từ số nhiều): bẫy nhìn danh từ số nhiều \"workshops\".",
+        "(Quá khứ số nhiều): sai số ít và sai mốc \"upcoming\".",
+        "(Trợ động từ): không đi với tính từ \"scheduled\"."
+      ],
+      "rule": "Cụm \"A series of / A range of / A variety of + N(số nhiều)\" → Động từ chia số ít theo danh từ tập hợp đứng đầu."
+    },
+    {
+      "id": 51,
+      "part": 5,
+      "set": 2,
+      "topic": "prep_conj",
+      "sentence": "Sales of hybrid vehicles surged last quarter, _______ demand for traditional sedan models remained flat.",
+      "translation": "Doanh số xe lai điện tăng vọt trong quý trước, trong khi nhu cầu đối với các mẫu xe sedan truyền thống vẫn đi ngang.",
+      "options": [
+        "whereas",
+        "despite",
+        "therefore",
+        "moreover"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Liên từ): trong khi đó — nối hai mệnh đề mang ý tương phản trực tiếp (tăng vọt vs đi ngang).",
+        "(Giới từ): mặc dù — không đứng trước mệnh đề S + V.",
+        "(Trạng từ): do đó — chỉ quan hệ nguyên nhân-kết quả, sai nghĩa.",
+        "(Trạng từ): hơn nữa — chỉ ý bổ sung cùng chiều, sai nghĩa."
+      ],
+      "rule": "Nối hai vế đối lập nhau (surged vs remained flat) sau dấu phẩy → dùng liên từ \"whereas / while\"."
+    },
+    {
+      "id": 52,
+      "part": 5,
+      "set": 2,
+      "topic": "vocab_2026",
+      "sentence": "Before signing the lease agreement, tenants should carefully inspect the premises for any preexisting _______.",
+      "translation": "Trước khi ký hợp đồng thuê, người thuê nên kiểm tra kỹ mặt bằng xem có bất kỳ hư hại nào có sẵn từ trước không.",
+      "options": [
+        "damage",
+        "surplus",
+        "revenue",
+        "postage"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Danh từ không đếm được): sự hư hại, thiệt hại — hợp ngữ cảnh kiểm tra mặt bằng thuê.",
+        "(Danh từ): thặng dư — sai nghĩa.",
+        "(Danh từ): doanh thu — sai nghĩa.",
+        "(Danh từ): cước bưu điện — sai nghĩa."
+      ],
+      "rule": "Từ vựng bất động sản/thuê văn phòng: \"inspect the premises for damage\" (kiểm tra mặt bằng xem có hư hại không)."
+    },
+    {
+      "id": 53,
+      "part": 5,
+      "set": 2,
+      "topic": "relative_part",
+      "sentence": "The logistics coordinator _______ we hired last month has already streamlined our customs clearance process.",
+      "translation": "Điều phối viên hậu cần người mà chúng tôi tuyển dụng tháng trước đã tinh giản quy trình thông quan của chúng tôi.",
+      "options": [
+        "whom",
+        "whose",
+        "which",
+        "what"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Đại từ quan hệ tân ngữ): người mà — thay cho \"The logistics coordinator\" làm tân ngữ của động từ \"hired\".",
+        "(Đại từ quan hệ sở hữu): không đi với mệnh đề \"we hired\".",
+        "(Đại từ quan hệ chỉ vật): không dùng cho người.",
+        "(Đại từ quan hệ): không bổ nghĩa cho danh từ đứng trước."
+      ],
+      "rule": "Cấu trúc \"Danh từ chỉ người + whom + S + V\": dùng đại từ quan hệ tân ngữ \"whom\"."
+    },
+    {
+      "id": 54,
+      "part": 5,
+      "set": 2,
+      "topic": "word_forms",
+      "sentence": "The keynote speaker offered several _______ recommendations for integrating automation into small businesses.",
+      "translation": "Diễn giả chính đã đưa ra một vài khuyến nghị mang tính thực tiễn để tích hợp tự động hóa vào các doanh nghiệp nhỏ.",
+      "options": [
+        "practical",
+        "practically",
+        "practice",
+        "practitioner"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Tính từ): thực tế, thiết thực — đứng trước bổ nghĩa cho danh từ \"recommendations\".",
+        "(Trạng từ): hầu như / một cách thực tế — không bổ nghĩa trực tiếp cho danh từ.",
+        "(Danh từ/Động từ): sự thực hành — sai từ loại.",
+        "(Danh từ): người hành nghề — sai nghĩa."
+      ],
+      "rule": "Cấu trúc \"Từ hạn định (several) + Tính từ (practical) + Danh từ (recommendations)\"."
+    },
+    {
+      "id": 55,
+      "part": 5,
+      "set": 2,
+      "topic": "pronouns_det",
+      "sentence": "Although both software vendors submitted competitive bids, _______ met all of our cybersecurity criteria.",
+      "translation": "Mặc dù cả hai nhà cung cấp phần mềm đều nộp hồ sơ dự thầu cạnh tranh, nhưng không bên nào đáp ứng đủ mọi tiêu chí an ninh mạng của chúng tôi.",
+      "options": [
+        "neither",
+        "none",
+        "both",
+        "either"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Đại từ phủ định cho 2 đối tượng): không cái nào trong cả hai — hợp nghĩa tương phản sau \"Although both...\".",
+        "(Đại từ phủ định cho từ 3 đối tượng trở lên): sai vì câu chỉ nêu \"both\" (2 nhà cung cấp).",
+        "(Đại từ khẳng định): sai logic tương phản sau \"Although\".",
+        "(Đại từ lựa chọn): một trong hai — không mang nghĩa phủ định như ngữ cảnh yêu cầu."
+      ],
+      "rule": "Phân biệt số lượng: \"neither\" (không bên nào trong 2) vs \"none\" (không cái nào trong nhóm >= 3)."
+    },
+    {
+      "id": 56,
+      "part": 5,
+      "set": 2,
+      "topic": "prep_conj",
+      "sentence": "_______ the upcoming holiday weekend, our customer service center will operate on reduced hours.",
+      "translation": "Nhân dịp kỳ nghỉ cuối tuần sắp tới, trung tâm dịch vụ khách hàng của chúng tôi sẽ hoạt động với thời gian rút ngắn.",
+      "options": [
+        "In observance of",
+        "In contrast to",
+        "By means of",
+        "Out of"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Giới từ): nhân dịp, để tuân thủ/kỷ niệm (ngày lễ) — cụm chuẩn trong thông báo nghỉ lễ.",
+        "(Giới từ): trái ngược với — sai nghĩa.",
+        "(Giới từ): bằng phương tiện — sai nghĩa.",
+        "(Giới từ): hết / ra khỏi — sai nghĩa."
+      ],
+      "rule": "Cụm thông báo lịch nghỉ lễ chuẩn TOEIC: \"In observance of + tên ngày lễ\"."
+    },
+    {
+      "id": 57,
+      "part": 5,
+      "set": 2,
+      "topic": "tenses_sva",
+      "sentence": "For the past six months, engineers at the Kyoto lab _______ a lightweight battery for commercial drones.",
+      "translation": "Trong suốt sáu tháng qua, các kỹ sư tại phòng thí nghiệm Kyoto đã và đang phát triển một loại pin siêu nhẹ cho máy bay không người lái thương mại.",
+      "options": [
+        "have been developing",
+        "develop",
+        "will develop",
+        "had developed"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Hiện tại hoàn thành tiếp diễn): nhấn mạnh hành động bắt đầu trong quá khứ (\"For the past six months\") và vẫn tiếp diễn ở hiện tại.",
+        "(Hiện tại đơn): không dùng với \"For the past six months\".",
+        "(Tương lai đơn): sai mốc thời gian.",
+        "(Quá khứ hoàn thành): cần một mốc quá khứ khác làm chuẩn."
+      ],
+      "rule": "Dấu hiệu \"For the past / last + khoảng thời gian\" → chia Hiện tại hoàn thành hoặc Hiện tại hoàn thành tiếp diễn."
+    },
+    {
+      "id": 58,
+      "part": 5,
+      "set": 2,
+      "topic": "vocab_2026",
+      "sentence": "To prevent unauthorized access, employees must update their system passwords at regular _______.",
+      "translation": "Để ngăn chặn truy cập trái phép, nhân viên phải cập nhật mật khẩu hệ thống theo các khoảng thời gian định kỳ.",
+      "options": [
+        "intervals",
+        "obstacles",
+        "credentials",
+        "margins"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Danh từ): khoảng thời gian — cụm cố định \"at regular intervals\" (định kỳ).",
+        "(Danh từ): chướng ngại vật — sai nghĩa.",
+        "(Danh từ): thông tin xác thực — không đi với \"at regular...\".",
+        "(Danh từ): biên độ lợi nhuận / lề trang — sai nghĩa."
+      ],
+      "rule": "Collocation cố định: \"at regular intervals\" = định kỳ, theo chu kỳ đều đặn."
+    },
+    {
+      "id": 59,
+      "part": 5,
+      "set": 2,
+      "topic": "inversion_cond",
+      "sentence": "Under no circumstances _______ share their login credentials with external consultants.",
+      "translation": "Trong bất kỳ hoàn cảnh nào nhân viên cũng không được phép chia sẻ thông tin đăng nhập của mình với các chuyên gia tư vấn bên ngoài.",
+      "options": [
+        "should employees",
+        "employees should",
+        "employees are",
+        "do employees should"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Đảo ngữ chuẩn): cụm phủ định \"Under no circumstances\" đứng đầu câu → đảo động từ khuyết thiếu \"should\" lên trước \"employees\".",
+        "(Không đảo ngữ): sai ngữ pháp.",
+        "(Sai động từ): \"are\" không đi trực tiếp với động từ nguyên mẫu \"share\".",
+        "(Thừa trợ động từ): không dùng cả \"do\" và \"should\"."
+      ],
+      "rule": "Cụm từ phủ định đứng đầu câu (\"Under no circumstances / At no time / In no way\") → Trợ động từ + S + V."
+    },
+    {
+      "id": 60,
+      "part": 5,
+      "set": 2,
+      "topic": "word_forms",
+      "sentence": "The city council praised the developer for the timely _______ of the waterfront pedestrian bridge.",
+      "translation": "Hội đồng thành phố đã khen ngợi nhà phát triển vì việc hoàn thành đúng hạn cây cầu đi bộ ven sông.",
+      "options": [
+        "completion",
+        "complete",
+        "completely",
+        "completed"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Danh từ): sự hoàn thành — đứng sau mạo từ \"the\" và tính từ \"timely\" (đuôi -ly nhưng là tính từ: đúng lúc/kịp thời).",
+        "(Tính từ/Động từ): hoàn chỉnh — thiếu danh từ làm tân ngữ của giới từ \"for\".",
+        "(Trạng từ): hoàn toàn — không đứng sau \"the timely\".",
+        "(Tính từ/Phân từ): đã hoàn thành — cần danh từ \"completion\" sau \"the timely\"."
+      ],
+      "rule": "Lưu ý: \"timely\" là Tính từ (đúng lúc/kịp thời), nên theo sau \"the timely\" bắt buộc là Danh từ (\"completion\")."
+    },
+    {
+      "id": 61,
+      "part": 5,
+      "set": 3,
+      "topic": "inversion_cond",
+      "sentence": "Rarely _______ such an immediate surge in online traffic following a single social media campaign.",
+      "translation": "Hiếm khi nào thương hiệu chứng kiến sự gia tăng đột biến ngay lập tức về lưu lượng truy cập trực tuyến như vậy sau một chiến dịch mạng xã hội đơn lẻ.",
+      "options": [
+        "does a brand experience",
+        "a brand experiences",
+        "experiences a brand",
+        "a brand does experience"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Đảo ngữ chuẩn): trạng từ tần suất mang nghĩa phủ định \"Rarely\" đứng đầu câu → mượn trợ động từ \"does\" đặt trước chủ ngữ \"a brand\".",
+        "(Không đảo ngữ): sai ngữ pháp.",
+        "(Đảo động từ thường): không đảo động từ thường lên trước chủ ngữ trong tiếng Anh hiện đại.",
+        "(Sai vị trí): \"does\" phải đứng trước \"a brand\"."
+      ],
+      "rule": "Đảo ngữ với \"Rarely / Seldom / Hardly\": Đưa trợ động từ (do/does/did/has/have) lên trước chủ ngữ."
+    },
+    {
+      "id": 62,
+      "part": 5,
+      "set": 3,
+      "topic": "relative_part",
+      "sentence": "_______ with state-of-the-art biometric scanners, the new headquarters ensures maximum facility security.",
+      "translation": "Được trang bị máy quét sinh trắc học tối tân, trụ sở chính mới đảm bảo an ninh cơ sở ở mức tối đa.",
+      "options": [
+        "Equipped",
+        "Equipping",
+        "To equip",
+        "Having equipped"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Quá khứ phân từ - rút gọn mệnh đề đầu câu mang nghĩa bị động): trụ sở được trang bị (\"Being equipped...\").",
+        "(Hiện tại phân từ): sai nghĩa chủ động (trụ sở không tự trang bị).",
+        "(Động từ nguyên mẫu có to): chỉ mục đích (\"để trang bị\"), không hợp nghĩa mô tả trạng thái.",
+        "(Phân từ hoàn thành chủ động): sai nghĩa bị động."
+      ],
+      "rule": "Rút gọn mệnh đề trạng ngữ đứng đầu câu: nếu chủ ngữ vế sau (\"the new headquarters\") chịu tác động → dùng V3/ed (\"Equipped\")."
+    },
+    {
+      "id": 63,
+      "part": 5,
+      "set": 3,
+      "topic": "tenses_sva",
+      "sentence": "The committee recommended that the revised safety protocol _______ implemented across all warehouses immediately.",
+      "translation": "Ủy ban khuyến nghị rằng quy trình an toàn sửa đổi cần được triển khai ngay lập tức trên tất cả các nhà kho.",
+      "options": [
+        "be",
+        "is",
+        "was",
+        "will be"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Thể giả định - Subjunctive): sau \"recommend / suggest / require / insist + that + S\", động từ luôn để nguyên mẫu không \"to\" (\"be\").",
+        "(Hiện tại đơn): bẫy chia thì thông thường — sai cấu trúc giả định.",
+        "(Quá khứ đơn): sai thể giả định.",
+        "(Tương lai đơn): không dùng \"will\" trong mệnh đề giả định."
+      ],
+      "rule": "Thể giả định (Subjunctive): \"recommend / request / insist / imperative + that + S + V(nguyên mẫu / be)\"."
+    },
+    {
+      "id": 64,
+      "part": 5,
+      "set": 3,
+      "topic": "prep_conj",
+      "sentence": "_______ had the keynote presentation begun than the auditorium’s main projector malfunctioned.",
+      "translation": "Bài thuyết trình chính vừa mới bắt đầu thì máy chiếu chính của hội trường đã gặp trục trặc.",
+      "options": [
+        "No sooner",
+        "Hardly",
+        "As soon as",
+        "Scarcely"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Cặp tương quan chuẩn): \"No sooner + had + S + V3/ed + than + S + V(quá khứ đơn)\" (Vừa mới... thì...).",
+        "(Sai từ nối vế sau): \"Hardly\" đi với \"when\", không đi với \"than\".",
+        "(Không đảo ngữ): không đi với \"than\".",
+        "(Sai từ nối vế sau): \"Scarcely\" đi với \"when\", không đi với \"than\"."
+      ],
+      "rule": "Nhìn thấy chữ \"than\" ở giữa câu và đảo ngữ \"had + S + V3/ed\" ở đầu câu → chọn ngay \"No sooner\"."
+    },
+    {
+      "id": 65,
+      "part": 5,
+      "set": 3,
+      "topic": "vocab_2026",
+      "sentence": "The procurement team negotiated a more _______ pricing structure with our raw materials supplier.",
+      "translation": "Đội ngũ thu mua đã đàm phán được một cơ cấu định giá thuận lợi hơn với nhà cung cấp nguyên liệu thô của chúng tôi.",
+      "options": [
+        "favorable",
+        "tentative",
+        "negligent",
+        "redundant"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Tính từ): thuận lợi, có lợi — đi chuẩn với \"terms / pricing / conditions\".",
+        "(Tính từ): dự kiến, chưa chốt — không hợp ngữ cảnh đã đàm phán thành công.",
+        "(Tính từ): cẩu thả, lơ là — nghĩa tiêu cực.",
+        "(Tính từ): dư thừa — nghĩa tiêu cực."
+      ],
+      "rule": "Collocation đàm phán thương mại: \"favorable pricing / terms / rates\" (mức giá/điều khoản có lợi)."
+    },
+    {
+      "id": 66,
+      "part": 5,
+      "set": 3,
+      "topic": "word_forms",
+      "sentence": "Despite initial skepticism, the automated scheduling tool proved _______ useful for managing shift rotations.",
+      "translation": "Mặc dù ban đầu còn hoài nghi, công cụ lập lịch tự động đã chứng tỏ cực kỳ hữu ích cho việc quản lý xoay ca.",
+      "options": [
+        "exceedingly",
+        "exceed",
+        "exceeding",
+        "excess"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Trạng từ): vô cùng, cực kỳ — bổ nghĩa cho tính từ \"useful\" sau động từ nối \"proved\".",
+        "(Động từ): vượt quá — sai từ loại.",
+        "(Tính từ/Phân từ): vượt trội — không đứng trước bổ nghĩa cho tính từ \"useful\".",
+        "(Danh từ/Tính từ): sự vượt mức — sai từ loại."
+      ],
+      "rule": "Cấu trúc \"proved + Trạng từ (exceedingly) + Tính từ (useful)\"."
+    },
+    {
+      "id": 67,
+      "part": 5,
+      "set": 3,
+      "topic": "pronouns_det",
+      "sentence": "The two regional offices share market research data with _______ to avoid duplicating efforts.",
+      "translation": "Hai văn phòng khu vực chia sẻ dữ liệu nghiên cứu thị trường với nhau để tránh trùng lặp nỗ lực.",
+      "options": [
+        "each other",
+        "themselves",
+        "another",
+        "the other"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Đại từ tương hỗ): lẫn nhau — diễn tả hành động qua lại giữa hai đối tượng (\"The two regional offices\").",
+        "(Đại từ phản thân): tự làm cho chính mình — sai sắc thái chia sẻ qua lại.",
+        "(Từ hạn định): một cái khác — sai ngữ pháp.",
+        "(Từ hạn định): cái còn lại — sai nghĩa."
+      ],
+      "rule": "Hành động tác động qua lại lẫn nhau giữa 2 chủ thể → dùng đại từ tương hỗ \"each other\"."
+    },
+    {
+      "id": 68,
+      "part": 5,
+      "set": 3,
+      "topic": "relative_part",
+      "sentence": "We received over two hundred applications for the marketing manager role, most of _______ came from qualified professionals.",
+      "translation": "Chúng tôi đã nhận được hơn hai trăm đơn ứng tuyển cho vị trí trưởng phòng tiếp thị, hầu hết trong số đó đến từ các chuyên gia đủ năng lực.",
+      "options": [
+        "which",
+        "whom",
+        "them",
+        "those"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Đại từ quan hệ): thay thế cho danh từ chỉ vật \"applications\" sau cụm từ chỉ số lượng \"most of\".",
+        "(Đại từ quan hệ chỉ người): bẫy nhầm sang ứng viên — danh từ được thay thế ở đây là \"applications\" (đơn ứng tuyển - vật).",
+        "(Đại từ nhân xưng): không nối được hai mệnh đề chỉ bằng một dấu phẩy (lỗi comma splice).",
+        "(Đại từ chỉ định): không có chức năng liên từ nối hai mệnh đề."
+      ],
+      "rule": "Cấu trúc nối 2 mệnh đề qua dấu phẩy: \"..., most/some/all of + which (vật) / whom (người)\"."
+    },
+    {
+      "id": 69,
+      "part": 5,
+      "set": 3,
+      "topic": "prep_conj",
+      "sentence": "_______ the new packaging regulations go into effect, manufacturers must clearly label all recyclable components.",
+      "translation": "Kể từ khi các quy định đóng gói mới có hiệu lực, các nhà sản xuất phải dán nhãn rõ ràng tất cả các thành phần có thể tái chế.",
+      "options": [
+        "Now that",
+        "Even if",
+        "In order that",
+        "Provided"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Liên từ): bởi vì giờ đây, kể từ khi — chỉ nguyên nhân gắn liền với bối cảnh hiện tại.",
+        "(Liên từ): ngay cả khi — sai nghĩa giả định.",
+        "(Liên từ): để mà — sai logic nghĩa.",
+        "(Liên từ): miễn là — không hợp ngữ cảnh quy định bắt buộc đã ban hành."
+      ],
+      "rule": "\"Now that + S + V(hiện tại)\" = Vì giờ đây điều gì đã xảy ra nên..."
+    },
+    {
+      "id": 70,
+      "part": 5,
+      "set": 3,
+      "topic": "vocab_2026",
+      "sentence": "The chief financial officer gave a _______ overview of the company’s Q3 earnings during the press briefing.",
+      "translation": "Giám đốc tài chính đã đưa ra một cái nhìn tổng quan súc tích về thu nhập quý 3 của công ty trong buổi họp báo.",
+      "options": [
+        "concise",
+        "perishable",
+        "lenient",
+        "dormant"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Tính từ): ngắn gọn, súc tích — đi chuẩn với \"overview / summary / report\".",
+        "(Tính từ): dễ hỏng (thực phẩm) — sai nghĩa.",
+        "(Tính từ): khoan dung — sai nghĩa.",
+        "(Tính từ): ngừng hoạt động — sai ngữ cảnh."
+      ],
+      "rule": "Collocation thuyết trình/báo cáo: \"concise overview / summary\" (bản tóm tắt/tổng quan súc tích)."
+    },
+    {
+      "id": 71,
+      "part": 5,
+      "set": 3,
+      "topic": "tenses_sva",
+      "sentence": "By the time the external auditors arrive next Monday, the accounting team _______ all quarterly ledgers.",
+      "translation": "Vào lúc các kiểm toán viên bên ngoài đến vào thứ Hai tới, đội ngũ kế toán sẽ đã đối chiếu xong tất cả sổ cái hàng quý.",
+      "options": [
+        "will have reconciled",
+        "reconciles",
+        "has reconciled",
+        "was reconciling"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Tương lai hoàn thành): hành động hoàn tất trước một hành động tương lai khác (\"By the time + S + V hiện tại\").",
+        "(Hiện tại đơn): không diễn tả sự hoàn tất trước mốc thời gian.",
+        "(Hiện tại hoàn thành): sai mốc thời gian \"next Monday\".",
+        "(Quá khứ tiếp diễn): sai thì."
+      ],
+      "rule": "Cấu trúc chuẩn: \"By the time + S + V(hiện tại đơn), S + will have + V3/ed (Tương lai hoàn thành)\"."
+    },
+    {
+      "id": 72,
+      "part": 5,
+      "set": 3,
+      "topic": "word_forms",
+      "sentence": "The board questioned the _______ of launching a luxury product line during an economic downturn.",
+      "translation": "Hội đồng quản trị đã đặt câu hỏi về tính khả thi của việc ra mắt dòng sản phẩm xa xỉ trong giai đoạn suy thoái kinh tế.",
+      "options": [
+        "feasibility",
+        "feasible",
+        "feasibly",
+        "feasibleness"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Danh từ chuẩn): tính khả thi — đứng sau mạo từ \"the\" và trước giới từ \"of\".",
+        "(Tính từ): khả thi — không đứng một mình sau mạo từ \"the\".",
+        "(Trạng từ): một cách khả thi — sai từ loại.",
+        "(Danh từ không tự nhiên): tiếng Anh thương mại chuẩn dùng \"feasibility\"."
+      ],
+      "rule": "Cấu trúc \"the + Danh từ (feasibility) + of + V-ing\"."
+    },
+    {
+      "id": 73,
+      "part": 5,
+      "set": 3,
+      "topic": "inversion_cond",
+      "sentence": "Only after receiving written confirmation from the client _______ proceed with the custom fabrication.",
+      "translation": "Chỉ sau khi nhận được xác nhận bằng văn bản từ khách hàng thì xưởng sản xuất mới tiến hành chế tạo theo đơn đặt hàng.",
+      "options": [
+        "will the workshop",
+        "the workshop will",
+        "the workshop",
+        "did the workshop will"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Đảo ngữ chuẩn): cụm \"Only after + V-ing\" đứng đầu câu → đảo trợ động từ \"will\" lên trước chủ ngữ \"the workshop\" ở mệnh đề chính.",
+        "(Không đảo ngữ): sai ngữ pháp khi \"Only after\" đứng đầu câu.",
+        "(Thiếu trợ động từ): không tạo thành câu hoàn chỉnh.",
+        "(Lỗi 2 trợ động từ): không dùng cả \"did\" và \"will\"."
+      ],
+      "rule": "Cụm từ có \"Only\" đứng đầu câu (\"Only after / Only when / Only by\") → Đảo trợ động từ lên trước chủ ngữ ở mệnh đề chính."
+    },
+    {
+      "id": 74,
+      "part": 5,
+      "set": 3,
+      "topic": "prep_conj",
+      "sentence": "The new warehouse automation system was installed _______ minimal disruption to daily shipping operations.",
+      "translation": "Hệ thống tự động hóa nhà kho mới đã được lắp đặt với sự gián đoạn tối thiểu đối với hoạt động vận chuyển hàng ngày.",
+      "options": [
+        "with",
+        "among",
+        "beside",
+        "onto"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Giới từ): với — chỉ cách thức/trạng thái đi kèm (\"with minimal disruption\").",
+        "(Giới từ): ở giữa — sai nghĩa.",
+        "(Giới từ): bên cạnh — sai nghĩa.",
+        "(Giới từ): lên trên — sai nghĩa."
+      ],
+      "rule": "Cụm từ thương mại phổ biến: \"with minimal disruption / delay / cost\" (với sự gián đoạn/chậm trễ/chi phí tối thiểu)."
+    },
+    {
+      "id": 75,
+      "part": 5,
+      "set": 3,
+      "topic": "vocab_2026",
+      "sentence": "Employees who wish to be _______ for travel expenses must attach itemized receipts to their claim forms.",
+      "translation": "Nhân viên muốn được hoàn trả chi phí đi lại phải đính kèm hóa đơn chi tiết vào mẫu yêu cầu thanh toán.",
+      "options": [
+        "reimbursed",
+        "apprehended",
+        "renovated",
+        "subcontracted"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Động từ): hoàn trả chi phí — cấu trúc \"be reimbursed for + khoản chi phí\".",
+        "(Động từ): bắt giữ / lo ngại — sai nghĩa.",
+        "(Động từ): cải tạo (tòa nhà) — không dùng cho người.",
+        "(Động từ): thầu phụ — sai nghĩa."
+      ],
+      "rule": "Cấu trúc cố định: \"be reimbursed for expenses\" (được công ty hoàn trả chi phí công tác)."
+    },
+    {
+      "id": 76,
+      "part": 5,
+      "set": 3,
+      "topic": "pronouns_det",
+      "sentence": "Make sure that _______ of the safety latches on the cargo doors is securely fastened before departure.",
+      "translation": "Hãy đảm bảo rằng mỗi chốt an toàn trên cửa khoang hàng đều được cài chặt trước khi khởi hành.",
+      "options": [
+        "each",
+        "all",
+        "both",
+        "many"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Đại từ số ít): mỗi cái — hòa hợp chính xác với động từ chia số ít \"is securely fastened\".",
+        "(Đại từ số nhiều): đòi hỏi động từ số nhiều \"are\".",
+        "(Đại từ số nhiều): đòi hỏi động từ số nhiều \"are\".",
+        "(Đại từ số nhiều): đòi hỏi động từ số nhiều \"are\"."
+      ],
+      "rule": "Động từ chính phía sau chia số ít (\"is\") → chọn đại từ số ít \"each\" (\"each of + N số nhiều + V số ít\")."
+    },
+    {
+      "id": 77,
+      "part": 5,
+      "set": 3,
+      "topic": "relative_part",
+      "sentence": "Any defects _______ during the final quality assurance check must be logged in the digital tracking system.",
+      "translation": "Bất kỳ lỗi nào được phát hiện trong quá trình kiểm tra đảm bảo chất lượng cuối cùng đều phải được ghi vào hệ thống theo dõi kỹ thuật số.",
+      "options": [
+        "detected",
+        "detecting",
+        "detect",
+        "detection"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Quá khứ phân từ - rút gọn bị động): rút gọn từ \"which are detected\" (các lỗi được phát hiện).",
+        "(Hiện tại phân từ): lỗi không thể tự phát hiện.",
+        "(Động từ nguyên mẫu): câu đã có động từ chính \"must be logged\".",
+        "(Danh từ): sai cấu trúc."
+      ],
+      "rule": "Rút gọn mệnh đề quan hệ bị động: \"Any defects [which are] detected...\" → chọn V3/ed (\"detected\")."
+    },
+    {
+      "id": 78,
+      "part": 5,
+      "set": 3,
+      "topic": "word_forms",
+      "sentence": "The legal department drafted a _______ contract to protect both parties’ intellectual property rights.",
+      "translation": "Phòng pháp chế đã soạn thảo một bản hợp đồng ràng buộc về mặt pháp lý để bảo vệ quyền sở hữu trí tuệ của cả hai bên.",
+      "options": [
+        "binding",
+        "bind",
+        "bound",
+        "binder"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Tính từ): có tính ràng buộc pháp lý — cụm cố định \"binding contract / agreement\".",
+        "(Động từ): ràng buộc — sai từ loại.",
+        "(Tính từ/Phân từ): bị trói buộc / hướng tới — không dùng để mô tả tính chất hợp đồng.",
+        "(Danh từ): bìa còng kẹp tài liệu — sai nghĩa."
+      ],
+      "rule": "Collocation pháp lý: \"a legally binding contract / agreement\" (hợp đồng có giá trị ràng buộc pháp lý)."
+    },
+    {
+      "id": 79,
+      "part": 5,
+      "set": 3,
+      "topic": "prep_conj",
+      "sentence": "The new electric delivery vans are significantly quieter _______ more energy-efficient than our older diesel fleet.",
+      "translation": "Những chiếc xe tải giao hàng chạy điện mới yên tĩnh hơn đáng kể và tiết kiệm năng lượng hơn so với đội xe chạy dầu cũ của chúng tôi.",
+      "options": [
+        "as well as",
+        "instead of",
+        "in spite of",
+        "due to"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Liên từ tương đương \"and\"): cũng như là, và — nối hai cụm tính từ so sánh hơn song song (\"quieter\" và \"more energy-efficient\").",
+        "(Giới từ): thay vì — sai nghĩa.",
+        "(Giới từ): mặc dù — sai nghĩa.",
+        "(Giới từ): bởi vì — sai nghĩa."
+      ],
+      "rule": "\"A + as well as + B\" = \"A and B\" (nối hai thành phần cùng loại ngữ pháp)."
+    },
+    {
+      "id": 80,
+      "part": 5,
+      "set": 3,
+      "topic": "vocab_2026",
+      "sentence": "Due to rising operational costs, the airline decided to _______ several unprofitable regional routes.",
+      "translation": "Do chi phí vận hành tăng cao, hãng hàng không đã quyết định ngừng khai thác một số đường bay khu vực không có lãi.",
+      "options": [
+        "discontinue",
+        "accumulate",
+        "replenish",
+        "collaborate"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Động từ): ngừng, chấm dứt — hợp với tân ngữ \"unprofitable regional routes\".",
+        "(Động từ): tích lũy — sai nghĩa.",
+        "(Động từ): bổ sung, làm đầy lại — sai nghĩa.",
+        "(Nội động từ): hợp tác — đi với \"with\", không nhận tân ngữ trực tiếp."
+      ],
+      "rule": "Từ vựng kinh doanh: \"discontinue a route / product line / service\" (ngừng cung cấp tuyến bay/dòng sản phẩm/dịch vụ)."
+    },
+    {
+      "id": 81,
+      "part": 5,
+      "set": 3,
+      "topic": "tenses_sva",
+      "sentence": "More than half of the survey respondents _______ that flexible working hours improve their job satisfaction.",
+      "translation": "Hơn một nửa số người tham gia khảo sát cho biết giờ làm việc linh hoạt giúp cải thiện mức độ hài lòng trong công việc của họ.",
+      "options": [
+        "indicated",
+        "indicates",
+        "has indicated",
+        "was indicating"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Động từ số nhiều, quá khứ): cấu trúc \"phân số/phần trăm + of + N(số nhiều)\" thì động từ chia số nhiều theo \"respondents\".",
+        "(Hiện tại số ít): sai số nhiều.",
+        "(Hiện tại hoàn thành số ít): sai số nhiều.",
+        "(Quá khứ tiếp diễn số ít): sai số nhiều."
+      ],
+      "rule": "Quy tắc phần trăm/phân số: \"More than half of / 60% of + N(số nhiều)\" → Động từ chia số nhiều (\"indicated\")."
+    },
+    {
+      "id": 82,
+      "part": 5,
+      "set": 3,
+      "topic": "inversion_cond",
+      "sentence": "Little _______ that their small garage startup would grow into a global cloud-computing leader.",
+      "translation": "Những người sáng lập ít ngờ tới rằng công ty khởi nghiệp nhỏ trong ga-ra của họ sẽ phát triển thành công ty dẫn đầu toàn cầu về điện toán đám mây.",
+      "options": [
+        "did the founders realize",
+        "the founders realized",
+        "realized the founders",
+        "the founders did realize"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Đảo ngữ chuẩn): từ mang nghĩa phủ định \"Little\" đứng đầu câu → đảo trợ động từ \"did\" lên trước chủ ngữ \"the founders\".",
+        "(Không đảo ngữ): sai ngữ pháp.",
+        "(Đảo động từ thường): thiếu trợ động từ \"did\".",
+        "(Sai trật tự): \"did\" phải đứng trước chủ ngữ."
+      ],
+      "rule": "\"Little + trợ động từ (did/do/does) + S + V(nguyên mẫu)\" = Ai đó hầu như không biết/ngờ rằng..."
+    },
+    {
+      "id": 83,
+      "part": 5,
+      "set": 3,
+      "topic": "word_forms",
+      "sentence": "The new billing interface was redesigned to provide users with greater _______ over their monthly subscriptions.",
+      "translation": "Giao diện thanh toán mới được thiết kế lại để cung cấp cho người dùng khả năng kiểm soát tốt hơn đối với các gói đăng ký hàng tháng của họ.",
+      "options": [
+        "control",
+        "controlling",
+        "controlled",
+        "controllable"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Danh từ): sự kiểm soát — đứng sau tính từ so sánh hơn \"greater\" và đi với giới từ \"over\".",
+        "(Tính từ/Phân từ): thích kiểm soát — sai nghĩa.",
+        "(Tính từ): được kiểm soát — thiếu danh từ sau \"greater\".",
+        "(Tính từ): có thể kiểm soát được — sai từ loại."
+      ],
+      "rule": "Cấu trúc \"greater + Danh từ (control) + over\" = quyền/khả năng kiểm soát tốt hơn đối với."
+    },
+    {
+      "id": 84,
+      "part": 5,
+      "set": 3,
+      "topic": "prep_conj",
+      "sentence": "The construction crew worked through the weekend _______ the new terminal could open ahead of the holiday rush.",
+      "translation": "Đội thi công đã làm việc xuyên cuối tuần để nhà ga mới có thể mở cửa trước đợt cao điểm nghỉ lễ.",
+      "options": [
+        "so that",
+        "in case",
+        "as though",
+        "even though"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Liên từ chỉ mục đích): để mà — thường đi với \"could / can / would + V\".",
+        "(Liên từ): phòng khi — sai nghĩa mục đích.",
+        "(Liên từ): như thể là — sai nghĩa.",
+        "(Liên từ): mặc dù — sai logic nguyên nhân-mục đích."
+      ],
+      "rule": "Nhìn thấy \"could / can / would + V\" ở mệnh đề phụ chỉ mục đích → chọn \"so that / in order that\"."
+    },
+    {
+      "id": 85,
+      "part": 5,
+      "set": 3,
+      "topic": "vocab_2026",
+      "sentence": "All promotional materials must be reviewed by the compliance team to ensure they _______ with advertising laws.",
+      "translation": "Tất cả tài liệu quảng cáo phải được đội ngũ tuân thủ xem xét để đảm bảo chúng tuân thủ luật quảng cáo.",
+      "options": [
+        "comply",
+        "adhere",
+        "conform",
+        "abide"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Động từ): tuân thủ — đi chuẩn với giới từ \"with\" (\"comply with laws/regulations\").",
+        "(Động từ): phải đi với giới từ \"to\" (\"adhere to\").",
+        "(Động từ): thường đi với \"to\" (\"conform to standards\").",
+        "(Động từ): phải đi với giới từ \"by\" (\"abide by rules\")."
+      ],
+      "rule": "Phân biệt giới từ đi kèm nhóm từ \"tuân thủ\": comply WITH = adhere TO = abide BY."
+    },
+    {
+      "id": 86,
+      "part": 5,
+      "set": 3,
+      "topic": "pronouns_det",
+      "sentence": "Of all the regional sales teams, _______ achieved a higher year-over-year growth rate than the Seoul office.",
+      "translation": "Trong tất cả các đội bán hàng khu vực, không đội nào đạt được tỷ lệ tăng trưởng so với cùng kỳ năm ngoái cao hơn văn phòng Seoul.",
+      "options": [
+        "none",
+        "neither",
+        "any",
+        "no"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Đại từ phủ định): không đội nào (trong nhóm từ 3 đội trở lên: \"Of all the regional sales teams\").",
+        "(Đại từ phủ định): chỉ dùng cho đúng 2 đối tượng.",
+        "(Đại từ): không tạo nghĩa phủ định so sánh hơn ở đây.",
+        "(Từ hạn định): phải đứng trực tiếp trước danh từ, không làm đại từ chủ ngữ độc lập."
+      ],
+      "rule": "\"Of all the + N(số nhiều), none + V...\" = Trong tất cả..., không có cái nào..."
+    },
+    {
+      "id": 87,
+      "part": 5,
+      "set": 3,
+      "topic": "relative_part",
+      "sentence": "The architectural firm _______ the new civic center has won numerous international sustainability awards.",
+      "translation": "Công ty kiến trúc thiết kế trung tâm hành chính mới đã giành được vô số giải thưởng quốc tế về tính bền vững.",
+      "options": [
+        "designing",
+        "designed",
+        "designs",
+        "to design"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Hiện tại phân từ - rút gọn chủ động): công ty tự thiết kế trung tâm (\"which designed / is designing\").",
+        "(Quá khứ phân từ): sai nghĩa bị động.",
+        "(Động từ chia thì): câu đã có động từ chính \"has won\".",
+        "(Động từ nguyên mẫu có to): sai cấu trúc bổ nghĩa."
+      ],
+      "rule": "Chủ ngữ (\"The architectural firm\") thực hiện hành động (\"designing the new civic center\") + câu đã có động từ chính (\"has won\") → dùng V-ing."
+    },
+    {
+      "id": 88,
+      "part": 5,
+      "set": 3,
+      "topic": "word_forms",
+      "sentence": "The new inventory algorithm calculates restocking quantities with remarkable _______.",
+      "translation": "Thuật toán kiểm kê mới tính toán số lượng nhập hàng bổ sung với độ chính xác đáng kinh ngạc.",
+      "options": [
+        "precision",
+        "precise",
+        "precisely",
+        "preciseness"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Danh từ chuẩn): độ chính xác — đứng sau tính từ \"remarkable\" và giới từ \"with\".",
+        "(Tính từ): chính xác — thiếu danh từ theo sau.",
+        "(Trạng từ): một cách chính xác — sai từ loại.",
+        "(Danh từ ít dùng): tiếng Anh kỹ thuật/thương mại chuẩn dùng \"precision\"."
+      ],
+      "rule": "Cụm từ kỹ thuật/dữ liệu: \"with remarkable / high precision\" (với độ chính xác cao)."
+    },
+    {
+      "id": 89,
+      "part": 5,
+      "set": 3,
+      "topic": "prep_conj",
+      "sentence": "_______ the unexpected surge in raw material prices, the manufacturer maintained its original retail pricing.",
+      "translation": "Bất chấp sự tăng vọt bất ngờ của giá nguyên liệu thô, nhà sản xuất vẫn giữ nguyên mức giá bán lẻ ban đầu.",
+      "options": [
+        "Notwithstanding",
+        "Provided that",
+        "As if",
+        "Inasmuch as"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Giới từ trang trọng): mặc dù, bất chấp (= Despite) — đi với cụm danh từ \"the unexpected surge...\".",
+        "(Liên từ): miễn là — đi với mệnh đề S + V và sai nghĩa.",
+        "(Liên từ): như thể là — sai nghĩa.",
+        "(Liên từ): bởi vì — sai logic tương phản."
+      ],
+      "rule": "Từ vựng mục tiêu 850+: \"Notwithstanding + Noun\" = \"Despite / In spite of + Noun\" (Bất chấp...)."
+    },
+    {
+      "id": 90,
+      "part": 5,
+      "set": 3,
+      "topic": "vocab_2026",
+      "sentence": "To streamline onboarding, HR created a centralized portal where new hires can _______ all mandatory tax forms.",
+      "translation": "Để tinh giản quy trình hội nhập nhân viên mới, phòng Nhân sự đã tạo một cổng thông tin tập trung nơi nhân viên mới có thể truy xuất tất cả các mẫu thuế bắt buộc.",
+      "options": [
+        "retrieve",
+        "abolish",
+        "fluctuate",
+        "intervene"
+      ],
+      "correct": 0,
+      "optionNotes": [
+        "(Động từ): truy xuất, lấy lại (dữ liệu/tài liệu) — hợp với tân ngữ \"all mandatory tax forms\".",
+        "(Động từ): bãi bỏ — sai nghĩa.",
+        "(Nội động từ): dao động — không nhận tân ngữ.",
+        "(Nội động từ): can thiệp — sai nghĩa."
+      ],
+      "rule": "Từ vựng công nghệ/văn phòng số: \"retrieve files / forms / data\" (truy xuất tệp/biểu mẫu/dữ liệu)."
+    }
+  ],
+  "READING_GROUPS": [
+    {
+      "id": "p6-sample-1",
+      "part": 6,
+      "topic": "part6",
+      "title": "Internal Memo — Cloud Migration Schedule",
+      "passages": [
+        {
+          "label": "Memorandum",
+          "content": "To: All Engineering Staff\nFrom: Priya Nair, VP of Infrastructure\nSubject: Scheduled Cloud Migration\n\nAs announced last month, our core analytics platform will migrate to the new cloud cluster this Saturday at 11:00 P.M. During the four-hour window, internal dashboards will be [131] unavailable. [132] Please ensure all local commits are pushed before 10:30 P.M. Friday.\n\nOnce the transition is complete, query speeds are expected to improve [133] across all regional offices. Should you notice any access errors on Monday morning, submit a ticket [134] the IT help desk portal."
+        }
+      ],
+      "questions": [
+        {
+          "id": 6001,
+          "number": 131,
+          "prompt": "Chọn từ phù hợp cho vị trí [131]:",
+          "options": [
+            "temporarily",
+            "temporary",
+            "temporariness",
+            "temporize"
+          ],
+          "correct": 0,
+          "optionNotes": [
+            "Đúng: Trạng từ bổ nghĩa cho tính từ \"unavailable\" (tạm thời không khả dụng).",
+            "Sai: Tính từ không bổ nghĩa trực tiếp cho tính từ khác.",
+            "Sai: Danh từ — sai chức năng ngữ pháp.",
+            "Sai: Động từ — sai vị trí sau \"will be\"."
+          ],
+          "rule": "Cấu trúc: be + [Trạng từ] + Tính từ."
+        },
+        {
+          "id": 6002,
+          "number": 132,
+          "prompt": "Chọn câu phù hợp nhất điền vào vị trí [132]:",
+          "options": [
+            "The cafeteria menu will also be updated next week.",
+            "However, public-facing customer services will remain fully operational.",
+            "All employees attended the annual awards banquet yesterday.",
+            "Therefore, the new office building requires additional parking."
+          ],
+          "correct": 1,
+          "optionNotes": [
+            "Sai: Không liên quan đến chủ đề bảo trì hệ thống.",
+            "Đúng: Nối tiếp ý bảng điều khiển nội bộ tạm ngưng nhưng dịch vụ khách hàng vẫn chạy bình thường.",
+            "Sai: Lệch ngữ cảnh.",
+            "Sai: Lệch ngữ cảnh."
+          ],
+          "rule": "Part 6 câu điền cả câu: Đọc câu ngay trước và ngay sau chỗ trống để giữ mạch logic."
+        },
+        {
+          "id": 6003,
+          "number": 133,
+          "prompt": "Chọn từ phù hợp cho vị trí [133]:",
+          "options": [
+            "significantly",
+            "hesitantly",
+            "narrowly",
+            "rarely"
+          ],
+          "correct": 0,
+          "optionNotes": [
+            "Đúng: \"improve significantly\" = cải thiện đáng kể (collocation chuẩn TOEIC).",
+            "Sai: Do dự — sai nghĩa.",
+            "Sai: Suýt soát — sai nghĩa.",
+            "Sai: Hiếm khi — sai nghĩa."
+          ],
+          "rule": "Collocation kinh điển: improve / increase / reduce + significantly."
+        },
+        {
+          "id": 6004,
+          "number": 134,
+          "prompt": "Chọn giới từ phù hợp cho vị trí [134]:",
+          "options": [
+            "via",
+            "between",
+            "among",
+            "until"
+          ],
+          "correct": 0,
+          "optionNotes": [
+            "Đúng: \"via + kênh/cổng thông tin\" = thông qua cổng hỗ trợ IT.",
+            "Sai: Giữa 2 đối tượng — sai nghĩa.",
+            "Sai: Trong số nhiều đối tượng — sai nghĩa.",
+            "Sai: Cho đến khi — sai nghĩa."
+          ],
+          "rule": "Giới từ chỉ phương thức/kênh liên lạc: via / through + portal/e-mail."
+        }
+      ]
+    },
+    {
+      "id": "p7-sample-1",
+      "part": 7,
+      "topic": "part7",
+      "title": "Double Passage — E-mail & Workshop Schedule",
+      "passages": [
+        {
+          "label": "Passage 1: E-mail",
+          "content": "To: Daniel Cho <dcho@harborlogistics.com>\nFrom: Clara Lin <clin@metrotraining.org>\nSubject: Supply Chain Workshop Registration\n\nDear Mr. Cho,\nThank you for registering three team members for our Supply Chain Optimization Workshop on May 14. Because your company enrolled a group before April 30, a 15% early-bird discount has been applied to your invoice.\n\nPlease note that the afternoon session on Automated Inventory Forecasting has been moved from Room 204 to Room 308 to accommodate additional attendees. Lunch will be served in the Main Atrium at 12:15 P.M."
+        },
+        {
+          "label": "Passage 2: Workshop Agenda (May 14)",
+          "content": "09:00 – 10:30 | Demand Planning Basics | Room 204 | Dr. Evan Ross\n10:45 – 12:15 | Vendor Risk Audit | Room 204 | Ms. Hannah Kim\n12:15 – 13:15 | Networking Lunch | Main Atrium | All Speakers\n13:15 – 15:00 | Automated Inventory Forecasting | Room 204 (Updated: Room 308) | Mr. Lucas Meyer"
+        }
+      ],
+      "questions": [
+        {
+          "id": 7001,
+          "number": 181,
+          "prompt": "Why did Harbor Logistics receive a discount?",
+          "options": [
+            "It sponsored the networking lunch.",
+            "It registered participants ahead of the deadline.",
+            "It sent more than ten employees.",
+            "It is a returning partner organization."
+          ],
+          "correct": 1,
+          "optionNotes": [
+            "Sai: Không có thông tin tài trợ bữa trưa.",
+            "Đúng: \"enrolled a group before April 30\" = đăng ký trước hạn để nhận early-bird discount.",
+            "Sai: Chỉ đăng ký 3 nhân viên.",
+            "Sai: Không được nhắc tới."
+          ],
+          "rule": "Paraphrase ETS: \"enrolled before April 30\" = \"registered ahead of the deadline\"."
+        },
+        {
+          "id": 7002,
+          "number": 182,
+          "prompt": "Who will lead the session held in Room 308?",
+          "options": [
+            "Dr. Evan Ross",
+            "Ms. Hannah Kim",
+            "Ms. Clara Lin",
+            "Mr. Lucas Meyer"
+          ],
+          "correct": 3,
+          "optionNotes": [
+            "Sai: Dr. Evan Ross dạy buổi sáng ở Room 204.",
+            "Sai: Ms. Hannah Kim dạy lúc 10:45 ở Room 204.",
+            "Sai: Clara Lin là người gửi email.",
+            "Đúng: Kết hợp Passage 1 (buổi chiều chuyển sang Room 308) + Passage 2 (Automated Inventory Forecasting do Mr. Lucas Meyer phụ trách)."
+          ],
+          "rule": "Câu hỏi liên kết 2 đoạn (Double Passage): Ghép tên buổi học ở Passage 1 với tên giảng viên ở bảng Passage 2."
+        },
+        {
+          "id": 7003,
+          "number": 183,
+          "prompt": "What is scheduled immediately after Vendor Risk Audit?",
+          "options": [
+            "Demand Planning Basics",
+            "Networking Lunch",
+            "Automated Inventory Forecasting",
+            "Registration Check-in"
+          ],
+          "correct": 1,
+          "optionNotes": [
+            "Sai: Diễn ra trước đó.",
+            "Đúng: Vendor Risk Audit kết thúc lúc 12:15, ngay sau đó là Networking Lunch (12:15 – 13:15).",
+            "Sai: Diễn ra lúc 13:15 sau giờ ăn trưa.",
+            "Sai: Không có trong lịch."
+          ],
+          "rule": "Đọc bảng thời gian theo thứ tự từ trên xuống dưới."
+        }
+      ]
+    }
+  ]
+}
