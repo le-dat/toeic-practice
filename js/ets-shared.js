@@ -1,8 +1,47 @@
 const LETTERS_4 = ['A', 'B', 'C', 'D'];
 const LETTERS_3 = ['A', 'B', 'C'];
+const ZOOM_PRESETS = [
+    [100, 'Fit'],
+    [150, '150%'],
+    [175, '175%']
+];
+
+let wakeLockSentinel = null;
+let wakeLockActiveAudio = null;
 
 export function isMobileViewport() {
-    return typeof window !== 'undefined' && window.innerWidth < 1024;
+    return typeof window !== 'undefined' && window.innerWidth < 768;
+}
+
+export async function requestWakeLock(audioEl = null) {
+    wakeLockActiveAudio = audioEl;
+    if (typeof navigator === 'undefined' || !('wakeLock' in navigator)) return;
+    if (wakeLockSentinel) return;
+    try {
+        wakeLockSentinel = await navigator.wakeLock.request('screen');
+        wakeLockSentinel.addEventListener('release', () => {
+            wakeLockSentinel = null;
+        });
+    } catch {
+        // Wake Lock may be unavailable or denied in background/non-secure contexts.
+    }
+}
+
+export async function releaseWakeLock() {
+    wakeLockActiveAudio = null;
+    if (!wakeLockSentinel) return;
+    try {
+        await wakeLockSentinel.release();
+    } catch {}
+    wakeLockSentinel = null;
+}
+
+if (typeof document !== 'undefined') {
+    document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible' && wakeLockActiveAudio && !wakeLockActiveAudio.paused) {
+            requestWakeLock(wakeLockActiveAudio);
+        }
+    });
 }
 
 export function formatAudioTime(seconds) {
@@ -21,6 +60,69 @@ export function estimateRcPage(qNum) {
     if (qNum <= 130) return 3;
     if (qNum <= 146) return 4 + Math.floor((qNum - 131) / 4);
     return 8 + Math.min(20, Math.floor(((qNum - 147) * 20) / 53));
+}
+
+export function renderZoomButtons(currentZoom, dataAttr) {
+    return ZOOM_PRESETS.map(([val, label]) => {
+        const cls = currentZoom === val
+            ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900'
+            : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300';
+        return `<button ${dataAttr}="${val}" class="px-2 py-1 rounded-lg text-[11px] font-semibold ${cls}">${label}</button>`;
+    }).join('');
+}
+
+/**
+ * Enable mobile swipe page-turn (at Fit 100%) and double-tap zoom (100% <-> 150%) on image stage.
+ */
+export function bindDocStageGestures({ stageEl, getZoom, onSetZoom, onStepPage }) {
+    if (!stageEl || stageEl.dataset.gesturesBound === '1') return;
+    stageEl.dataset.gesturesBound = '1';
+
+    let startX = 0;
+    let startY = 0;
+    let startTime = 0;
+    let multiTouch = false;
+    let lastTapTime = 0;
+    let lastTapX = 0;
+    let lastTapY = 0;
+
+    stageEl.addEventListener('touchstart', (e) => {
+        if (e.touches.length > 1) {
+            multiTouch = true;
+            return;
+        }
+        multiTouch = false;
+        const t = e.touches[0];
+        startX = t.clientX;
+        startY = t.clientY;
+        startTime = Date.now();
+    }, { passive: true });
+
+    stageEl.addEventListener('touchend', (e) => {
+        if (multiTouch || e.changedTouches.length !== 1) return;
+        const t = e.changedTouches[0];
+        const dx = t.clientX - startX;
+        const dy = t.clientY - startY;
+        const elapsed = Date.now() - startTime;
+
+        if (getZoom() === 100 && Math.abs(dx) >= 55 && Math.abs(dx) > Math.abs(dy) * 1.4 && elapsed < 500) {
+            lastTapTime = 0;
+            onStepPage(dx < 0 ? 1 : -1);
+            return;
+        }
+
+        if (Math.hypot(dx, dy) < 18 && elapsed < 300) {
+            const now = Date.now();
+            if (now - lastTapTime < 280 && Math.hypot(t.clientX - lastTapX, t.clientY - lastTapY) < 42) {
+                lastTapTime = 0;
+                onSetZoom(getZoom() === 100 ? 150 : 100);
+                return;
+            }
+            lastTapTime = now;
+            lastTapX = t.clientX;
+            lastTapY = t.clientY;
+        }
+    }, { passive: true });
 }
 
 export function renderCompactAudioDeck({ idPrefix, trackIdx, totalTracks, track, autoAdvance, playbackRate }) {
@@ -107,15 +209,19 @@ export function bindCompactAudioDeck({ idPrefix, controller, totalTracks, toggle
     audioEl.addEventListener('ended', () => {
         if (controller.autoAdvance && controller.currentTrackIdx + 1 < totalTracks) {
             controller.selectTrack(controller.currentTrackIdx + 1, true);
+        } else {
+            releaseWakeLock();
         }
     });
     audioEl.addEventListener('play', () => {
+        requestWakeLock(audioEl);
         const btn = document.getElementById(`${idPrefix}-track-play`);
         const mob = document.getElementById(`${idPrefix}-mob-play`);
         if (btn) btn.innerHTML = '<i class="fa-solid fa-pause"></i> <span>Dừng</span>';
         if (mob) mob.innerHTML = '<i class="fa-solid fa-pause"></i> <span>Dừng</span>';
     });
     audioEl.addEventListener('pause', () => {
+        releaseWakeLock();
         const btn = document.getElementById(`${idPrefix}-track-play`);
         const mob = document.getElementById(`${idPrefix}-mob-play`);
         if (btn) btn.innerHTML = '<i class="fa-solid fa-play"></i> <span>Phát</span>';

@@ -1,6 +1,8 @@
 import {
     estimateRcPage,
     isMobileViewport,
+    renderZoomButtons,
+    bindDocStageGestures,
     renderQuickFillMarkup,
     bindQuickFillEvents
 } from './ets-shared.js';
@@ -212,7 +214,7 @@ export class EtsRcController {
 
         container.innerHTML = `
             <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-2.5 sm:p-3.5 shadow-2xs space-y-2.5">
-                <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-2">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2">
                     <div class="flex flex-wrap items-center gap-2 min-w-0">
                         <select id="ets-rc-test-select" aria-label="Chọn đề ETS 2026 Reading" class="w-full sm:w-auto rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-1.5 sm:py-2 text-xs sm:text-sm font-bold text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
                             ${testOptions}
@@ -228,7 +230,7 @@ export class EtsRcController {
                                 </button>
                             </div>
 
-                            <div class="flex lg:hidden items-center gap-1.5 shrink-0">
+                            <div class="flex md:hidden items-center gap-1.5 shrink-0">
                                 ${prog.mode === 'test' ? `
                                     <span id="ets-rc-timer-mob" class="font-mono font-bold text-xs text-amber-600 dark:text-amber-400 px-2 py-1.5 rounded-xl bg-amber-50 dark:bg-amber-950/50 border border-amber-200/70 dark:border-amber-800/60">
                                         75:00
@@ -247,7 +249,7 @@ export class EtsRcController {
                         </div>
                     </div>
 
-                    <div class="hidden lg:flex items-center justify-end gap-2 shrink-0">
+                    <div class="hidden md:flex items-center justify-end gap-2 shrink-0">
                         ${prog.mode === 'test' ? `
                             <span id="ets-rc-timer" class="font-mono font-bold text-sm text-amber-600 dark:text-amber-400 px-2.5 py-1.5 rounded-xl bg-amber-50 dark:bg-amber-950/50 border border-amber-200/70 dark:border-amber-800/60">
                                 75:00
@@ -267,22 +269,22 @@ export class EtsRcController {
                 </div>
             </div>
 
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-3 lg:gap-4 items-start">
                 <!-- LEFT: Document Image Viewer -->
-                <section id="ets-doc-pane" class="${this.mobileTab === 'doc' ? 'flex' : 'hidden'} lg:flex lg:col-span-7 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs lg:h-[calc(100vh-10.5rem)]">
+                <section id="ets-doc-pane" class="${this.mobileTab === 'doc' ? 'flex' : 'hidden'} md:flex md:col-span-7 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs md:h-[calc(100vh-10.5rem)]">
                     <div id="ets-doc-toolbar" class="p-2 sm:p-3 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-850 flex flex-wrap items-center justify-between gap-2 shrink-0"></div>
                     <div id="ets-doc-stage" class="ets-page-stage flex-1 overflow-auto bg-slate-200/70 dark:bg-slate-950 p-1.5 sm:p-4 flex justify-center items-start"></div>
                 </section>
 
                 <!-- RIGHT: Interactive OMR 101-200 -->
-                <section id="ets-omr-pane" class="${this.mobileTab === 'omr' ? 'flex' : 'hidden'} lg:flex lg:col-span-5 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs lg:h-[calc(100vh-10.5rem)]">
+                <section id="ets-omr-pane" class="${this.mobileTab === 'omr' ? 'flex' : 'hidden'} md:flex md:col-span-5 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs md:h-[calc(100vh-10.5rem)]">
                     <div id="ets-omr-header" class="p-2.5 sm:p-3 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-850 space-y-2 shrink-0"></div>
                     <div id="ets-omr-list" class="flex-1 overflow-y-auto p-2.5 sm:p-3 space-y-2"></div>
                 </section>
             </div>
 
             <!-- Sticky Mobile Bottom Dock for ETS Reading -->
-            <nav class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 shadow-lg">
+            <nav class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 shadow-lg">
                 ${this.mobileTab === 'doc' ? '<div id="ets-rc-qf-bar"></div>' : ''}
                 <div class="px-3 pt-1.5 pb-safe flex items-center gap-2">
                     <button id="ets-mob-tab-doc" class="flex-1 h-10 rounded-xl text-xs font-bold border transition-all flex items-center justify-center gap-1.5 ${this.mobileTab === 'doc' ? 'bg-blue-600 border-blue-600 text-white' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'}">
@@ -434,9 +436,7 @@ export class EtsRcController {
             </div>
 
             <div class="flex items-center gap-1">
-                <button data-zoom="100" class="px-2 py-1 rounded-lg text-[11px] font-semibold ${this.zoomPercent === 100 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'}">Fit</button>
-                <button data-zoom="135" class="px-2 py-1 rounded-lg text-[11px] font-semibold ${this.zoomPercent === 135 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'}">135%</button>
-                <button data-zoom="170" class="px-2 py-1 rounded-lg text-[11px] font-semibold ${this.zoomPercent === 170 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'}">170%</button>
+                ${renderZoomButtons(this.zoomPercent, 'data-zoom')}
             </div>
         `;
 
@@ -445,6 +445,16 @@ export class EtsRcController {
         const inlineStyle = this.zoomPercent === 100 ? '' : `style="width: ${this.zoomPercent}%"`;
         stage.innerHTML = `<img src="${imgSrc}" alt="${test.title} trang ${this.currentPage}" class="${widthStyle} h-auto rounded-lg shadow-md bg-white" ${inlineStyle}>`;
         stage.scrollTop = 0;
+
+        bindDocStageGestures({
+            stageEl: stage,
+            getZoom: () => this.zoomPercent,
+            onSetZoom: (z) => {
+                this.zoomPercent = z;
+                this.renderPageImageOnly();
+            },
+            onStepPage: (delta) => this.setPage(this.currentPage + delta)
+        });
 
         document.getElementById('ets-prev-page')?.addEventListener('click', () => this.setPage(this.currentPage - 1));
         document.getElementById('ets-next-page')?.addEventListener('click', () => this.setPage(this.currentPage + 1));
@@ -558,7 +568,7 @@ export class EtsRcController {
                 }
 
                 return `
-                    <button data-q="${q}" data-letter="${letter}" class="omr-bubble w-9 h-9 rounded-full border text-xs font-bold flex items-center justify-center ${cls}">
+                    <button data-q="${q}" data-letter="${letter}" class="omr-bubble w-8 h-8 lg:w-9 lg:h-9 rounded-full border text-xs font-bold flex items-center justify-center ${cls}">
                         ${letter}
                     </button>
                 `;

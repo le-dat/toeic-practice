@@ -1,0 +1,19 @@
+{
+  "name": "TOEIC Master 2026 — Luyện Thi & ETS",
+  "short_name": "TOEIC 2026",
+  "description": "Ôn tập TOEIC Parts 1–7, ETS 2026 Listening, Reading và Full Test 200 câu.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

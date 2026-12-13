@@ -1,6 +1,9 @@
 import {
     estimateRcPage,
     isMobileViewport,
+    releaseWakeLock,
+    renderZoomButtons,
+    bindDocStageGestures,
     renderCompactAudioDeck,
     syncAudioDeckProgress,
     bindCompactAudioDeck,
@@ -115,6 +118,7 @@ export class EtsFullController {
 
     stopAllAudioAndTimers() {
         this.stopTimer();
+        releaseWakeLock();
         const audio = document.getElementById('ets-full-audio');
         if (audio && !audio.paused) audio.pause();
     }
@@ -159,6 +163,7 @@ export class EtsFullController {
         if (this.section === sec) return;
         const pair = this.loadedPairs.get(this.activeTestNum);
         if (sec !== 'lc') {
+            releaseWakeLock();
             const audio = document.getElementById('ets-full-audio');
             if (audio && !audio.paused) audio.pause();
             if (this.quickQ <= 100) this.quickQ = 101;
@@ -337,7 +342,7 @@ export class EtsFullController {
 
         container.innerHTML = `
             <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-2.5 sm:p-3.5 shadow-2xs space-y-2">
-                <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-2">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2">
                     <div class="flex flex-wrap items-center gap-2 min-w-0">
                         <select id="ets-full-test-select" aria-label="Chọn Full Test ETS 2026" class="w-full sm:w-auto rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-1.5 sm:py-2 text-xs sm:text-sm font-bold text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
                             ${testOptions}
@@ -355,7 +360,7 @@ export class EtsFullController {
                                 </button>
                             </div>
 
-                            <div class="flex lg:hidden items-center gap-1.5 shrink-0">
+                            <div class="flex md:hidden items-center gap-1.5 shrink-0">
                                 <span id="ets-full-timer-mob" class="font-mono font-bold text-xs text-amber-600 dark:text-amber-400 px-2 py-1.5 rounded-xl bg-amber-50 dark:bg-amber-950/50 border border-amber-200/70 dark:border-amber-800/60">
                                     120:00
                                 </span>
@@ -372,7 +377,7 @@ export class EtsFullController {
                         </div>
                     </div>
 
-                    <div class="hidden lg:flex items-center justify-end gap-2 shrink-0">
+                    <div class="hidden md:flex items-center justify-end gap-2 shrink-0">
                         <span id="ets-full-timer" class="font-mono font-bold text-sm text-amber-600 dark:text-amber-400 px-2.5 py-1.5 rounded-xl bg-amber-50 dark:bg-amber-950/50 border border-amber-200/70 dark:border-amber-800/60">
                             120:00
                         </span>
@@ -398,19 +403,19 @@ export class EtsFullController {
                 }) : ''}
             </div>
 
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
-                <section class="${this.mobileTab === 'doc' ? 'flex' : 'hidden'} lg:flex lg:col-span-7 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs ${this.section === 'lc' ? 'lg:h-[calc(100vh-13rem)]' : 'lg:h-[calc(100vh-10.5rem)]'}">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-3 lg:gap-4 items-start">
+                <section class="${this.mobileTab === 'doc' ? 'flex' : 'hidden'} md:flex md:col-span-7 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs ${this.section === 'lc' ? 'md:h-[calc(100vh-13rem)]' : 'md:h-[calc(100vh-10.5rem)]'}">
                     <div id="ets-full-doc-toolbar" class="p-2 sm:p-3 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-850 flex flex-wrap items-center justify-between gap-2 shrink-0"></div>
                     <div id="ets-full-doc-stage" class="ets-page-stage flex-1 overflow-auto bg-slate-200/70 dark:bg-slate-950 p-1.5 sm:p-4 flex justify-center items-start"></div>
                 </section>
 
-                <section class="${this.mobileTab === 'omr' ? 'flex' : 'hidden'} lg:flex lg:col-span-5 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs ${this.section === 'lc' ? 'lg:h-[calc(100vh-13rem)]' : 'lg:h-[calc(100vh-10.5rem)]'}">
+                <section class="${this.mobileTab === 'omr' ? 'flex' : 'hidden'} md:flex md:col-span-5 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs ${this.section === 'lc' ? 'md:h-[calc(100vh-13rem)]' : 'md:h-[calc(100vh-10.5rem)]'}">
                     <div id="ets-full-omr-header" class="p-2.5 sm:p-3 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-850 space-y-2 shrink-0"></div>
                     <div id="ets-full-omr-list" class="flex-1 overflow-y-auto p-2.5 sm:p-3 space-y-2"></div>
                 </section>
             </div>
 
-            <nav class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 shadow-lg">
+            <nav class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 shadow-lg">
                 ${this.mobileTab === 'doc' ? '<div id="ets-full-qf-bar"></div>' : ''}
                 <div class="px-3 pt-1.5 pb-safe flex items-center gap-2">
                     ${this.section === 'lc' ? `
@@ -588,9 +593,7 @@ export class EtsFullController {
             ` : ''}
             <div class="flex items-center gap-1">${partPills}</div>
             <div class="flex items-center gap-1">
-                <button data-fz="100" class="px-2 py-1 rounded-lg text-[11px] font-semibold ${this.zoomPercent === 100 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700'}">Fit</button>
-                <button data-fz="135" class="px-2 py-1 rounded-lg text-[11px] font-semibold ${this.zoomPercent === 135 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700'}">135%</button>
-                <button data-fz="170" class="px-2 py-1 rounded-lg text-[11px] font-semibold ${this.zoomPercent === 170 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700'}">170%</button>
+                ${renderZoomButtons(this.zoomPercent, 'data-fz')}
             </div>
         `;
 
@@ -599,6 +602,16 @@ export class EtsFullController {
         const inlineStyle = this.zoomPercent === 100 ? '' : `style="width: ${this.zoomPercent}%"`;
         stage.innerHTML = `<img src="${imgSrc}" alt="Full Test ${this.activeTestNum} ${isTr ? 'transcript' : 'trang'} ${curPage}" class="${widthCls} h-auto rounded-lg shadow-md bg-white" ${inlineStyle}>`;
         stage.scrollTop = 0;
+
+        bindDocStageGestures({
+            stageEl: stage,
+            getZoom: () => this.zoomPercent,
+            onSetZoom: (z) => {
+                this.zoomPercent = z;
+                this.renderPageImageOnly();
+            },
+            onStepPage: (delta) => this.setPage(this.getCurrentPage() + delta)
+        });
 
         document.getElementById('ets-full-prev-page')?.addEventListener('click', () => this.setPage(curPage - 1));
         document.getElementById('ets-full-next-page')?.addEventListener('click', () => this.setPage(curPage + 1));
@@ -711,7 +724,7 @@ export class EtsFullController {
                 } else if (isSelected) {
                     cls = 'border-blue-600 bg-blue-600 text-white';
                 }
-                return `<button data-fq="${q}" data-fl="${letter}" class="omr-bubble w-9 h-9 rounded-full border text-xs font-bold flex items-center justify-center ${cls}">${letter}</button>`;
+                return `<button data-fq="${q}" data-fl="${letter}" class="omr-bubble w-8 h-8 lg:w-9 lg:h-9 rounded-full border text-xs font-bold flex items-center justify-center ${cls}">${letter}</button>`;
             }).join('');
 
             const isCurrentTrackQ = activeQuestions.has(q);

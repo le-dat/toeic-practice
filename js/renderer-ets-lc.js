@@ -1,5 +1,8 @@
 import {
     isMobileViewport,
+    releaseWakeLock,
+    renderZoomButtons,
+    bindDocStageGestures,
     renderCompactAudioDeck,
     syncAudioDeckProgress,
     bindCompactAudioDeck,
@@ -90,6 +93,7 @@ export class EtsLcController {
 
     stopAllAudioAndTimers() {
         this.stopTimer();
+        releaseWakeLock();
         const audio = document.getElementById('ets-lc-audio');
         if (audio && !audio.paused) audio.pause();
     }
@@ -293,7 +297,7 @@ export class EtsLcController {
 
         container.innerHTML = `
             <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-2.5 sm:p-3.5 shadow-2xs space-y-2">
-                <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-2">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2">
                     <div class="flex flex-wrap items-center gap-2 min-w-0">
                         <select id="ets-lc-test-select" aria-label="Chọn đề ETS 2026 Listening" class="w-full sm:w-auto rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-1.5 sm:py-2 text-xs sm:text-sm font-bold text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
                             ${testOptions}
@@ -309,7 +313,7 @@ export class EtsLcController {
                                 </button>
                             </div>
 
-                            <div class="flex lg:hidden items-center gap-1.5 shrink-0">
+                            <div class="flex md:hidden items-center gap-1.5 shrink-0">
                                 ${prog.mode === 'test' ? `
                                     <span id="ets-lc-timer-mob" class="font-mono font-bold text-xs text-amber-600 dark:text-amber-400 px-2 py-1.5 rounded-xl bg-amber-50 dark:bg-amber-950/50 border border-amber-200/70 dark:border-amber-800/60">
                                         45:00
@@ -328,7 +332,7 @@ export class EtsLcController {
                         </div>
                     </div>
 
-                    <div class="hidden lg:flex items-center justify-end gap-2 shrink-0">
+                    <div class="hidden md:flex items-center justify-end gap-2 shrink-0">
                         ${prog.mode === 'test' ? `
                             <span id="ets-lc-timer" class="font-mono font-bold text-sm text-amber-600 dark:text-amber-400 px-2.5 py-1.5 rounded-xl bg-amber-50 dark:bg-amber-950/50 border border-amber-200/70 dark:border-amber-800/60">
                                 45:00
@@ -357,22 +361,22 @@ export class EtsLcController {
                 })}
             </div>
 
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-3 lg:gap-4 items-start">
                 <!-- LEFT: Question / Transcript Viewer -->
-                <section id="ets-lc-doc-pane" class="${this.mobileTab === 'doc' ? 'flex' : 'hidden'} lg:flex lg:col-span-7 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs lg:h-[calc(100vh-13rem)]">
+                <section id="ets-lc-doc-pane" class="${this.mobileTab === 'doc' ? 'flex' : 'hidden'} md:flex md:col-span-7 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs md:h-[calc(100vh-13rem)]">
                     <div id="ets-lc-doc-toolbar" class="p-2 sm:p-3 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-850 flex flex-wrap items-center justify-between gap-2 shrink-0"></div>
                     <div id="ets-lc-doc-stage" class="ets-page-stage flex-1 overflow-auto bg-slate-200/70 dark:bg-slate-950 p-1.5 sm:p-4 flex justify-center items-start"></div>
                 </section>
 
                 <!-- RIGHT: Interactive OMR 1-100 -->
-                <section id="ets-lc-omr-pane" class="${this.mobileTab === 'omr' ? 'flex' : 'hidden'} lg:flex lg:col-span-5 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs lg:h-[calc(100vh-13rem)]">
+                <section id="ets-lc-omr-pane" class="${this.mobileTab === 'omr' ? 'flex' : 'hidden'} md:flex md:col-span-5 flex-col bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-2xs md:h-[calc(100vh-13rem)]">
                     <div id="ets-lc-omr-header" class="p-2.5 sm:p-3 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-850 space-y-2 shrink-0"></div>
                     <div id="ets-lc-omr-list" class="flex-1 overflow-y-auto p-2.5 sm:p-3 space-y-2"></div>
                 </section>
             </div>
 
             <!-- Sticky Mobile Bottom Dock for ETS Listening -->
-            <nav class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 shadow-lg">
+            <nav class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 shadow-lg">
                 ${this.mobileTab === 'doc' ? '<div id="ets-lc-qf-bar"></div>' : ''}
                 <div class="px-3 pt-1.5 pb-safe flex items-center gap-2">
                     <button id="ets-lc-mob-play" class="h-10 px-3.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold flex items-center justify-center gap-1.5 shrink-0" aria-label="Phát hoặc tạm dừng audio">
@@ -568,9 +572,7 @@ export class EtsLcController {
             </div>
 
             <div class="flex items-center gap-1">
-                <button data-lc-zoom="100" class="px-2 py-1 rounded-lg text-[11px] font-semibold ${this.zoomPercent === 100 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'}">Fit</button>
-                <button data-lc-zoom="135" class="px-2 py-1 rounded-lg text-[11px] font-semibold ${this.zoomPercent === 135 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'}">135%</button>
-                <button data-lc-zoom="170" class="px-2 py-1 rounded-lg text-[11px] font-semibold ${this.zoomPercent === 170 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'}">170%</button>
+                ${renderZoomButtons(this.zoomPercent, 'data-lc-zoom')}
             </div>
         `;
 
@@ -579,6 +581,19 @@ export class EtsLcController {
         const inlineStyle = this.zoomPercent === 100 ? '' : `style="width: ${this.zoomPercent}%"`;
         stage.innerHTML = `<img src="${imgSrc}" alt="${test.title} ${isTr ? 'transcript' : 'trang'} ${curPage}" class="${widthCls} h-auto rounded-lg shadow-md bg-white" ${inlineStyle}>`;
         stage.scrollTop = 0;
+
+        bindDocStageGestures({
+            stageEl: stage,
+            getZoom: () => this.zoomPercent,
+            onSetZoom: (z) => {
+                this.zoomPercent = z;
+                this.renderPageImageOnly();
+            },
+            onStepPage: (delta) => {
+                const cur = this.docTab === 'transcript' ? this.currentTranscriptPage : this.currentPage;
+                this.setPage(cur + delta);
+            }
+        });
 
         document.getElementById('ets-lc-prev-page')?.addEventListener('click', () => this.setPage(curPage - 1));
         document.getElementById('ets-lc-next-page')?.addEventListener('click', () => this.setPage(curPage + 1));
@@ -698,7 +713,7 @@ export class EtsLcController {
                     cls = 'border-blue-600 bg-blue-600 text-white';
                 }
 
-                return `<button data-lc-q="${q}" data-lc-letter="${letter}" class="omr-bubble w-9 h-9 rounded-full border text-xs font-bold flex items-center justify-center ${cls}">${letter}</button>`;
+                return `<button data-lc-q="${q}" data-lc-letter="${letter}" class="omr-bubble w-8 h-8 lg:w-9 lg:h-9 rounded-full border text-xs font-bold flex items-center justify-center ${cls}">${letter}</button>`;
             }).join('');
 
             const isCurrentTrackQ = activeQuestions.has(q);

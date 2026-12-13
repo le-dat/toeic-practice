@@ -3,7 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#2563eb">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <title>TOEIC Master 2026 — Luyện Thi Parts 1–7 & ETS 2026 Reading</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+    <link rel="apple-touch-icon" href="assets/icon.svg">
+    <link rel="manifest" href="manifest.webmanifest">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -22,13 +29,13 @@
     </script>
     <link rel="stylesheet" href="css/app.css">
 </head>
-<body class="bg-[#f8fafc] text-slate-800 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased transition-colors duration-200 min-h-screen flex flex-col overflow-x-hidden pb-28 lg:pb-0">
+<body class="bg-[#f8fafc] text-slate-800 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased transition-colors duration-200 min-h-screen flex flex-col overflow-x-hidden pb-28 md:pb-0">
 
     <!-- ==================== TOP NAVIGATION BAR ==================== -->
-    <header class="lg:sticky lg:top-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800">
-        <div class="max-w-7xl mx-auto px-3.5 sm:px-6 py-2 sm:py-0 sm:h-16 flex flex-wrap sm:flex-nowrap items-center justify-between gap-2 sm:gap-3">
+    <header class="md:sticky md:top-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 py-1.5 sm:py-0 sm:h-16 flex flex-wrap sm:flex-nowrap items-center justify-between gap-1.5 sm:gap-3">
             <div class="flex items-center gap-2 sm:gap-3 min-w-0">
-                <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-blue-600 flex items-center justify-center text-white font-bold text-[11px] sm:text-xs shadow-sm shrink-0">
+                <div class="w-7 h-7 sm:w-9 sm:h-9 rounded-lg sm:rounded-xl bg-blue-600 flex items-center justify-center text-white font-bold text-[10px] sm:text-xs shadow-sm shrink-0">
                     P1–7
                 </div>
                 <div class="leading-tight truncate">
@@ -42,23 +49,23 @@
             </div>
 
             <!-- Utilities -->
-            <div class="flex items-center gap-1.5 shrink-0 sm:order-3">
-                <button id="btn-export-json" title="Xuất file tiến độ (Sao lưu)" aria-label="Xuất tiến độ JSON" class="flex w-8 h-8 sm:w-9 sm:h-9 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-750 transition-colors">
-                    <i class="fa-solid fa-download text-xs"></i>
+            <div class="flex items-center gap-1 sm:gap-1.5 shrink-0 sm:order-3">
+                <button id="btn-export-json" title="Xuất file tiến độ (Sao lưu)" aria-label="Xuất tiến độ JSON" class="flex w-7 h-7 sm:w-9 sm:h-9 rounded-lg sm:rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-750 transition-colors">
+                    <i class="fa-solid fa-download text-[11px] sm:text-xs"></i>
                 </button>
-                <label title="Nhập file tiến độ đã lưu" aria-label="Nhập tiến độ JSON" class="flex w-8 h-8 sm:w-9 sm:h-9 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-750 transition-colors cursor-pointer">
-                    <i class="fa-solid fa-upload text-xs"></i>
+                <label title="Nhập file tiến độ đã lưu" aria-label="Nhập tiến độ JSON" class="flex w-7 h-7 sm:w-9 sm:h-9 rounded-lg sm:rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-750 transition-colors cursor-pointer">
+                    <i class="fa-solid fa-upload text-[11px] sm:text-xs"></i>
                     <input type="file" id="import-json-input" accept="application/json" class="hidden">
                 </label>
-                <button id="btn-mobile-filters" class="sm:hidden w-8 h-8 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300" aria-label="Mở bộ lọc">
-                    <i class="fa-solid fa-sliders text-xs"></i>
+                <button id="btn-mobile-filters" class="sm:hidden w-7 h-7 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300" aria-label="Mở bộ lọc">
+                    <i class="fa-solid fa-sliders text-[11px]"></i>
                 </button>
                 <button id="btn-palette-desktop" class="hidden sm:flex px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 text-xs font-semibold text-slate-700 dark:text-slate-200 transition-colors items-center gap-1.5" title="Danh sách câu hỏi">
                     <i class="fa-solid fa-grip text-slate-400"></i>
                     <span id="hdr-q-counter">1/6</span>
                 </button>
-                <button id="btn-theme" aria-label="Đổi giao diện Sáng/Tối" class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-50 transition-colors">
-                    <i id="theme-icon" class="fa-solid fa-moon text-sm"></i>
+                <button id="btn-theme" aria-label="Đổi giao diện Sáng/Tối" class="w-7 h-7 sm:w-9 sm:h-9 rounded-lg sm:rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-50 transition-colors">
+                    <i id="theme-icon" class="fa-solid fa-moon text-xs sm:text-sm"></i>
                 </button>
             </div>
 
@@ -194,40 +201,38 @@
                         </button>
                     </div>
 
-                    <div id="listening-audio-box" class="hidden mb-5 sm:mb-6 p-3.5 sm:p-4 rounded-2xl bg-slate-50 dark:bg-slate-850 border border-slate-200/80 dark:border-slate-800 space-y-3">
-                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
-                            <div class="flex items-center gap-2.5 sm:gap-3">
-                                <div class="flex items-center gap-1.5 shrink-0">
-                                    <button id="btn-audio-prev" title="Lùi lại 1 câu" class="w-10 h-10 sm:w-9 sm:h-9 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-100 text-slate-700 dark:text-slate-200 flex items-center justify-center">
+                    <div id="listening-audio-box" class="hidden mb-4 sm:mb-6 p-2.5 sm:p-4 rounded-2xl bg-slate-50 dark:bg-slate-850 border border-slate-200/80 dark:border-slate-800 space-y-2">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <div class="flex items-center gap-2 min-w-0">
+                                <div class="flex items-center gap-1 shrink-0">
+                                    <button id="btn-audio-prev" title="Lùi lại 1 câu" class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg sm:rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-100 text-slate-700 dark:text-slate-200 flex items-center justify-center">
                                         <i class="fa-solid fa-backward-step text-xs"></i>
                                     </button>
-                                    <button id="btn-play-audio" title="Phát / Tạm dừng (Space)" class="w-11 h-11 rounded-xl bg-blue-600 hover:bg-blue-700 text-white flex items-center justify-center shadow-sm shrink-0">
-                                        <i id="audio-play-icon" class="fa-solid fa-play text-sm"></i>
+                                    <button id="btn-play-audio" title="Phát / Tạm dừng (Space)" class="w-9 h-9 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-blue-600 hover:bg-blue-700 text-white flex items-center justify-center shadow-sm shrink-0">
+                                        <i id="audio-play-icon" class="fa-solid fa-play text-xs sm:text-sm"></i>
                                     </button>
-                                    <button id="btn-audio-next" title="Qua câu tiếp theo" class="w-10 h-10 sm:w-9 sm:h-9 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-100 text-slate-700 dark:text-slate-200 flex items-center justify-center">
+                                    <button id="btn-audio-next" title="Qua câu tiếp theo" class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg sm:rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-100 text-slate-700 dark:text-slate-200 flex items-center justify-center">
                                         <i class="fa-solid fa-forward-step text-xs"></i>
                                     </button>
-                                    <button id="btn-audio-restart" title="Phát lại từ đầu" class="w-10 h-10 sm:w-9 sm:h-9 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-100 text-slate-700 dark:text-slate-200 flex items-center justify-center">
+                                    <button id="btn-audio-restart" title="Phát lại từ đầu" class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg sm:rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-100 text-slate-700 dark:text-slate-200 flex items-center justify-center">
                                         <i class="fa-solid fa-rotate-right text-xs"></i>
                                     </button>
                                 </div>
-                                <div class="ml-0.5 min-w-0">
-                                    <div class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white flex flex-wrap items-center gap-1.5 sm:gap-2">
-                                        <span id="audio-title" class="truncate">Audio</span>
-                                        <span id="audio-wave" class="hidden inline-flex items-center gap-1 text-blue-600 dark:text-blue-400 text-xs font-semibold">
-                                            <i class="fa-solid fa-volume-high animate-pulse"></i> <span id="audio-line-indicator">1/4</span>
-                                        </span>
-                                    </div>
+                                <div class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white flex items-center gap-1.5 min-w-0">
+                                    <span id="audio-title" class="truncate">Audio</span>
+                                    <span id="audio-wave" class="hidden inline-flex items-center gap-1 text-blue-600 dark:text-blue-400 text-[11px] font-semibold shrink-0">
+                                        <i class="fa-solid fa-volume-high animate-pulse"></i> <span id="audio-line-indicator">1/4</span>
+                                    </span>
                                 </div>
                             </div>
 
-                            <div class="flex items-center justify-between sm:justify-end gap-2.5 pt-2 sm:pt-0 border-t sm:border-t-0 border-slate-200/60 dark:border-slate-800 shrink-0">
-                                <label class="cursor-pointer py-1 text-xs font-semibold text-slate-500 hover:text-blue-600 dark:text-slate-400 flex items-center gap-1.5">
+                            <div class="flex items-center gap-2 text-xs shrink-0">
+                                <label class="cursor-pointer py-0.5 text-[11px] sm:text-xs font-semibold text-slate-500 hover:text-blue-600 dark:text-slate-400 flex items-center gap-1">
                                     <i class="fa-solid fa-file-audio"></i> <span>MP3</span>
                                     <input type="file" id="custom-mp3-input" accept="audio/*" class="hidden">
                                 </label>
                                 <span class="text-slate-300 dark:text-slate-700">|</span>
-                                <button id="btn-toggle-script" class="py-1 text-xs font-semibold text-slate-500 hover:text-blue-600 dark:text-slate-400 flex items-center gap-1.5 shrink-0">
+                                <button id="btn-toggle-script" class="py-0.5 text-[11px] sm:text-xs font-semibold text-slate-500 hover:text-blue-600 dark:text-slate-400 flex items-center gap-1 shrink-0">
                                     <i class="fa-regular fa-file-lines"></i> <span id="script-toggle-label">Lời thoại</span>
                                 </button>
                             </div>
