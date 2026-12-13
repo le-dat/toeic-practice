@@ -118,11 +118,18 @@ def build_track_specs(test_num: int) -> list[dict]:
             "page": 5,
             "audio": f"media/ets-2026-lc/audio/test-{test_num:02d}/{q:02d}.mp3",
         })
-    # Part 3: Q32-70 (13 groups of 3 across pages 6..9)
+    # Part 3: Q32-70 (13 groups of 3: p6=0..3, p7=4..7, p8=8..10, p9=11..12)
     p3_groups = list(range(32, 70, 3))
     for idx, start_q in enumerate(p3_groups):
         end_q = start_q + 2
-        page = min(9, 6 + idx // 4)
+        if idx <= 3:
+            page = 6
+        elif idx <= 7:
+            page = 7
+        elif idx <= 10:
+            page = 8
+        else:
+            page = 9
         tid = f"{start_q:02d}-{end_q:02d}"
         tracks.append({
             "id": tid,

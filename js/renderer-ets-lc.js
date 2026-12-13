@@ -532,14 +532,19 @@ export class EtsLcController {
                 <button id="ets-lc-doc-tr" class="px-2.5 py-1 rounded-lg text-[11px] font-bold ${isTr ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">Transcript</button>
             </div>
 
-            ${!isTr ? `
-                <div class="flex items-center gap-1">
+            <div class="flex items-center gap-1">
+                ${isTr ? `
+                    <button data-lc-jump="1" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage <= 2 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">P1</button>
+                    <button data-lc-jump="3" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage >= 3 && curPage <= 7 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">P2</button>
+                    <button data-lc-jump="8" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage >= 8 && curPage <= 19 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">P3</button>
+                    <button data-lc-jump="20" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage >= 20 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">P4</button>
+                ` : `
                     <button data-lc-jump="2" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage >= 1 && curPage <= 4 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">P1</button>
                     <button data-lc-jump="5" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage === 5 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">P2</button>
                     <button data-lc-jump="6" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage >= 6 && curPage <= 9 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">P3</button>
                     <button data-lc-jump="10" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage >= 10 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">P4</button>
-                </div>
-            ` : ''}
+                `}
+            </div>
 
             <div class="flex items-center gap-1">
                 <button data-lc-zoom="100" class="px-2 py-1 rounded-lg text-[11px] font-semibold ${this.zoomPercent === 100 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'}">Fit</button>

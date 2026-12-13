@@ -36,7 +36,7 @@
                         TOEIC Master <span class="text-blue-600 dark:text-blue-400">2026</span>
                     </span>
                     <span class="text-[10px] sm:text-[11px] text-slate-500 dark:text-slate-400 block truncate">
-                        Nền tảng <strong id="hdr-done" class="text-slate-700 dark:text-slate-200">0/144</strong> • Đúng <strong id="hdr-acc" class="text-emerald-600 dark:text-emerald-400">0%</strong>
+                        Nền tảng <strong id="hdr-done" class="text-slate-700 dark:text-slate-200">0/144</strong> (<strong id="hdr-acc" class="text-emerald-600 dark:text-emerald-400">0%</strong>) • ETS <strong id="hdr-ets-done" class="text-blue-600 dark:text-blue-400">0/20 đề</strong>
                     </span>
                 </div>
             </div>
@@ -63,23 +63,29 @@
             </div>
 
             <!-- Mode Switcher (Full-width row 2 on mobile, centered on desktop) -->
-            <div class="w-full sm:w-auto sm:order-2 grid grid-cols-4 sm:flex items-center bg-slate-100 dark:bg-slate-800 p-0.5 sm:p-1 rounded-xl border border-slate-200/60 dark:border-slate-700/60 shrink-0">
-                <button id="tab-practice" class="justify-center px-1.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-sm font-semibold transition-all bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm flex items-center gap-1.5">
-                    <span>Luyện tập</span>
+            <div class="w-full sm:w-auto sm:order-2 grid grid-cols-5 sm:flex items-center bg-slate-100 dark:bg-slate-800 p-0.5 sm:p-1 rounded-xl border border-slate-200/60 dark:border-slate-700/60 shrink-0">
+                <button id="tab-practice" class="justify-center px-1 sm:px-3 py-1.5 rounded-lg text-[10px] sm:text-sm font-semibold transition-all bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm flex items-center gap-1">
+                    <span class="sm:hidden">Ôn tập</span>
+                    <span class="hidden sm:inline">Luyện tập</span>
                 </button>
-                <button id="tab-ets-lc" class="justify-center px-1.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white flex items-center gap-1">
+                <button id="tab-ets-lc" class="justify-center px-1 sm:px-3 py-1.5 rounded-lg text-[10px] sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white flex items-center gap-1">
                     <i class="fa-solid fa-headphones text-[10px] sm:text-xs text-blue-600 dark:text-blue-400"></i>
-                    <span class="sm:hidden">ETS LC</span>
-                    <span class="hidden sm:inline">ETS Nghe (10)</span>
+                    <span class="sm:hidden">Nghe</span>
+                    <span class="hidden sm:inline">ETS Nghe</span>
                 </button>
-                <button id="tab-ets-rc" class="justify-center px-1.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white flex items-center gap-1">
+                <button id="tab-ets-rc" class="justify-center px-1 sm:px-3 py-1.5 rounded-lg text-[10px] sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white flex items-center gap-1">
                     <i class="fa-solid fa-book-open text-[10px] sm:text-xs text-blue-600 dark:text-blue-400"></i>
-                    <span class="sm:hidden">ETS RC</span>
-                    <span class="hidden sm:inline">ETS Đọc (10)</span>
+                    <span class="sm:hidden">Đọc</span>
+                    <span class="hidden sm:inline">ETS Đọc</span>
                 </button>
-                <button id="tab-test" class="justify-center px-1.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white flex items-center gap-1">
+                <button id="tab-ets-full" class="justify-center px-1 sm:px-3 py-1.5 rounded-lg text-[10px] sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white flex items-center gap-1">
+                    <i class="fa-solid fa-award text-[10px] sm:text-xs text-amber-500"></i>
+                    <span class="sm:hidden">Full</span>
+                    <span class="hidden sm:inline">Full 200</span>
+                </button>
+                <button id="tab-test" class="justify-center px-1 sm:px-3 py-1.5 rounded-lg text-[10px] sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white flex items-center gap-1">
                     <i class="fa-regular fa-clock text-[10px] sm:text-xs"></i>
-                    <span>Thi 15p</span>
+                    <span>15p</span>
                 </button>
             </div>
         </div>
@@ -89,9 +95,9 @@
     <div id="practice-subbar-shell" class="bg-white dark:bg-slate-900 border-b border-slate-200/70 dark:border-slate-800/80">
         <div id="part-tabs-row" class="max-w-7xl mx-auto px-3.5 sm:px-6 pt-2.5 pb-2 flex items-center gap-1.5 overflow-x-auto no-scrollbar snap-x">
             <button id="part-btn-1" class="part-pill snap-start px-3 py-2 sm:py-1.5 rounded-xl text-xs font-semibold transition-all shrink-0">Part 1 • Tranh (6)</button>
-            <button id="part-btn-2" class="part-pill snap-start px-3 py-2 sm:py-1.5 rounded-xl text-xs font-semibold transition-all shrink-0">Part 2 • Hỏi-Đáp (17)</button>
-            <button id="part-btn-3" class="part-pill snap-start px-3 py-2 sm:py-1.5 rounded-xl text-xs font-semibold transition-all shrink-0">Part 3 • Hội thoại (12)</button>
-            <button id="part-btn-4" class="part-pill snap-start px-3 py-2 sm:py-1.5 rounded-xl text-xs font-semibold transition-all shrink-0">Part 4 • Bài nói (12)</button>
+            <button id="part-btn-2" class="part-pill snap-start px-3 py-2 sm:py-1.5 rounded-xl text-xs font-semibold transition-all shrink-0">Part 2 • Hỏi-Đáp (25)</button>
+            <button id="part-btn-3" class="part-pill snap-start px-3 py-2 sm:py-1.5 rounded-xl text-xs font-semibold transition-all shrink-0">Part 3 • Hội thoại (8)</button>
+            <button id="part-btn-4" class="part-pill snap-start px-3 py-2 sm:py-1.5 rounded-xl text-xs font-semibold transition-all shrink-0">Part 4 • Bài nói (8)</button>
             <button id="part-btn-5" class="part-pill snap-start px-3 py-2 sm:py-1.5 rounded-xl text-xs font-semibold transition-all shrink-0">Part 5 • Ngữ pháp (90)</button>
             <button id="part-btn-6" class="part-pill snap-start px-3 py-2 sm:py-1.5 rounded-xl text-xs font-semibold transition-all shrink-0">Part 6 • Đoạn văn (Mẫu)</button>
             <button id="part-btn-7" class="part-pill snap-start px-3 py-2 sm:py-1.5 rounded-xl text-xs font-semibold transition-all shrink-0">Part 7 • Đọc hiểu (Mẫu)</button>
@@ -278,6 +284,9 @@
 
         <!-- 4. ETS 2026 LISTENING HYBRID PLAYER + OMR (10 Real Tests + MP3 + Transcript) -->
         <div id="ets-lc-container" class="hidden space-y-4"></div>
+
+        <!-- 5. ETS 2026 FULL TEST 200 QUESTIONS (120 MIN) -->
+        <div id="ets-full-container" class="hidden space-y-4"></div>
 
         <!-- 4. MINI TEST RESULT SUMMARY -->
         <div id="result-container" class="hidden max-w-4xl mx-auto">
