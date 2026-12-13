@@ -151,9 +151,9 @@ function renderPromptAndOptions({ q, selectedIdx, showFeedback, onSelectOption }
         if (q.part === 5) {
             if (showFeedback) {
                 const filled = `<span class="px-2 py-0.5 rounded-lg bg-emerald-100 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300 font-bold border border-emerald-300/70 dark:border-emerald-800">${q.options[q.correct]}</span>`;
-                sentenceEl.innerHTML = q.sentence.replace('_______', filled);
+                sentenceEl.innerHTML = q.sentence.replace(/_{3,}/, filled);
             } else {
-                sentenceEl.innerHTML = q.sentence.replace('_______', '<span class="inline-block min-w-[96px] border-b-2 border-blue-500 text-center text-blue-600 dark:text-blue-400 font-bold px-2">_______</span>');
+                sentenceEl.innerHTML = q.sentence.replace(/_{3,}/, '<span class="inline-block w-24 h-[1.1em] align-baseline border-b-2 border-blue-500 mx-1" aria-label="chỗ trống"></span>');
             }
         } else {
             sentenceEl.textContent = q.prompt;

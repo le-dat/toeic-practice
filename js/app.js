@@ -331,6 +331,7 @@ function switchMode(newMode) {
     state.mode = newMode;
     state.testSubmitted = false;
     document.getElementById('btn-mobile-filters')?.classList.toggle('hidden', newMode !== 'practice');
+    document.getElementById('btn-palette-desktop')?.classList.toggle('!hidden', newMode.startsWith('ets-'));
 
     const tabs = {
         practice: document.getElementById('tab-practice'),
