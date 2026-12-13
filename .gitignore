@@ -2,6 +2,9 @@
 *.pdf
 Audio/
 
+# Local AI agent tooling (keep locally, do not push to GitHub)
+.agents/
+
 # OS & Editor files
 .DS_Store
 Thumbs.db
