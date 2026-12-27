@@ -48,8 +48,28 @@ function renderOption(option, letter, { chosen, correct, revealed }) {
     `;
 }
 
-/** `formatText` turns raw question text into HTML; it defaults to plain escaping. */
-export function renderQuestion(question, { answers, correctAnswers, isRevealed, formatText = escapeHtml }) {
+/** Badges naming the questions that a highlighted line answers. */
+export function renderCueBadges(questions) {
+    return questions.map(q => `<span class="ml-1 px-1.5 py-0.5 rounded bg-amber-200 dark:bg-amber-800 text-amber-900 dark:text-amber-100 text-[10px] font-bold whitespace-nowrap">Câu ${q}</span>`).join('');
+}
+
+function renderExplanation({ point, why, wrong }, correct) {
+    return `
+        <div data-tr-explanation class="p-3 rounded-xl bg-blue-50 dark:bg-blue-950/40 space-y-2 text-sm leading-relaxed text-slate-700 dark:text-slate-200">
+            <div class="font-bold text-blue-800 dark:text-blue-200">Vì sao chọn (${correct})? <span class="font-semibold text-blue-700 dark:text-blue-300">• ${escapeHtml(point)}</span></div>
+            <p>${escapeHtml(why)}</p>
+            <ul class="space-y-1">
+                ${Object.entries(wrong).map(([letter, reason]) => `<li><span class="font-bold">(${letter})</span> ${escapeHtml(reason)}</li>`).join('')}
+            </ul>
+        </div>
+    `;
+}
+
+/**
+ * `formatText` turns raw question text into HTML; it defaults to plain escaping.
+ * `explanation` is optional and only shows once the question is revealed.
+ */
+export function renderQuestion(question, { answers, correctAnswers, isRevealed, formatText = escapeHtml, explanation }) {
     const key = String(question.q);
     const state = {
         chosen: answers[key],
@@ -68,6 +88,7 @@ export function renderQuestion(question, { answers, correctAnswers, isRevealed, 
             <ul class="space-y-1.5">
                 ${question.options.map((option, idx) => renderOption(option, LETTERS[idx], state)).join('')}
             </ul>
+            ${explanation && state.revealed ? renderExplanation(explanation, state.correct) : ''}
         </section>
     `;
 }

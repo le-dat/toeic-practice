@@ -1,4 +1,4 @@
-import { fetchJson, renderQuestion } from './parallel-text.js?v=20261227c';
+import { fetchJson, renderCueBadges, renderQuestion } from './parallel-text.js?v=20261227c';
 
 /**
  * Load an ETS Listening test. `transcript` maps track id -> EN/VI segment, or is null
@@ -41,7 +41,7 @@ function renderLine(line, isRevealed) {
             <div class="text-sm font-semibold text-slate-900 dark:text-white leading-relaxed">
                 ${line.speaker ? `<span class="px-1.5 py-0.5 mr-1 rounded bg-blue-600 text-white text-[10px] font-bold">${line.speaker}</span>` : ''}
                 ${line.en}
-                ${cues.map(q => `<span class="ml-1 px-1.5 py-0.5 rounded bg-amber-200 dark:bg-amber-800 text-amber-900 dark:text-amber-100 text-[10px] font-bold whitespace-nowrap">Câu ${q}</span>`).join('')}
+                ${renderCueBadges(cues)}
             </div>
             <div class="mt-1 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${line.vi}</div>
         </div>

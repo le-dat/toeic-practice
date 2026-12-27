@@ -516,7 +516,7 @@ export class EtsRcController {
             ${test.translation ? `
                 <div class="flex items-center gap-1">
                     <button id="ets-rc-doc-q" class="px-2.5 py-1 rounded-lg text-[11px] font-bold ${!isTranslation ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">Đề thi</button>
-                    ${renderLockableTabButton({ id: 'ets-rc-doc-vi', label: 'Bản dịch', active: isTranslation, locked: !this.canViewTranslation() })}
+                    ${renderLockableTabButton({ id: 'ets-rc-doc-vi', label: test.explanations ? 'Dịch & giải thích' : 'Bản dịch', active: isTranslation, locked: !this.canViewTranslation() })}
                 </div>
             ` : ''}
 
@@ -534,6 +534,7 @@ export class EtsRcController {
         if (isTranslation) {
             stage.innerHTML = renderTranslationText({
                 group: list[curPage - 1],
+                explanations: test.explanations,
                 answers: this.getProgress().answers,
                 correctAnswers: test.answers,
                 isRevealed: (q) => this.isAnswerRevealed(q)

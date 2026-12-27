@@ -686,7 +686,7 @@ export class EtsFullController {
             ${!isLc && pair.rc.translation ? `
                 <div class="flex items-center gap-1">
                     <button id="ets-full-rc-doc-q" class="px-2.5 py-1 rounded-lg text-[11px] font-bold ${!isTranslation ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">Đề thi</button>
-                    ${renderLockableTabButton({ id: 'ets-full-rc-doc-vi', label: 'Bản dịch', active: isTranslation, locked: !this.getProgress().submitted })}
+                    ${renderLockableTabButton({ id: 'ets-full-rc-doc-vi', label: pair.rc.explanations ? 'Dịch & giải thích' : 'Bản dịch', active: isTranslation, locked: !this.getProgress().submitted })}
                 </div>
             ` : ''}
             <div class="flex items-center gap-1">${partPills}</div>
@@ -707,6 +707,7 @@ export class EtsFullController {
         } else if (isTranslation) {
             stage.innerHTML = renderTranslationText({
                 group: list[curPage - 1],
+                explanations: pair.rc.explanations,
                 answers: this.getProgress().answers,
                 correctAnswers: pair.rc.answers,
                 isRevealed: () => true
