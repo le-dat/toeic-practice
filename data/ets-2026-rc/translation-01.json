@@ -1,0 +1,4806 @@
+{
+ "id": "ets-2026-rc-01",
+ "groups": [
+  {
+   "id": "101-108",
+   "page": 1,
+   "passages": [],
+   "questions": [
+    {
+     "q": 101,
+     "en": "The lecture will take place at 6:00 P.M., {101} which attendees may ask questions.",
+     "vi": "Bài giảng sẽ diễn ra lúc 6 giờ chiều, {101|sau đó} người tham dự có thể đặt câu hỏi.",
+     "options": [
+      {
+       "en": "across",
+       "vi": "ngang qua"
+      },
+      {
+       "en": "after",
+       "vi": "sau"
+      },
+      {
+       "en": "inside",
+       "vi": "bên trong"
+      },
+      {
+       "en": "among",
+       "vi": "giữa (nhiều thứ)"
+      }
+     ]
+    },
+    {
+     "q": 102,
+     "en": "The {102} antique shop in Pepper Valley will close down next month.",
+     "vi": "Cửa hàng đồ cổ {102|cuối cùng} ở Pepper Valley sẽ đóng cửa vào tháng sau.",
+     "options": [
+      {
+       "en": "last",
+       "vi": "cuối cùng (tính từ)"
+      },
+      {
+       "en": "lasts",
+       "vi": "kéo dài (động từ, ngôi thứ ba số ít)"
+      },
+      {
+       "en": "lasted",
+       "vi": "đã kéo dài (quá khứ)"
+      },
+      {
+       "en": "lasting",
+       "vi": "lâu dài, bền lâu (tính từ)"
+      }
+     ]
+    },
+    {
+     "q": 103,
+     "en": "Merryville residents will receive an online status {103} about the ongoing bridge construction project.",
+     "vi": "Cư dân Merryville sẽ nhận được {103|bản cập nhật} tình hình trực tuyến về dự án xây cầu đang thi công.",
+     "options": [
+      {
+       "en": "update",
+       "vi": "bản cập nhật"
+      },
+      {
+       "en": "change",
+       "vi": "sự thay đổi"
+      },
+      {
+       "en": "payment",
+       "vi": "khoản thanh toán"
+      },
+      {
+       "en": "request",
+       "vi": "yêu cầu"
+      }
+     ]
+    },
+    {
+     "q": 104,
+     "en": "As a result of {104} many years leading media organizations, Ms. Ayo was selected for the Dowel Journalism Prize.",
+     "vi": "Nhờ nhiều năm lãnh đạo các tổ chức truyền thông {104|của mình}, bà Ayo đã được chọn trao giải báo chí Dowel.",
+     "options": [
+      {
+       "en": "she",
+       "vi": "cô ấy, bà ấy (chủ ngữ)"
+      },
+      {
+       "en": "her",
+       "vi": "của cô ấy, của bà ấy (tính từ sở hữu)"
+      },
+      {
+       "en": "hers",
+       "vi": "cái của cô ấy (đại từ sở hữu)"
+      },
+      {
+       "en": "herself",
+       "vi": "chính cô ấy (đại từ phản thân)"
+      }
+     ]
+    },
+    {
+     "q": 105,
+     "en": "To stop the {105} of computer viruses, do not open suspicious e-mails.",
+     "vi": "Để ngăn sự {105|lây lan} của vi-rút máy tính, đừng mở các e-mail đáng ngờ.",
+     "options": [
+      {
+       "en": "break",
+       "vi": "sự gián đoạn; giờ nghỉ"
+      },
+      {
+       "en": "spread",
+       "vi": "sự lây lan"
+      },
+      {
+       "en": "balance",
+       "vi": "sự cân bằng"
+      },
+      {
+       "en": "surface",
+       "vi": "bề mặt"
+      }
+     ]
+    },
+    {
+     "q": 106,
+     "en": "The hiring manager {106} considered each applicant's résumé and qualifications.",
+     "vi": "Trưởng bộ phận tuyển dụng đã xem xét {106|cẩn thận} hồ sơ và trình độ của từng ứng viên.",
+     "options": [
+      {
+       "en": "caring",
+       "vi": "chu đáo (tính từ)"
+      },
+      {
+       "en": "careful",
+       "vi": "cẩn thận (tính từ)"
+      },
+      {
+       "en": "carefully",
+       "vi": "một cách cẩn thận (trạng từ)"
+      },
+      {
+       "en": "carefulness",
+       "vi": "sự cẩn thận (danh từ)"
+      }
+     ]
+    },
+    {
+     "q": 107,
+     "en": "In October, Mr. Sakamoto will leave for New Zealand {107} will oversee the opening of the new Auckland branch.",
+     "vi": "Vào tháng Mười, ông Sakamoto sẽ đi New Zealand {107|và} giám sát việc khai trương chi nhánh mới ở Auckland.",
+     "options": [
+      {
+       "en": "because",
+       "vi": "bởi vì"
+      },
+      {
+       "en": "in addition",
+       "vi": "ngoài ra"
+      },
+      {
+       "en": "and",
+       "vi": "và"
+      },
+      {
+       "en": "prior to",
+       "vi": "trước khi"
+      }
+     ]
+    },
+    {
+     "q": 108,
+     "en": "Tarateer Pharmaceuticals is varying its product {108} to include over-the-counter medications.",
+     "vi": "Tarateer Pharmaceuticals đang đa dạng hóa {108|dòng} sản phẩm của mình để có thêm thuốc không kê đơn.",
+     "options": [
+      {
+       "en": "to line",
+       "vi": "xếp hàng (động từ nguyên mẫu)"
+      },
+      {
+       "en": "lining",
+       "vi": "lớp lót"
+      },
+      {
+       "en": "lined",
+       "vi": "có kẻ dòng; được lót"
+      },
+      {
+       "en": "line",
+       "vi": "dòng (sản phẩm)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "109-120",
+   "page": 2,
+   "passages": [],
+   "questions": [
+    {
+     "q": 109,
+     "en": "Dynart, Inc., continuously {109} new ways to reduce its use of plastics.",
+     "vi": "Công ty Dynart liên tục {109|tìm kiếm} những cách mới để giảm lượng nhựa sử dụng.",
+     "options": [
+      {
+       "en": "seeks",
+       "vi": "tìm kiếm (động từ, ngôi thứ ba số ít)"
+      },
+      {
+       "en": "seeker",
+       "vi": "người tìm kiếm"
+      },
+      {
+       "en": "to seek",
+       "vi": "để tìm kiếm (động từ nguyên mẫu)"
+      },
+      {
+       "en": "seeking",
+       "vi": "đang tìm kiếm (dạng V-ing)"
+      }
+     ]
+    },
+    {
+     "q": 110,
+     "en": "The cash registers at Pirkle Books automatically {110} the remaining inventory of books available.",
+     "vi": "Máy tính tiền ở Pirkle Books tự động {110|tính} số sách còn lại trong kho.",
+     "options": [
+      {
+       "en": "calculate",
+       "vi": "tính toán (động từ)"
+      },
+      {
+       "en": "calculator",
+       "vi": "máy tính bỏ túi"
+      },
+      {
+       "en": "calculating",
+       "vi": "đang tính toán (dạng V-ing)"
+      },
+      {
+       "en": "calculation",
+       "vi": "sự tính toán (danh từ)"
+      }
+     ]
+    },
+    {
+     "q": 111,
+     "en": "The product team is designing mapping software that can {111} locate underground minerals.",
+     "vi": "Nhóm sản phẩm đang thiết kế phần mềm lập bản đồ có thể xác định vị trí khoáng sản dưới lòng đất {111|một cách chính xác}.",
+     "options": [
+      {
+       "en": "infinitely",
+       "vi": "vô hạn"
+      },
+      {
+       "en": "sincerely",
+       "vi": "một cách chân thành"
+      },
+      {
+       "en": "precisely",
+       "vi": "một cách chính xác"
+      },
+      {
+       "en": "greatly",
+       "vi": "rất nhiều"
+      }
+     ]
+    },
+    {
+     "q": 112,
+     "en": "According to CEO Mayu Yamada, it would not be {112} responsible to expand the warehouse at this time.",
+     "vi": "Theo giám đốc điều hành Mayu Yamada, mở rộng nhà kho vào lúc này là không hợp lý {112|về mặt tài chính}.",
+     "options": [
+      {
+       "en": "finance",
+       "vi": "tài chính (danh từ)"
+      },
+      {
+       "en": "financials",
+       "vi": "số liệu tài chính"
+      },
+      {
+       "en": "financially",
+       "vi": "về mặt tài chính (trạng từ)"
+      },
+      {
+       "en": "financing",
+       "vi": "việc cấp vốn"
+      }
+     ]
+    },
+    {
+     "q": 113,
+     "en": "Analysts cannot say with any {113} what the regional demand for electric trucks will be.",
+     "vi": "Các nhà phân tích không thể nói {113|chắc chắn} nhu cầu xe tải điện trong khu vực sẽ ở mức nào.",
+     "options": [
+      {
+       "en": "certainty",
+       "vi": "sự chắc chắn"
+      },
+      {
+       "en": "justice",
+       "vi": "công lý"
+      },
+      {
+       "en": "excellence",
+       "vi": "sự xuất sắc"
+      },
+      {
+       "en": "denial",
+       "vi": "sự phủ nhận"
+      }
+     ]
+    },
+    {
+     "q": 114,
+     "en": "As part of its marketing campaign, Elegancia Dishware is {114} soliciting feedback from customers.",
+     "vi": "Trong khuôn khổ chiến dịch tiếp thị, Elegancia Dishware đang {114|tích cực} xin ý kiến phản hồi từ khách hàng.",
+     "options": [
+      {
+       "en": "lightly",
+       "vi": "một cách nhẹ nhàng"
+      },
+      {
+       "en": "loyally",
+       "vi": "một cách trung thành"
+      },
+      {
+       "en": "actively",
+       "vi": "một cách tích cực"
+      },
+      {
+       "en": "cleanly",
+       "vi": "một cách gọn gàng, sạch sẽ"
+      }
+     ]
+    },
+    {
+     "q": 115,
+     "en": "Rain gardens are intended to {115} water to prevent flooding of local roads.",
+     "vi": "Vườn mưa được tạo ra để {115|hấp thụ} nước, ngăn các con đường trong khu vực bị ngập.",
+     "options": [
+      {
+       "en": "engage",
+       "vi": "thu hút, tham gia"
+      },
+      {
+       "en": "undergo",
+       "vi": "trải qua"
+      },
+      {
+       "en": "absorb",
+       "vi": "hấp thụ"
+      },
+      {
+       "en": "overwhelm",
+       "vi": "làm choáng ngợp, áp đảo"
+      }
+     ]
+    },
+    {
+     "q": 116,
+     "en": "Theta Industries' training program aims to increase the {116} of its manufacturing systems.",
+     "vi": "Chương trình đào tạo của Theta Industries nhằm tăng {116|năng suất} của hệ thống sản xuất.",
+     "options": [
+      {
+       "en": "producer",
+       "vi": "nhà sản xuất"
+      },
+      {
+       "en": "produced",
+       "vi": "đã sản xuất (động từ)"
+      },
+      {
+       "en": "productive",
+       "vi": "có năng suất (tính từ)"
+      },
+      {
+       "en": "productivity",
+       "vi": "năng suất (danh từ)"
+      }
+     ]
+    },
+    {
+     "q": 117,
+     "en": "The board of directors has voted to award Mr. Mitrakos a bonus for his role {117} obtaining the international contract.",
+     "vi": "Hội đồng quản trị đã biểu quyết thưởng cho ông Mitrakos vì vai trò của ông {117|trong việc} giành được hợp đồng quốc tế.",
+     "options": [
+      {
+       "en": "in",
+       "vi": "trong (việc)"
+      },
+      {
+       "en": "at",
+       "vi": "tại"
+      },
+      {
+       "en": "except",
+       "vi": "ngoại trừ"
+      },
+      {
+       "en": "apart",
+       "vi": "tách rời"
+      }
+     ]
+    },
+    {
+     "q": 118,
+     "en": "The finance director gave his approval {118} the project can move forward.",
+     "vi": "Giám đốc tài chính đã phê duyệt {118|để} dự án có thể tiếp tục.",
+     "options": [
+      {
+       "en": "along",
+       "vi": "dọc theo"
+      },
+      {
+       "en": "furthermore",
+       "vi": "hơn nữa"
+      },
+      {
+       "en": "cautiously",
+       "vi": "một cách thận trọng"
+      },
+      {
+       "en": "so that",
+       "vi": "để, để mà"
+      }
+     ]
+    },
+    {
+     "q": 119,
+     "en": "The newspaper article describes ways job seekers can {119} for having little workplace experience.",
+     "vi": "Bài báo mô tả những cách người tìm việc có thể {119|bù đắp} cho việc có ít kinh nghiệm làm việc.",
+     "options": [
+      {
+       "en": "reply",
+       "vi": "trả lời"
+      },
+      {
+       "en": "capture",
+       "vi": "nắm bắt"
+      },
+      {
+       "en": "compensate",
+       "vi": "bù đắp"
+      },
+      {
+       "en": "accumulate",
+       "vi": "tích lũy"
+      }
+     ]
+    },
+    {
+     "q": 120,
+     "en": "Mr. Ellis and Ms. Barnes were both highly qualified, but {120} got the job.",
+     "vi": "Ông Ellis và cô Barnes đều có trình độ cao, nhưng {120|không ai trong hai người} được nhận việc.",
+     "options": [
+      {
+       "en": "myself",
+       "vi": "chính tôi"
+      },
+      {
+       "en": "neither",
+       "vi": "không ai trong hai người"
+      },
+      {
+       "en": "anybody",
+       "vi": "bất kỳ ai"
+      },
+      {
+       "en": "whoever",
+       "vi": "bất cứ ai mà"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "121-130",
+   "page": 3,
+   "passages": [],
+   "questions": [
+    {
+     "q": 121,
+     "en": "Ennis Photography purchased all new lighting equipment {121} the high cost.",
+     "vi": "Ennis Photography đã mua toàn bộ thiết bị chiếu sáng mới {121|bất chấp} chi phí cao.",
+     "options": [
+      {
+       "en": "even though",
+       "vi": "mặc dù (theo sau là mệnh đề)"
+      },
+      {
+       "en": "however",
+       "vi": "tuy nhiên"
+      },
+      {
+       "en": "until",
+       "vi": "cho đến khi"
+      },
+      {
+       "en": "despite",
+       "vi": "bất chấp, mặc dù (theo sau là danh từ)"
+      }
+     ]
+    },
+    {
+     "q": 122,
+     "en": "Marburton residents who wish to {122} a home should contact the award-winning team at Kwan Real Estate.",
+     "vi": "Cư dân Marburton muốn {122|bán} nhà nên liên hệ với đội ngũ từng đoạt giải thưởng của Kwan Real Estate.",
+     "options": [
+      {
+       "en": "seller",
+       "vi": "người bán"
+      },
+      {
+       "en": "sold",
+       "vi": "đã bán"
+      },
+      {
+       "en": "sell",
+       "vi": "bán (động từ nguyên mẫu)"
+      },
+      {
+       "en": "selling",
+       "vi": "việc bán (dạng V-ing)"
+      }
+     ]
+    },
+    {
+     "q": 123,
+     "en": "Maswa Bistro began a {123} agreement with local farmers to purchase a set amount of produce each week.",
+     "vi": "Maswa Bistro đã bắt đầu một thỏa thuận {123|hợp tác} với nông dân địa phương để mua một lượng nông sản cố định mỗi tuần.",
+     "options": [
+      {
+       "en": "disruptive",
+       "vi": "gây gián đoạn"
+      },
+      {
+       "en": "cooperative",
+       "vi": "mang tính hợp tác"
+      },
+      {
+       "en": "grateful",
+       "vi": "biết ơn"
+      },
+      {
+       "en": "concerned",
+       "vi": "lo lắng"
+      }
+     ]
+    },
+    {
+     "q": 124,
+     "en": "The City of Doyle's new downtown parking {124} have been met with opposition by residents and visitors.",
+     "vi": "{124|Các quy định hạn chế} đỗ xe mới ở trung tâm thành phố Doyle đã vấp phải sự phản đối của cư dân và du khách.",
+     "options": [
+      {
+       "en": "restricts",
+       "vi": "hạn chế (động từ, ngôi thứ ba số ít)"
+      },
+      {
+       "en": "restricted",
+       "vi": "bị hạn chế"
+      },
+      {
+       "en": "restrictions",
+       "vi": "các quy định hạn chế (danh từ)"
+      },
+      {
+       "en": "restricting",
+       "vi": "đang hạn chế (dạng V-ing)"
+      }
+     ]
+    },
+    {
+     "q": 125,
+     "en": "The plumbing position requires extensive training, even for those who studied {125} in technical school.",
+     "vi": "Vị trí thợ ống nước đòi hỏi đào tạo chuyên sâu, ngay cả với những người đã học {125|chăm chỉ} ở trường kỹ thuật.",
+     "options": [
+      {
+       "en": "diligently",
+       "vi": "một cách chăm chỉ"
+      },
+      {
+       "en": "scientifically",
+       "vi": "một cách khoa học"
+      },
+      {
+       "en": "objectively",
+       "vi": "một cách khách quan"
+      },
+      {
+       "en": "decidedly",
+       "vi": "rõ ràng là, dứt khoát"
+      }
+     ]
+    },
+    {
+     "q": 126,
+     "en": "With its fixed price {126}, Omega Cellular guarantees no phone bill increases for three years.",
+     "vi": "Với {126|cam kết} giá cố định, Omega Cellular đảm bảo cước điện thoại không tăng trong ba năm.",
+     "options": [
+      {
+       "en": "assurance",
+       "vi": "sự cam kết, đảm bảo (danh từ)"
+      },
+      {
+       "en": "assuredly",
+       "vi": "chắc chắn (trạng từ)"
+      },
+      {
+       "en": "assuring",
+       "vi": "đang cam đoan (dạng V-ing)"
+      },
+      {
+       "en": "assures",
+       "vi": "cam đoan (động từ, ngôi thứ ba số ít)"
+      }
+     ]
+    },
+    {
+     "q": 127,
+     "en": "As chief analytics officer, Mr. Ko has worked at Lochston Ltd. with great {127} for more than twenty years.",
+     "vi": "Với vai trò giám đốc phân tích, ông Ko đã làm việc tại Lochston Ltd. với {127|sự tận tâm} cao trong hơn hai mươi năm.",
+     "options": [
+      {
+       "en": "deduction",
+       "vi": "sự khấu trừ; suy luận"
+      },
+      {
+       "en": "duplication",
+       "vi": "sự sao chép, trùng lặp"
+      },
+      {
+       "en": "declaration",
+       "vi": "sự tuyên bố"
+      },
+      {
+       "en": "dedication",
+       "vi": "sự tận tâm"
+      }
+     ]
+    },
+    {
+     "q": 128,
+     "en": "Milltown Hospital's cafeteria serves lunch seven days a week {128} only on weekdays.",
+     "vi": "Nhà ăn của bệnh viện Milltown phục vụ bữa trưa bảy ngày một tuần {128|thay vì} chỉ vào các ngày trong tuần.",
+     "options": [
+      {
+       "en": "up to",
+       "vi": "lên đến"
+      },
+      {
+       "en": "as though",
+       "vi": "như thể"
+      },
+      {
+       "en": "each time",
+       "vi": "mỗi lần"
+      },
+      {
+       "en": "rather than",
+       "vi": "thay vì"
+      }
+     ]
+    },
+    {
+     "q": 129,
+     "en": "The store's entire inventory of lumber comes from a nearby {129} supplier.",
+     "vi": "Toàn bộ gỗ xẻ trong kho của cửa hàng đến từ một nhà cung cấp {129|thương mại} gần đó.",
+     "options": [
+      {
+       "en": "financial",
+       "vi": "thuộc về tài chính"
+      },
+      {
+       "en": "promotional",
+       "vi": "mang tính quảng bá"
+      },
+      {
+       "en": "chemical",
+       "vi": "thuộc về hóa chất"
+      },
+      {
+       "en": "commercial",
+       "vi": "thương mại"
+      }
+     ]
+    },
+    {
+     "q": 130,
+     "en": "For a $95 {130} fee, our mechanics will determine what repairs are needed.",
+     "vi": "Với phí {130|chẩn đoán} 95 đô la, thợ máy của chúng tôi sẽ xác định cần sửa chữa những gì.",
+     "options": [
+      {
+       "en": "diagnosed",
+       "vi": "đã được chẩn đoán"
+      },
+      {
+       "en": "diagnostic",
+       "vi": "thuộc về chẩn đoán (tính từ)"
+      },
+      {
+       "en": "diagnosable",
+       "vi": "có thể chẩn đoán được"
+      },
+      {
+       "en": "diagnose",
+       "vi": "chẩn đoán (động từ)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "131-134",
+   "page": 4,
+   "passages": [
+    {
+     "label": {
+      "en": "Flyer",
+      "vi": "Tờ rơi"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Look to Riessler Landscaping for your Garden Needs",
+         "vi": "Hãy tìm đến Riessler Landscaping cho mọi nhu cầu về sân vườn của bạn"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Riessler Landscaping has everything you need to create your dream garden.",
+         "vi": "Riessler Landscaping có mọi thứ bạn cần để tạo nên khu vườn mơ ước."
+        },
+        {
+         "en": "We will listen to your ideas and offer suggestions that match your gardening desires.",
+         "vi": "Chúng tôi sẽ lắng nghe ý tưởng của bạn và đưa ra gợi ý phù hợp với mong muốn làm vườn của bạn."
+        },
+        {
+         "en": "{131}",
+         "vi": "{131|Mục tiêu của Riessler Landscaping là biến hình dung của bạn thành hiện thực.}"
+        },
+        {
+         "en": "The nursery here at Riessler Landscaping includes plants of many varieties and sizes that burst with eye-catching colors year-round.",
+         "vi": "Vườn ươm tại Riessler Landscaping có nhiều loại cây đủ kích cỡ, rực rỡ sắc màu bắt mắt quanh năm."
+        },
+        {
+         "en": "You are guaranteed to find something that will add {132} to your garden.",
+         "vi": "Chắc chắn bạn sẽ tìm được thứ gì đó tô thêm {132|vẻ đẹp} cho khu vườn của mình."
+        },
+        {
+         "en": "We are {133} equipped to construct small ponds or other water features.",
+         "vi": "Chúng tôi {133|cũng} có đủ trang thiết bị để xây ao nhỏ hoặc các tiểu cảnh nước khác."
+        },
+        {
+         "en": "And as our name suggests, we can take on more ambitious landscaping projects—whatever you need!",
+         "vi": "Và đúng như tên gọi, chúng tôi có thể đảm nhận những dự án cảnh quan quy mô hơn, bất cứ điều gì bạn cần!"
+        },
+        {
+         "en": "With more than 40 years in the landscape–design business, {134} expertise is unmatched.",
+         "vi": "Với hơn 40 năm trong ngành thiết kế cảnh quan, chuyên môn {134|của chúng tôi} không ai sánh kịp."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 131,
+     "options": [
+      {
+       "en": "Staff members have written articles for the local newspaper.",
+       "vi": "Các nhân viên đã viết bài cho tờ báo địa phương."
+      },
+      {
+       "en": "Installing lights can enhance the effect of a well-designed garden.",
+       "vi": "Lắp đèn có thể làm nổi bật thêm một khu vườn được thiết kế đẹp."
+      },
+      {
+       "en": "Local competitors cannot beat the prices we charge.",
+       "vi": "Các đối thủ trong khu vực không thể có giá tốt hơn chúng tôi."
+      },
+      {
+       "en": "Riessler Landscaping's goal is to make your vision a reality.",
+       "vi": "Mục tiêu của Riessler Landscaping là biến hình dung của bạn thành hiện thực."
+      }
+     ]
+    },
+    {
+     "q": 132,
+     "options": [
+      {
+       "en": "years",
+       "vi": "năm"
+      },
+      {
+       "en": "space",
+       "vi": "không gian"
+      },
+      {
+       "en": "beauty",
+       "vi": "vẻ đẹp"
+      },
+      {
+       "en": "moisture",
+       "vi": "độ ẩm"
+      }
+     ]
+    },
+    {
+     "q": 133,
+     "options": [
+      {
+       "en": "also",
+       "vi": "cũng"
+      },
+      {
+       "en": "rarely",
+       "vi": "hiếm khi"
+      },
+      {
+       "en": "somehow",
+       "vi": "bằng cách nào đó"
+      },
+      {
+       "en": "nevertheless",
+       "vi": "tuy nhiên"
+      }
+     ]
+    },
+    {
+     "q": 134,
+     "options": [
+      {
+       "en": "its",
+       "vi": "của nó"
+      },
+      {
+       "en": "our",
+       "vi": "của chúng tôi"
+      },
+      {
+       "en": "others",
+       "vi": "những cái khác, những người khác"
+      },
+      {
+       "en": "their",
+       "vi": "của họ"
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 131-134 refer to the following flyer.",
+    "vi": "Câu 131–134 dựa vào tờ rơi sau."
+   }
+  },
+  {
+   "id": "135-138",
+   "page": 5,
+   "passages": [
+    {
+     "label": {
+      "en": "Letter",
+      "vi": "Thư"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "10 January",
+         "vi": "Ngày 10 tháng 1"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Cindy Mulligan"
+        },
+        {
+         "en": "88 Manchester Road"
+        },
+        {
+         "en": "HARROGATE"
+        },
+        {
+         "en": "HG82 2MJ"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Dear Ms. Mulligan,",
+         "vi": "Kính gửi cô Mulligan,"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "We are delighted to celebrate your 30th anniversary with Brandrix Distribution Centre.",
+         "vi": "Chúng tôi rất vui được chúc mừng 30 năm cô gắn bó với Brandrix Distribution Centre."
+        },
+        {
+         "en": "{135}",
+         "vi": "{135|Cô luôn là một thành viên quý giá trong đội ngũ của chúng tôi.}"
+        },
+        {
+         "en": "Your dedication, loyalty, and hard work have contributed greatly to our success over the years.",
+         "vi": "Sự tận tụy, trung thành và chăm chỉ của cô đã đóng góp rất nhiều cho thành công của chúng tôi suốt những năm qua."
+        },
+        {
+         "en": "We appreciate your commitment to excellence.",
+         "vi": "Chúng tôi trân trọng việc cô luôn nỗ lực vươn tới sự xuất sắc."
+        },
+        {
+         "en": "Over the years, you {136} great initiative, creativity, and leadership.",
+         "vi": "Trong những năm qua, cô {136|đã thể hiện} tinh thần chủ động, óc sáng tạo và khả năng lãnh đạo tuyệt vời."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "You will {137} be receiving a commemorative plaque by post.",
+         "vi": "Cô sẽ {137|sớm} nhận được một tấm biển kỷ niệm qua đường bưu điện."
+        },
+        {
+         "en": "We hope this token of our gratitude reminds you how much you mean to us.",
+         "vi": "Chúng tôi hy vọng món quà tri ân này nhắc cô nhớ rằng cô có ý nghĩa với chúng tôi đến nhường nào."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Congratulations on reaching this {138}.",
+         "vi": "Chúc mừng cô đã đạt được {138|cột mốc} này."
+        },
+        {
+         "en": "Thank you for being part of our Brandrix family.",
+         "vi": "Cảm ơn cô đã là một phần của gia đình Brandrix."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Sincerely,",
+         "vi": "Trân trọng,"
+        },
+        {
+         "en": "Lance Powar, Vice President of Human Resources",
+         "vi": "Lance Powar, Phó giám đốc nhân sự"
+        },
+        {
+         "en": "Brandrix Distribution Centre"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 135,
+     "options": [
+      {
+       "en": "We especially value our long-term customers.",
+       "vi": "Chúng tôi đặc biệt trân trọng các khách hàng lâu năm."
+      },
+      {
+       "en": "Please join our holiday celebration.",
+       "vi": "Mời cô tham dự tiệc mừng ngày lễ của chúng tôi."
+      },
+      {
+       "en": "Our annual report will be released soon.",
+       "vi": "Báo cáo thường niên của chúng tôi sẽ sớm được công bố."
+      },
+      {
+       "en": "You have been a valuable member of our team.",
+       "vi": "Cô luôn là một thành viên quý giá trong đội ngũ của chúng tôi."
+      }
+     ]
+    },
+    {
+     "q": 136,
+     "options": [
+      {
+       "en": "will show",
+       "vi": "sẽ thể hiện"
+      },
+      {
+       "en": "must show",
+       "vi": "phải thể hiện"
+      },
+      {
+       "en": "have shown",
+       "vi": "đã thể hiện (hiện tại hoàn thành)"
+      },
+      {
+       "en": "are showing",
+       "vi": "đang thể hiện"
+      }
+     ]
+    },
+    {
+     "q": 137,
+     "options": [
+      {
+       "en": "then",
+       "vi": "sau đó"
+      },
+      {
+       "en": "soon",
+       "vi": "sớm"
+      },
+      {
+       "en": "instead",
+       "vi": "thay vào đó"
+      },
+      {
+       "en": "likewise",
+       "vi": "tương tự"
+      }
+     ]
+    },
+    {
+     "q": 138,
+     "options": [
+      {
+       "en": "milestone",
+       "vi": "cột mốc"
+      },
+      {
+       "en": "consensus",
+       "vi": "sự đồng thuận"
+      },
+      {
+       "en": "destination",
+       "vi": "điểm đến"
+      },
+      {
+       "en": "understanding",
+       "vi": "sự thấu hiểu"
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 135-138 refer to the following letter.",
+    "vi": "Câu 135–138 dựa vào lá thư sau."
+   }
+  },
+  {
+   "id": "139-142",
+   "page": 6,
+   "passages": [
+    {
+     "label": {
+      "en": "E-mail"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "To: Kay Berman <kberman@xmail.com>"
+        },
+        {
+         "en": "From: Ali Chaleby <achaleby@ralenciadesign.com>"
+        },
+        {
+         "en": "Date: August 21",
+         "vi": "Ngày: 21 tháng 8"
+        },
+        {
+         "en": "Subject: Plans for living room",
+         "vi": "Tiêu đề: Bản thiết kế phòng khách"
+        },
+        {
+         "en": "Attachment: Samples",
+         "vi": "Tệp đính kèm: Mẫu"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Dear Ms. Berman,",
+         "vi": "Kính gửi cô Berman,"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "My design team is in the process of {139} the plans for your living room.",
+         "vi": "Nhóm thiết kế của tôi đang trong quá trình {139|hoàn thiện} bản thiết kế phòng khách của cô."
+        },
+        {
+         "en": "Based on our last conversation, I have chosen different paints for the walls and borders.",
+         "vi": "Dựa trên cuộc trao đổi vừa rồi, tôi đã chọn các loại sơn khác nhau cho tường và đường viền."
+        },
+        {
+         "en": "Please review the attached file and decide whether you like those new {140}.",
+         "vi": "Cô vui lòng xem tệp đính kèm và quyết định xem có thích những {140|màu} mới đó không."
+        },
+        {
+         "en": "If not, it is not too late to make a change.",
+         "vi": "Nếu không, vẫn chưa quá muộn để thay đổi."
+        },
+        {
+         "en": "{141}",
+         "vi": "{141|Phải hai tuần nữa chúng tôi mới dự định bắt đầu thi công.}"
+        },
+        {
+         "en": "Your review will help us refine the design before we start.",
+         "vi": "Ý kiến của cô sẽ giúp chúng tôi tinh chỉnh thiết kế trước khi bắt đầu."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Please let {142} know if you have any questions.",
+         "vi": "Nếu cô có thắc mắc gì, vui lòng cho {142|tôi} biết."
+        },
+        {
+         "en": "I look forward to hearing from you.",
+         "vi": "Tôi mong nhận được hồi âm của cô."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Kind regards,",
+         "vi": "Trân trọng,"
+        },
+        {
+         "en": "Ali Chaleby, Ralencia Design"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 139,
+     "options": [
+      {
+       "en": "finalizing",
+       "vi": "hoàn thiện (dạng V-ing)"
+      },
+      {
+       "en": "finalize",
+       "vi": "hoàn thiện (động từ nguyên mẫu)"
+      },
+      {
+       "en": "finalized",
+       "vi": "đã hoàn thiện"
+      },
+      {
+       "en": "finalizes",
+       "vi": "hoàn thiện (ngôi thứ ba số ít)"
+      }
+     ]
+    },
+    {
+     "q": 140,
+     "options": [
+      {
+       "en": "organizations",
+       "vi": "tổ chức"
+      },
+      {
+       "en": "schedules",
+       "vi": "lịch trình"
+      },
+      {
+       "en": "colors",
+       "vi": "màu sắc"
+      },
+      {
+       "en": "times",
+       "vi": "thời gian"
+      }
+     ]
+    },
+    {
+     "q": 141,
+     "options": [
+      {
+       "en": "I have already begun drawing up plans for your kitchen.",
+       "vi": "Tôi đã bắt đầu vẽ bản thiết kế cho nhà bếp của cô."
+      },
+      {
+       "en": "We are not planning to begin work for another two weeks.",
+       "vi": "Phải hai tuần nữa chúng tôi mới dự định bắt đầu thi công."
+      },
+      {
+       "en": "Your living room is particularly spacious and airy.",
+       "vi": "Phòng khách của cô đặc biệt rộng rãi và thoáng đãng."
+      },
+      {
+       "en": "We have not yet received your current payment.",
+       "vi": "Chúng tôi vẫn chưa nhận được khoản thanh toán lần này của cô."
+      }
+     ]
+    },
+    {
+     "q": 142,
+     "options": [
+      {
+       "en": "them",
+       "vi": "họ, chúng"
+      },
+      {
+       "en": "ours",
+       "vi": "cái của chúng tôi"
+      },
+      {
+       "en": "his",
+       "vi": "của anh ấy"
+      },
+      {
+       "en": "me",
+       "vi": "tôi (tân ngữ)"
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 139-142 refer to the following e-mail.",
+    "vi": "Câu 139–142 dựa vào e-mail sau."
+   }
+  },
+  {
+   "id": "143-146",
+   "page": 7,
+   "passages": [
+    {
+     "label": {
+      "en": "E-mail"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "To: Marsha Zalen <mzalen@mansfield.com>"
+        },
+        {
+         "en": "From: Kaymar PCP <info@kaymarpcp.com>"
+        },
+        {
+         "en": "Date: September 8",
+         "vi": "Ngày: 8 tháng 9"
+        },
+        {
+         "en": "Subject: Your recent office visit",
+         "vi": "Tiêu đề: Buổi khám gần đây của bà"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Dear Ms. Zalen,",
+         "vi": "Kính gửi bà Zalen,"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Thank you for your recent visit to Kaymar Primary Care Practice.",
+         "vi": "Cảm ơn bà đã đến khám tại Kaymar Primary Care Practice gần đây."
+        },
+        {
+         "en": "We hope you found our services {143}, and we welcome suggestions for improvement.",
+         "vi": "Chúng tôi hy vọng bà thấy dịch vụ của chúng tôi {143|đáp ứng mong đợi}, và chúng tôi hoan nghênh các góp ý để cải thiện."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "We have posted a {144} of your consultation on our portal.",
+         "vi": "Chúng tôi đã đăng {144|bản tóm tắt} buổi tư vấn của bà lên cổng thông tin."
+        },
+        {
+         "en": "Please take a moment to go through it and let us know if you have any questions.",
+         "vi": "Bà vui lòng dành chút thời gian xem qua và cho chúng tôi biết nếu có thắc mắc."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "As a reminder, you can log in to the portal for various activities.",
+         "vi": "Xin nhắc lại, bà có thể đăng nhập vào cổng thông tin để thực hiện nhiều việc."
+        },
+        {
+         "en": "{145}, you can make appointments and payments, view your medical history, review lab results, and request medication refills.",
+         "vi": "{145|Chẳng hạn}, bà có thể đặt lịch hẹn và thanh toán, xem bệnh sử, xem kết quả xét nghiệm và yêu cầu cấp thêm thuốc."
+        },
+        {
+         "en": "{146}",
+         "vi": "{146|Chúng tôi hy vọng bà sẽ dùng công cụ này để quản lý các nhu cầu chăm sóc sức khỏe của mình.}"
+        },
+        {
+         "en": "Rest assured that your personal information is safe and secure.",
+         "vi": "Bà cứ yên tâm rằng thông tin cá nhân của mình được an toàn và bảo mật."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "We thank you for your business and look forward to serving you again.",
+         "vi": "Cảm ơn bà đã sử dụng dịch vụ, và chúng tôi mong được phục vụ bà lần nữa."
+        },
+        {
+         "en": "Kaymar Primary Care Practice"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 143,
+     "options": [
+      {
+       "en": "satisfied",
+       "vi": "hài lòng (tính từ, chỉ người)"
+      },
+      {
+       "en": "satisfaction",
+       "vi": "sự hài lòng (danh từ)"
+      },
+      {
+       "en": "satisfactory",
+       "vi": "đạt yêu cầu, đáp ứng mong đợi (tính từ)"
+      },
+      {
+       "en": "satisfactorily",
+       "vi": "một cách thỏa đáng (trạng từ)"
+      }
+     ]
+    },
+    {
+     "q": 144,
+     "options": [
+      {
+       "en": "photo",
+       "vi": "bức ảnh"
+      },
+      {
+       "en": "lecture",
+       "vi": "bài giảng"
+      },
+      {
+       "en": "summary",
+       "vi": "bản tóm tắt"
+      },
+      {
+       "en": "schedule",
+       "vi": "lịch trình"
+      }
+     ]
+    },
+    {
+     "q": 145,
+     "options": [
+      {
+       "en": "To repeat",
+       "vi": "Xin nhắc lại"
+      },
+      {
+       "en": "For instance",
+       "vi": "Chẳng hạn"
+      },
+      {
+       "en": "Otherwise",
+       "vi": "Nếu không thì"
+      },
+      {
+       "en": "Consequently",
+       "vi": "Do đó"
+      }
+     ]
+    },
+    {
+     "q": 146,
+     "options": [
+      {
+       "en": "We hope you will use this resource to manage your health-care needs.",
+       "vi": "Chúng tôi hy vọng bà sẽ dùng công cụ này để quản lý các nhu cầu chăm sóc sức khỏe của mình."
+      },
+      {
+       "en": "The staff will close the office early on Friday afternoons.",
+       "vi": "Nhân viên sẽ đóng cửa phòng khám sớm vào các chiều thứ Sáu."
+      },
+      {
+       "en": "Please be sure to come to our office fifteen minutes in advance.",
+       "vi": "Bà vui lòng đến phòng khám sớm mười lăm phút."
+      },
+      {
+       "en": "We apologize for any confusion about your appointment time.",
+       "vi": "Chúng tôi xin lỗi nếu có nhầm lẫn về giờ hẹn của bà."
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 143-146 refer to the following e-mail.",
+    "vi": "Câu 143–146 dựa vào e-mail sau."
+   }
+  },
+  {
+   "id": "147-148",
+   "page": 8,
+   "passages": [
+    {
+     "label": {
+      "en": "Notice",
+      "vi": "Thông báo"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Dear High View Apartments Resident,",
+         "vi": "Kính gửi cư dân High View Apartments,"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Riverside Paving Company is coming to High View Apartments on May 3 and 4 to resurface the parking area.",
+         "vi": "Công ty Riverside Paving sẽ đến High View Apartments vào ngày 3 và 4 tháng 5 để trải lại mặt bãi đỗ xe."
+        },
+        {
+         "en": "All vehicles must be removed by 8 A.M. on May 3 for the work to commence.",
+         "vi": "Tất cả xe phải được dời đi trước 8 giờ sáng ngày 3 tháng 5 để bắt đầu thi công."
+        },
+        {
+         "en": "Residents may use the parking area again starting on May 5 at 8 A.M.",
+         "vi": "Cư dân có thể sử dụng lại bãi đỗ xe từ 8 giờ sáng ngày 5 tháng 5."
+        },
+        {
+         "en": "We realize that trying to find another place to park is inconvenient, but it is necessary for the job to be completed in the two days scheduled.",
+         "vi": "Chúng tôi biết việc tìm chỗ đỗ xe khác là bất tiện, nhưng điều đó cần thiết để công việc hoàn thành trong hai ngày đã định."
+        },
+        {
+         "en": "Note that all parking spaces will be widened, and some spaces could be moved during the work.",
+         "vi": "Xin lưu ý tất cả chỗ đỗ xe sẽ được nới rộng, và một số chỗ có thể bị dời vị trí trong quá trình thi công."
+        },
+        {
+         "en": "You will receive an e-mail if your parking space is moved more than 20 meters from your previous one.",
+         "vi": "Quý vị sẽ nhận được e-mail nếu chỗ đỗ xe của mình bị dời cách chỗ cũ hơn 20 mét."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Thank you for your cooperation,",
+         "vi": "Cảm ơn sự hợp tác của quý vị,"
+        },
+        {
+         "en": "Judith Alvarez, Property Manager",
+         "vi": "Judith Alvarez, Quản lý tòa nhà"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 147,
+     "en": "What is the purpose of the notice?",
+     "vi": "Mục đích của thông báo là gì?",
+     "options": [
+      {
+       "en": "To invite residents to a meeting on May 3",
+       "vi": "Để mời cư dân dự cuộc họp ngày 3 tháng 5"
+      },
+      {
+       "en": "To request feedback about parking facilities",
+       "vi": "Để xin ý kiến về bãi đỗ xe"
+      },
+      {
+       "en": "To inform residents of an upcoming project",
+       "vi": "Để báo cho cư dân về một dự án sắp tới"
+      },
+      {
+       "en": "To announce an increase in parking fees",
+       "vi": "Để thông báo tăng phí đỗ xe"
+      }
+     ]
+    },
+    {
+     "q": 148,
+     "en": "What is suggested about High View Apartments?",
+     "vi": "Có thể suy ra điều gì về High View Apartments?",
+     "options": [
+      {
+       "en": "It charges residents a monthly maintenance fee.",
+       "vi": "Nơi này thu phí bảo trì hằng tháng của cư dân."
+      },
+      {
+       "en": "It recently hired a new property manager.",
+       "vi": "Nơi này gần đây đã thuê quản lý tòa nhà mới."
+      },
+      {
+       "en": "It has the parking area repaved every year.",
+       "vi": "Nơi này trải lại mặt bãi đỗ xe mỗi năm."
+      },
+      {
+       "en": "It assigns tenants specific parking spots.",
+       "vi": "Nơi này phân cho người thuê chỗ đỗ xe cố định."
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 147-148 refer to the following notice.",
+    "vi": "Câu 147–148 dựa vào thông báo sau."
+   }
+  },
+  {
+   "id": "149-150",
+   "page": 9,
+   "passages": [
+    {
+     "label": {
+      "en": "Text-message chain",
+      "vi": "Chuỗi tin nhắn"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Carol Barger (10:45 A.M.)"
+        },
+        {
+         "en": "Hello, Ms. Seang.",
+         "vi": "Chào cô Seang."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Leakhena Seang (10:55 A.M.)"
+        },
+        {
+         "en": "Good morning!",
+         "vi": "Chào buổi sáng!"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Carol Barger (11:15 A.M.)"
+        },
+        {
+         "en": "We have fifteen participants enrolled in your mosaic workshop tomorrow.",
+         "vi": "Có mười lăm người đăng ký buổi hướng dẫn làm tranh khảm của cô vào ngày mai."
+        },
+        {
+         "en": "That is five more than last summer.",
+         "vi": "Nhiều hơn mùa hè năm ngoái năm người."
+        },
+        {
+         "en": "Your workshops get more popular every year!",
+         "vi": "Các buổi hướng dẫn của cô mỗi năm một đông!"
+        },
+        {
+         "en": "Do you have enough materials on hand for that many participants?",
+         "vi": "Cô có sẵn đủ vật liệu cho từng ấy người không?"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Leakhena Seang (11:23 A.M.)"
+        },
+        {
+         "en": "I have plenty to go around.",
+         "vi": "Tôi có dư để chia cho mọi người."
+        },
+        {
+         "en": "We'll be creating mosaic designs using bits of sea glass I collected on my vacation last summer.",
+         "vi": "Chúng ta sẽ làm tranh khảm bằng những mảnh thủy tinh biển tôi nhặt được trong kỳ nghỉ hè năm ngoái."
+        },
+        {
+         "en": "They are pieces of brown, green, and blue bottles that have washed up on the beach.",
+         "vi": "Đó là mảnh của những chai màu nâu, xanh lá và xanh dương trôi dạt vào bãi biển."
+        },
+        {
+         "en": "The sand has smoothed all the sharp edges, so they're perfectly safe for everyone to use.",
+         "vi": "Cát đã mài nhẵn mọi cạnh sắc, nên ai dùng cũng hoàn toàn an toàn."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Carol Barger (11:30 A.M.)"
+        },
+        {
+         "en": "Sounds good. See you tomorrow at breakfast.",
+         "vi": "Nghe hay đấy. Hẹn gặp cô vào bữa sáng mai."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 149,
+     "en": "What most likely is Ms. Seang's job?",
+     "vi": "Công việc của cô Seang có thể là gì?",
+     "options": [
+      {
+       "en": "Glassmaker",
+       "vi": "Thợ làm thủy tinh"
+      },
+      {
+       "en": "Art instructor",
+       "vi": "Giáo viên dạy mỹ thuật"
+      },
+      {
+       "en": "Beach lifeguard",
+       "vi": "Nhân viên cứu hộ bãi biển"
+      },
+      {
+       "en": "Program administrator",
+       "vi": "Quản lý chương trình"
+      }
+     ]
+    },
+    {
+     "q": 150,
+     "en": "At 11:23 A.M., what does Ms. Seang imply when she writes, “I have plenty to go around”?",
+     "vi": "Lúc 11:23 sáng, cô Seang ngụ ý gì khi viết “Tôi có dư để chia cho mọi người”?",
+     "options": [
+      {
+       "en": "She intends to create an extra-large mosaic.",
+       "vi": "Cô ấy định làm một bức tranh khảm cỡ lớn."
+      },
+      {
+       "en": "She has been collecting sea glass for many years.",
+       "vi": "Cô ấy đã sưu tầm thủy tinh biển nhiều năm."
+      },
+      {
+       "en": "She can share her sea glass with all the workshop participants.",
+       "vi": "Cô ấy có thể chia thủy tinh biển cho tất cả người tham gia."
+      },
+      {
+       "en": "She does not think she will use much of her sea glass.",
+       "vi": "Cô ấy không nghĩ mình sẽ dùng nhiều thủy tinh biển."
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 149-150 refer to the following text-message chain.",
+    "vi": "Câu 149–150 dựa vào chuỗi tin nhắn sau."
+   }
+  },
+  {
+   "id": "151-152",
+   "page": 10,
+   "passages": [
+    {
+     "label": {
+      "en": "E-mail"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "To: Sales Team",
+         "vi": "Đến: Đội kinh doanh"
+        },
+        {
+         "en": "From: Laura Correa"
+        },
+        {
+         "en": "Date: 5 October",
+         "vi": "Ngày: 5 tháng 10"
+        },
+        {
+         "en": "Subject: Updates",
+         "vi": "Tiêu đề: Tin cập nhật"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Dear Team,",
+         "vi": "Chào cả đội,"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "As announced in the Brighter Sails September newsletter, our performance has been consistently strong this year.",
+         "vi": "Như đã thông báo trong bản tin tháng Chín của Brighter Sails, kết quả của chúng ta năm nay luôn ở mức tốt."
+        },
+        {
+         "en": "This is an accomplishment we can all be proud of.",
+         "vi": "Đây là thành tích mà tất cả chúng ta có thể tự hào."
+        },
+        {
+         "en": "Please take a moment to congratulate each other.",
+         "vi": "Hãy dành chút thời gian chúc mừng nhau."
+        },
+        {
+         "en": "We will continue to dream up new and exciting plans for the future!",
+         "vi": "Chúng ta sẽ tiếp tục nghĩ ra những kế hoạch mới mẻ và thú vị cho tương lai!"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "In other news, Jasen Norton will transfer to our Kingston headquarters next month.",
+         "vi": "Một tin khác: tháng sau Jasen Norton sẽ chuyển đến trụ sở chính của chúng ta ở Kingston."
+        },
+        {
+         "en": "We are sad to lose Mr. Norton, but we gratefully acknowledge his excellent work and wish him continued success in his new role.",
+         "vi": "Chúng ta rất tiếc khi phải chia tay anh Norton, nhưng xin ghi nhận và cảm ơn công sức xuất sắc của anh, và chúc anh tiếp tục thành công ở vị trí mới."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "There will be a farewell luncheon for Mr. Norton on 28 October at 1:00 P.M. in the second-floor conference room.",
+         "vi": "Tiệc trưa chia tay anh Norton sẽ diễn ra lúc 1 giờ chiều ngày 28 tháng 10 tại phòng họp tầng hai."
+        },
+        {
+         "en": "Bring your good cheer and perhaps a story to share.",
+         "vi": "Hãy mang theo niềm vui và có thể là một câu chuyện để chia sẻ."
+        },
+        {
+         "en": "The company will supply lunch, a cake, and decorations.",
+         "vi": "Công ty sẽ lo bữa trưa, bánh kem và đồ trang trí."
+        },
+        {
+         "en": "Let me know by 12 October whether you will be able to attend.",
+         "vi": "Hãy cho tôi biết trước ngày 12 tháng 10 bạn có tham dự được không."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Sincerely,",
+         "vi": "Trân trọng,"
+        },
+        {
+         "en": "Laura Correa, Sales Manager",
+         "vi": "Laura Correa, Trưởng phòng kinh doanh"
+        },
+        {
+         "en": "Brighter Sails Ltd."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 151,
+     "en": "What is mentioned about Mr. Norton?",
+     "vi": "Điều gì được nhắc đến về anh Norton?",
+     "options": [
+      {
+       "en": "He will be attending a sales conference.",
+       "vi": "Anh ấy sẽ dự một hội nghị bán hàng."
+      },
+      {
+       "en": "He sent Ms. Correa an office supply request.",
+       "vi": "Anh ấy đã gửi cô Correa yêu cầu văn phòng phẩm."
+      },
+      {
+       "en": "He wrote an article in the September newsletter.",
+       "vi": "Anh ấy đã viết một bài trong bản tin tháng Chín."
+      },
+      {
+       "en": "He will be moving to another company location.",
+       "vi": "Anh ấy sẽ chuyển đến một cơ sở khác của công ty."
+      }
+     ]
+    },
+    {
+     "q": 152,
+     "en": "What does Ms. Correa ask members of the sales team to do?",
+     "vi": "Cô Correa yêu cầu các thành viên đội kinh doanh làm gì?",
+     "options": [
+      {
+       "en": "Send her stories for a newsletter",
+       "vi": "Gửi cho cô ấy các câu chuyện để đăng bản tin"
+      },
+      {
+       "en": "Give her names of potential new hires",
+       "vi": "Cho cô ấy tên những người có thể tuyển"
+      },
+      {
+       "en": "Inform her of plans to attend an event",
+       "vi": "Báo cho cô ấy biết có dự một sự kiện hay không"
+      },
+      {
+       "en": "Help her decorate the office",
+       "vi": "Giúp cô ấy trang trí văn phòng"
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 151-152 refer to the following e-mail.",
+    "vi": "Câu 151–152 dựa vào e-mail sau."
+   }
+  },
+  {
+   "id": "153-154",
+   "page": 11,
+   "passages": [
+    {
+     "label": {
+      "en": "Article",
+      "vi": "Bài báo"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Refurbished Theater Gives Town a Boost",
+         "vi": "Rạp chiếu phim được tân trang tiếp thêm sức sống cho thị trấn"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "BEACHVILLE (February 24)—Beachville residents and tourists have a good reason to celebrate.",
+         "vi": "BEACHVILLE (24 tháng 2) — Cư dân và du khách Beachville có lý do chính đáng để ăn mừng."
+        },
+        {
+         "en": "The 40-year-old Crown Coastal Theater is scheduled to reopen in June.",
+         "vi": "Rạp Crown Coastal 40 năm tuổi dự kiến mở cửa trở lại vào tháng Sáu."
+        },
+        {
+         "en": "Many were saddened when the former theater owners decided to close the venue over a year ago, citing the cost of needed renovations.",
+         "vi": "Nhiều người đã buồn khi các chủ cũ quyết định đóng cửa rạp hơn một năm trước, với lý do chi phí cải tạo cần thiết."
+        },
+        {
+         "en": "Fortunately, the theater has new owners who have spent the last year updating the interior and the projection system.",
+         "vi": "May mắn thay, rạp đã có chủ mới, và họ dành cả năm qua để nâng cấp nội thất và hệ thống máy chiếu."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Christine Lafferty said that she and her childhood friend Morgan Flanagan spent plenty of time at the theater while growing up.",
+         "vi": "Christine Lafferty cho biết cô và người bạn thuở nhỏ Morgan Flanagan đã dành rất nhiều thời gian ở rạp khi còn bé."
+        },
+        {
+         "en": "“Going to the movies is the thing to do on a rainy day in a seaside town. We were sorry to see it close.”",
+         "vi": "“Ở một thị trấn ven biển, ngày mưa thì phải đi xem phim. Chúng tôi rất tiếc khi thấy rạp đóng cửa.”"
+        },
+        {
+         "en": "The friends, who also own the popular Blue Bay Bistro, decided to buy the theater and make the necessary repairs to keep it a thriving business.",
+         "vi": "Hai người bạn, cũng là chủ quán Blue Bay Bistro được ưa chuộng, đã quyết định mua lại rạp và sửa chữa những chỗ cần thiết để duy trì việc kinh doanh phát đạt."
+        },
+        {
+         "en": "For more information about the theater and its upcoming events, visit www.crowncoastaltheater.com.",
+         "vi": "Để biết thêm thông tin về rạp và các sự kiện sắp tới, hãy truy cập www.crowncoastaltheater.com."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 153,
+     "en": "What is the purpose of the article?",
+     "vi": "Mục đích của bài báo là gì?",
+     "options": [
+      {
+       "en": "To report on beach conditions",
+       "vi": "Để đưa tin về tình trạng bãi biển"
+      },
+      {
+       "en": "To announce a business reopening",
+       "vi": "Để thông báo một cơ sở kinh doanh mở cửa trở lại"
+      },
+      {
+       "en": "To promote a movie premiere",
+       "vi": "Để quảng bá buổi công chiếu phim"
+      },
+      {
+       "en": "To advertise a new restaurant",
+       "vi": "Để quảng cáo một nhà hàng mới"
+      }
+     ]
+    },
+    {
+     "q": 154,
+     "en": "Who is Ms. Flanagan?",
+     "vi": "Cô Flanagan là ai?",
+     "options": [
+      {
+       "en": "A town council member",
+       "vi": "Một thành viên hội đồng thị trấn"
+      },
+      {
+       "en": "An event coordinator",
+       "vi": "Một điều phối viên sự kiện"
+      },
+      {
+       "en": "Ms. Lafferty's business partner",
+       "vi": "Đối tác kinh doanh của cô Lafferty"
+      },
+      {
+       "en": "The writer of the article",
+       "vi": "Người viết bài báo"
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 153-154 refer to the following article.",
+    "vi": "Câu 153–154 dựa vào bài báo sau."
+   }
+  },
+  {
+   "id": "155-157",
+   "page": 12,
+   "passages": [
+    {
+     "label": {
+      "en": "E-mail"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "To: Randi Longfellow <rlongfellow@sapphiremail.com.au>"
+        },
+        {
+         "en": "From: Deon Welman <deonwelman@skyviewscopes.com.au>"
+        },
+        {
+         "en": "Date: 27 March",
+         "vi": "Ngày: 27 tháng 3"
+        },
+        {
+         "en": "Subject: Makatasi model METX-33948",
+         "vi": "Tiêu đề: Mẫu Makatasi METX-33948"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Dear Ms. Longfellow,",
+         "vi": "Kính gửi cô Longfellow,"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Thank you for ordering the Makatasi ETX-Triple Refracting Telescope, model METX-33948.",
+         "vi": "Cảm ơn cô đã đặt mua kính thiên văn khúc xạ Makatasi ETX-Triple, mẫu METX-33948."
+        },
+        {
+         "en": "Unfortunately, the item you requested is on back order. — [1] —.",
+         "vi": "Rất tiếc, món hàng cô yêu cầu hiện tạm hết và đang chờ nhập thêm. — [1] —."
+        },
+        {
+         "en": "If you would prefer not to wait, we have a similar telescope made by another manufacturer, Belter Telescopes.",
+         "vi": "Nếu cô không muốn chờ, chúng tôi có một kính thiên văn tương tự của hãng khác là Belter Telescopes."
+        },
+        {
+         "en": "Like the Makatasi model you ordered, the Belter BTR-1483 has a 120 mm aperture and a retractable lens hood. — [2] —.",
+         "vi": "Giống mẫu Makatasi cô đã đặt, Belter BTR-1483 có khẩu độ 120 mm và loa che nắng có thể thu vào. — [2] —."
+        },
+        {
+         "en": "In addition, all Belter telescopes include a padded carrying case.",
+         "vi": "Ngoài ra, mọi kính thiên văn Belter đều kèm hộp đựng có lót đệm."
+        },
+        {
+         "en": "The Belter BTR-1483 costs $200 less than the Makatasi METX-33948.",
+         "vi": "Belter BTR-1483 rẻ hơn Makatasi METX-33948 200 đô la."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "If you wish to revise your order, simply reply to this e-mail within 48 hours or go to our Web site to chat with a representative at http://www.skyviewscopes.com.au.",
+         "vi": "Nếu muốn thay đổi đơn hàng, cô chỉ cần trả lời e-mail này trong vòng 48 giờ hoặc vào trang web của chúng tôi để trò chuyện với nhân viên tại http://www.skyviewscopes.com.au."
+        },
+        {
+         "en": "We will then change your order, refund $200 to your credit card, and ship your new telescope overnight at no extra charge. — [3] —.",
+         "vi": "Khi đó chúng tôi sẽ đổi đơn hàng, hoàn 200 đô la vào thẻ tín dụng của cô và giao kính mới trong ngày hôm sau mà không tính thêm phí. — [3] —."
+        },
+        {
+         "en": "Otherwise, we will notify you when the Makatasi model METX-33948 is back in stock and provide delivery information at that point. — [4] —.",
+         "vi": "Nếu không, chúng tôi sẽ báo cho cô khi mẫu Makatasi METX-33948 có hàng trở lại và cung cấp thông tin giao hàng vào lúc đó. — [4] —."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Best regards,",
+         "vi": "Trân trọng,"
+        },
+        {
+         "en": "Deon Welman"
+        },
+        {
+         "en": "Sales Representative, Skyview Scopes",
+         "vi": "Nhân viên kinh doanh, Skyview Scopes"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 155,
+     "en": "What is the purpose of the e-mail?",
+     "vi": "Mục đích của e-mail là gì?",
+     "options": [
+      {
+       "en": "To request payment",
+       "vi": "Để yêu cầu thanh toán"
+      },
+      {
+       "en": "To provide operating instructions",
+       "vi": "Để cung cấp hướng dẫn sử dụng"
+      },
+      {
+       "en": "To advertise a new product",
+       "vi": "Để quảng cáo một sản phẩm mới"
+      },
+      {
+       "en": "To offer a substitute item",
+       "vi": "Để đề nghị một món hàng thay thế"
+      }
+     ]
+    },
+    {
+     "q": 156,
+     "en": "What is mentioned about the Belter BTR-1483 telescope?",
+     "vi": "Điều gì được nhắc đến về kính thiên văn Belter BTR-1483?",
+     "options": [
+      {
+       "en": "It can only be ordered online.",
+       "vi": "Chỉ có thể đặt mua trên mạng."
+      },
+      {
+       "en": "It will ship directly from the manufacturer.",
+       "vi": "Hàng sẽ được giao thẳng từ nhà sản xuất."
+      },
+      {
+       "en": "It includes a protective case.",
+       "vi": "Sản phẩm có kèm hộp bảo vệ."
+      },
+      {
+       "en": "It is the most expensive telescope of its type.",
+       "vi": "Đây là kính thiên văn đắt nhất trong loại của nó."
+      }
+     ]
+    },
+    {
+     "q": 157,
+     "en": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? “You can see a full list of specifications on our Web site.”",
+     "vi": "Câu sau phù hợp nhất với vị trí nào trong các vị trí [1], [2], [3] và [4]? “Cô có thể xem danh sách thông số kỹ thuật đầy đủ trên trang web của chúng tôi.”",
+     "options": [
+      {
+       "en": "[1]"
+      },
+      {
+       "en": "[2]"
+      },
+      {
+       "en": "[3]"
+      },
+      {
+       "en": "[4]"
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 155-157 refer to the following e-mail.",
+    "vi": "Câu 155–157 dựa vào e-mail sau."
+   }
+  },
+  {
+   "id": "158-160",
+   "page": 13,
+   "passages": [
+    {
+     "label": {
+      "en": "E-mail"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "To: Sun-Hi Myo <shmyo@sunmail.co.nz>"
+        },
+        {
+         "en": "From: Jan Delpit <jdelpit@hamerkoptech.co.nz>"
+        },
+        {
+         "en": "Date: 8 March",
+         "vi": "Ngày: 8 tháng 3"
+        },
+        {
+         "en": "Subject: RE: Inquiry about job opening",
+         "vi": "Tiêu đề: Trả lời: Hỏi về vị trí tuyển dụng"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Hello,",
+         "vi": "Xin chào,"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Thank you for your e-mail.",
+         "vi": "Cảm ơn bạn đã gửi e-mail."
+        },
+        {
+         "en": "I am currently on holiday and will return to the office on 15 March.",
+         "vi": "Hiện tôi đang đi nghỉ và sẽ trở lại văn phòng vào ngày 15 tháng 3."
+        },
+        {
+         "en": "I will respond to your message as soon as possible after I return.",
+         "vi": "Tôi sẽ trả lời bạn sớm nhất có thể sau khi trở lại."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "If you require general assistance during my absence or have questions about the open position in our sales department, please contact my assistant Sita Viswan at 04 555 0193 or sviswan@hamerkoptech.co.nz.",
+         "vi": "Nếu bạn cần hỗ trợ chung khi tôi vắng mặt hoặc có thắc mắc về vị trí đang tuyển ở phòng kinh doanh, vui lòng liên hệ trợ lý của tôi là Sita Viswan theo số 04 555 0193 hoặc sviswan@hamerkoptech.co.nz."
+        },
+        {
+         "en": "For questions about specific Hamerkoptech software products, contact the customer service department at customerservice@hamerkoptech.co.nz.",
+         "vi": "Nếu có thắc mắc về các sản phẩm phần mềm cụ thể của Hamerkoptech, hãy liên hệ phòng chăm sóc khách hàng tại customerservice@hamerkoptech.co.nz."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Additionally, I am happy to announce that our new graphic design software program will be released on 2 April.",
+         "vi": "Ngoài ra, tôi vui mừng thông báo phần mềm thiết kế đồ họa mới của chúng tôi sẽ ra mắt vào ngày 2 tháng 4."
+        },
+        {
+         "en": "You can read more about the program at Hamerkoptech's newly redesigned Web site, www.hamerkoptech.co.nz.",
+         "vi": "Bạn có thể đọc thêm về phần mềm trên trang web mới được thiết kế lại của Hamerkoptech, www.hamerkoptech.co.nz."
+        },
+        {
+         "en": "There, you may also sign up to receive our weekly newsletter by following the instructions on the home page.",
+         "vi": "Tại đó, bạn cũng có thể đăng ký nhận bản tin hằng tuần của chúng tôi bằng cách làm theo hướng dẫn trên trang chủ."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Sincerely,",
+         "vi": "Trân trọng,"
+        },
+        {
+         "en": "Jan Delpit"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 158,
+     "en": "What is one purpose of the e-mail?",
+     "vi": "Một mục đích của e-mail là gì?",
+     "options": [
+      {
+       "en": "To explain how to use a software program",
+       "vi": "Để giải thích cách dùng một phần mềm"
+      },
+      {
+       "en": "To request Ms. Myo's assistance with a project",
+       "vi": "Để nhờ cô Myo hỗ trợ một dự án"
+      },
+      {
+       "en": "To introduce a new staff member",
+       "vi": "Để giới thiệu một nhân viên mới"
+      },
+      {
+       "en": "To indicate that Mr. Delpit is out of the office",
+       "vi": "Để cho biết ông Delpit không có mặt ở văn phòng"
+      }
+     ]
+    },
+    {
+     "q": 159,
+     "en": "What will happen on April 2?",
+     "vi": "Điều gì sẽ diễn ra vào ngày 2 tháng 4?",
+     "options": [
+      {
+       "en": "A job opening will be filled.",
+       "vi": "Một vị trí trống sẽ có người đảm nhận."
+      },
+      {
+       "en": "A product will be launched.",
+       "vi": "Một sản phẩm sẽ được ra mắt."
+      },
+      {
+       "en": "A client meeting will take place.",
+       "vi": "Một cuộc họp với khách hàng sẽ diễn ra."
+      },
+      {
+       "en": "A Web site redesign will begin.",
+       "vi": "Việc thiết kế lại trang web sẽ bắt đầu."
+      }
+     ]
+    },
+    {
+     "q": 160,
+     "en": "How can people subscribe to a newsletter?",
+     "vi": "Mọi người có thể đăng ký nhận bản tin bằng cách nào?",
+     "options": [
+      {
+       "en": "By calling Ms. Viswan",
+       "vi": "Bằng cách gọi cho cô Viswan"
+      },
+      {
+       "en": "By replying to Mr. Delpit's e-mail",
+       "vi": "Bằng cách trả lời e-mail của ông Delpit"
+      },
+      {
+       "en": "By visiting Hamerkoptech's Web site",
+       "vi": "Bằng cách vào trang web của Hamerkoptech"
+      },
+      {
+       "en": "By contacting the customer service department",
+       "vi": "Bằng cách liên hệ phòng chăm sóc khách hàng"
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 158-160 refer to the following e-mail.",
+    "vi": "Câu 158–160 dựa vào e-mail sau."
+   }
+  },
+  {
+   "id": "161-163",
+   "page": 14,
+   "passages": [
+    {
+     "label": {
+      "en": "Article",
+      "vi": "Bài báo"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Vimalo Brands Enters a New Era",
+         "vi": "Vimalo Brands bước vào kỷ nguyên mới"
+        },
+        {
+         "en": "By Yvette Maurer",
+         "vi": "Tác giả: Yvette Maurer"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "VANCOUVER (2 August)—Vimalo Brands, the large consumer goods company that markets popular nutritional-support and personal-care products, including Powerburst breakfast drinks and Honeysoft soaps and lotions, will soon offer something new for its customers: frozen foods.",
+         "vi": "VANCOUVER (2 tháng 8) — Vimalo Brands, công ty hàng tiêu dùng lớn chuyên bán các sản phẩm bổ sung dinh dưỡng và chăm sóc cá nhân được ưa chuộng, gồm đồ uống bữa sáng Powerburst và xà phòng, sữa dưỡng Honeysoft, sắp mang đến cho khách hàng một thứ mới: thực phẩm đông lạnh."
+        },
+        {
+         "en": "“Our new Nutridinna line is not just about convenience,” CEO Danitza Martens said during a press conference earlier today.",
+         "vi": "“Dòng Nutridinna mới của chúng tôi không chỉ là sự tiện lợi,” giám đốc điều hành Danitza Martens phát biểu trong buổi họp báo hôm nay."
+        },
+        {
+         "en": "“Frozen foods are not a new concept, but our method of flash-freezing fresh produce and meats ensures that our products retain their texture and flavour as well as their healthy vitamins and minerals.",
+         "vi": "“Thực phẩm đông lạnh không phải khái niệm mới, nhưng phương pháp cấp đông nhanh nông sản và thịt tươi của chúng tôi đảm bảo sản phẩm giữ được kết cấu và hương vị, cũng như các vitamin và khoáng chất có lợi."
+        },
+        {
+         "en": "Now our customers can enjoy the convenience of frozen food without sacrificing quality.”",
+         "vi": "Giờ đây khách hàng có thể tận hưởng sự tiện lợi của thực phẩm đông lạnh mà không phải hy sinh chất lượng.”"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Vimalo Brands has partnered with Vancouver-area farms to obtain produce and meat for the Nutridinna line.",
+         "vi": "Vimalo Brands đã hợp tác với các nông trại ở vùng Vancouver để có nông sản và thịt cho dòng Nutridinna."
+        },
+        {
+         "en": "“By keeping our operations local, we avoid shipping delays and can flash-freeze freshly harvested vegetables at their peak of ripeness,” Martens said.",
+         "vi": "“Bằng cách hoạt động ngay tại địa phương, chúng tôi tránh được chậm trễ khi vận chuyển và có thể cấp đông nhanh rau vừa thu hoạch lúc chín tới nhất,” bà Martens nói."
+        },
+        {
+         "en": "“Our customers benefit further, since our products can be kept in the freezer for up to six months.”",
+         "vi": "“Khách hàng còn được lợi hơn nữa, vì sản phẩm của chúng tôi có thể để trong tủ đông đến sáu tháng.”"
+        },
+        {
+         "en": "Nutridinna foods will be available in supermarkets beginning in November.",
+         "vi": "Thực phẩm Nutridinna sẽ có mặt tại các siêu thị từ tháng Mười Một."
+        },
+        {
+         "en": "Frozen fish and other seafood will be added early next year.",
+         "vi": "Cá đông lạnh và các loại hải sản khác sẽ được bổ sung vào đầu năm sau."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 161,
+     "en": "What is one purpose of the article?",
+     "vi": "Một mục đích của bài báo là gì?",
+     "options": [
+      {
+       "en": "To discuss a cooking technique",
+       "vi": "Để bàn về một kỹ thuật nấu ăn"
+      },
+      {
+       "en": "To report on a corporate merger",
+       "vi": "Để đưa tin về một vụ sáp nhập công ty"
+      },
+      {
+       "en": "To announce a new product line",
+       "vi": "Để thông báo một dòng sản phẩm mới"
+      },
+      {
+       "en": "To introduce a recently hired executive",
+       "vi": "Để giới thiệu một lãnh đạo mới được tuyển"
+      }
+     ]
+    },
+    {
+     "q": 162,
+     "en": "The word “just” in paragraph 1, line 8, is closest in meaning to",
+     "vi": "Từ “just” ở đoạn 1, dòng 8 gần nghĩa nhất với",
+     "options": [
+      {
+       "en": "recently",
+       "vi": "gần đây"
+      },
+      {
+       "en": "exactly",
+       "vi": "chính xác"
+      },
+      {
+       "en": "slightly",
+       "vi": "hơi, một chút"
+      },
+      {
+       "en": "only",
+       "vi": "chỉ"
+      }
+     ]
+    },
+    {
+     "q": 163,
+     "en": "What does Ms. Martens suggest about flash-frozen food?",
+     "vi": "Bà Martens cho thấy điều gì về thực phẩm cấp đông nhanh?",
+     "options": [
+      {
+       "en": "It is less expensive than fresh food.",
+       "vi": "Nó rẻ hơn thực phẩm tươi."
+      },
+      {
+       "en": "It is as nutritious as fresh food.",
+       "vi": "Nó bổ dưỡng như thực phẩm tươi."
+      },
+      {
+       "en": "It is as easy to ship as fresh food.",
+       "vi": "Nó dễ vận chuyển như thực phẩm tươi."
+      },
+      {
+       "en": "It is less flavorful than fresh food.",
+       "vi": "Nó kém đậm đà hơn thực phẩm tươi."
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 161-163 refer to the following article.",
+    "vi": "Câu 161–163 dựa vào bài báo sau."
+   }
+  },
+  {
+   "id": "164-167",
+   "page": 15,
+   "passages": [
+    {
+     "label": {
+      "en": "Advertisement",
+      "vi": "Quảng cáo"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Are you ready to work hard as part of a team of like-minded individuals?",
+         "vi": "Bạn đã sẵn sàng làm việc chăm chỉ trong một đội ngũ cùng chí hướng?"
+        },
+        {
+         "en": "Are you willing to put your education, your experience, and your imagination to great use?",
+         "vi": "Bạn có muốn phát huy tối đa học vấn, kinh nghiệm và trí tưởng tượng của mình?"
+        },
+        {
+         "en": "If so, then we have the job for you.",
+         "vi": "Nếu có, chúng tôi có công việc dành cho bạn."
+        },
+        {
+         "en": "Karning Creative Designs is expanding, and with our success comes your opportunity.",
+         "vi": "Karning Creative Designs đang mở rộng, và thành công của chúng tôi mang đến cơ hội cho bạn."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Karning Creative Designs began ten years ago as a two-person operation set up in the home of our current CEO and founder Shirin Navani.",
+         "vi": "Karning Creative Designs khởi đầu cách đây mười năm chỉ với hai người, đặt tại nhà của Shirin Navani, người sáng lập và hiện là giám đốc điều hành."
+        },
+        {
+         "en": "Now located in a beautiful loft in downtown Hollinson, our firm currently employs 25 full-time staff members.",
+         "vi": "Hiện đặt tại một căn gác xép đẹp ở trung tâm Hollinson, công ty chúng tôi có 25 nhân viên toàn thời gian."
+        },
+        {
+         "en": "At Karning, we design paper-based brochures, catalogs, ads, and posters for our clients.",
+         "vi": "Tại Karning, chúng tôi thiết kế tờ giới thiệu, catalô, quảng cáo và áp phích in giấy cho khách hàng."
+        },
+        {
+         "en": "We are currently seeking qualified designers and artists who will shine in a fast-paced, collaborative environment.",
+         "vi": "Chúng tôi đang tìm các nhà thiết kế và họa sĩ có năng lực, có thể tỏa sáng trong môi trường nhịp độ nhanh và đề cao hợp tác."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "The ideal candidate",
+         "vi": "Ứng viên lý tưởng"
+        },
+        {
+         "en": "• Holds a degree in design, advertising, or graphic art—although several years of direct experience may substitute for a degree",
+         "vi": "• Có bằng về thiết kế, quảng cáo hoặc đồ họa, tuy vài năm kinh nghiệm trực tiếp có thể thay cho bằng cấp"
+        },
+        {
+         "en": "• Demonstrates a strong ability to work closely with colleagues",
+         "vi": "• Có khả năng phối hợp chặt chẽ với đồng nghiệp"
+        },
+        {
+         "en": "• Maintains a critical eye for detail and precision",
+         "vi": "• Luôn tinh ý với chi tiết và sự chính xác"
+        },
+        {
+         "en": "• Consistently meets deadlines and can flourish under pressure",
+         "vi": "• Luôn hoàn thành đúng hạn và làm việc tốt dưới áp lực"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Graphic design or related experience is a plus but not strictly necessary.",
+         "vi": "Kinh nghiệm thiết kế đồ họa hoặc liên quan là một lợi thế nhưng không bắt buộc."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "If you are ready to join our team, we want to meet you!",
+         "vi": "Nếu bạn sẵn sàng gia nhập đội ngũ của chúng tôi, chúng tôi muốn gặp bạn!"
+        },
+        {
+         "en": "Contact Salvador Tomassin at 608-555-0144 for further details.",
+         "vi": "Hãy liên hệ Salvador Tomassin theo số 608-555-0144 để biết thêm chi tiết."
+        },
+        {
+         "en": "All applications must be received by March 31.",
+         "vi": "Mọi hồ sơ phải được nhận trước hoặc trong ngày 31 tháng 3."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 164,
+     "en": "According to the advertisement, who most likely is Ms. Navani?",
+     "vi": "Theo quảng cáo, cô Navani có thể là ai?",
+     "options": [
+      {
+       "en": "A Karning Creative Designs client",
+       "vi": "Một khách hàng của Karning Creative Designs"
+      },
+      {
+       "en": "A business owner",
+       "vi": "Một chủ doanh nghiệp"
+      },
+      {
+       "en": "A photographer",
+       "vi": "Một nhiếp ảnh gia"
+      },
+      {
+       "en": "A real estate agent",
+       "vi": "Một nhân viên bất động sản"
+      }
+     ]
+    },
+    {
+     "q": 165,
+     "en": "What is indicated about Karning Creative Designs?",
+     "vi": "Điều gì được cho biết về Karning Creative Designs?",
+     "options": [
+      {
+       "en": "Its primary focus is Web design.",
+       "vi": "Công ty chủ yếu tập trung vào thiết kế web."
+      },
+      {
+       "en": "It initially employed two people.",
+       "vi": "Ban đầu công ty chỉ có hai người làm việc."
+      },
+      {
+       "en": "It was founded by Mr. Tomassin.",
+       "vi": "Công ty do ông Tomassin thành lập."
+      },
+      {
+       "en": "Its staff are permitted to work from home.",
+       "vi": "Nhân viên công ty được phép làm việc tại nhà."
+      }
+     ]
+    },
+    {
+     "q": 166,
+     "en": "What is required of job applicants?",
+     "vi": "Người xin việc phải đáp ứng yêu cầu nào?",
+     "options": [
+      {
+       "en": "Skill in working with others",
+       "vi": "Kỹ năng làm việc với người khác"
+      },
+      {
+       "en": "Previous design experience",
+       "vi": "Kinh nghiệm thiết kế trước đó"
+      },
+      {
+       "en": "A willingness to work on weekends",
+       "vi": "Sẵn sàng làm việc cuối tuần"
+      },
+      {
+       "en": "An ability to use certain software applications",
+       "vi": "Khả năng sử dụng một số phần mềm nhất định"
+      }
+     ]
+    },
+    {
+     "q": 167,
+     "en": "What will happen on March 31?",
+     "vi": "Điều gì sẽ diễn ra vào ngày 31 tháng 3?",
+     "options": [
+      {
+       "en": "A project will begin.",
+       "vi": "Một dự án sẽ bắt đầu."
+      },
+      {
+       "en": "A deadline will occur.",
+       "vi": "Sẽ đến một hạn chót."
+      },
+      {
+       "en": "A graphic designer will relocate.",
+       "vi": "Một nhà thiết kế đồ họa sẽ chuyển chỗ."
+      },
+      {
+       "en": "An application form will be made available.",
+       "vi": "Một mẫu đơn ứng tuyển sẽ được cung cấp."
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 164-167 refer to the following advertisement.",
+    "vi": "Câu 164–167 dựa vào quảng cáo sau."
+   }
+  },
+  {
+   "id": "168-171",
+   "page": 16,
+   "passages": [
+    {
+     "label": {
+      "en": "Article",
+      "vi": "Bài báo"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "NEW HAVEN (June 1)—Marco's Italian Restaurant on Frontage Road will be reopening in late June.",
+         "vi": "NEW HAVEN (1 tháng 6) — Nhà hàng Marco's Italian Restaurant trên đường Frontage sẽ mở cửa trở lại vào cuối tháng Sáu."
+        },
+        {
+         "en": "It closed three months ago after a water leak caused extensive damage to the kitchen.",
+         "vi": "Nhà hàng đóng cửa ba tháng trước sau khi rò rỉ nước gây hư hại nặng cho nhà bếp."
+        },
+        {
+         "en": "A significant amount of work needed to be done in the kitchen and dining areas. — [1] —.",
+         "vi": "Khu bếp và khu ăn uống cần sửa chữa rất nhiều. — [1] —."
+        },
+        {
+         "en": "The restaurant will accommodate larger parties when it reopens.",
+         "vi": "Khi mở cửa lại, nhà hàng sẽ phục vụ được những nhóm khách đông hơn."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "During the past three months, many of the restaurant's employees were able to work at Marco's Italian Market, which is located on the opposite side of the street. — [2] —.",
+         "vi": "Trong ba tháng qua, nhiều nhân viên nhà hàng đã có thể làm việc tại Marco's Italian Market, nằm ở phía đối diện con đường. — [2] —."
+        },
+        {
+         "en": "“The leak happened right before the market's busy season started,” said Tom Marco, who owns both businesses.",
+         "vi": "“Vụ rò rỉ xảy ra ngay trước khi mùa cao điểm của cửa hàng bắt đầu,” Tom Marco, chủ của cả hai cơ sở, cho biết."
+        },
+        {
+         "en": "“We needed to add staff there temporarily, and I was happy to keep my restaurant crew employed.”",
+         "vi": "“Chúng tôi cần tạm thời bổ sung nhân viên ở đó, và tôi mừng vì giữ được việc làm cho đội ngũ nhà hàng.”"
+        },
+        {
+         "en": "Most of those employees have now returned to work in the restaurant. — [3] —.",
+         "vi": "Phần lớn những nhân viên đó nay đã trở lại làm việc ở nhà hàng. — [3] —."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Mr. Marco has planned a grand reopening for June 25.",
+         "vi": "Ông Marco đã lên kế hoạch cho lễ mở cửa trở lại vào ngày 25 tháng 6."
+        },
+        {
+         "en": "Guests will enjoy live music and a new tasting menu. — [4] —.",
+         "vi": "Khách sẽ được thưởng thức nhạc sống và thực đơn nếm thử mới. — [4] —."
+        },
+        {
+         "en": "Reservations are required for the day of the celebration and can be made by calling 203-555-0124.",
+         "vi": "Cần đặt chỗ trước cho ngày lễ, bằng cách gọi số 203-555-0124."
+        },
+        {
+         "en": "“We are excited to be able to prepare our traditional dishes and welcome the community back again,” stated Mr. Marco.",
+         "vi": "“Chúng tôi rất háo hức được nấu những món truyền thống của mình và chào đón cộng đồng trở lại,” ông Marco phát biểu."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 168,
+     "en": "What does the article mention about Marco's Italian Restaurant?",
+     "vi": "Bài báo nhắc đến điều gì về Marco's Italian Restaurant?",
+     "options": [
+      {
+       "en": "It is the oldest restaurant in New Haven.",
+       "vi": "Đây là nhà hàng lâu đời nhất ở New Haven."
+      },
+      {
+       "en": "It is looking for a chef who can cook traditional dishes.",
+       "vi": "Nhà hàng đang tìm đầu bếp biết nấu món truyền thống."
+      },
+      {
+       "en": "It needed major renovations.",
+       "vi": "Nhà hàng cần cải tạo lớn."
+      },
+      {
+       "en": "It opened in a new location.",
+       "vi": "Nhà hàng đã mở ở địa điểm mới."
+      }
+     ]
+    },
+    {
+     "q": 169,
+     "en": "What is indicated about Marco's Italian Market?",
+     "vi": "Điều gì được cho biết về Marco's Italian Market?",
+     "options": [
+      {
+       "en": "It supplies ingredients to Marco's Italian Restaurant.",
+       "vi": "Nơi này cung cấp nguyên liệu cho Marco's Italian Restaurant."
+      },
+      {
+       "en": "It occasionally hires temporary workers.",
+       "vi": "Nơi này đôi khi thuê nhân viên tạm thời."
+      },
+      {
+       "en": "It is scheduled to close in three months.",
+       "vi": "Nơi này dự kiến đóng cửa sau ba tháng nữa."
+      },
+      {
+       "en": "It is located next door to Marco's Italian Restaurant.",
+       "vi": "Nơi này nằm ngay cạnh Marco's Italian Restaurant."
+      }
+     ]
+    },
+    {
+     "q": 170,
+     "en": "What will happen during the event on June 25?",
+     "vi": "Điều gì sẽ diễn ra trong sự kiện ngày 25 tháng 6?",
+     "options": [
+      {
+       "en": "The restaurant will reduce its menu prices.",
+       "vi": "Nhà hàng sẽ giảm giá thực đơn."
+      },
+      {
+       "en": "The restaurant will offer special menu items.",
+       "vi": "Nhà hàng sẽ phục vụ các món đặc biệt trong thực đơn."
+      },
+      {
+       "en": "Mr. Marco will celebrate his retirement.",
+       "vi": "Ông Marco sẽ ăn mừng việc nghỉ hưu."
+      },
+      {
+       "en": "The New Haven business community will honor Mr. Marco.",
+       "vi": "Giới kinh doanh New Haven sẽ vinh danh ông Marco."
+      }
+     ]
+    },
+    {
+     "q": 171,
+     "en": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? “During repairs, some additional dining space was added.”",
+     "vi": "Câu sau phù hợp nhất với vị trí nào trong các vị trí [1], [2], [3] và [4]? “Trong lúc sửa chữa, nhà hàng đã mở thêm không gian ăn uống.”",
+     "options": [
+      {
+       "en": "[1]"
+      },
+      {
+       "en": "[2]"
+      },
+      {
+       "en": "[3]"
+      },
+      {
+       "en": "[4]"
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 168-171 refer to the following article.",
+    "vi": "Câu 168–171 dựa vào bài báo sau."
+   }
+  },
+  {
+   "id": "172-175",
+   "page": 17,
+   "passages": [
+    {
+     "label": {
+      "en": "Online chat",
+      "vi": "Trò chuyện trực tuyến"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Marlys Barry (10:17 A.M.)"
+        },
+        {
+         "en": "This is Ms. Barry from the data analysis department.",
+         "vi": "Tôi là Barry ở phòng phân tích dữ liệu."
+        },
+        {
+         "en": "I have included my colleague, Ms. Choi.",
+         "vi": "Tôi đã thêm đồng nghiệp của tôi, cô Choi, vào cuộc trò chuyện."
+        },
+        {
+         "en": "We're contacting you about your data request for the e-mail addresses of all account holders, sorted by age.",
+         "vi": "Chúng tôi liên hệ về yêu cầu dữ liệu của anh: địa chỉ e-mail của tất cả chủ tài khoản, sắp xếp theo độ tuổi."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Alexander Kubelski (10:17 A.M.)"
+        },
+        {
+         "en": "Yes, how soon can you complete the request?",
+         "vi": "Vâng, bao lâu nữa các chị xử lý xong yêu cầu?"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Marlys Barry (10:18 A.M.)"
+        },
+        {
+         "en": "I have a question for you first.",
+         "vi": "Trước hết tôi có một câu hỏi."
+        },
+        {
+         "en": "Do you really need the e-mail addresses of all account holders? That would be a huge file.",
+         "vi": "Anh có thật sự cần địa chỉ e-mail của tất cả chủ tài khoản không? Tệp đó sẽ rất lớn."
+        },
+        {
+         "en": "Or do you need the e-mail addresses of account holders only within a certain age-group?",
+         "vi": "Hay anh chỉ cần địa chỉ e-mail của chủ tài khoản trong một nhóm tuổi nhất định?"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Alexander Kubelski (10:19 A.M.)"
+        },
+        {
+         "en": "I see what you mean.",
+         "vi": "Tôi hiểu ý chị."
+        },
+        {
+         "en": "I want to e-mail account holders aged 55 to 65 to invite them to meet with a retirement planning expert.",
+         "vi": "Tôi muốn gửi e-mail cho chủ tài khoản từ 55 đến 65 tuổi để mời họ gặp chuyên gia lập kế hoạch nghỉ hưu."
+        },
+        {
+         "en": "Do I have to submit a new project request form?",
+         "vi": "Tôi có phải nộp mẫu yêu cầu dự án mới không?"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Bora Choi (10:21 A.M.)"
+        },
+        {
+         "en": "That's not necessary, Mr. Kubelski.",
+         "vi": "Không cần đâu, anh Kubelski."
+        },
+        {
+         "en": "We can update your current request form for you.",
+         "vi": "Chúng tôi có thể cập nhật mẫu yêu cầu hiện tại giúp anh."
+        },
+        {
+         "en": "You do not want to lose your place in the queue.",
+         "vi": "Anh đâu muốn mất chỗ trong hàng chờ."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Alexander Kubelski (10:21 A.M.)"
+        },
+        {
+         "en": "Great, thank you! Is it possible for you to get me that list right away?",
+         "vi": "Tuyệt, cảm ơn chị! Chị có thể gửi tôi danh sách đó ngay được không?"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Marlys Barry (10:22 A.M.)"
+        },
+        {
+         "en": "There are several projects ahead of yours.",
+         "vi": "Có vài dự án xếp trước dự án của anh."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Alexander Kubelski (10:23 A.M.)"
+        },
+        {
+         "en": "I was hoping to send out the e-mail invitations tomorrow.",
+         "vi": "Tôi đang mong gửi được thư mời qua e-mail vào ngày mai."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Marlys Barry (10:24 A.M.)"
+        },
+        {
+         "en": "We will get to it as soon as we can.",
+         "vi": "Chúng tôi sẽ làm sớm nhất có thể."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 172,
+     "en": "Why did Ms. Barry begin an online chat with Mr. Kubelski?",
+     "vi": "Tại sao cô Barry bắt đầu trò chuyện trực tuyến với anh Kubelski?",
+     "options": [
+      {
+       "en": "To refer him to a different department",
+       "vi": "Để giới thiệu anh ấy sang phòng khác"
+      },
+      {
+       "en": "To decline an invitation",
+       "vi": "Để từ chối một lời mời"
+      },
+      {
+       "en": "To issue an apology",
+       "vi": "Để đưa ra lời xin lỗi"
+      },
+      {
+       "en": "To ask for clarification about a request",
+       "vi": "Để hỏi cho rõ về một yêu cầu"
+      }
+     ]
+    },
+    {
+     "q": 173,
+     "en": "Who will receive an e-mail from Mr. Kubelski?",
+     "vi": "Ai sẽ nhận e-mail từ anh Kubelski?",
+     "options": [
+      {
+       "en": "Account holders in one age-group",
+       "vi": "Các chủ tài khoản trong một nhóm tuổi"
+      },
+      {
+       "en": "Data analysis team members",
+       "vi": "Các thành viên nhóm phân tích dữ liệu"
+      },
+      {
+       "en": "Financial planners",
+       "vi": "Các chuyên viên hoạch định tài chính"
+      },
+      {
+       "en": "All Mr. Kubelski's clients",
+       "vi": "Tất cả khách hàng của anh Kubelski"
+      }
+     ]
+    },
+    {
+     "q": 174,
+     "en": "What does Ms. Choi offer to do?",
+     "vi": "Cô Choi đề nghị làm gì?",
+     "options": [
+      {
+       "en": "Write an e-mail",
+       "vi": "Viết một e-mail"
+      },
+      {
+       "en": "Make a change to a form",
+       "vi": "Sửa một mẫu đơn"
+      },
+      {
+       "en": "Open an account",
+       "vi": "Mở một tài khoản"
+      },
+      {
+       "en": "Revise a policy",
+       "vi": "Sửa đổi một chính sách"
+      }
+     ]
+    },
+    {
+     "q": 175,
+     "en": "At 10:22 A.M., what does Ms. Barry most likely mean when she writes, “There are several projects ahead of yours”?",
+     "vi": "Lúc 10:22 sáng, cô Barry có thể có ý gì khi viết “Có vài dự án xếp trước dự án của anh”?",
+     "options": [
+      {
+       "en": "Ms. Barry will move Mr. Kubelski's request to the end of the queue.",
+       "vi": "Cô Barry sẽ chuyển yêu cầu của anh Kubelski xuống cuối hàng chờ."
+      },
+      {
+       "en": "Ms. Barry will not be able to send out the invitations for Mr. Kubelski.",
+       "vi": "Cô Barry sẽ không thể gửi thư mời giúp anh Kubelski."
+      },
+      {
+       "en": "Mr. Kubelski's request will not be the first job Ms. Barry completes.",
+       "vi": "Yêu cầu của anh Kubelski sẽ không phải việc đầu tiên cô Barry hoàn thành."
+      },
+      {
+       "en": "Mr. Kubelski will need to assist with other projects first.",
+       "vi": "Trước hết anh Kubelski sẽ cần hỗ trợ các dự án khác."
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 172-175 refer to the following online chat discussion.",
+    "vi": "Câu 172–175 dựa vào cuộc trò chuyện trực tuyến sau."
+   }
+  },
+  {
+   "id": "176-180",
+   "page": 19,
+   "passages": [
+    {
+     "label": {
+      "en": "Article",
+      "vi": "Bài viết"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Tips for designing a Web site for a food-truck business",
+         "vi": "Mẹo thiết kế trang web cho xe bán đồ ăn lưu động"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Owners of food trucks move from place to place, within and between cities, as they carry out their business, so they often rely on word of mouth or social media to attract customers.",
+         "vi": "Chủ xe bán đồ ăn di chuyển từ nơi này sang nơi khác, trong một thành phố và giữa các thành phố, để buôn bán, nên họ thường dựa vào truyền miệng hoặc mạng xã hội để thu hút khách."
+        },
+        {
+         "en": "As a result, they may not build a Web site of their own.",
+         "vi": "Vì vậy, có thể họ không lập trang web riêng."
+        },
+        {
+         "en": "But in fact, by the very nature of their business, it is crucial that food truck owners have a fixed place for the public to learn about them, order from them, contact them, etc.",
+         "vi": "Nhưng thật ra, chính vì đặc thù kinh doanh, chủ xe bán đồ ăn rất cần một nơi cố định để công chúng tìm hiểu, đặt món, liên hệ với họ, v.v."
+        },
+        {
+         "en": "Furthermore, market research shows that a Web site can help build a loyal customer base.",
+         "vi": "Hơn nữa, nghiên cứu thị trường cho thấy trang web có thể giúp xây dựng lượng khách hàng trung thành."
+        },
+        {
+         "en": "So, here are some tips for developing a great Web site for your food truck.",
+         "vi": "Vì vậy, đây là vài mẹo để làm một trang web tuyệt vời cho xe bán đồ ăn của bạn."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "The Home page should have bold graphics with your food truck's name.",
+         "vi": "Trang chủ nên có hình ảnh nổi bật kèm tên xe của bạn."
+        },
+        {
+         "en": "The text must prominently display key information, such as your truck's locations and operating hours.",
+         "vi": "Phần chữ phải làm nổi bật thông tin quan trọng như địa điểm xe đỗ và giờ hoạt động."
+        },
+        {
+         "en": "Online forms with fields to fill out, such as reservation requests for special events or services, give new visitors too much visual information.",
+         "vi": "Các biểu mẫu trực tuyến có nhiều ô cần điền, như yêu cầu đặt chỗ cho sự kiện hoặc dịch vụ đặc biệt, khiến người mới vào bị rối mắt vì quá nhiều thông tin."
+        },
+        {
+         "en": "They are better incorporated as links or pop-up windows.",
+         "vi": "Tốt hơn nên đưa chúng vào dưới dạng đường dẫn hoặc cửa sổ bật lên."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "The Food Menu page needs attractive, high-definition images along with vivid and precise text that describes each menu item in detail.",
+         "vi": "Trang Thực đơn cần hình ảnh hấp dẫn, độ nét cao cùng phần chữ sinh động, chính xác mô tả chi tiết từng món."
+        },
+        {
+         "en": "Remember that your photos should be big enough to look appealing on larger computer monitors.",
+         "vi": "Hãy nhớ ảnh phải đủ lớn để trông hấp dẫn trên màn hình máy tính cỡ lớn."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "The About Us page should include some text explaining your food truck's theme and concept, and some biographical data detailing your background in the food industry.",
+         "vi": "Trang Giới thiệu nên có phần giải thích chủ đề và ý tưởng của xe, cùng vài thông tin tiểu sử nói rõ kinh nghiệm của bạn trong ngành ẩm thực."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "The News page can include text informing visitors about seasonal food items and upcoming promotions or special events such as food festivals.",
+         "vi": "Trang Tin tức có thể thông báo cho người xem về các món theo mùa và các đợt khuyến mãi sắp tới hoặc sự kiện đặc biệt như lễ hội ẩm thực."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "E-mail"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "To: Doug Abruzzo <dabruzzo@dzacreative.com>"
+        },
+        {
+         "en": "From: Ed Vale <evale@saffronmail.com>"
+        },
+        {
+         "en": "Date: March 29",
+         "vi": "Ngày: 29 tháng 3"
+        },
+        {
+         "en": "Subject: Feedback",
+         "vi": "Tiêu đề: Phản hồi"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Dear Mr. Abruzzo,",
+         "vi": "Kính gửi ông Abruzzo,"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Thank you again for creating the prototype Web site for my food-truck business.",
+         "vi": "Một lần nữa cảm ơn ông đã tạo trang web mẫu cho xe bán đồ ăn của tôi."
+        },
+        {
+         "en": "I just wanted to reiterate that it has gotten positive feedback from customers who have tested it.",
+         "vi": "Tôi chỉ muốn nhắc lại rằng trang web đã nhận được phản hồi tích cực từ những khách hàng dùng thử."
+        },
+        {
+         "en": "I am so glad we followed the advice in that article you sent me about Web site design for food trucks!",
+         "vi": "Tôi rất mừng vì chúng ta đã làm theo lời khuyên trong bài viết ông gửi tôi về thiết kế trang web cho xe bán đồ ăn!"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "As we discussed in our phone call yesterday, we will move forward with the prototype Web site and launch it as the official site on April 5.",
+         "vi": "Như đã trao đổi qua điện thoại hôm qua, chúng ta sẽ tiếp tục với trang web mẫu và ra mắt nó làm trang chính thức vào ngày 5 tháng 4."
+        },
+        {
+         "en": "However, I still do not see the information I sent about our new promotion that will begin in mid-April, a free dessert with any sandwich purchase.",
+         "vi": "Tuy nhiên, tôi vẫn chưa thấy thông tin tôi đã gửi về chương trình khuyến mãi mới bắt đầu giữa tháng Tư: tặng món tráng miệng khi mua bất kỳ bánh sandwich nào."
+        },
+        {
+         "en": "Please be sure to add this important information before we launch the site.",
+         "vi": "Ông nhớ bổ sung thông tin quan trọng này trước khi chúng ta ra mắt trang web."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Regards,",
+         "vi": "Trân trọng,"
+        },
+        {
+         "en": "Ed"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 176,
+     "en": "According to the article, what is one way that food truck owners traditionally attract customers?",
+     "vi": "Theo bài viết, một cách mà chủ xe bán đồ ăn thường dùng để thu hút khách là gì?",
+     "options": [
+      {
+       "en": "By word of mouth",
+       "vi": "Bằng truyền miệng"
+      },
+      {
+       "en": "From highway billboards",
+       "vi": "Từ biển quảng cáo trên đường cao tốc"
+      },
+      {
+       "en": "Through newspaper advertisements",
+       "vi": "Qua quảng cáo trên báo"
+      },
+      {
+       "en": "From signs at food festivals",
+       "vi": "Từ biển hiệu tại các lễ hội ẩm thực"
+      }
+     ]
+    },
+    {
+     "q": 177,
+     "en": "According to the article, what information does not need to appear on the Home page?",
+     "vi": "Theo bài viết, thông tin nào không cần xuất hiện trên Trang chủ?",
+     "options": [
+      {
+       "en": "Truck locations",
+       "vi": "Địa điểm xe đỗ"
+      },
+      {
+       "en": "Hours of operation",
+       "vi": "Giờ hoạt động"
+      },
+      {
+       "en": "Company name",
+       "vi": "Tên công ty"
+      },
+      {
+       "en": "Seasonal food items",
+       "vi": "Các món theo mùa"
+      }
+     ]
+    },
+    {
+     "q": 178,
+     "en": "In what field does Mr. Abruzzo most likely work?",
+     "vi": "Ông Abruzzo có thể làm trong lĩnh vực nào?",
+     "options": [
+      {
+       "en": "Market research",
+       "vi": "Nghiên cứu thị trường"
+      },
+      {
+       "en": "Catering",
+       "vi": "Dịch vụ tiệc"
+      },
+      {
+       "en": "Web design",
+       "vi": "Thiết kế web"
+      },
+      {
+       "en": "Package delivery",
+       "vi": "Giao hàng"
+      }
+     ]
+    },
+    {
+     "q": 179,
+     "en": "In which section of the Web site will information most likely be added?",
+     "vi": "Thông tin có thể sẽ được bổ sung vào phần nào của trang web?",
+     "options": [
+      {
+       "en": "The Home page",
+       "vi": "Trang chủ"
+      },
+      {
+       "en": "The Food Menu page",
+       "vi": "Trang Thực đơn"
+      },
+      {
+       "en": "The About Us page",
+       "vi": "Trang Giới thiệu"
+      },
+      {
+       "en": "The News page",
+       "vi": "Trang Tin tức"
+      }
+     ]
+    },
+    {
+     "q": 180,
+     "en": "According to the e-mail, when will the Web site launch?",
+     "vi": "Theo e-mail, khi nào trang web sẽ ra mắt?",
+     "options": [
+      {
+       "en": "On March 28",
+       "vi": "Ngày 28 tháng 3"
+      },
+      {
+       "en": "On March 29",
+       "vi": "Ngày 29 tháng 3"
+      },
+      {
+       "en": "On April 5",
+       "vi": "Ngày 5 tháng 4"
+      },
+      {
+       "en": "On April 15",
+       "vi": "Ngày 15 tháng 4"
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 176-180 refer to the following article and e-mail.",
+    "vi": "Câu 176–180 dựa vào bài viết và e-mail sau."
+   }
+  },
+  {
+   "id": "181-185",
+   "page": 21,
+   "passages": [
+    {
+     "label": {
+      "en": "E-mail"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "To: Manny Green <mgreen@rhba.com>"
+        },
+        {
+         "en": "From: John LaRose <jlarose@rilamore.edu>"
+        },
+        {
+         "en": "Date: May 18",
+         "vi": "Ngày: 18 tháng 5"
+        },
+        {
+         "en": "Subject: Drilling notice",
+         "vi": "Tiêu đề: Thông báo khoan"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Dear Mr. Green:",
+         "vi": "Kính gửi ông Green:"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "As a courtesy, I am writing to you at the Red Hills Business Association, asking you to help me get the word out to your membership.",
+         "vi": "Để giữ phép lịch sự, tôi viết thư cho ông tại Hiệp hội Doanh nghiệp Red Hills, nhờ ông giúp tôi thông báo đến các hội viên."
+        },
+        {
+         "en": "It was announced in last month's Daily Gazette that Rilamore University is moving forward with its Net Zero Initiative.",
+         "vi": "Tờ Daily Gazette tháng trước đã đăng tin Đại học Rilamore đang triển khai Sáng kiến Net Zero."
+        },
+        {
+         "en": "Within three years, we expect to have geothermal wells installed and operational for the heating and cooling of our entire campus.",
+         "vi": "Trong vòng ba năm, chúng tôi dự kiến sẽ lắp đặt và vận hành các giếng địa nhiệt để sưởi ấm và làm mát toàn bộ khuôn viên trường."
+        },
+        {
+         "en": "Limiting the institution's reliance on fossil fuels has long been a goal, and the new system is a significant step toward achieving that goal.",
+         "vi": "Hạn chế sự phụ thuộc của trường vào nhiên liệu hóa thạch từ lâu đã là một mục tiêu, và hệ thống mới là bước tiến quan trọng để đạt mục tiêu đó."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Over the next month, we will conduct test drilling in several campus locations.",
+         "vi": "Trong tháng tới, chúng tôi sẽ tiến hành khoan thử nghiệm ở vài vị trí trong khuôn viên."
+        },
+        {
+         "en": "If all goes according to schedule, the crew will be drilling adjacent to the Red Hills Business District and Oak Street Apartments starting Wednesday, June 5.",
+         "vi": "Nếu mọi việc đúng kế hoạch, đội thi công sẽ khoan cạnh Khu thương mại Red Hills và chung cư Oak Street từ thứ Tư, ngày 5 tháng 6."
+        },
+        {
+         "en": "We want to tell business owners and residents near the campus to expect a higher-than-usual noise level during the two weeks we estimate it will take to complete the work.",
+         "vi": "Chúng tôi muốn báo trước cho các chủ doanh nghiệp và cư dân gần trường rằng tiếng ồn sẽ lớn hơn bình thường trong khoảng hai tuần chúng tôi dự kiến để hoàn thành công việc."
+        },
+        {
+         "en": "The work hours for the drilling crew are 10 A.M. to 3 P.M. each day, Monday through Friday.",
+         "vi": "Giờ làm việc của đội khoan là từ 10 giờ sáng đến 3 giờ chiều mỗi ngày, từ thứ Hai đến thứ Sáu."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "We apologize in advance for the inconvenience this may cause to our neighbors.",
+         "vi": "Chúng tôi xin lỗi trước vì sự bất tiện có thể gây ra cho những người xung quanh."
+        },
+        {
+         "en": "Any questions or concerns should be directed to me at 813-555-0123.",
+         "vi": "Mọi thắc mắc hoặc lo ngại xin gửi đến tôi theo số 813-555-0123."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "John LaRose"
+        },
+        {
+         "en": "Community Liaison, Rilamore University Office of Communications",
+         "vi": "Phụ trách quan hệ cộng đồng, Văn phòng Truyền thông Đại học Rilamore"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Press release",
+      "vi": "Thông cáo báo chí"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "FOR IMMEDIATE RELEASE",
+         "vi": "CÔNG BỐ NGAY"
+        },
+        {
+         "en": "Contact: Manny Green, mgreen@rhba.com",
+         "vi": "Liên hệ: Manny Green, mgreen@rhba.com"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "RED HILLS (May 25)—The Red Hills Business Association is shifting the dates of its much-anticipated Lunch Hour Concert Series.",
+         "vi": "RED HILLS (25 tháng 5) — Hiệp hội Doanh nghiệp Red Hills đổi ngày tổ chức chuỗi Hòa nhạc Giờ trưa được mong đợi."
+        },
+        {
+         "en": "Normally presented each Thursday in June, the four free concerts will instead take place each Thursday in July.",
+         "vi": "Thường diễn ra vào mỗi thứ Năm trong tháng Sáu, bốn buổi hòa nhạc miễn phí sẽ chuyển sang mỗi thứ Năm trong tháng Bảy."
+        },
+        {
+         "en": "The lineup of artists remains unchanged—the Jaystone Jazz Trio will open the series on July 4, followed on successive Thursdays by Joss and the Jaybirds, Ray Starform, and the Barklay Bass Quintet.",
+         "vi": "Danh sách nghệ sĩ không thay đổi: Jaystone Jazz Trio sẽ mở màn ngày 4 tháng 7, tiếp theo vào các thứ Năm sau đó là Joss and the Jaybirds, Ray Starform và Barklay Bass Quintet."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "As usual, all three blocks of Oak Street will be closed to traffic, restaurants will serve lunch at outdoor tables, and local arts-and-crafts vendors will display their work on the lawn of the Cultural Center.",
+         "vi": "Như thường lệ, cả ba dãy phố trên đường Oak sẽ cấm xe, các nhà hàng phục vụ bữa trưa ở bàn ngoài trời, và những người bán đồ thủ công mỹ nghệ địa phương sẽ trưng bày sản phẩm trên bãi cỏ của Trung tâm Văn hóa."
+        },
+        {
+         "en": "It is a beautiful celebration in the heart of a popular Red Hills neighborhood.",
+         "vi": "Đây là một lễ hội tuyệt đẹp giữa lòng một khu phố được yêu thích của Red Hills."
+        },
+        {
+         "en": "We hope to see you there!",
+         "vi": "Hy vọng được gặp quý vị ở đó!"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 181,
+     "en": "What is indicated about the Net Zero Initiative?",
+     "vi": "Điều gì được cho biết về Sáng kiến Net Zero?",
+     "options": [
+      {
+       "en": "It is being funded by the Red Hills Business Association.",
+       "vi": "Sáng kiến được Hiệp hội Doanh nghiệp Red Hills tài trợ."
+      },
+      {
+       "en": "It was inspired by similar initiatives in other cities.",
+       "vi": "Sáng kiến lấy cảm hứng từ các sáng kiến tương tự ở thành phố khác."
+      },
+      {
+       "en": "It will use geothermal energy to power a city.",
+       "vi": "Sáng kiến sẽ dùng năng lượng địa nhiệt để cấp điện cho một thành phố."
+      },
+      {
+       "en": "It will change the way an institution heats its buildings.",
+       "vi": "Sáng kiến sẽ thay đổi cách một tổ chức sưởi ấm các tòa nhà của mình."
+      }
+     ]
+    },
+    {
+     "q": 182,
+     "en": "In the e-mail, the word “conduct” in paragraph 2, line 1, is closest in meaning to",
+     "vi": "Trong e-mail, từ “conduct” ở đoạn 2, dòng 1 gần nghĩa nhất với",
+     "options": [
+      {
+       "en": "behave",
+       "vi": "cư xử"
+      },
+      {
+       "en": "accompany",
+       "vi": "đi cùng"
+      },
+      {
+       "en": "transmit",
+       "vi": "truyền"
+      },
+      {
+       "en": "carry out",
+       "vi": "tiến hành"
+      }
+     ]
+    },
+    {
+     "q": 183,
+     "en": "What can be concluded about the Red Hills Business District?",
+     "vi": "Có thể kết luận gì về Khu thương mại Red Hills?",
+     "options": [
+      {
+       "en": "It is located near a university campus.",
+       "vi": "Khu này nằm gần khuôn viên một trường đại học."
+      },
+      {
+       "en": "It hosts an arts festival every July.",
+       "vi": "Khu này tổ chức lễ hội nghệ thuật vào mỗi tháng Bảy."
+      },
+      {
+       "en": "It includes the Oak Street Apartments.",
+       "vi": "Khu này bao gồm chung cư Oak Street."
+      },
+      {
+       "en": "It is home to the offices of the Daily Gazette.",
+       "vi": "Khu này là nơi đặt văn phòng của tờ Daily Gazette."
+      }
+     ]
+    },
+    {
+     "q": 184,
+     "en": "Why most likely did the Red Hills Business Association change the dates of its concert series?",
+     "vi": "Tại sao Hiệp hội Doanh nghiệp Red Hills có thể đã đổi ngày chuỗi hòa nhạc?",
+     "options": [
+      {
+       "en": "To take advantage of a new power source",
+       "vi": "Để tận dụng nguồn năng lượng mới"
+      },
+      {
+       "en": "To accommodate students' schedules",
+       "vi": "Để phù hợp với lịch của sinh viên"
+      },
+      {
+       "en": "To avoid noise from nearby construction",
+       "vi": "Để tránh tiếng ồn từ công trình gần đó"
+      },
+      {
+       "en": "To prevent a conflict with a similar event",
+       "vi": "Để tránh trùng với một sự kiện tương tự"
+      }
+     ]
+    },
+    {
+     "q": 185,
+     "en": "What is mentioned in the press release about the Cultural Center?",
+     "vi": "Thông cáo báo chí nhắc đến điều gì về Trung tâm Văn hóa?",
+     "options": [
+      {
+       "en": "It will provide lunch for musicians.",
+       "vi": "Nơi này sẽ cung cấp bữa trưa cho các nhạc công."
+      },
+      {
+       "en": "It will have artwork for sale on its property.",
+       "vi": "Khuôn viên nơi này sẽ có tác phẩm nghệ thuật được bày bán."
+      },
+      {
+       "en": "It will offer arts-and-crafts workshops.",
+       "vi": "Nơi này sẽ tổ chức các buổi hướng dẫn làm đồ thủ công."
+      },
+      {
+       "en": "It will provide the stage for performers.",
+       "vi": "Nơi này sẽ cung cấp sân khấu cho người biểu diễn."
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 181-185 refer to the following e-mail and press release.",
+    "vi": "Câu 181–185 dựa vào e-mail và thông cáo báo chí sau."
+   }
+  },
+  {
+   "id": "186-190",
+   "page": 23,
+   "passages": [
+    {
+     "label": {
+      "en": "Advertisement",
+      "vi": "Quảng cáo"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Lawal Home Service: Serving Southern California for over 40 years",
+         "vi": "Lawal Home Service: Phục vụ Nam California hơn 40 năm"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Lawal Home Service provides roofing and solar solutions for Southern California residents in Inglewood and the surrounding areas.",
+         "vi": "Lawal Home Service cung cấp giải pháp mái nhà và điện mặt trời cho cư dân Nam California ở Inglewood và các vùng lân cận."
+        },
+        {
+         "en": "In addition to roof replacement, we offer a wide array of services, from attic insulation and gutter restoration to fixing leaks and installing solar panels.",
+         "vi": "Ngoài thay mái, chúng tôi có nhiều dịch vụ, từ cách nhiệt gác mái, phục hồi máng xối đến sửa chỗ dột và lắp tấm pin mặt trời."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Lawal Home Service prides itself on transparent communication and attention to detail.",
+         "vi": "Lawal Home Service tự hào về sự trao đổi minh bạch và chú ý đến từng chi tiết."
+        },
+        {
+         "en": "Our project supervisors are always on-site to answer client questions, provide updates, and ensure a safe and clean worksite.",
+         "vi": "Giám sát dự án của chúng tôi luôn có mặt tại chỗ để trả lời thắc mắc của khách, cập nhật tình hình và đảm bảo công trường an toàn, sạch sẽ."
+        },
+        {
+         "en": "To request a free roofing diagnosis, visit www.lawalhomeservice.com or call our booking agent at 310-555-0108.",
+         "vi": "Để yêu cầu kiểm tra mái miễn phí, hãy truy cập www.lawalhomeservice.com hoặc gọi nhân viên đặt lịch theo số 310-555-0108."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Form",
+      "vi": "Biểu mẫu"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Lawal Home Service Contact Form",
+         "vi": "Mẫu liên hệ Lawal Home Service"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Trust the experts at Lawal Home Service to diagnose your roofing needs promptly and professionally.",
+         "vi": "Hãy tin tưởng các chuyên gia của Lawal Home Service sẽ kiểm tra mái nhà của bạn nhanh chóng và chuyên nghiệp."
+        },
+        {
+         "en": "Please take a few minutes to complete the form with as much detail as possible.",
+         "vi": "Vui lòng dành vài phút điền mẫu này càng chi tiết càng tốt."
+        },
+        {
+         "en": "Remember, all roofs installed by Lawal have a 25-year warranty.",
+         "vi": "Xin nhớ, mọi mái nhà do Lawal lắp đặt đều được bảo hành 25 năm."
+        }
+       ]
+      },
+      {
+       "rows": [
+        {
+         "cells": [
+          {
+           "en": "Name",
+           "vi": "Tên"
+          },
+          {
+           "en": "Drew Gerson"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "en": "Date",
+           "vi": "Ngày"
+          },
+          {
+           "en": "December 12",
+           "vi": "12 tháng 12"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "en": "E-mail"
+          },
+          {
+           "en": "dgerson95@onyxmail.com"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "en": "Phone",
+           "vi": "Điện thoại"
+          },
+          {
+           "en": "310-555-0192"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "en": "Address",
+           "vi": "Địa chỉ"
+          },
+          {
+           "en": "820 North Acacia Street, Inglewood, CA 90301"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "en": "How may we help you?",
+           "vi": "Chúng tôi có thể giúp gì cho bạn?"
+          },
+          {
+           "en": "During last week's windstorm, several roof shingles were torn loose and need replacing. I am considering replacing the entire roof as it is over 30 years old, and water has begun to drip through the section over the patio. I would appreciate talking to someone who could tell me my options and provide an estimate.",
+           "vi": "Trong trận gió lớn tuần trước, vài tấm lợp mái bị bung ra và cần thay. Tôi đang cân nhắc thay toàn bộ mái vì nó đã hơn 30 năm tuổi, và nước bắt đầu nhỏ giọt qua phần mái trên hiên nhà. Tôi mong được trao đổi với người có thể cho biết các lựa chọn và báo giá."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Review",
+      "vi": "Bài đánh giá"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Neighborhood Reviews: Lawal Home Service",
+         "vi": "Đánh giá trong khu phố: Lawal Home Service"
+        },
+        {
+         "en": "★★★★★"
+        },
+        {
+         "en": "“I was very pleased with the thoroughness of their work.”",
+         "vi": "“Tôi rất hài lòng với sự kỹ lưỡng trong công việc của họ.”"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "I left a description of my problem with Lawal Home Service, and one of the company's estimators came to inspect my roof the very next day.",
+         "vi": "Tôi để lại mô tả vấn đề của mình cho Lawal Home Service, và ngay hôm sau một nhân viên báo giá của công ty đã đến kiểm tra mái nhà."
+        },
+        {
+         "en": "After I decided to replace the roof, the Lawal Home Service crew was able to get to work the following week.",
+         "vi": "Sau khi tôi quyết định thay mái, đội của Lawal Home Service đã có thể bắt tay vào làm ngay tuần sau đó."
+        },
+        {
+         "en": "Diana Perez was on-site for the whole job as promised and answered all my questions.",
+         "vi": "Diana Perez có mặt tại chỗ suốt quá trình làm như đã hứa và trả lời mọi câu hỏi của tôi."
+        },
+        {
+         "en": "Work was started on December 19, and it was finished on December 20.",
+         "vi": "Công việc bắt đầu ngày 19 tháng 12 và hoàn thành ngày 20 tháng 12."
+        },
+        {
+         "en": "Once the roofing was finished, the crew did a great job cleaning up.",
+         "vi": "Khi lợp mái xong, đội dọn dẹp rất tốt."
+        },
+        {
+         "en": "They used two magnetic devices resembling lawnmowers and swept over my entire lawn to find any dropped roofing nails.",
+         "vi": "Họ dùng hai thiết bị từ tính trông giống máy cắt cỏ, rà khắp bãi cỏ để tìm đinh lợp mái bị rơi."
+        },
+        {
+         "en": "I had never seen anything like that!",
+         "vi": "Tôi chưa từng thấy thứ gì như vậy!"
+        },
+        {
+         "en": "I was very pleased with the thoroughness of their work.",
+         "vi": "Tôi rất hài lòng với sự kỹ lưỡng trong công việc của họ."
+        },
+        {
+         "en": "— Drew Gerson, Inglewood, CA"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 186,
+     "en": "According to the advertisement, what is one type of work performed by Lawal Home Service?",
+     "vi": "Theo quảng cáo, một loại công việc mà Lawal Home Service thực hiện là gì?",
+     "options": [
+      {
+       "en": "Planting trees",
+       "vi": "Trồng cây"
+      },
+      {
+       "en": "Repairing gutters",
+       "vi": "Sửa máng xối"
+      },
+      {
+       "en": "Building home additions",
+       "vi": "Xây thêm phần mở rộng cho nhà"
+      },
+      {
+       "en": "Replacing heating systems",
+       "vi": "Thay hệ thống sưởi"
+      }
+     ]
+    },
+    {
+     "q": 187,
+     "en": "What does Mr. Gerson indicate on the form about his roof?",
+     "vi": "Trong biểu mẫu, ông Gerson cho biết điều gì về mái nhà của mình?",
+     "options": [
+      {
+       "en": "It has developed a leak.",
+       "vi": "Mái đã bị dột."
+      },
+      {
+       "en": "It was recently replaced.",
+       "vi": "Mái mới được thay gần đây."
+      },
+      {
+       "en": "It was not expensive to install.",
+       "vi": "Lắp mái không tốn kém."
+      },
+      {
+       "en": "It is under warranty for 30 years.",
+       "vi": "Mái được bảo hành 30 năm."
+      }
+     ]
+    },
+    {
+     "q": 188,
+     "en": "When did Lawal Home Service inspect Mr. Gerson's roof?",
+     "vi": "Lawal Home Service kiểm tra mái nhà của ông Gerson khi nào?",
+     "options": [
+      {
+       "en": "On December 12",
+       "vi": "Ngày 12 tháng 12"
+      },
+      {
+       "en": "On December 13",
+       "vi": "Ngày 13 tháng 12"
+      },
+      {
+       "en": "On December 19",
+       "vi": "Ngày 19 tháng 12"
+      },
+      {
+       "en": "On December 20",
+       "vi": "Ngày 20 tháng 12"
+      }
+     ]
+    },
+    {
+     "q": 189,
+     "en": "Who most likely is Ms. Perez?",
+     "vi": "Cô Perez có thể là ai?",
+     "options": [
+      {
+       "en": "A project supervisor",
+       "vi": "Một giám sát dự án"
+      },
+      {
+       "en": "A roofing estimator",
+       "vi": "Một nhân viên báo giá mái nhà"
+      },
+      {
+       "en": "An interior decorator",
+       "vi": "Một người trang trí nội thất"
+      },
+      {
+       "en": "A booking agent",
+       "vi": "Một nhân viên đặt lịch"
+      }
+     ]
+    },
+    {
+     "q": 190,
+     "en": "According to the review, what surprised Mr. Gerson about the crew from Lawal Home Service?",
+     "vi": "Theo bài đánh giá, điều gì về đội của Lawal Home Service làm ông Gerson ngạc nhiên?",
+     "options": [
+      {
+       "en": "The price they charged",
+       "vi": "Mức giá họ tính"
+      },
+      {
+       "en": "The warranty they offered",
+       "vi": "Chế độ bảo hành họ đưa ra"
+      },
+      {
+       "en": "The quality of their materials",
+       "vi": "Chất lượng vật liệu của họ"
+      },
+      {
+       "en": "The tools they used for a job",
+       "vi": "Dụng cụ họ dùng để làm việc"
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 186-190 refer to the following advertisement, form, and review.",
+    "vi": "Câu 186–190 dựa vào quảng cáo, biểu mẫu và bài đánh giá sau."
+   }
+  },
+  {
+   "id": "191-195",
+   "page": 25,
+   "passages": [
+    {
+     "label": {
+      "en": "E-mail 1"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "To: Omar Balaji <obalaji@darbourycompany.com>"
+        },
+        {
+         "en": "From: Juanita Pereira <jpereira@bunbunbooks.com>"
+        },
+        {
+         "en": "Date: May 10",
+         "vi": "Ngày: 10 tháng 5"
+        },
+        {
+         "en": "Subject: Notebook inquiry",
+         "vi": "Tiêu đề: Hỏi về sổ tay"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Dear Mr. Balaji,",
+         "vi": "Kính gửi ông Balaji,"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "We are expanding our office supply section at Bun Bun Books and would like to offer a selection of blank notebooks with lined pages.",
+         "vi": "Chúng tôi đang mở rộng khu văn phòng phẩm tại Bun Bun Books và muốn bán một số mẫu sổ tay giấy kẻ dòng."
+        },
+        {
+         "en": "We would like your help creating the following cover designs.",
+         "vi": "Chúng tôi muốn nhờ ông giúp tạo các thiết kế bìa sau."
+        }
+       ]
+      },
+      {
+       "rows": [
+        {
+         "cells": [
+          {
+           "en": "Cover Design Name",
+           "vi": "Tên thiết kế bìa"
+          },
+          {
+           "en": "Central Image",
+           "vi": "Hình chính"
+          },
+          {
+           "en": "Background Color",
+           "vi": "Màu nền"
+          }
+         ],
+         "header": true
+        },
+        {
+         "cells": [
+          {
+           "en": "Great Thoughts"
+          },
+          {
+           "en": "Lightbulb, lightning bolt, and star icons",
+           "vi": "Biểu tượng bóng đèn, tia chớp và ngôi sao"
+          },
+          {
+           "en": "Blue",
+           "vi": "Xanh dương"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "en": "World Suitcase"
+          },
+          {
+           "en": "Suitcase with country name travel stickers",
+           "vi": "Va li dán nhãn du lịch có tên các nước"
+          },
+          {
+           "en": "Black",
+           "vi": "Đen"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "en": "Lavender Bouquet"
+          },
+          {
+           "en": "Large bunch of lavender on tall, pale green stems",
+           "vi": "Bó oải hương lớn trên thân cao màu xanh nhạt"
+          },
+          {
+           "en": "Yellow",
+           "vi": "Vàng"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "en": "Sail Away"
+          },
+          {
+           "en": "Sun setting in the sky above a sailboat on a lake",
+           "vi": "Mặt trời lặn trên bầu trời phía trên chiếc thuyền buồm giữa hồ"
+          },
+          {
+           "en": "White",
+           "vi": "Trắng"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "We need to have notebooks in stock in time for our annual sale starting August 1.",
+         "vi": "Chúng tôi cần có sổ tay trong kho kịp đợt giảm giá thường niên bắt đầu ngày 1 tháng 8."
+        },
+        {
+         "en": "After approving the sample covers, when would we need to place our order?",
+         "vi": "Sau khi duyệt bìa mẫu, chúng tôi cần đặt hàng vào lúc nào?"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Thank you,",
+         "vi": "Cảm ơn ông,"
+        },
+        {
+         "en": "Juanita Pereira"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "E-mail 2"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "To: Juanita Pereira <jpereira@bunbunbooks.com>"
+        },
+        {
+         "en": "From: Omar Balaji <obalaji@darbourycompany.com>"
+        },
+        {
+         "en": "Date: May 25",
+         "vi": "Ngày: 25 tháng 5"
+        },
+        {
+         "en": "Subject: Re: Notebook inquiry",
+         "vi": "Tiêu đề: Trả lời: Hỏi về sổ tay"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Hello, Ms. Pereira,",
+         "vi": "Chào cô Pereira,"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "I have shipped some sample notebook covers for your inspection.",
+         "vi": "Tôi đã gửi một số bìa sổ tay mẫu để cô xem xét."
+        },
+        {
+         "en": "Unfortunately, I was not able to include one of the designs for your approval because it needed a late-stage change to the background color.",
+         "vi": "Rất tiếc, tôi chưa thể gửi kèm một thiết kế để cô duyệt vì nó cần đổi màu nền vào phút cuối."
+        },
+        {
+         "en": "The sticker art did not show up well against the original black background.",
+         "vi": "Hình nhãn dán không nổi rõ trên nền đen ban đầu."
+        },
+        {
+         "en": "We are testing a light-beige color, and I will send the updated sample cover to you after it has been approved internally.",
+         "vi": "Chúng tôi đang thử màu be nhạt, và tôi sẽ gửi cô bìa mẫu mới sau khi được duyệt nội bộ."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "I should have the last sample to you by the end of this week.",
+         "vi": "Cô sẽ nhận được mẫu cuối cùng trước cuối tuần này."
+        },
+        {
+         "en": "As long as you send your approval of all covers by June 11, we will be able to ship your entire order of bound notebooks before July 20.",
+         "vi": "Miễn là cô gửi phê duyệt tất cả bìa trước ngày 11 tháng 6, chúng tôi có thể giao toàn bộ đơn sổ tay đã đóng gáy trước ngày 20 tháng 7."
+        },
+        {
+         "en": "You will have everything before your sale that begins on August 1.",
+         "vi": "Cô sẽ có đủ hàng trước đợt giảm giá bắt đầu ngày 1 tháng 8."
+        },
+        {
+         "en": "Please contact me if you have any questions.",
+         "vi": "Vui lòng liên hệ với tôi nếu cô có thắc mắc."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Best regards,",
+         "vi": "Trân trọng,"
+        },
+        {
+         "en": "Omar Balaji, Darboury Company"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Form",
+      "vi": "Biểu mẫu"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Darboury Company Order Form",
+         "vi": "Phiếu đặt hàng của Darboury Company"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Customer: Bun Bun Books",
+         "vi": "Khách hàng: Bun Bun Books"
+        },
+        {
+         "en": "Ship by: July 15",
+         "vi": "Gửi hàng trước: 15 tháng 7"
+        },
+        {
+         "en": "Shipping method: Standard",
+         "vi": "Phương thức giao: Tiêu chuẩn"
+        },
+        {
+         "en": "Requested delivery date: July 20",
+         "vi": "Ngày giao yêu cầu: 20 tháng 7"
+        }
+       ]
+      },
+      {
+       "rows": [
+        {
+         "cells": [
+          {
+           "en": "Item code",
+           "vi": "Mã hàng"
+          },
+          {
+           "en": "Product Description",
+           "vi": "Mô tả sản phẩm"
+          },
+          {
+           "en": "Cover Design",
+           "vi": "Thiết kế bìa"
+          },
+          {
+           "en": "Amount",
+           "vi": "Số lượng"
+          }
+         ],
+         "header": true
+        },
+        {
+         "cells": [
+          {
+           "en": "N3-GT"
+          },
+          {
+           "en": "Standard-size spiral notebook",
+           "vi": "Sổ lò xo cỡ tiêu chuẩn"
+          },
+          {
+           "en": "Great Thoughts"
+          },
+          {
+           "en": "200"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "en": "N3-WS"
+          },
+          {
+           "en": "Standard-size spiral notebook",
+           "vi": "Sổ lò xo cỡ tiêu chuẩn"
+          },
+          {
+           "en": "World Suitcase"
+          },
+          {
+           "en": "200"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "en": "H3-LB"
+          },
+          {
+           "en": "Small hardbound journal notebook",
+           "vi": "Sổ nhật ký nhỏ bìa cứng"
+          },
+          {
+           "en": "Lavender Bouquet"
+          },
+          {
+           "en": "150"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "en": "H3-SA"
+          },
+          {
+           "en": "Small hardbound journal notebook",
+           "vi": "Sổ nhật ký nhỏ bìa cứng"
+          },
+          {
+           "en": "Sail Away"
+          },
+          {
+           "en": "150"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "en": "D1"
+          },
+          {
+           "en": "Large metal display rack (holds standard-size spiral notebooks)",
+           "vi": "Giá trưng bày kim loại lớn (để sổ lò xo cỡ tiêu chuẩn)"
+          },
+          {
+           "en": "—"
+          },
+          {
+           "en": "1"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 191,
+     "en": "What is one service that Darboury Company most likely provides?",
+     "vi": "Một dịch vụ mà Darboury Company có thể cung cấp là gì?",
+     "options": [
+      {
+       "en": "Travel booking",
+       "vi": "Đặt chuyến du lịch"
+      },
+      {
+       "en": "Textbook publishing",
+       "vi": "Xuất bản sách giáo khoa"
+      },
+      {
+       "en": "Flower delivery",
+       "vi": "Giao hoa"
+      },
+      {
+       "en": "Graphic design",
+       "vi": "Thiết kế đồ họa"
+      }
+     ]
+    },
+    {
+     "q": 192,
+     "en": "What sample was delayed?",
+     "vi": "Mẫu nào bị chậm?",
+     "options": [
+      {
+       "en": "Great Thoughts"
+      },
+      {
+       "en": "World Suitcase"
+      },
+      {
+       "en": "Lavender Bouquet"
+      },
+      {
+       "en": "Sail Away"
+      }
+     ]
+    },
+    {
+     "q": 193,
+     "en": "When is the deadline for Ms. Pereira to approve samples?",
+     "vi": "Hạn chót để cô Pereira duyệt mẫu là khi nào?",
+     "options": [
+      {
+       "en": "May 25",
+       "vi": "25 tháng 5"
+      },
+      {
+       "en": "June 11",
+       "vi": "11 tháng 6"
+      },
+      {
+       "en": "July 20",
+       "vi": "20 tháng 7"
+      },
+      {
+       "en": "August 1",
+       "vi": "1 tháng 8"
+      }
+     ]
+    },
+    {
+     "q": 194,
+     "en": "What does the form indicate about the Bun Bun Books order?",
+     "vi": "Biểu mẫu cho biết điều gì về đơn hàng của Bun Bun Books?",
+     "options": [
+      {
+       "en": "It will include a display stand.",
+       "vi": "Đơn hàng sẽ có một giá trưng bày."
+      },
+      {
+       "en": "It will ship overnight.",
+       "vi": "Đơn hàng sẽ được giao trong ngày hôm sau."
+      },
+      {
+       "en": "It will be paid upon delivery.",
+       "vi": "Đơn hàng sẽ được thanh toán khi nhận."
+      },
+      {
+       "en": "It will arrive late.",
+       "vi": "Đơn hàng sẽ đến muộn."
+      }
+     ]
+    },
+    {
+     "q": 195,
+     "en": "What is the background color on the cover of item N3-GT?",
+     "vi": "Màu nền trên bìa của mã hàng N3-GT là gì?",
+     "options": [
+      {
+       "en": "Blue",
+       "vi": "Xanh dương"
+      },
+      {
+       "en": "Black",
+       "vi": "Đen"
+      },
+      {
+       "en": "Yellow",
+       "vi": "Vàng"
+      },
+      {
+       "en": "White",
+       "vi": "Trắng"
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 191-195 refer to the following e-mails and form.",
+    "vi": "Câu 191–195 dựa vào các e-mail và biểu mẫu sau."
+   }
+  },
+  {
+   "id": "196-200",
+   "page": 27,
+   "passages": [
+    {
+     "label": {
+      "en": "E-mail"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "To: Managers",
+         "vi": "Đến: Các quản lý"
+        },
+        {
+         "en": "From: Charlotte Black"
+        },
+        {
+         "en": "Date: August 16",
+         "vi": "Ngày: 16 tháng 8"
+        },
+        {
+         "en": "Subject: Employee of the month",
+         "vi": "Tiêu đề: Nhân viên của tháng"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Dear Managers,",
+         "vi": "Gửi các quản lý,"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "It is time to vote for the Wilson Autos Employee of the Month for September.",
+         "vi": "Đã đến lúc bỏ phiếu chọn Nhân viên của tháng Chín tại Wilson Autos."
+        },
+        {
+         "en": "Here are the nominees.",
+         "vi": "Sau đây là những người được đề cử."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Erica Boyd has been with us for only a few months but has already shown great promise and is eager to learn new things.",
+         "vi": "Erica Boyd mới làm việc với chúng ta vài tháng nhưng đã cho thấy nhiều triển vọng và ham học hỏi điều mới."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Lauren Almahdi is very proactive.",
+         "vi": "Lauren Almahdi rất chủ động."
+        },
+        {
+         "en": "If something needs to be done, she will point it out to a manager and volunteer to take care of it herself.",
+         "vi": "Nếu có việc cần làm, cô ấy sẽ báo cho quản lý và tình nguyện tự mình xử lý."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Nick Salehi found a glitch in our computer system and stopped us from incorrectly ordering unnecessary inventory (thus saving us money).",
+         "vi": "Nick Salehi đã phát hiện một lỗi trong hệ thống máy tính và ngăn chúng ta đặt nhầm hàng không cần thiết (nhờ đó tiết kiệm tiền)."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Max Rhodes has been especially helpful with training new hires.",
+         "vi": "Max Rhodes đặc biệt giúp ích trong việc đào tạo nhân viên mới."
+        },
+        {
+         "en": "He is calm and patient and explains our procedures well.",
+         "vi": "Anh ấy điềm tĩnh, kiên nhẫn và giải thích quy trình rất tốt."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Please respond to this e-mail by Friday with your vote.",
+         "vi": "Vui lòng trả lời e-mail này kèm phiếu bầu trước thứ Sáu."
+        },
+        {
+         "en": "The winner must receive at least three votes.",
+         "vi": "Người thắng phải nhận được ít nhất ba phiếu."
+        },
+        {
+         "en": "The winner will be posted at our front desk and on our Web site next Monday.",
+         "vi": "Tên người thắng sẽ được đăng ở quầy lễ tân và trên trang web của chúng ta vào thứ Hai tới."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Thanks,",
+         "vi": "Cảm ơn,"
+        },
+        {
+         "en": "Charlotte Black"
+        },
+        {
+         "en": "General Manager, Wilson Autos",
+         "vi": "Tổng giám đốc, Wilson Autos"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Review",
+      "vi": "Bài đánh giá"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "https://www.westchesterreviews.com"
+        },
+        {
+         "en": "Wilson Autos (Westchester)"
+        },
+        {
+         "en": "★★★★★"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "My wife and I just bought a new Excelera truck at the Wilson Autos Westchester location with the help of Erica Boyd.",
+         "vi": "Vợ chồng tôi vừa mua một chiếc xe tải Excelera mới tại Wilson Autos chi nhánh Westchester với sự giúp đỡ của Erica Boyd."
+        },
+        {
+         "en": "Even though she was new, she was very knowledgeable about all the trucks on the lot that we wanted to test drive.",
+         "vi": "Tuy mới vào làm, cô ấy hiểu biết rất rõ về mọi chiếc xe tải trong bãi mà chúng tôi muốn lái thử."
+        },
+        {
+         "en": "The few questions she was unable to answer were quickly addressed by her mentor, Max.",
+         "vi": "Vài câu hỏi cô ấy không trả lời được đã nhanh chóng được người hướng dẫn của cô, Max, giải đáp."
+        },
+        {
+         "en": "We were very pleased with the customer service and even more delighted when the general manager agreed to sell us the Excelera for the same price that a competing dealership was advertising.",
+         "vi": "Chúng tôi rất hài lòng với dịch vụ khách hàng, và càng vui hơn khi tổng giám đốc đồng ý bán chiếc Excelera bằng giá mà một đại lý đối thủ đang quảng cáo."
+        },
+        {
+         "en": "I highly recommend Wilson Autos if you are in the market for a new vehicle!",
+         "vi": "Tôi hết sức giới thiệu Wilson Autos nếu bạn đang muốn mua xe mới!"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "—Henry Riggs, August 22",
+         "vi": "—Henry Riggs, 22 tháng 8"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Notice",
+      "vi": "Thông báo"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "The employee of the month for September is ERICA BOYD!",
+         "vi": "Nhân viên của tháng Chín là ERICA BOYD!"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "In her three months at Wilson Autos, Erica has picked up new skills quickly and is always trying to learn more.",
+         "vi": "Trong ba tháng ở Wilson Autos, Erica đã nhanh chóng tiếp thu kỹ năng mới và luôn cố gắng học thêm."
+        },
+        {
+         "en": "She has become very knowledgeable about our inventory and is able to share her knowledge with customers to complete sales.",
+         "vi": "Cô ấy đã nắm rất rõ các mẫu xe của chúng ta và biết chia sẻ kiến thức đó với khách hàng để chốt đơn."
+        },
+        {
+         "en": "She has also been instrumental in encouraging satisfied customers to post comments on our social media pages.",
+         "vi": "Cô ấy cũng góp phần quan trọng trong việc khuyến khích khách hàng hài lòng đăng nhận xét trên các trang mạng xã hội của chúng ta."
+        },
+        {
+         "en": "We received more great reviews in the past month than we did in the four previous months combined!",
+         "vi": "Tháng vừa qua chúng ta nhận được nhiều đánh giá tốt hơn cả bốn tháng trước đó cộng lại!"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Erica has received a $50 gift card to Alonzo's Restaurant as a thank-you for her excellent work.",
+         "vi": "Erica đã nhận thẻ quà tặng 50 đô la của nhà hàng Alonzo's Restaurant như lời cảm ơn cho công việc xuất sắc của cô."
+        },
+        {
+         "en": "Congratulations, Erica!",
+         "vi": "Chúc mừng Erica!"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 196,
+     "en": "What is the purpose of the e-mail?",
+     "vi": "Mục đích của e-mail là gì?",
+     "options": [
+      {
+       "en": "To share a list of job candidates",
+       "vi": "Để chia sẻ danh sách ứng viên xin việc"
+      },
+      {
+       "en": "To ask for opinions from managers",
+       "vi": "Để xin ý kiến của các quản lý"
+      },
+      {
+       "en": "To summarize a managers' meeting",
+       "vi": "Để tóm tắt cuộc họp quản lý"
+      },
+      {
+       "en": "To nominate a manager for an award",
+       "vi": "Để đề cử một quản lý cho giải thưởng"
+      }
+     ]
+    },
+    {
+     "q": 197,
+     "en": "According to the e-mail, who identified a technical problem?",
+     "vi": "Theo e-mail, ai đã phát hiện một vấn đề kỹ thuật?",
+     "options": [
+      {
+       "en": "Mr. Salehi",
+       "vi": "Anh Salehi"
+      },
+      {
+       "en": "Ms. Almahdi",
+       "vi": "Cô Almahdi"
+      },
+      {
+       "en": "Mr. Rhodes",
+       "vi": "Anh Rhodes"
+      },
+      {
+       "en": "Ms. Black",
+       "vi": "Cô Black"
+      }
+     ]
+    },
+    {
+     "q": 198,
+     "en": "What can be concluded about Mr. Riggs?",
+     "vi": "Có thể kết luận gì về ông Riggs?",
+     "options": [
+      {
+       "en": "His previous vehicle was an Excelera truck.",
+       "vi": "Chiếc xe trước của ông ấy là xe tải Excelera."
+      },
+      {
+       "en": "He is a neighbor of Ms. Boyd's.",
+       "vi": "Ông ấy là hàng xóm của cô Boyd."
+      },
+      {
+       "en": "He has purchased a vehicle from Wilson Autos in the past.",
+       "vi": "Trước đây ông ấy từng mua xe của Wilson Autos."
+      },
+      {
+       "en": "He negotiated with Ms. Black for a lower price.",
+       "vi": "Ông ấy đã thương lượng với cô Black để có giá thấp hơn."
+      }
+     ]
+    },
+    {
+     "q": 199,
+     "en": "What is indicated in the notice about Ms. Boyd?",
+     "vi": "Thông báo cho biết điều gì về cô Boyd?",
+     "options": [
+      {
+       "en": "She eats regularly at Alonzo's Restaurant.",
+       "vi": "Cô ấy thường xuyên ăn ở Alonzo's Restaurant."
+      },
+      {
+       "en": "She manages social media sites for Wilson Autos.",
+       "vi": "Cô ấy quản lý các trang mạng xã hội của Wilson Autos."
+      },
+      {
+       "en": "She is responsible for an increase in customer feedback.",
+       "vi": "Nhờ cô ấy mà số nhận xét của khách hàng tăng lên."
+      },
+      {
+       "en": "She recently completed a sales training course.",
+       "vi": "Gần đây cô ấy đã hoàn thành một khóa đào tạo bán hàng."
+      }
+     ]
+    },
+    {
+     "q": 200,
+     "en": "What is most likely true about Ms. Boyd?",
+     "vi": "Điều gì có thể đúng về cô Boyd?",
+     "options": [
+      {
+       "en": "She received votes from at least three managers.",
+       "vi": "Cô ấy nhận được phiếu bầu của ít nhất ba quản lý."
+      },
+      {
+       "en": "She was the top salesperson in August.",
+       "vi": "Cô ấy là nhân viên bán hàng giỏi nhất tháng Tám."
+      },
+      {
+       "en": "She has years of experience in the auto industry.",
+       "vi": "Cô ấy có nhiều năm kinh nghiệm trong ngành ô tô."
+      },
+      {
+       "en": "She was hired by Wilson Autos in April.",
+       "vi": "Cô ấy được Wilson Autos tuyển vào tháng Tư."
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 196-200 refer to the following e-mail, review, and notice.",
+    "vi": "Câu 196–200 dựa vào e-mail, bài đánh giá và thông báo sau."
+   }
+  }
+ ]
+}

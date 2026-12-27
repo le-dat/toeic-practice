@@ -1,5 +1,4 @@
 import {
-    estimateRcPage,
     isMobileViewport,
     releaseWakeLock,
     renderZoomButtons,
@@ -9,14 +8,21 @@ import {
     bindCompactAudioDeck,
     renderQuickFillMarkup,
     bindQuickFillEvents
-} from './ets-shared.js?v=20261227a';
+} from './ets-shared.js?v=20261227b';
 import {
     loadLcTest,
     estimateTranscriptPage,
-    renderTranscriptTabButton,
     renderTranscriptPartPills,
     renderTranscriptText
-} from './lc-transcript.js?v=20261227a';
+} from './lc-transcript.js?v=20261227b';
+import {
+    loadRcTest,
+    findGroupIndex,
+    rcPageForQuestion,
+    scrollToQuestion,
+    renderTranslationText
+} from './rc-translation.js?v=20261227b';
+import { renderLockableTabButton } from './parallel-text.js?v=20261227b';
 
 const LETTERS_4 = ['A', 'B', 'C', 'D'];
 const LETTERS_3 = ['A', 'B', 'C'];
@@ -46,6 +52,7 @@ export class EtsFullController {
 
         this.section = 'lc'; // 'lc' | 'rc'
         this.lcDocTab = 'question'; // 'question' | 'transcript'
+        this.rcDocTab = 'question'; // 'question' | 'translation'
         this.lcPage = 1;
         this.lcTranscriptPage = 1;
         this.rcPage = 1;
@@ -89,11 +96,19 @@ export class EtsFullController {
         return this.section === 'lc' && this.lcDocTab === 'transcript' && this.getProgress().submitted;
     }
 
-    /** Page shown in the doc pane; the EN/VI transcript has one page per track. */
-    getCurrentPage() {
-        if (this.section === 'rc') return this.rcPage;
-        if (!this.isTranscriptView()) return this.lcPage;
+    /** Whether the Reading section opens on the translation; it needs a submitted, translated test. */
+    usesTranslation() {
         const pair = this.loadedPairs.get(this.activeTestNum);
+        return this.rcDocTab === 'translation' && this.getProgress().submitted && Boolean(pair?.rc.translation);
+    }
+
+    /** Page shown in the doc pane: one per track in the EN/VI transcript, one per group in the translation. */
+    getCurrentPage() {
+        const pair = this.loadedPairs.get(this.activeTestNum);
+        if (this.section === 'rc') {
+            return this.usesTranslation() ? findGroupIndex(pair.rc.translation, this.rcPage) + 1 : this.rcPage;
+        }
+        if (!this.isTranscriptView()) return this.lcPage;
         return pair?.lc.transcript ? this.currentTrackIdx + 1 : this.lcTranscriptPage;
     }
 
@@ -105,14 +120,14 @@ export class EtsFullController {
             const lcMeta = this.lcTests.find(t => t.testNumber === this.activeTestNum);
             const rcMeta = this.rcTests.find(t => t.testNumber === this.activeTestNum);
             if (!lcMeta || !rcMeta) throw new Error(`Không tìm thấy Full Test ${this.activeTestNum}`);
-            const [lc, rcRes] = await Promise.all([loadLcTest(lcMeta), fetch(rcMeta.path)]);
-            if (!rcRes.ok) throw new Error(`Không tải được dữ liệu Full Test ${this.activeTestNum}`);
-            this.loadedPairs.set(this.activeTestNum, { lc, rc: await rcRes.json() });
+            const [lc, rc] = await Promise.all([loadLcTest(lcMeta), loadRcTest(rcMeta)]);
+            this.loadedPairs.set(this.activeTestNum, { lc, rc });
         }
 
         const prog = this.getProgress();
         this.section = 'lc';
         this.lcDocTab = 'question';
+        this.rcDocTab = 'question';
         this.lcPage = 1;
         this.lcTranscriptPage = 1;
         this.rcPage = 1;
@@ -200,6 +215,9 @@ export class EtsFullController {
             } else {
                 this.lcPage = Math.max(1, Math.min(pair.lc.pages.length, pageNum));
             }
+        } else if (this.usesTranslation()) {
+            const groups = pair.rc.translation;
+            this.rcPage = groups[Math.max(1, Math.min(groups.length, pageNum)) - 1].page;
         } else {
             this.rcPage = Math.max(1, Math.min(pair.rc.pages.length, pageNum));
         }
@@ -288,6 +306,7 @@ export class EtsFullController {
         prog.submitted = false;
         prog.elapsedSeconds = 0;
         this.lcDocTab = 'question';
+        this.rcDocTab = 'question';
         this.lcPage = 1;
         this.lcTranscriptPage = 1;
         this.rcPage = 1;
@@ -574,13 +593,15 @@ export class EtsFullController {
         const isLc = this.section === 'lc';
         const isTr = this.isTranscriptView();
         const isText = isTr && Boolean(pair.lc.transcript);
+        const isTranslation = !isLc && this.usesTranslation();
         const lcList = isText ? pair.lc.tracks : (isTr ? pair.lc.transcriptPages : pair.lc.pages);
-        const list = isLc ? lcList : pair.rc.pages;
+        const list = isLc ? lcList : (isTranslation ? pair.rc.translation : pair.rc.pages);
         const curPage = this.getCurrentPage();
+        const pageLabel = isTranslation ? 'Dịch' : (isTr ? 'Script' : null);
 
         const mobDoc = document.getElementById('ets-full-mob-doc');
         if (mobDoc) {
-            mobDoc.innerHTML = `<i class="fa-regular fa-file-image"></i> <span>${isTr ? `Script (${curPage}/${list.length})` : `Đề (${curPage}/${list.length})`}</span>`;
+            mobDoc.innerHTML = `<i class="fa-regular fa-file-image"></i> <span>${pageLabel ?? 'Đề'} (${curPage}/${list.length})</span>`;
         }
 
         const partPills = isText
@@ -604,7 +625,7 @@ export class EtsFullController {
                 <button id="ets-full-prev-page" ${curPage <= 1 ? 'disabled' : ''} class="h-8 px-2.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-semibold disabled:opacity-40 hover:bg-slate-100">
                     <i class="fa-solid fa-chevron-left"></i>
                 </button>
-                <span class="px-2 text-xs font-bold text-slate-700 dark:text-slate-200">${isTr ? 'Script' : 'Trang'} ${curPage}/${list.length}</span>
+                <span class="px-2 text-xs font-bold text-slate-700 dark:text-slate-200">${pageLabel ?? 'Trang'} ${curPage}/${list.length}</span>
                 <button id="ets-full-next-page" ${curPage >= list.length ? 'disabled' : ''} class="h-8 px-2.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-semibold disabled:opacity-40 hover:bg-slate-100">
                     <i class="fa-solid fa-chevron-right"></i>
                 </button>
@@ -612,12 +633,18 @@ export class EtsFullController {
             ${isLc ? `
                 <div class="flex items-center gap-1">
                     <button id="ets-full-doc-q" class="px-2.5 py-1 rounded-lg text-[11px] font-bold ${!isTr ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">Đề thi</button>
-                    ${renderTranscriptTabButton({ id: 'ets-full-doc-tr', active: isTr, locked: !this.getProgress().submitted })}
+                    ${renderLockableTabButton({ id: 'ets-full-doc-tr', label: 'Transcript', active: isTr, locked: !this.getProgress().submitted })}
+                </div>
+            ` : ''}
+            ${!isLc && pair.rc.translation ? `
+                <div class="flex items-center gap-1">
+                    <button id="ets-full-rc-doc-q" class="px-2.5 py-1 rounded-lg text-[11px] font-bold ${!isTranslation ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">Đề thi</button>
+                    ${renderLockableTabButton({ id: 'ets-full-rc-doc-vi', label: 'Bản dịch', active: isTranslation, locked: !this.getProgress().submitted })}
                 </div>
             ` : ''}
             <div class="flex items-center gap-1">${partPills}</div>
             <div class="flex items-center gap-1">
-                ${isText ? '' : renderZoomButtons(this.zoomPercent, 'data-fz')}
+                ${isText || isTranslation ? '' : renderZoomButtons(this.zoomPercent, 'data-fz')}
             </div>
         `;
 
@@ -630,6 +657,13 @@ export class EtsFullController {
                 correctAnswers: pair.lc.answers,
                 isRevealed: () => true
             });
+        } else if (isTranslation) {
+            stage.innerHTML = renderTranslationText({
+                group: list[curPage - 1],
+                answers: this.getProgress().answers,
+                correctAnswers: pair.rc.answers,
+                isRevealed: () => true
+            });
         } else {
             const widthCls = this.zoomPercent === 100 ? 'w-full max-w-[780px]' : 'max-w-none';
             const inlineStyle = this.zoomPercent === 100 ? '' : `style="width: ${this.zoomPercent}%"`;
@@ -637,7 +671,9 @@ export class EtsFullController {
         }
         stage.scrollTop = 0;
 
-        const isTextView = () => this.isTranscriptView() && Boolean(this.loadedPairs.get(this.activeTestNum).lc.transcript);
+        const isTextView = () => (this.section === 'rc'
+            ? this.usesTranslation()
+            : this.isTranscriptView() && Boolean(this.loadedPairs.get(this.activeTestNum).lc.transcript));
         bindDocStageGestures({
             stageEl: stage,
             getZoom: () => (isTextView() ? 100 : this.zoomPercent),
@@ -657,6 +693,14 @@ export class EtsFullController {
         });
         document.getElementById('ets-full-doc-tr')?.addEventListener('click', () => {
             this.lcDocTab = 'transcript';
+            this.renderPageImageOnly();
+        });
+        document.getElementById('ets-full-rc-doc-q')?.addEventListener('click', () => {
+            this.rcDocTab = 'question';
+            this.renderPageImageOnly();
+        });
+        document.getElementById('ets-full-rc-doc-vi')?.addEventListener('click', () => {
+            this.rcDocTab = 'translation';
             this.renderPageImageOnly();
         });
         toolbar.querySelectorAll('[data-fj]').forEach(b => b.addEventListener('click', () => {
@@ -806,7 +850,8 @@ export class EtsFullController {
                     this.selectTrack(tIdx, true);
                 }
             } else {
-                const targetPage = estimateRcPage(qNum);
+                const isTranslation = this.usesTranslation();
+                const targetPage = rcPageForQuestion(pair.rc, qNum, isTranslation);
                 if (this.section !== 'rc' || (mobile && this.mobileTab !== 'doc')) {
                     const audio = document.getElementById('ets-full-audio');
                     if (audio && !audio.paused) audio.pause();
@@ -816,9 +861,11 @@ export class EtsFullController {
                     if (mobile) this.mobileTab = 'doc';
                     this.render();
                 } else {
-                    this.setPage(targetPage);
+                    this.rcPage = targetPage;
+                    this.renderPageImageOnly();
                     this.renderQuickFillOnly();
                 }
+                if (isTranslation) scrollToQuestion('ets-full-doc-stage', qNum);
             }
         }));
     }

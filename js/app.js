@@ -5,16 +5,16 @@ import {
     parseImportedProgress,
     getSavedTheme,
     setSavedTheme
-} from './storage.js?v=20261227a';
-import { AudioPlayer } from './audio-player.js?v=20261227a';
+} from './storage.js?v=20261227b';
+import { AudioPlayer } from './audio-player.js?v=20261227b';
 import {
     renderPracticeQuestionCard,
     renderReadingJsonSplit,
     updateAudioControlsUI
-} from './renderer-practice.js?v=20261227a';
-import { EtsRcController } from './renderer-ets-rc.js?v=20261227a';
-import { EtsLcController } from './renderer-ets-lc.js?v=20261227a';
-import { EtsFullController } from './renderer-ets-full.js?v=20261227a';
+} from './renderer-practice.js?v=20261227b';
+import { EtsRcController } from './renderer-ets-rc.js?v=20261227b';
+import { EtsLcController } from './renderer-ets-lc.js?v=20261227b';
+import { EtsFullController } from './renderer-ets-full.js?v=20261227b';
 
 let store = loadStore();
 let manifest = null;
@@ -678,8 +678,9 @@ function bindEvents() {
     document.addEventListener('keydown', (e) => {
         if (['INPUT', 'SELECT', 'TEXTAREA'].includes(e.target.tagName)) return;
         if (state.mode === 'ets-rc') {
-            if (e.key === 'ArrowRight' || e.key === ']') etsRc.setPage(etsRc.currentPage + 1);
-            else if (e.key === 'ArrowLeft' || e.key === '[') etsRc.setPage(etsRc.currentPage - 1);
+            const cur = etsRc.getCurrentPage();
+            if (e.key === 'ArrowRight' || e.key === ']') etsRc.setPage(cur + 1);
+            else if (e.key === 'ArrowLeft' || e.key === '[') etsRc.setPage(cur - 1);
             return;
         }
         if (state.mode === 'ets-lc') {
