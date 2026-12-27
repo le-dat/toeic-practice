@@ -1,0 +1,3349 @@
+{
+ "id": "ets-2026-lc-07",
+ "segments": {
+  "01": {
+   "speakers": "M-Au",
+   "lines": [],
+   "questions": [
+    {
+     "q": 1,
+     "options": [
+      {
+       "en": "She's holding a water bottle.",
+       "vi": "Cô ấy đang cầm một chai nước."
+      },
+      {
+       "en": "She's looking at a newspaper.",
+       "vi": "Cô ấy đang xem một tờ báo."
+      },
+      {
+       "en": "She's reaching for a book.",
+       "vi": "Cô ấy đang với lấy một cuốn sách."
+      },
+      {
+       "en": "She's standing next to a copier.",
+       "vi": "Cô ấy đang đứng cạnh máy photocopy."
+      }
+     ]
+    }
+   ]
+  },
+  "02": {
+   "speakers": "W-Br",
+   "lines": [],
+   "questions": [
+    {
+     "q": 2,
+     "options": [
+      {
+       "en": "A tire is leaning against a car.",
+       "vi": "Một chiếc lốp đang dựa vào ô tô."
+      },
+      {
+       "en": "A chain has been left on the ground.",
+       "vi": "Một sợi dây xích bị để lại trên mặt đất."
+      },
+      {
+       "en": "A car is backing out of a garage.",
+       "vi": "Một chiếc ô tô đang lùi ra khỏi ga-ra."
+      },
+      {
+       "en": "A box of tools has been set on top of a car.",
+       "vi": "Một hộp dụng cụ được đặt trên nóc ô tô."
+      }
+     ]
+    }
+   ]
+  },
+  "03": {
+   "speakers": "M-Cn",
+   "lines": [],
+   "questions": [
+    {
+     "q": 3,
+     "options": [
+      {
+       "en": "He's pushing a cart toward a doorway.",
+       "vi": "Anh ấy đang đẩy xe đẩy về phía cửa ra vào."
+      },
+      {
+       "en": "He's spraying cleaning liquid onto a glass door.",
+       "vi": "Anh ấy đang xịt dung dịch tẩy rửa lên cửa kính."
+      },
+      {
+       "en": "He's mopping up a tiled floor.",
+       "vi": "Anh ấy đang lau sàn gạch."
+      },
+      {
+       "en": "He's setting up a bulletin board.",
+       "vi": "Anh ấy đang dựng bảng thông báo."
+      }
+     ]
+    }
+   ]
+  },
+  "04": {
+   "speakers": "W-Am",
+   "lines": [],
+   "questions": [
+    {
+     "q": 4,
+     "options": [
+      {
+       "en": "The woman is walking across the street.",
+       "vi": "Người phụ nữ đang đi bộ qua đường."
+      },
+      {
+       "en": "The woman is repairing a bicycle.",
+       "vi": "Người phụ nữ đang sửa xe đạp."
+      },
+      {
+       "en": "The woman is wearing a helmet.",
+       "vi": "Người phụ nữ đang đội mũ bảo hiểm."
+      },
+      {
+       "en": "The woman is getting into a vehicle.",
+       "vi": "Người phụ nữ đang lên xe."
+      }
+     ]
+    }
+   ]
+  },
+  "05": {
+   "speakers": "M-Au",
+   "lines": [],
+   "questions": [
+    {
+     "q": 5,
+     "options": [
+      {
+       "en": "Some umbrellas have been opened in an outdoor dining area.",
+       "vi": "Vài chiếc ô đã được mở ra ở khu ăn uống ngoài trời."
+      },
+      {
+       "en": "All the tables are occupied by diners.",
+       "vi": "Tất cả các bàn đều có thực khách ngồi."
+      },
+      {
+       "en": "A worker is sweeping a dining area.",
+       "vi": "Một nhân viên đang quét khu ăn uống."
+      },
+      {
+       "en": "Flowers have been placed on the tables.",
+       "vi": "Hoa được đặt trên các bàn."
+      }
+     ]
+    }
+   ]
+  },
+  "06": {
+   "speakers": "W-Br",
+   "lines": [],
+   "questions": [
+    {
+     "q": 6,
+     "options": [
+      {
+       "en": "File folders have been arranged on a shelf.",
+       "vi": "Các bìa hồ sơ được sắp xếp trên kệ."
+      },
+      {
+       "en": "Some window blinds have been raised.",
+       "vi": "Vài tấm rèm cửa sổ đã được kéo lên."
+      },
+      {
+       "en": "Some waste baskets have been turned upside down.",
+       "vi": "Vài thùng rác bị lật úp."
+      },
+      {
+       "en": "An office chair has been pushed under a desk.",
+       "vi": "Một chiếc ghế văn phòng được đẩy vào dưới bàn làm việc."
+      }
+     ]
+    }
+   ]
+  },
+  "07": {
+   "speakers": "M-Au / W-Am",
+   "lines": [],
+   "questions": [
+    {
+     "q": 7,
+     "en": "Where do I sign this contract?",
+     "vi": "Tôi ký hợp đồng này ở đâu?",
+     "options": [
+      {
+       "en": "A large account.",
+       "vi": "Một khách hàng lớn."
+      },
+      {
+       "en": "Here at the bottom.",
+       "vi": "Ở đây, phía dưới cùng."
+      },
+      {
+       "en": "Hang it on the wall.",
+       "vi": "Treo nó lên tường đi."
+      }
+     ]
+    }
+   ]
+  },
+  "08": {
+   "speakers": "M-Cn / W-Am",
+   "lines": [],
+   "questions": [
+    {
+     "q": 8,
+     "en": "How about planting a vegetable garden?",
+     "vi": "Hay là mình trồng một vườn rau nhé?",
+     "options": [
+      {
+       "en": "There's parking available on the next street.",
+       "vi": "Có chỗ đỗ xe ở con đường kế bên."
+      },
+      {
+       "en": "I think that's a good idea.",
+       "vi": "Tôi nghĩ đó là ý hay."
+      },
+      {
+       "en": "A new hardware store.",
+       "vi": "Một cửa hàng ngũ kim mới."
+      }
+     ]
+    }
+   ]
+  },
+  "09": {
+   "speakers": "W-Br / M-Cn",
+   "lines": [],
+   "questions": [
+    {
+     "q": 9,
+     "en": "When did the conference committee meeting get canceled?",
+     "vi": "Cuộc họp của ban tổ chức hội nghị bị hủy khi nào?",
+     "options": [
+      {
+       "en": "Yesterday morning.",
+       "vi": "Sáng hôm qua."
+      },
+      {
+       "en": "A new member.",
+       "vi": "Một thành viên mới."
+      },
+      {
+       "en": "At the hotel on Main Street.",
+       "vi": "Ở khách sạn trên đường Main."
+      }
+     ]
+    }
+   ]
+  },
+  "10": {
+   "speakers": "W-Am / W-Br",
+   "lines": [],
+   "questions": [
+    {
+     "q": 10,
+     "en": "Does the company pay for our hotel rooms?",
+     "vi": "Công ty có trả tiền phòng khách sạn cho chúng ta không?",
+     "options": [
+      {
+       "en": "I have a layover in Dubai.",
+       "vi": "Tôi quá cảnh ở Dubai."
+      },
+      {
+       "en": "No, we have to pay for them ourselves.",
+       "vi": "Không, chúng ta phải tự trả."
+      },
+      {
+       "en": "That's my favorite airline.",
+       "vi": "Đó là hãng hàng không tôi thích nhất."
+      }
+     ]
+    }
+   ]
+  },
+  "11": {
+   "speakers": "W-Br / M-Au",
+   "lines": [],
+   "questions": [
+    {
+     "q": 11,
+     "en": "Our team's going to inspect the construction site tomorrow.",
+     "vi": "Ngày mai nhóm chúng ta sẽ đi kiểm tra công trường xây dựng.",
+     "options": [
+      {
+       "en": "His name is Alberto.",
+       "vi": "Anh ấy tên là Alberto."
+      },
+      {
+       "en": "The office down the hall.",
+       "vi": "Văn phòng ở cuối hành lang."
+      },
+      {
+       "en": "That's the first I've heard of it.",
+       "vi": "Giờ tôi mới nghe chuyện đó."
+      }
+     ]
+    }
+   ]
+  },
+  "12": {
+   "speakers": "M-Cn / W-Am",
+   "lines": [],
+   "questions": [
+    {
+     "q": 12,
+     "en": "Why does the Moon look so close in this photograph?",
+     "vi": "Tại sao Mặt Trăng trông gần thế trong bức ảnh này?",
+     "options": [
+      {
+       "en": "Are there seats available for the astronomy presentation?",
+       "vi": "Buổi thuyết trình về thiên văn học còn chỗ không?"
+      },
+      {
+       "en": "Because I used a special camera lens.",
+       "vi": "Vì tôi đã dùng một ống kính máy ảnh đặc biệt."
+      },
+      {
+       "en": "She's always wanted to be an astronaut.",
+       "vi": "Cô ấy luôn muốn trở thành phi hành gia."
+      }
+     ]
+    }
+   ]
+  },
+  "13": {
+   "speakers": "W-Am / M-Au",
+   "lines": [],
+   "questions": [
+    {
+     "q": 13,
+     "en": "How do I log on to this computer?",
+     "vi": "Làm sao để tôi đăng nhập vào máy tính này?",
+     "options": [
+      {
+       "en": "Some printer ink and paper.",
+       "vi": "Một ít mực in và giấy."
+      },
+      {
+       "en": "I'll send you a temporary password.",
+       "vi": "Tôi sẽ gửi cho bạn một mật khẩu tạm thời."
+      },
+      {
+       "en": "No, he was late.",
+       "vi": "Không, anh ấy đã đến muộn."
+      }
+     ]
+    }
+   ]
+  },
+  "14": {
+   "speakers": "M-Cn / M-Au",
+   "lines": [],
+   "questions": [
+    {
+     "q": 14,
+     "en": "When does the property manager arrive?",
+     "vi": "Khi nào người quản lý tòa nhà đến?",
+     "options": [
+      {
+       "en": "On Whitmer Boulevard.",
+       "vi": "Trên đại lộ Whitmer."
+      },
+      {
+       "en": "You're right, it doesn't fit.",
+       "vi": "Bạn nói đúng, nó không vừa."
+      },
+      {
+       "en": "At ten o'clock.",
+       "vi": "Lúc mười giờ."
+      }
+     ]
+    }
+   ]
+  },
+  "15": {
+   "speakers": "M-Cn / W-Am",
+   "lines": [],
+   "questions": [
+    {
+     "q": 15,
+     "en": "Let's have dinner at the French restaurant tonight.",
+     "vi": "Tối nay chúng ta ăn tối ở nhà hàng Pháp đi.",
+     "options": [
+      {
+       "en": "OK, I'll see you there.",
+       "vi": "Được, hẹn gặp bạn ở đó."
+      },
+      {
+       "en": "I'd like to buy some new cookware.",
+       "vi": "Tôi muốn mua ít dụng cụ nấu ăn mới."
+      },
+      {
+       "en": "Here's a copy of the agreement.",
+       "vi": "Đây là một bản của hợp đồng."
+      }
+     ]
+    }
+   ]
+  },
+  "16": {
+   "speakers": "M-Au / W-Br",
+   "lines": [],
+   "questions": [
+    {
+     "q": 16,
+     "en": "Who's supervising the production line?",
+     "vi": "Ai đang giám sát dây chuyền sản xuất?",
+     "options": [
+      {
+       "en": "Please sign on the line.",
+       "vi": "Vui lòng ký vào dòng kẻ."
+      },
+      {
+       "en": "Luca's doing it.",
+       "vi": "Luca đang làm việc đó."
+      },
+      {
+       "en": "A 45-minute lunch break.",
+       "vi": "Giờ nghỉ trưa 45 phút."
+      }
+     ]
+    }
+   ]
+  },
+  "17": {
+   "speakers": "W-Br / W-Am",
+   "lines": [],
+   "questions": [
+    {
+     "q": 17,
+     "en": "When will the reception for the artists start?",
+     "vi": "Khi nào tiệc chiêu đãi các nghệ sĩ bắt đầu?",
+     "options": [
+      {
+       "en": "After the lecture.",
+       "vi": "Sau bài thuyết giảng."
+      },
+      {
+       "en": "Asian art.",
+       "vi": "Nghệ thuật châu Á."
+      },
+      {
+       "en": "At the conference center.",
+       "vi": "Ở trung tâm hội nghị."
+      }
+     ]
+    }
+   ]
+  },
+  "18": {
+   "speakers": "W-Am / M-Au",
+   "lines": [],
+   "questions": [
+    {
+     "q": 18,
+     "en": "How often should I submit my travel expenses?",
+     "vi": "Bao lâu tôi nên nộp chi phí công tác một lần?",
+     "options": [
+      {
+       "en": "Sure, I'll trim the branches a little.",
+       "vi": "Được chứ, tôi sẽ tỉa bớt cành một chút."
+      },
+      {
+       "en": "Once a month.",
+       "vi": "Mỗi tháng một lần."
+      },
+      {
+       "en": "An updated owner's manual.",
+       "vi": "Một cuốn hướng dẫn sử dụng đã cập nhật."
+      }
+     ]
+    }
+   ]
+  },
+  "19": {
+   "speakers": "W-Br / W-Am",
+   "lines": [],
+   "questions": [
+    {
+     "q": 19,
+     "en": "Our print shop is going to have a sale on shirts.",
+     "vi": "Tiệm in của chúng tôi sắp giảm giá áo.",
+     "options": [
+      {
+       "en": "I'm afraid I have no more change.",
+       "vi": "Tôi e là tôi hết tiền lẻ rồi."
+      },
+      {
+       "en": "It's his favorite television show.",
+       "vi": "Đó là chương trình truyền hình anh ấy thích nhất."
+      },
+      {
+       "en": "OK—when will it start?",
+       "vi": "Vậy à, khi nào bắt đầu?"
+      }
+     ]
+    }
+   ]
+  },
+  "20": {
+   "speakers": "M-Cn / W-Br",
+   "lines": [],
+   "questions": [
+    {
+     "q": 20,
+     "en": "You already bought a new part for the sprinkler system, right?",
+     "vi": "Bạn đã mua linh kiện mới cho hệ thống phun nước rồi, đúng không?",
+     "options": [
+      {
+       "en": "Check the weather forecast.",
+       "vi": "Hãy xem dự báo thời tiết."
+      },
+      {
+       "en": "Yes, I did that last week.",
+       "vi": "Vâng, tôi đã mua tuần trước."
+      },
+      {
+       "en": "That flight departs soon.",
+       "vi": "Chuyến bay đó sắp khởi hành."
+      }
+     ]
+    }
+   ]
+  },
+  "21": {
+   "speakers": "M-Cn / W-Am",
+   "lines": [],
+   "questions": [
+    {
+     "q": 21,
+     "en": "How many lamps are made at the factory every day?",
+     "vi": "Mỗi ngày nhà máy sản xuất bao nhiêu chiếc đèn?",
+     "options": [
+      {
+       "en": "Some new machinery.",
+       "vi": "Một số máy móc mới."
+      },
+      {
+       "en": "A new line of men's clothing.",
+       "vi": "Một dòng quần áo nam mới."
+      },
+      {
+       "en": "About 500.",
+       "vi": "Khoảng 500."
+      }
+     ]
+    }
+   ]
+  },
+  "22": {
+   "speakers": "M-Cn / W-Br",
+   "lines": [],
+   "questions": [
+    {
+     "q": 22,
+     "en": "Are you going out to eat, or did you bring your lunch from home?",
+     "vi": "Bạn sẽ ra ngoài ăn hay đã mang bữa trưa từ nhà?",
+     "options": [
+      {
+       "en": "Right next to my office.",
+       "vi": "Ngay cạnh văn phòng tôi."
+      },
+      {
+       "en": "That'll be five dollars, please.",
+       "vi": "Của bạn hết năm đô la ạ."
+      },
+      {
+       "en": "It's in the microwave.",
+       "vi": "Nó ở trong lò vi sóng."
+      }
+     ]
+    }
+   ]
+  },
+  "23": {
+   "speakers": "W-Br / M-Cn",
+   "lines": [],
+   "questions": [
+    {
+     "q": 23,
+     "en": "Can I place an order online?",
+     "vi": "Tôi có thể đặt hàng trên mạng không?",
+     "options": [
+      {
+       "en": "The post office on Main Street.",
+       "vi": "Bưu điện trên đường Main."
+      },
+      {
+       "en": "Our Web site is currently down for maintenance.",
+       "vi": "Trang web của chúng tôi hiện đang ngừng hoạt động để bảo trì."
+      },
+      {
+       "en": "No, he put it in the filing cabinet.",
+       "vi": "Không, anh ấy để nó trong tủ hồ sơ."
+      }
+     ]
+    }
+   ]
+  },
+  "24": {
+   "speakers": "M-Au / W-Br",
+   "lines": [],
+   "questions": [
+    {
+     "q": 24,
+     "en": "Shouldn't the new floor plan be finished today?",
+     "vi": "Chẳng phải hôm nay bản vẽ mặt bằng mới phải xong sao?",
+     "options": [
+      {
+       "en": "I enjoyed the movie.",
+       "vi": "Tôi thích bộ phim đó."
+      },
+      {
+       "en": "My team is short-staffed right now.",
+       "vi": "Nhóm tôi hiện đang thiếu người."
+      },
+      {
+       "en": "We met in the cafeteria.",
+       "vi": "Chúng tôi đã gặp nhau ở nhà ăn."
+      }
+     ]
+    }
+   ]
+  },
+  "25": {
+   "speakers": "M-Cn / M-Au",
+   "lines": [],
+   "questions": [
+    {
+     "q": 25,
+     "en": "Who's the new head of the legal department?",
+     "vi": "Ai là trưởng phòng pháp chế mới?",
+     "options": [
+      {
+       "en": "No, I think it's on the second floor.",
+       "vi": "Không, tôi nghĩ nó ở tầng hai."
+      },
+      {
+       "en": "It hasn't been announced yet.",
+       "vi": "Vẫn chưa có thông báo."
+      },
+      {
+       "en": "Thanks, that'll help.",
+       "vi": "Cảm ơn, vậy sẽ có ích lắm."
+      }
+     ]
+    }
+   ]
+  },
+  "26": {
+   "speakers": "M-Au / W-Am",
+   "lines": [],
+   "questions": [
+    {
+     "q": 26,
+     "en": "Who's scheduled to repair the water heater in building two?",
+     "vi": "Ai được xếp lịch sửa máy nước nóng ở tòa nhà số hai?",
+     "options": [
+      {
+       "en": "There's a bottle of water in the refrigerator.",
+       "vi": "Có một chai nước trong tủ lạnh."
+      },
+      {
+       "en": "Twenty dollars each.",
+       "vi": "Hai mươi đô la mỗi cái."
+      },
+      {
+       "en": "That job was completed yesterday.",
+       "vi": "Việc đó đã xong hôm qua."
+      }
+     ]
+    }
+   ]
+  },
+  "27": {
+   "speakers": "M-Au / W-Br",
+   "lines": [],
+   "questions": [
+    {
+     "q": 27,
+     "en": "Why were the sales figures so high last quarter?",
+     "vi": "Tại sao doanh số quý trước cao thế?",
+     "options": [
+      {
+       "en": "I think that storefront is vacant.",
+       "vi": "Tôi nghĩ mặt bằng cửa hàng đó đang trống."
+      },
+      {
+       "en": "Koji is in charge of analyzing market trends.",
+       "vi": "Koji phụ trách phân tích xu hướng thị trường."
+      },
+      {
+       "en": "Let me unlock the door first.",
+       "vi": "Để tôi mở khóa cửa trước đã."
+      }
+     ]
+    }
+   ]
+  },
+  "28": {
+   "speakers": "M-Cn / W-Am",
+   "lines": [],
+   "questions": [
+    {
+     "q": 28,
+     "en": "Ms. Martin is demonstrating the new software at the conference.",
+     "vi": "Cô Martin sẽ trình diễn phần mềm mới tại hội nghị.",
+     "options": [
+      {
+       "en": "I live on Vine Street.",
+       "vi": "Tôi sống trên đường Vine."
+      },
+      {
+       "en": "No, they catered food last year.",
+       "vi": "Không, năm ngoái họ phục vụ đồ ăn."
+      },
+      {
+       "en": "I thought she was on vacation.",
+       "vi": "Tôi tưởng cô ấy đang nghỉ phép."
+      }
+     ]
+    }
+   ]
+  },
+  "29": {
+   "speakers": "W-Br / M-Au",
+   "lines": [],
+   "questions": [
+    {
+     "q": 29,
+     "en": "Let's hire Johnson Construction to fix this roof.",
+     "vi": "Chúng ta thuê Johnson Construction sửa mái nhà này đi.",
+     "options": [
+      {
+       "en": "They don't seem to be.",
+       "vi": "Có vẻ họ không như vậy."
+      },
+      {
+       "en": "They can't start until next month.",
+       "vi": "Phải đến tháng sau họ mới bắt đầu được."
+      },
+      {
+       "en": "I think it's on the bottom shelf.",
+       "vi": "Tôi nghĩ nó ở kệ dưới cùng."
+      }
+     ]
+    }
+   ]
+  },
+  "30": {
+   "speakers": "W-Am / M-Cn",
+   "lines": [],
+   "questions": [
+    {
+     "q": 30,
+     "en": "Your travel itinerary says you're going to Seattle, right?",
+     "vi": "Lịch trình chuyến đi của bạn ghi là bạn sẽ đi Seattle, đúng không?",
+     "options": [
+      {
+       "en": "But I'm going to London.",
+       "vi": "Nhưng tôi đi London mà."
+      },
+      {
+       "en": "Turn left at the light, please.",
+       "vi": "Vui lòng rẽ trái ở đèn giao thông."
+      },
+      {
+       "en": "An e-mail update.",
+       "vi": "Một e-mail cập nhật."
+      }
+     ]
+    }
+   ]
+  },
+  "31": {
+   "speakers": "W-Br / W-Am",
+   "lines": [],
+   "questions": [
+    {
+     "q": 31,
+     "en": "Won't theater tickets become available later today?",
+     "vi": "Chẳng phải lát nữa hôm nay sẽ có vé xem kịch sao?",
+     "options": [
+      {
+       "en": "A new pair of work boots.",
+       "vi": "Một đôi ủng lao động mới."
+      },
+      {
+       "en": "It should say on their Web site.",
+       "vi": "Chắc trên trang web của họ có ghi đấy."
+      },
+      {
+       "en": "Yes, I saw him at the convention.",
+       "vi": "Vâng, tôi đã gặp anh ấy ở hội nghị."
+      }
+     ]
+    }
+   ]
+  },
+  "32-34": {
+   "speakers": "M-Cn / W-Am",
+   "lines": [
+    {
+     "speaker": "M",
+     "en": "Carmen, I don't know if you realize it, but your office chair makes a squeaking sound every time you move. It's a little distracting when the office is so quiet.",
+     "vi": "Carmen, không biết chị có để ý không, nhưng ghế văn phòng của chị kêu cót két mỗi khi chị cử động. Khi văn phòng yên tĩnh thế này thì tiếng đó hơi gây mất tập trung.",
+     "cues": [
+      32
+     ]
+    },
+    {
+     "speaker": "W",
+     "en": "Oh! I had my headset on, so I didn't realize that. I'll go swap this chair with one from the conference room.",
+     "vi": "Ồ! Tôi đeo tai nghe nên không để ý. Tôi sẽ đi đổi chiếc ghế này lấy một chiếc trong phòng họp.",
+     "cues": [
+      33
+     ]
+    },
+    {
+     "speaker": "M",
+     "en": "Thanks for understanding. And don't forget that our team is ordering takeout from a Thai restaurant for lunch. Do you want anything?",
+     "vi": "Cảm ơn chị đã thông cảm. Và đừng quên trưa nay nhóm mình đặt đồ ăn mang về từ một nhà hàng Thái. Chị có muốn gọi gì không?",
+     "cues": [
+      34
+     ]
+    },
+    {
+     "speaker": "W",
+     "en": "Sure. I'd love some spring rolls!",
+     "vi": "Có chứ. Tôi muốn ăn chả giò!"
+    }
+   ],
+   "questions": [
+    {
+     "q": 32,
+     "en": "What complaint does the man make?",
+     "vi": "Người đàn ông phàn nàn về điều gì?",
+     "options": [
+      {
+       "en": "A room is too small.",
+       "vi": "Một căn phòng quá nhỏ."
+      },
+      {
+       "en": "A noise is distracting.",
+       "vi": "Một tiếng ồn gây mất tập trung."
+      },
+      {
+       "en": "Some software is slow.",
+       "vi": "Một phần mềm chạy chậm."
+      },
+      {
+       "en": "A printer is broken.",
+       "vi": "Một chiếc máy in bị hỏng."
+      }
+     ]
+    },
+    {
+     "q": 33,
+     "en": "What does the woman say she will do?",
+     "vi": "Người phụ nữ nói cô ấy sẽ làm gì?",
+     "options": [
+      {
+       "en": "Change her chair",
+       "vi": "Đổi ghế"
+      },
+      {
+       "en": "Borrow a computer laptop",
+       "vi": "Mượn máy tính xách tay"
+      },
+      {
+       "en": "Contact the help desk",
+       "vi": "Liên hệ bộ phận hỗ trợ"
+      },
+      {
+       "en": "Work from home",
+       "vi": "Làm việc tại nhà"
+      }
+     ]
+    },
+    {
+     "q": 34,
+     "en": "What does the man remind the woman about?",
+     "vi": "Người đàn ông nhắc người phụ nữ về điều gì?",
+     "options": [
+      {
+       "en": "A team lunch",
+       "vi": "Bữa trưa của nhóm"
+      },
+      {
+       "en": "A training session",
+       "vi": "Một buổi đào tạo"
+      },
+      {
+       "en": "A project deadline",
+       "vi": "Hạn chót của dự án"
+      },
+      {
+       "en": "A policy change",
+       "vi": "Một thay đổi chính sách"
+      }
+     ]
+    }
+   ]
+  },
+  "35-37": {
+   "speakers": "M-Cn / W-Br",
+   "lines": [
+    {
+     "speaker": "M",
+     "en": "Amina, do you have a few minutes? I finished preparing the sample dish that you asked for. You can try it now if you'd like.",
+     "vi": "Amina, chị có vài phút không? Tôi đã chuẩn bị xong món mẫu mà chị yêu cầu. Nếu muốn, chị có thể nếm thử ngay bây giờ.",
+     "cues": [
+      35
+     ]
+    },
+    {
+     "speaker": "W",
+     "en": "Sure, I have time now. I think the pasta is delicious. I like the hint of fresh lemon flavor. It'll make a great addition to our summer menu.",
+     "vi": "Được, giờ tôi rảnh. Tôi thấy món mì ống này rất ngon. Tôi thích chút hương vị chanh tươi. Đây sẽ là món bổ sung tuyệt vời cho thực đơn mùa hè của chúng ta.",
+     "cues": [
+      36
+     ]
+    },
+    {
+     "speaker": "M",
+     "en": "I agree. But we don't use lemons in any other dish. Should I get in touch with our fruit and vegetable supplier?",
+     "vi": "Tôi đồng ý. Nhưng chúng ta không dùng chanh trong món nào khác. Tôi có nên liên hệ với nhà cung cấp rau quả của mình không?",
+     "cues": [
+      37
+     ]
+    },
+    {
+     "speaker": "W",
+     "en": "Thanks. Just ask him what the cost difference would be if we added five kilograms of lemons to our regular delivery.",
+     "vi": "Cảm ơn anh. Anh chỉ cần hỏi anh ấy chi phí sẽ chênh lệch bao nhiêu nếu chúng ta thêm năm ki-lô-gam chanh vào đơn giao hàng thường kỳ.",
+     "cues": [
+      37
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 35,
+     "en": "What most likely is the man's occupation?",
+     "vi": "Nghề nghiệp của người đàn ông có thể là gì?",
+     "options": [
+      {
+       "en": "Server",
+       "vi": "Nhân viên phục vụ"
+      },
+      {
+       "en": "Chef",
+       "vi": "Đầu bếp"
+      },
+      {
+       "en": "Farmer",
+       "vi": "Nông dân"
+      },
+      {
+       "en": "Food critic",
+       "vi": "Nhà phê bình ẩm thực"
+      }
+     ]
+    },
+    {
+     "q": 36,
+     "en": "What does the woman say she likes?",
+     "vi": "Người phụ nữ nói cô ấy thích điều gì?",
+     "options": [
+      {
+       "en": "The design of a menu",
+       "vi": "Thiết kế của một thực đơn"
+      },
+      {
+       "en": "The business hours of a restaurant",
+       "vi": "Giờ mở cửa của một nhà hàng"
+      },
+      {
+       "en": "The flavor of a dish",
+       "vi": "Hương vị của một món ăn"
+      },
+      {
+       "en": "The color of some tablecloths",
+       "vi": "Màu sắc của vài chiếc khăn trải bàn"
+      }
+     ]
+    },
+    {
+     "q": 37,
+     "en": "Why is the man going to make a phone call?",
+     "vi": "Tại sao người đàn ông sẽ gọi điện thoại?",
+     "options": [
+      {
+       "en": "To inquire about a job",
+       "vi": "Để hỏi về một công việc"
+      },
+      {
+       "en": "To consult a colleague",
+       "vi": "Để hỏi ý kiến đồng nghiệp"
+      },
+      {
+       "en": "To change a delivery date",
+       "vi": "Để đổi ngày giao hàng"
+      },
+      {
+       "en": "To ask about a cost",
+       "vi": "Để hỏi về chi phí"
+      }
+     ]
+    }
+   ]
+  },
+  "38-40": {
+   "speakers": "M-Au / W-Am",
+   "lines": [
+    {
+     "speaker": "M",
+     "en": "Dr. Ruiz, do you have a minute?",
+     "vi": "Bác sĩ Ruiz, chị có rảnh một chút không?",
+     "cues": [
+      38
+     ]
+    },
+    {
+     "speaker": "W",
+     "en": "Sure.",
+     "vi": "Có chứ."
+    },
+    {
+     "speaker": "M",
+     "en": "It looks like the hospital has a little money left over in our staff development budget. Can you think of anything we could spend it on? I'm just looking for ideas.",
+     "vi": "Hình như ngân sách phát triển nhân viên của bệnh viện mình còn dư một ít tiền. Chị có nghĩ ra khoản nào chúng ta có thể chi không? Tôi chỉ đang tìm ý tưởng thôi.",
+     "cues": [
+      38
+     ]
+    },
+    {
+     "speaker": "W",
+     "en": "Well, I'd love it if we could get a subscription to Prescriber Med's newsletter. A lot of the expert summaries in it are useful for my clinical practice work.",
+     "vi": "À, tôi rất muốn chúng ta đăng ký nhận bản tin của Prescriber Med. Nhiều bài tóm tắt của chuyên gia trong đó hữu ích cho công việc khám chữa bệnh của tôi.",
+     "cues": [
+      39
+     ]
+    },
+    {
+     "speaker": "M",
+     "en": "Sounds good. I'm going to ask other doctors, too, and see how best to use these funds.",
+     "vi": "Nghe hay đấy. Tôi cũng sẽ hỏi các bác sĩ khác để xem dùng khoản tiền này thế nào là tốt nhất."
+    },
+    {
+     "speaker": "W",
+     "en": "Great. I'd suggest maybe sending out a survey, though. That'd be more convenient.",
+     "vi": "Tuyệt. Nhưng tôi nghĩ có lẽ anh nên gửi một bản khảo sát. Như vậy sẽ tiện hơn.",
+     "cues": [
+      40
+     ]
+    },
+    {
+     "speaker": "M",
+     "en": "Good idea! I'll do that.",
+     "vi": "Ý hay đấy! Tôi sẽ làm vậy."
+    }
+   ],
+   "questions": [
+    {
+     "q": 38,
+     "en": "Where do the speakers most likely work?",
+     "vi": "Những người nói có thể làm việc ở đâu?",
+     "options": [
+      {
+       "en": "At a hospital",
+       "vi": "Ở bệnh viện"
+      },
+      {
+       "en": "At a law firm",
+       "vi": "Ở công ty luật"
+      },
+      {
+       "en": "At an accounting company",
+       "vi": "Ở công ty kế toán"
+      },
+      {
+       "en": "At a publishing headquarters",
+       "vi": "Ở trụ sở nhà xuất bản"
+      }
+     ]
+    },
+    {
+     "q": 39,
+     "en": "What does the woman request?",
+     "vi": "Người phụ nữ yêu cầu điều gì?",
+     "options": [
+      {
+       "en": "A newsletter subscription",
+       "vi": "Đăng ký nhận một bản tin"
+      },
+      {
+       "en": "A parking pass",
+       "vi": "Thẻ đỗ xe"
+      },
+      {
+       "en": "Budget data",
+       "vi": "Dữ liệu ngân sách"
+      },
+      {
+       "en": "Staff biographies",
+       "vi": "Tiểu sử nhân viên"
+      }
+     ]
+    },
+    {
+     "q": 40,
+     "en": "What does the woman suggest the man do?",
+     "vi": "Người phụ nữ đề xuất người đàn ông làm gì?",
+     "options": [
+      {
+       "en": "Call a coworker",
+       "vi": "Gọi cho một đồng nghiệp"
+      },
+      {
+       "en": "Ask for an extension",
+       "vi": "Xin gia hạn"
+      },
+      {
+       "en": "Send out a survey",
+       "vi": "Gửi một bản khảo sát"
+      },
+      {
+       "en": "Request overtime hours",
+       "vi": "Xin làm thêm giờ"
+      }
+     ]
+    }
+   ]
+  },
+  "41-43": {
+   "speakers": "M-Cn / W-Br",
+   "lines": [
+    {
+     "speaker": "M",
+     "en": "Hello. I just received a pair of shoes I ordered from your online store. They're nice, but they don't fit. Can I ship them back to you for a refund?",
+     "vi": "Xin chào. Tôi vừa nhận được đôi giày đặt từ cửa hàng trực tuyến của chị. Giày đẹp nhưng không vừa. Tôi có thể gửi trả lại để được hoàn tiền không?",
+     "cues": [
+      41
+     ]
+    },
+    {
+     "speaker": "W",
+     "en": "Yes. But for a refund, I'm afraid you'll have to ship the shoes back at your own expense. On the other hand, if you'd like to exchange them, we'll send you a return label for free.",
+     "vi": "Được ạ. Nhưng nếu muốn hoàn tiền, tôi e là anh phải tự trả phí gửi lại giày. Còn nếu anh muốn đổi hàng, chúng tôi sẽ gửi anh nhãn trả hàng miễn phí."
+    },
+    {
+     "speaker": "M",
+     "en": "In that case, I'll exchange them for another size. How do I do that?",
+     "vi": "Vậy thì tôi sẽ đổi sang cỡ khác. Tôi phải làm thế nào?",
+     "cues": [
+      42
+     ]
+    },
+    {
+     "speaker": "W",
+     "en": "I'll e-mail you a link. Just click on it, and you'll be redirected to the instructions for exchanges on our Web site.",
+     "vi": "Tôi sẽ gửi e-mail cho anh một đường dẫn. Anh chỉ cần nhấp vào đó và sẽ được chuyển đến phần hướng dẫn đổi hàng trên trang web của chúng tôi.",
+     "cues": [
+      43
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 41,
+     "en": "What type of business is the man calling?",
+     "vi": "Người đàn ông đang gọi cho loại hình doanh nghiệp nào?",
+     "options": [
+      {
+       "en": "A shoe company",
+       "vi": "Một công ty giày"
+      },
+      {
+       "en": "A marketing agency",
+       "vi": "Một công ty tiếp thị"
+      },
+      {
+       "en": "A shipping company",
+       "vi": "Một công ty vận chuyển"
+      },
+      {
+       "en": "A tailor shop",
+       "vi": "Một tiệm may"
+      }
+     ]
+    },
+    {
+     "q": 42,
+     "en": "What does the man decide to do?",
+     "vi": "Người đàn ông quyết định làm gì?",
+     "options": [
+      {
+       "en": "Contact a different business",
+       "vi": "Liên hệ với một doanh nghiệp khác"
+      },
+      {
+       "en": "Exchange some merchandise",
+       "vi": "Đổi hàng"
+      },
+      {
+       "en": "Write an online review",
+       "vi": "Viết đánh giá trên mạng"
+      },
+      {
+       "en": "Download a catalog",
+       "vi": "Tải về một danh mục sản phẩm"
+      }
+     ]
+    },
+    {
+     "q": 43,
+     "en": "What will the woman send by e-mail?",
+     "vi": "Người phụ nữ sẽ gửi gì qua e-mail?",
+     "options": [
+      {
+       "en": "Some design images",
+       "vi": "Vài hình ảnh thiết kế"
+      },
+      {
+       "en": "A sales receipt",
+       "vi": "Một hóa đơn bán hàng"
+      },
+      {
+       "en": "Some delivery options",
+       "vi": "Một số lựa chọn giao hàng"
+      },
+      {
+       "en": "A Web site link",
+       "vi": "Một đường dẫn trang web"
+      }
+     ]
+    }
+   ]
+  },
+  "44-46": {
+   "speakers": "M-Cn / W-Am",
+   "lines": [
+    {
+     "speaker": "M",
+     "en": "On today's podcast, we have Gabriela Espinoza, a former history professor who focuses on ancient civilizations. Recently, however, she left the university for another position—tell us about that.",
+     "vi": "Trong podcast hôm nay, chúng ta có Gabriela Espinoza, cựu giáo sư lịch sử chuyên về các nền văn minh cổ đại. Tuy nhiên, gần đây cô đã rời trường đại học để nhận một vị trí khác. Cô hãy kể cho chúng tôi về chuyện đó.",
+     "cues": [
+      44
+     ]
+    },
+    {
+     "speaker": "W",
+     "en": "Well, last year, a film company was producing a movie about the famous pyramids at Giza. They needed an expert in ancient Egypt, and they found me. Now I work full-time as a consultant for the film industry.",
+     "vi": "À, năm ngoái, một hãng phim sản xuất bộ phim về các kim tự tháp nổi tiếng ở Giza. Họ cần một chuyên gia về Ai Cập cổ đại và họ đã tìm đến tôi. Giờ tôi làm cố vấn toàn thời gian cho ngành điện ảnh.",
+     "cues": [
+      45
+     ]
+    },
+    {
+     "speaker": "M",
+     "en": "Do you actually work on set?",
+     "vi": "Cô có thực sự làm việc tại phim trường không?"
+    },
+    {
+     "speaker": "W",
+     "en": "Yes. When there are last-minute changes, I make sure the changes are historically accurate. In fact, I'll be in Egypt next week, sailing down the Nile River.",
+     "vi": "Có. Khi có thay đổi vào phút chót, tôi đảm bảo những thay đổi đó chính xác về mặt lịch sử. Thực ra, tuần sau tôi sẽ ở Ai Cập, đi thuyền xuôi sông Nile.",
+     "cues": [
+      46
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 44,
+     "en": "What is the woman's area of expertise?",
+     "vi": "Lĩnh vực chuyên môn của người phụ nữ là gì?",
+     "options": [
+      {
+       "en": "Music",
+       "vi": "Âm nhạc"
+      },
+      {
+       "en": "Biology",
+       "vi": "Sinh học"
+      },
+      {
+       "en": "History",
+       "vi": "Lịch sử"
+      },
+      {
+       "en": "Mathematics",
+       "vi": "Toán học"
+      }
+     ]
+    },
+    {
+     "q": 45,
+     "en": "What is the woman's current job?",
+     "vi": "Công việc hiện tại của người phụ nữ là gì?",
+     "options": [
+      {
+       "en": "A recruiter for universities",
+       "vi": "Chuyên viên tuyển dụng cho các trường đại học"
+      },
+      {
+       "en": "A curator for museums",
+       "vi": "Giám tuyển cho các bảo tàng"
+      },
+      {
+       "en": "A consultant for film studios",
+       "vi": "Cố vấn cho các hãng phim"
+      },
+      {
+       "en": "An editor for publishing companies",
+       "vi": "Biên tập viên cho các nhà xuất bản"
+      }
+     ]
+    },
+    {
+     "q": 46,
+     "en": "What will the woman do next week?",
+     "vi": "Người phụ nữ sẽ làm gì vào tuần sau?",
+     "options": [
+      {
+       "en": "Promote her new book",
+       "vi": "Quảng bá cuốn sách mới của mình"
+      },
+      {
+       "en": "Audition for a movie",
+       "vi": "Thử vai cho một bộ phim"
+      },
+      {
+       "en": "Teach a seminar",
+       "vi": "Giảng dạy một hội thảo"
+      },
+      {
+       "en": "Visit another country",
+       "vi": "Đến một quốc gia khác"
+      }
+     ]
+    }
+   ]
+  },
+  "47-49": {
+   "speakers": "W-Br / M-Cn",
+   "lines": [
+    {
+     "speaker": "W",
+     "en": "Pedro, I just registered for the national marketing convention in June.",
+     "vi": "Pedro, tôi vừa đăng ký dự hội nghị tiếp thị toàn quốc vào tháng Sáu.",
+     "cues": [
+      47
+     ]
+    },
+    {
+     "speaker": "M",
+     "en": "Me, too. And I printed out the program with all the talks and workshops.",
+     "vi": "Tôi cũng vậy. Và tôi đã in chương trình có tất cả các bài nói chuyện và hội thảo."
+    },
+    {
+     "speaker": "W",
+     "en": "Oh, can I take a look? This is great! It looks like there are plenty of breaks in the schedule for networking with potential clients.",
+     "vi": "Ồ, tôi xem được không? Tuyệt quá! Có vẻ lịch trình có nhiều giờ nghỉ để làm quen với các khách hàng tiềm năng.",
+     "cues": [
+      48
+     ]
+    },
+    {
+     "speaker": "M",
+     "en": "Right. So don't forget to bring your business cards with you. You'll need a lot of them.",
+     "vi": "Đúng vậy. Vì thế chị đừng quên mang theo danh thiếp nhé. Chị sẽ cần rất nhiều đấy.",
+     "cues": [
+      49
+     ]
+    },
+    {
+     "speaker": "W",
+     "en": "Thanks for the reminder. I'd better order more.",
+     "vi": "Cảm ơn anh đã nhắc. Tôi nên đặt in thêm."
+    }
+   ],
+   "questions": [
+    {
+     "q": 47,
+     "en": "What are the speakers preparing for in June?",
+     "vi": "Những người nói đang chuẩn bị cho điều gì vào tháng Sáu?",
+     "options": [
+      {
+       "en": "A company merger",
+       "vi": "Một vụ sáp nhập công ty"
+      },
+      {
+       "en": "A fund-raising event",
+       "vi": "Một sự kiện gây quỹ"
+      },
+      {
+       "en": "An industry convention",
+       "vi": "Một hội nghị trong ngành"
+      },
+      {
+       "en": "A product launch",
+       "vi": "Một buổi ra mắt sản phẩm"
+      }
+     ]
+    },
+    {
+     "q": 48,
+     "en": "Why is the woman pleased?",
+     "vi": "Tại sao người phụ nữ vui?",
+     "options": [
+      {
+       "en": "She has been promoted to manager.",
+       "vi": "Cô ấy được thăng chức quản lý."
+      },
+      {
+       "en": "She will have networking opportunities.",
+       "vi": "Cô ấy sẽ có cơ hội mở rộng quan hệ."
+      },
+      {
+       "en": "An advertising campaign was successful.",
+       "vi": "Một chiến dịch quảng cáo đã thành công."
+      },
+      {
+       "en": "An article about the company is positive.",
+       "vi": "Một bài báo về công ty có nội dung tích cực."
+      }
+     ]
+    },
+    {
+     "q": 49,
+     "en": "What does the man remind the woman about?",
+     "vi": "Người đàn ông nhắc người phụ nữ về điều gì?",
+     "options": [
+      {
+       "en": "Bringing business cards",
+       "vi": "Mang theo danh thiếp"
+      },
+      {
+       "en": "Compiling a guest list",
+       "vi": "Lập danh sách khách mời"
+      },
+      {
+       "en": "Reviewing a contract",
+       "vi": "Xem lại hợp đồng"
+      },
+      {
+       "en": "Submitting receipts",
+       "vi": "Nộp hóa đơn"
+      }
+     ]
+    }
+   ]
+  },
+  "50-52": {
+   "speakers": "M-Cn / M-Au / W-Br",
+   "lines": [
+    {
+     "speaker": "M1",
+     "en": "We need to come up with a new menu design for our seaside restaurant. Something memorable. Do you two have any suggestions?",
+     "vi": "Chúng ta cần nghĩ ra thiết kế thực đơn mới cho nhà hàng ven biển của mình. Một thứ gì đó đáng nhớ. Hai người có gợi ý gì không?",
+     "cues": [
+      50
+     ]
+    },
+    {
+     "speaker": "M2",
+     "en": "Maybe we could use a dolphin jumping out of the water. Junko, what do you think?",
+     "vi": "Có lẽ chúng ta có thể dùng hình cá heo nhảy lên khỏi mặt nước. Junko, chị nghĩ sao?"
+    },
+    {
+     "speaker": "W",
+     "en": "Oh, I really like that idea! And it's fitting, since our restaurant is at the beach. Minoru, can you put together a graphic for the rest of us to look at?",
+     "vi": "Ồ, tôi rất thích ý tưởng đó! Và nó cũng phù hợp vì nhà hàng của chúng ta ở bãi biển. Minoru, anh làm một mẫu hình để mọi người xem được không?",
+     "cues": [
+      51
+     ]
+    },
+    {
+     "speaker": "M2",
+     "en": "I'll start working on it immediately.",
+     "vi": "Tôi sẽ bắt tay vào làm ngay."
+    },
+    {
+     "speaker": "M1",
+     "en": "Great. Hopefully, we can finalize something before next month's community fair.",
+     "vi": "Tuyệt. Hy vọng chúng ta có thể chốt được mẫu trước hội chợ cộng đồng tháng sau.",
+     "cues": [
+      52
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 50,
+     "en": "Who most likely are the speakers?",
+     "vi": "Những người nói có thể là ai?",
+     "options": [
+      {
+       "en": "Tour guides",
+       "vi": "Hướng dẫn viên du lịch"
+      },
+      {
+       "en": "Hotel managers",
+       "vi": "Quản lý khách sạn"
+      },
+      {
+       "en": "Marine biologists",
+       "vi": "Nhà sinh vật học biển"
+      },
+      {
+       "en": "Business owners",
+       "vi": "Chủ doanh nghiệp"
+      }
+     ]
+    },
+    {
+     "q": 51,
+     "en": "What is Minoru asked to do?",
+     "vi": "Minoru được yêu cầu làm gì?",
+     "options": [
+      {
+       "en": "Confirm a reservation",
+       "vi": "Xác nhận đặt chỗ"
+      },
+      {
+       "en": "Create a logo",
+       "vi": "Tạo một logo"
+      },
+      {
+       "en": "Print some documents",
+       "vi": "In vài tài liệu"
+      },
+      {
+       "en": "Review some résumés",
+       "vi": "Xem xét vài hồ sơ xin việc"
+      }
+     ]
+    },
+    {
+     "q": 52,
+     "en": "What event is taking place next month?",
+     "vi": "Sự kiện nào sẽ diễn ra vào tháng sau?",
+     "options": [
+      {
+       "en": "A seasonal sale",
+       "vi": "Một đợt giảm giá theo mùa"
+      },
+      {
+       "en": "A trade show",
+       "vi": "Một triển lãm thương mại"
+      },
+      {
+       "en": "A community fair",
+       "vi": "Một hội chợ cộng đồng"
+      },
+      {
+       "en": "A company picnic",
+       "vi": "Một buổi dã ngoại của công ty"
+      }
+     ]
+    }
+   ]
+  },
+  "53-55": {
+   "speakers": "M-Au / W-Am",
+   "lines": [
+    {
+     "speaker": "M",
+     "en": "Hello. Welcome to Henderson State Park. Parking is free this weekend.",
+     "vi": "Xin chào. Chào mừng chị đến Công viên Tiểu bang Henderson. Cuối tuần này đỗ xe miễn phí.",
+     "cues": [
+      53
+     ]
+    },
+    {
+     "speaker": "W",
+     "en": "That's great! I'm visiting here for the first time. Do you have a map of the park trails?",
+     "vi": "Tuyệt quá! Đây là lần đầu tôi đến đây. Anh có bản đồ các đường mòn trong công viên không?"
+    },
+    {
+     "speaker": "M",
+     "en": "I'm sorry. I just ran out of maps. It's been a very busy weekend.",
+     "vi": "Xin lỗi chị. Tôi vừa hết bản đồ. Cuối tuần này rất đông khách."
+    },
+    {
+     "speaker": "W",
+     "en": "Well, I'm just a little concerned since I don't know the trails.",
+     "vi": "À, tôi chỉ hơi lo vì không biết các đường mòn.",
+     "cues": [
+      54,
+      55
+     ]
+    },
+    {
+     "speaker": "M",
+     "en": "I understand. The visitor center is about 400 meters up the road.",
+     "vi": "Tôi hiểu. Trung tâm du khách cách đây khoảng 400 mét, cứ đi thẳng theo đường này.",
+     "cues": [
+      55
+     ]
+    },
+    {
+     "speaker": "W",
+     "en": "Oh, that's good to know. Thanks.",
+     "vi": "Ồ, biết vậy thì tốt quá. Cảm ơn anh."
+    }
+   ],
+   "questions": [
+    {
+     "q": 53,
+     "en": "Where is the conversation taking place?",
+     "vi": "Cuộc trò chuyện diễn ra ở đâu?",
+     "options": [
+      {
+       "en": "At a bus station",
+       "vi": "Ở bến xe buýt"
+      },
+      {
+       "en": "At a city museum",
+       "vi": "Ở bảo tàng thành phố"
+      },
+      {
+       "en": "At a state park",
+       "vi": "Ở công viên tiểu bang"
+      },
+      {
+       "en": "At a sports stadium",
+       "vi": "Ở sân vận động thể thao"
+      }
+     ]
+    },
+    {
+     "q": 54,
+     "en": "Why does the woman say she is concerned?",
+     "vi": "Tại sao người phụ nữ nói cô ấy lo lắng?",
+     "options": [
+      {
+       "en": "She is late for an appointment.",
+       "vi": "Cô ấy bị trễ hẹn."
+      },
+      {
+       "en": "She does not have a credit card.",
+       "vi": "Cô ấy không có thẻ tín dụng."
+      },
+      {
+       "en": "She did not reserve tickets.",
+       "vi": "Cô ấy không đặt vé trước."
+      },
+      {
+       "en": "She is unfamiliar with a location.",
+       "vi": "Cô ấy không quen thuộc với một địa điểm."
+      }
+     ]
+    },
+    {
+     "q": 55,
+     "en": "Why does the man say, “The visitor center is about 400 meters up the road”?",
+     "vi": "Tại sao người đàn ông nói “Trung tâm du khách cách đây khoảng 400 mét, cứ đi thẳng theo đường này”?",
+     "options": [
+      {
+       "en": "To correct some information",
+       "vi": "Để đính chính một thông tin"
+      },
+      {
+       "en": "To offer a possible solution",
+       "vi": "Để đưa ra một giải pháp khả thi"
+      },
+      {
+       "en": "To suggest a payment option",
+       "vi": "Để gợi ý một hình thức thanh toán"
+      },
+      {
+       "en": "To point out a place to park",
+       "vi": "Để chỉ chỗ đỗ xe"
+      }
+     ]
+    }
+   ]
+  },
+  "56-58": {
+   "speakers": "M-Au / M-Cn / W-Br",
+   "lines": [
+    {
+     "speaker": "M1",
+     "en": "Good morning, Mayor Ishikawa. I'm glad you could join Ms. Schneider and me for the ceremony as we begin this important first step—the building demolition.",
+     "vi": "Chào buổi sáng, Thị trưởng Ishikawa. Tôi rất vui vì ông có thể cùng cô Schneider và tôi dự buổi lễ khi chúng ta bắt đầu bước đầu tiên quan trọng này: phá dỡ tòa nhà.",
+     "cues": [
+      56
+     ]
+    },
+    {
+     "speaker": "M2",
+     "en": "Happy to be here. The city appreciates your company's involvement in this project.",
+     "vi": "Tôi rất vui được có mặt. Thành phố trân trọng sự tham gia của công ty các vị vào dự án này."
+    },
+    {
+     "speaker": "W",
+     "en": "Our pleasure. TJO Property is excited to be investing in this community in such a substantial way.",
+     "vi": "Đó là niềm vinh hạnh của chúng tôi. TJO Property rất hào hứng được đầu tư đáng kể như vậy vào cộng đồng này.",
+     "cues": [
+      57
+     ]
+    },
+    {
+     "speaker": "M1",
+     "en": "Right. And tearing down this old shopping center will give us the space to create a new mixed-use project of apartments, shops, and offices.",
+     "vi": "Đúng vậy. Và việc phá dỡ trung tâm mua sắm cũ này sẽ cho chúng ta không gian để xây một dự án phức hợp mới gồm căn hộ, cửa hàng và văn phòng."
+    },
+    {
+     "speaker": "M2",
+     "en": "Community residents are looking forward to the new development.",
+     "vi": "Cư dân trong cộng đồng đang rất mong chờ khu phát triển mới."
+    },
+    {
+     "speaker": "W",
+     "en": "Absolutely. Since the press is here, should we pose for a photograph in front of the wrecking ball before the work begins?",
+     "vi": "Chắc chắn rồi. Vì báo chí đang ở đây, chúng ta có nên tạo dáng chụp ảnh trước quả cầu phá dỡ trước khi công việc bắt đầu không?",
+     "cues": [
+      58
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 56,
+     "en": "What are the speakers attending?",
+     "vi": "Những người nói đang tham dự sự kiện gì?",
+     "options": [
+      {
+       "en": "A property inspection",
+       "vi": "Một buổi kiểm tra bất động sản"
+      },
+      {
+       "en": "A contract signing",
+       "vi": "Một buổi ký hợp đồng"
+      },
+      {
+       "en": "A building demolition",
+       "vi": "Một buổi phá dỡ tòa nhà"
+      },
+      {
+       "en": "A grand opening",
+       "vi": "Một lễ khai trương"
+      }
+     ]
+    },
+    {
+     "q": 57,
+     "en": "What does the woman say she is pleased about?",
+     "vi": "Người phụ nữ nói cô ấy hài lòng về điều gì?",
+     "options": [
+      {
+       "en": "Using the latest technology",
+       "vi": "Sử dụng công nghệ mới nhất"
+      },
+      {
+       "en": "Improving safety policies",
+       "vi": "Cải thiện các quy định an toàn"
+      },
+      {
+       "en": "Keeping expenses within budget",
+       "vi": "Giữ chi phí trong ngân sách"
+      },
+      {
+       "en": "Investing in a community",
+       "vi": "Đầu tư vào một cộng đồng"
+      }
+     ]
+    },
+    {
+     "q": 58,
+     "en": "What does the woman suggest doing?",
+     "vi": "Người phụ nữ đề xuất làm gì?",
+     "options": [
+      {
+       "en": "Distributing some handouts",
+       "vi": "Phát vài tờ tài liệu"
+      },
+      {
+       "en": "Posing for a photograph",
+       "vi": "Tạo dáng chụp ảnh"
+      },
+      {
+       "en": "Enlarging some drawings",
+       "vi": "Phóng to vài bản vẽ"
+      },
+      {
+       "en": "Scheduling an interview with a reporter",
+       "vi": "Sắp xếp buổi phỏng vấn với phóng viên"
+      }
+     ]
+    }
+   ]
+  },
+  "59-61": {
+   "speakers": "M-Cn / W-Am",
+   "lines": [
+    {
+     "speaker": "M",
+     "en": "Welcome to Schmidt's. Are you interested in our hanging plants? I'm happy to help you choose.",
+     "vi": "Chào mừng chị đến Schmidt's. Chị quan tâm đến cây treo của chúng tôi à? Tôi sẵn lòng giúp chị chọn.",
+     "cues": [
+      59
+     ]
+    },
+    {
+     "speaker": "W",
+     "en": "Please! I got this coupon in the mail for fifteen percent off any outdoor plants. So, I thought I'd see if you have some flower baskets I could hang in my back patio area.",
+     "vi": "Nhờ anh nhé! Tôi nhận được phiếu giảm giá này qua thư, giảm mười lăm phần trăm cho mọi loại cây ngoài trời. Nên tôi muốn xem ở đây có giỏ hoa nào tôi treo được ở khu hiên sau nhà không.",
+     "cues": [
+      60
+     ]
+    },
+    {
+     "speaker": "M",
+     "en": "These plants here bloom beautifully and do best in direct sunlight.",
+     "vi": "Những cây ở đây nở hoa rất đẹp và phát triển tốt nhất dưới ánh nắng trực tiếp.",
+     "cues": [
+      61
+     ]
+    },
+    {
+     "speaker": "W",
+     "en": "Well, it's a covered patio.",
+     "vi": "À, đó là hiên có mái che.",
+     "cues": [
+      61
+     ]
+    },
+    {
+     "speaker": "M",
+     "en": "OK. Just follow me. We have plenty of plants that do well in shade or partial sun.",
+     "vi": "Được rồi. Chị cứ đi theo tôi. Chúng tôi có nhiều loại cây phát triển tốt trong bóng râm hoặc nơi có nắng một phần."
+    }
+   ],
+   "questions": [
+    {
+     "q": 59,
+     "en": "Where does the man most likely work?",
+     "vi": "Người đàn ông có thể làm việc ở đâu?",
+     "options": [
+      {
+       "en": "At a garden center",
+       "vi": "Ở trung tâm cây cảnh"
+      },
+      {
+       "en": "At a restaurant",
+       "vi": "Ở nhà hàng"
+      },
+      {
+       "en": "At a furniture store",
+       "vi": "Ở cửa hàng nội thất"
+      },
+      {
+       "en": "At a hardware store",
+       "vi": "Ở cửa hàng ngũ kim"
+      }
+     ]
+    },
+    {
+     "q": 60,
+     "en": "What motivated the woman to visit the business?",
+     "vi": "Điều gì khiến người phụ nữ đến cơ sở kinh doanh này?",
+     "options": [
+      {
+       "en": "She read about it in the newspaper.",
+       "vi": "Cô ấy đọc về nó trên báo."
+      },
+      {
+       "en": "She heard an announcement on the radio.",
+       "vi": "Cô ấy nghe thông báo trên đài phát thanh."
+      },
+      {
+       "en": "She received a coupon in the mail.",
+       "vi": "Cô ấy nhận được phiếu giảm giá qua thư."
+      },
+      {
+       "en": "She saw an advertisement on TV.",
+       "vi": "Cô ấy thấy quảng cáo trên ti vi."
+      }
+     ]
+    },
+    {
+     "q": 61,
+     "en": "Why does the woman say, “it's a covered patio”?",
+     "vi": "Tại sao người phụ nữ nói “đó là hiên có mái che”?",
+     "options": [
+      {
+       "en": "To offer reassurance",
+       "vi": "Để trấn an"
+      },
+      {
+       "en": "To make a complaint",
+       "vi": "Để phàn nàn"
+      },
+      {
+       "en": "To explain a decision",
+       "vi": "Để giải thích một quyết định"
+      },
+      {
+       "en": "To correct a misunderstanding",
+       "vi": "Để đính chính một sự hiểu lầm"
+      }
+     ]
+    }
+   ]
+  },
+  "62-64": {
+   "speakers": "W-Br / M-Cn",
+   "lines": [
+    {
+     "speaker": "W",
+     "en": "Hey, Pablo. I missed the intern team morning update. Was there information about cleaning acrylic test tubes? I wonder whether there are specific guidelines for these as opposed to glass tubes.",
+     "vi": "Chào Pablo. Tôi đã lỡ buổi cập nhật sáng nay của nhóm thực tập sinh. Có thông tin gì về việc làm sạch ống nghiệm acrylic không? Tôi không biết loại này có hướng dẫn riêng khác với ống thủy tinh không.",
+     "cues": [
+      62,
+      63
+     ]
+    },
+    {
+     "speaker": "M",
+     "en": "You should check the intern lab manual—I think it was updated this week with step-by-step instructions.",
+     "vi": "Chị nên xem sổ tay phòng thí nghiệm dành cho thực tập sinh. Tôi nghĩ tuần này nó đã được cập nhật với hướng dẫn từng bước.",
+     "cues": [
+      63
+     ]
+    },
+    {
+     "speaker": "W",
+     "en": "Good idea! You know, what I'm enjoying most so far is learning about the practical side of the work. But I wish we could start working alongside the researchers here.",
+     "vi": "Ý hay đấy! Anh biết không, đến giờ điều tôi thích nhất là được tìm hiểu khía cạnh thực hành của công việc. Nhưng tôi ước chúng ta có thể bắt đầu làm việc cùng các nhà nghiên cứu ở đây."
+    },
+    {
+     "speaker": "M",
+     "en": "Professor Kwon is showing us how to analyze data later today. She usually asks the interns to participate.",
+     "vi": "Lát nữa hôm nay Giáo sư Kwon sẽ chỉ chúng ta cách phân tích dữ liệu. Cô ấy thường mời các thực tập sinh tham gia.",
+     "cues": [
+      64
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 62,
+     "en": "Who are the speakers?",
+     "vi": "Những người nói là ai?",
+     "options": [
+      {
+       "en": "Interns",
+       "vi": "Thực tập sinh"
+      },
+      {
+       "en": "Researchers",
+       "vi": "Nhà nghiên cứu"
+      },
+      {
+       "en": "Maintenance staff",
+       "vi": "Nhân viên bảo trì"
+      },
+      {
+       "en": "Inspectors",
+       "vi": "Thanh tra viên"
+      }
+     ]
+    },
+    {
+     "q": 63,
+     "en": "Why should the woman check a manual?",
+     "vi": "Tại sao người phụ nữ nên xem sổ tay?",
+     "options": [
+      {
+       "en": "To review waste disposal instructions",
+       "vi": "Để xem lại hướng dẫn xử lý chất thải"
+      },
+      {
+       "en": "To learn how to clean some equipment",
+       "vi": "Để biết cách làm sạch một số dụng cụ"
+      },
+      {
+       "en": "To check which chemicals to use",
+       "vi": "Để kiểm tra nên dùng hóa chất nào"
+      },
+      {
+       "en": "To determine which protective clothing to wear",
+       "vi": "Để xác định nên mặc đồ bảo hộ nào"
+      }
+     ]
+    },
+    {
+     "q": 64,
+     "en": "Look at the graphic. What day does the conversation take place?",
+     "vi": "Nhìn vào hình. Cuộc trò chuyện diễn ra vào ngày nào?",
+     "options": [
+      {
+       "en": "On Monday",
+       "vi": "Vào thứ Hai"
+      },
+      {
+       "en": "On Tuesday",
+       "vi": "Vào thứ Ba"
+      },
+      {
+       "en": "On Wednesday",
+       "vi": "Vào thứ Tư"
+      },
+      {
+       "en": "On Thursday",
+       "vi": "Vào thứ Năm"
+      }
+     ]
+    }
+   ]
+  },
+  "65-67": {
+   "speakers": "M-Au / W-Br",
+   "lines": [
+    {
+     "speaker": "M",
+     "en": "Hi, Farida. I'm excited to see the designs you created. People spend a lot of time outside during the summer, so we want to get our sunscreen on store shelves before the summer rush. We need to pick a logo design quickly.",
+     "vi": "Chào Farida. Tôi rất háo hức được xem các thiết kế chị đã làm. Mùa hè mọi người dành nhiều thời gian ngoài trời, nên chúng ta muốn đưa kem chống nắng của mình lên kệ cửa hàng trước đợt cao điểm mùa hè. Chúng ta cần chọn mẫu logo thật nhanh.",
+     "cues": [
+      65
+     ]
+    },
+    {
+     "speaker": "W",
+     "en": "Take a look at these logo designs. All of them will grab the attention of shoppers.",
+     "vi": "Anh xem các mẫu logo này đi. Mẫu nào cũng sẽ thu hút sự chú ý của người mua sắm."
+    },
+    {
+     "speaker": "M",
+     "en": "I like this one with the palm tree in a circle.",
+     "vi": "Tôi thích mẫu có cây cọ trong vòng tròn này.",
+     "cues": [
+      66
+     ]
+    },
+    {
+     "speaker": "W",
+     "en": "I agree. The single palm tree's a simple, clean logo.",
+     "vi": "Tôi đồng ý. Một cây cọ duy nhất tạo nên logo đơn giản, gọn gàng."
+    },
+    {
+     "speaker": "M",
+     "en": "Before we make our decision, I'd like to show it to a focus group that represents our target audience. We have a large group coming in next week.",
+     "vi": "Trước khi quyết định, tôi muốn cho một nhóm khảo sát đại diện cho khách hàng mục tiêu của chúng ta xem mẫu này. Tuần sau có một nhóm đông người sẽ đến.",
+     "cues": [
+      67
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 65,
+     "en": "Why does the man want to make a decision quickly?",
+     "vi": "Tại sao người đàn ông muốn quyết định nhanh?",
+     "options": [
+      {
+       "en": "A busy season is approaching.",
+       "vi": "Mùa cao điểm đang đến gần."
+      },
+      {
+       "en": "A team is starting another project.",
+       "vi": "Một nhóm sắp bắt đầu dự án khác."
+      },
+      {
+       "en": "A client has changed a deadline.",
+       "vi": "Một khách hàng đã thay đổi hạn chót."
+      },
+      {
+       "en": "A permit must be renewed.",
+       "vi": "Một giấy phép phải được gia hạn."
+      }
+     ]
+    },
+    {
+     "q": 66,
+     "en": "Look at the graphic. Which logo design does the man prefer?",
+     "vi": "Nhìn vào hình. Người đàn ông thích mẫu logo nào hơn?",
+     "options": [
+      {
+       "en": "Design 1",
+       "vi": "Mẫu 1"
+      },
+      {
+       "en": "Design 2",
+       "vi": "Mẫu 2"
+      },
+      {
+       "en": "Design 3",
+       "vi": "Mẫu 3"
+      },
+      {
+       "en": "Design 4",
+       "vi": "Mẫu 4"
+      }
+     ]
+    },
+    {
+     "q": 67,
+     "en": "What is scheduled for next week?",
+     "vi": "Điều gì được lên lịch vào tuần sau?",
+     "options": [
+      {
+       "en": "A trade show",
+       "vi": "Một triển lãm thương mại"
+      },
+      {
+       "en": "A focus group",
+       "vi": "Một buổi khảo sát nhóm khách hàng"
+      },
+      {
+       "en": "A store opening",
+       "vi": "Một buổi khai trương cửa hàng"
+      },
+      {
+       "en": "A safety inspection",
+       "vi": "Một đợt kiểm tra an toàn"
+      }
+     ]
+    }
+   ]
+  },
+  "68-70": {
+   "speakers": "W-Am / M-Cn",
+   "lines": [
+    {
+     "speaker": "W",
+     "en": "Stefan, have you given any more thought to that parcel of land that's available for lease? If we leased it, we'd have space for a lot more crops this spring and summer.",
+     "vi": "Stefan, anh đã suy nghĩ thêm về mảnh đất đang cho thuê đó chưa? Nếu thuê nó, chúng ta sẽ có chỗ trồng thêm nhiều loại cây trong mùa xuân và mùa hè này.",
+     "cues": [
+      68
+     ]
+    },
+    {
+     "speaker": "M",
+     "en": "Yes, with the extra growing space, we'd definitely increase our yield. What crops do you think would be best?",
+     "vi": "Rồi, có thêm đất trồng, chắc chắn chúng ta sẽ tăng được sản lượng. Chị nghĩ trồng cây gì là tốt nhất?"
+    },
+    {
+     "speaker": "W",
+     "en": "Well, we could plant more celery, which is our most popular crop. And we could even add cabbage as a new crop in the spring.",
+     "vi": "À, chúng ta có thể trồng thêm cần tây, loại cây được ưa chuộng nhất của mình. Và thậm chí có thể thêm bắp cải làm cây trồng mới vào mùa xuân.",
+     "cues": [
+      69
+     ]
+    },
+    {
+     "speaker": "M",
+     "en": "That makes sense. We'll need to extend our irrigation system to the new parcel, though, and that could be expensive. I can call Lynden Ag Supply for an estimate on that.",
+     "vi": "Hợp lý đấy. Nhưng chúng ta sẽ cần mở rộng hệ thống tưới đến mảnh đất mới, và việc đó có thể tốn kém. Tôi có thể gọi Lynden Ag Supply để hỏi báo giá.",
+     "cues": [
+      70
+     ]
+    },
+    {
+     "speaker": "W",
+     "en": "Sure, that would be great.",
+     "vi": "Được, vậy thì tốt quá."
+    }
+   ],
+   "questions": [
+    {
+     "q": 68,
+     "en": "What does the woman ask about?",
+     "vi": "Người phụ nữ hỏi về điều gì?",
+     "options": [
+      {
+       "en": "Leasing some land",
+       "vi": "Thuê đất"
+      },
+      {
+       "en": "Offering workshops",
+       "vi": "Tổ chức hội thảo"
+      },
+      {
+       "en": "Opening a farm stand",
+       "vi": "Mở quầy bán nông sản"
+      },
+      {
+       "en": "Replacing some equipment",
+       "vi": "Thay một số thiết bị"
+      }
+     ]
+    },
+    {
+     "q": 69,
+     "en": "Look at the graphic. When is the most popular crop planted?",
+     "vi": "Nhìn vào hình. Loại cây được ưa chuộng nhất được trồng khi nào?",
+     "options": [
+      {
+       "en": "Spring",
+       "vi": "Mùa xuân"
+      },
+      {
+       "en": "Early summer",
+       "vi": "Đầu mùa hè"
+      },
+      {
+       "en": "Late summer",
+       "vi": "Cuối mùa hè"
+      },
+      {
+       "en": "Fall",
+       "vi": "Mùa thu"
+      }
+     ]
+    },
+    {
+     "q": 70,
+     "en": "What does the man offer to do?",
+     "vi": "Người đàn ông đề nghị làm gì?",
+     "options": [
+      {
+       "en": "Check an inventory",
+       "vi": "Kiểm tra hàng tồn kho"
+      },
+      {
+       "en": "Select some seeds",
+       "vi": "Chọn hạt giống"
+      },
+      {
+       "en": "Get an estimate",
+       "vi": "Lấy báo giá"
+      },
+      {
+       "en": "Reach out to customers",
+       "vi": "Liên hệ với khách hàng"
+      }
+     ]
+    }
+   ]
+  },
+  "71-73": {
+   "speakers": "W-Am",
+   "lines": [
+    {
+     "en": "Good morning, everyone. Thank you for coming in a little bit early for your shift today.",
+     "vi": "Chào buổi sáng mọi người. Cảm ơn các bạn hôm nay đã đến sớm một chút cho ca làm.",
+     "cues": [
+      71
+     ]
+    },
+    {
+     "en": "While production was closed down for the holiday, management took the opportunity to install a new type of safety equipment on all the machines on the assembly lines.",
+     "vi": "Trong lúc ngừng sản xuất để nghỉ lễ, ban quản lý đã tranh thủ lắp một loại thiết bị an toàn mới cho tất cả máy móc trên các dây chuyền lắp ráp.",
+     "cues": [
+      72
+     ]
+    },
+    {
+     "en": "A special sensor called a light curtain automatically turns off the machines if an object gets too close during operation.",
+     "vi": "Một cảm biến đặc biệt gọi là rèm ánh sáng sẽ tự động tắt máy nếu có vật thể đến quá gần khi máy đang chạy."
+    },
+    {
+     "en": "I'd like to show you how it works.",
+     "vi": "Tôi muốn cho các bạn xem nó hoạt động thế nào.",
+     "cues": [
+      73
+     ]
+    },
+    {
+     "en": "Let's go look at a machine now.",
+     "vi": "Bây giờ chúng ta hãy đi xem một chiếc máy."
+    }
+   ],
+   "questions": [
+    {
+     "q": 71,
+     "en": "Why does the speaker thank the listeners?",
+     "vi": "Tại sao người nói cảm ơn người nghe?",
+     "options": [
+      {
+       "en": "For responding to an employee survey",
+       "vi": "Vì đã trả lời khảo sát nhân viên"
+      },
+      {
+       "en": "For arriving early for a shift",
+       "vi": "Vì đã đến sớm cho ca làm"
+      },
+      {
+       "en": "For agreeing to work overtime",
+       "vi": "Vì đã đồng ý làm thêm giờ"
+      },
+      {
+       "en": "For planning a holiday party",
+       "vi": "Vì đã lên kế hoạch cho tiệc ngày lễ"
+      }
+     ]
+    },
+    {
+     "q": 72,
+     "en": "Where do the listeners most likely work?",
+     "vi": "Người nghe có thể làm việc ở đâu?",
+     "options": [
+      {
+       "en": "At an appliance store",
+       "vi": "Ở cửa hàng đồ gia dụng"
+      },
+      {
+       "en": "At a hotel",
+       "vi": "Ở khách sạn"
+      },
+      {
+       "en": "At a factory",
+       "vi": "Ở nhà máy"
+      },
+      {
+       "en": "At a hospital",
+       "vi": "Ở bệnh viện"
+      }
+     ]
+    },
+    {
+     "q": 73,
+     "en": "What will the speaker do next?",
+     "vi": "Người nói sẽ làm gì tiếp theo?",
+     "options": [
+      {
+       "en": "Give a demonstration",
+       "vi": "Trình diễn cách hoạt động"
+      },
+      {
+       "en": "Distribute some documents",
+       "vi": "Phát vài tài liệu"
+      },
+      {
+       "en": "Authorize a purchase",
+       "vi": "Phê duyệt một khoản mua sắm"
+      },
+      {
+       "en": "Conduct some interviews",
+       "vi": "Thực hiện vài cuộc phỏng vấn"
+      }
+     ]
+    }
+   ]
+  },
+  "74-76": {
+   "speakers": "W-Br",
+   "lines": [
+    {
+     "en": "Good job at all the rehearsals this week as we prepare for our upcoming performance, dancers.",
+     "vi": "Các vũ công, các bạn đã làm rất tốt trong mọi buổi tập tuần này khi chúng ta chuẩn bị cho buổi biểu diễn sắp tới."
+    },
+    {
+     "en": "You did great at quickly learning the newly choreographed steps to our main piece.",
+     "vi": "Các bạn đã rất giỏi khi học nhanh các bước nhảy mới được biên đạo cho tiết mục chính của chúng ta.",
+     "cues": [
+      74
+     ]
+    },
+    {
+     "en": "I recommend that you rest a lot over the weekend.",
+     "vi": "Tôi khuyên các bạn nghỉ ngơi thật nhiều vào cuối tuần.",
+     "cues": [
+      75
+     ]
+    },
+    {
+     "en": "Please give your muscles time to recover after working so hard.",
+     "vi": "Hãy cho cơ bắp thời gian hồi phục sau khi tập luyện vất vả như vậy."
+    },
+    {
+     "en": "When we return on Monday for our final rehearsal, Erina will be here.",
+     "vi": "Khi chúng ta trở lại vào thứ Hai cho buổi tập cuối cùng, Erina sẽ có mặt ở đây.",
+     "cues": [
+      76
+     ]
+    },
+    {
+     "en": "She's in charge of the costumes and will be making last-minute alterations to your outfits.",
+     "vi": "Cô ấy phụ trách trang phục và sẽ chỉnh sửa trang phục của các bạn vào phút chót.",
+     "cues": [
+      76
+     ]
+    },
+    {
+     "en": "Then we'll be ready for our first show on Tuesday night!",
+     "vi": "Sau đó chúng ta sẽ sẵn sàng cho buổi diễn đầu tiên vào tối thứ Ba!"
+    }
+   ],
+   "questions": [
+    {
+     "q": 74,
+     "en": "What does the speaker compliment the listeners on?",
+     "vi": "Người nói khen người nghe về điều gì?",
+     "options": [
+      {
+       "en": "Decorating an auditorium",
+       "vi": "Trang trí khán phòng"
+      },
+      {
+       "en": "Learning new dance steps",
+       "vi": "Học các bước nhảy mới"
+      },
+      {
+       "en": "Selling tickets for a performance",
+       "vi": "Bán vé cho một buổi biểu diễn"
+      },
+      {
+       "en": "Winning a competition",
+       "vi": "Thắng một cuộc thi"
+      }
+     ]
+    },
+    {
+     "q": 75,
+     "en": "What does the speaker recommend doing?",
+     "vi": "Người nói khuyên làm gì?",
+     "options": [
+      {
+       "en": "Getting some rest",
+       "vi": "Nghỉ ngơi"
+      },
+      {
+       "en": "Drinking lots of water",
+       "vi": "Uống nhiều nước"
+      },
+      {
+       "en": "Opening a window",
+       "vi": "Mở cửa sổ"
+      },
+      {
+       "en": "Scheduling an additional performance",
+       "vi": "Lên lịch thêm một buổi biểu diễn"
+      }
+     ]
+    },
+    {
+     "q": 76,
+     "en": "What is Erina responsible for?",
+     "vi": "Erina chịu trách nhiệm về việc gì?",
+     "options": [
+      {
+       "en": "Payroll",
+       "vi": "Bảng lương"
+      },
+      {
+       "en": "Marketing",
+       "vi": "Tiếp thị"
+      },
+      {
+       "en": "Lighting",
+       "vi": "Ánh sáng"
+      },
+      {
+       "en": "Costumes",
+       "vi": "Trang phục"
+      }
+     ]
+    }
+   ]
+  },
+  "77-79": {
+   "speakers": "M-Au",
+   "lines": [
+    {
+     "en": "Attention, everyone. Tonight we're filming a live performance of the Edmunsen Symphony Orchestra, so the margin for error is zero.",
+     "vi": "Mọi người chú ý. Tối nay chúng ta sẽ quay buổi biểu diễn trực tiếp của Dàn nhạc Giao hưởng Edmunsen, nên không được phép có sai sót nào.",
+     "cues": [
+      77
+     ]
+    },
+    {
+     "en": "I know we've had a lot of adjustments to make since we just upgraded our cameras to newer models last week, but we've tested everything, and we know what we're doing.",
+     "vi": "Tôi biết chúng ta đã phải điều chỉnh nhiều thứ vì tuần trước vừa nâng cấp máy quay lên các mẫu mới hơn, nhưng chúng ta đã kiểm tra mọi thứ và biết rõ mình đang làm gì.",
+     "cues": [
+      78
+     ]
+    },
+    {
+     "en": "Remember, it's an important night because this is a high-profile event that will be broadcast live to viewers.",
+     "vi": "Hãy nhớ, đây là một đêm quan trọng vì đây là sự kiện được nhiều người chú ý và sẽ được phát sóng trực tiếp đến khán giả.",
+     "cues": [
+      77
+     ]
+    },
+    {
+     "en": "If we do a great job, our services are bound to be in demand.",
+     "vi": "Nếu chúng ta làm thật tốt, dịch vụ của chúng ta chắc chắn sẽ được nhiều người tìm đến."
+    },
+    {
+     "en": "It's noon now, so let's break for lunch.",
+     "vi": "Bây giờ là mười hai giờ trưa, nên chúng ta hãy nghỉ ăn trưa.",
+     "cues": [
+      79
+     ]
+    },
+    {
+     "en": "When we come back, we'll get set up.",
+     "vi": "Khi quay lại, chúng ta sẽ lắp đặt mọi thứ."
+    }
+   ],
+   "questions": [
+    {
+     "q": 77,
+     "en": "Who most likely are the listeners?",
+     "vi": "Người nghe có thể là ai?",
+     "options": [
+      {
+       "en": "Musicians",
+       "vi": "Nhạc công"
+      },
+      {
+       "en": "Actors",
+       "vi": "Diễn viên"
+      },
+      {
+       "en": "A television production team",
+       "vi": "Một đội sản xuất truyền hình"
+      },
+      {
+       "en": "Software technicians",
+       "vi": "Kỹ thuật viên phần mềm"
+      }
+     ]
+    },
+    {
+     "q": 78,
+     "en": "What does the speaker say happened last week?",
+     "vi": "Người nói cho biết điều gì đã xảy ra vào tuần trước?",
+     "options": [
+      {
+       "en": "An article was published.",
+       "vi": "Một bài báo đã được đăng."
+      },
+      {
+       "en": "A renovation was completed.",
+       "vi": "Một đợt cải tạo đã hoàn thành."
+      },
+      {
+       "en": "A budget was approved.",
+       "vi": "Một khoản ngân sách đã được phê duyệt."
+      },
+      {
+       "en": "Some equipment was replaced.",
+       "vi": "Một số thiết bị đã được thay."
+      }
+     ]
+    },
+    {
+     "q": 79,
+     "en": "What will the listeners do next?",
+     "vi": "Người nghe sẽ làm gì tiếp theo?",
+     "options": [
+      {
+       "en": "Pose for photographs",
+       "vi": "Tạo dáng chụp ảnh"
+      },
+      {
+       "en": "Tune some instruments",
+       "vi": "Lên dây vài nhạc cụ"
+      },
+      {
+       "en": "Interview a celebrity",
+       "vi": "Phỏng vấn một người nổi tiếng"
+      },
+      {
+       "en": "Take a break",
+       "vi": "Nghỉ giải lao"
+      }
+     ]
+    }
+   ]
+  },
+  "80-82": {
+   "speakers": "W-Br",
+   "lines": [
+    {
+     "en": "Hi. I'm your supervisor, Maria Gonzales. I'd like to extend a warm welcome to everyone here.",
+     "vi": "Xin chào. Tôi là Maria Gonzales, cấp trên của các bạn. Tôi xin gửi lời chào mừng nồng nhiệt đến tất cả mọi người ở đây.",
+     "cues": [
+      80
+     ]
+    },
+    {
+     "en": "I'm excited that you'll all be joining the customer service department.",
+     "vi": "Tôi rất vui vì tất cả các bạn sẽ gia nhập bộ phận dịch vụ khách hàng.",
+     "cues": [
+      80
+     ]
+    },
+    {
+     "en": "I hope that the onboarding process has been going well so far.",
+     "vi": "Tôi hy vọng quá trình hội nhập nhân viên mới đến giờ vẫn diễn ra tốt đẹp."
+    },
+    {
+     "en": "After lunch, I'll share a video about our company's history, from its founding in 1971 to the present day.",
+     "vi": "Sau bữa trưa, tôi sẽ chiếu một video về lịch sử công ty, từ khi thành lập năm 1971 đến nay.",
+     "cues": [
+      81
+     ]
+    },
+    {
+     "en": "Let's move on now to introductions. I'd like all of you to tell us something about yourselves.",
+     "vi": "Bây giờ chúng ta chuyển sang phần giới thiệu. Tôi muốn mỗi bạn kể đôi điều về bản thân."
+    },
+    {
+     "en": "For example, I just found out that Astrid plays saxophone in a jazz ensemble.",
+     "vi": "Ví dụ, tôi vừa biết Astrid chơi saxophone trong một ban nhạc jazz.",
+     "cues": [
+      82
+     ]
+    },
+    {
+     "en": "That certainly wasn't on her résumé.",
+     "vi": "Điều đó chắc chắn không có trong hồ sơ của cô ấy.",
+     "cues": [
+      82
+     ]
+    },
+    {
+     "en": "Klaus, would you go first?",
+     "vi": "Klaus, bạn nói trước nhé?"
+    }
+   ],
+   "questions": [
+    {
+     "q": 80,
+     "en": "What is the purpose of the talk?",
+     "vi": "Mục đích của bài nói là gì?",
+     "options": [
+      {
+       "en": "To welcome new employees",
+       "vi": "Để chào mừng nhân viên mới"
+      },
+      {
+       "en": "To explain a new policy",
+       "vi": "Để giải thích một chính sách mới"
+      },
+      {
+       "en": "To celebrate a team's achievements",
+       "vi": "Để ăn mừng thành tích của một nhóm"
+      },
+      {
+       "en": "To share customer feedback",
+       "vi": "Để chia sẻ phản hồi của khách hàng"
+      }
+     ]
+    },
+    {
+     "q": 81,
+     "en": "What will the listeners do after lunch?",
+     "vi": "Người nghe sẽ làm gì sau bữa trưa?",
+     "options": [
+      {
+       "en": "Sign a document",
+       "vi": "Ký một tài liệu"
+      },
+      {
+       "en": "Watch a video",
+       "vi": "Xem một video"
+      },
+      {
+       "en": "Meet with some customers",
+       "vi": "Gặp vài khách hàng"
+      },
+      {
+       "en": "Plan an event",
+       "vi": "Lên kế hoạch cho một sự kiện"
+      }
+     ]
+    },
+    {
+     "q": 82,
+     "en": "Why does the speaker say, “That certainly wasn't on her résumé”?",
+     "vi": "Tại sao người nói lại nói “Điều đó chắc chắn không có trong hồ sơ của cô ấy”?",
+     "options": [
+      {
+       "en": "To express surprise",
+       "vi": "Để bày tỏ sự ngạc nhiên"
+      },
+      {
+       "en": "To offer a recommendation",
+       "vi": "Để đưa ra một lời giới thiệu"
+      },
+      {
+       "en": "To make an excuse",
+       "vi": "Để viện cớ"
+      },
+      {
+       "en": "To show disappointment",
+       "vi": "Để thể hiện sự thất vọng"
+      }
+     ]
+    }
+   ]
+  },
+  "83-85": {
+   "speakers": "M-Au",
+   "lines": [
+    {
+     "en": "Good afternoon and welcome aboard this train to Ashedale.",
+     "vi": "Xin chào quý khách và chào mừng quý khách lên chuyến tàu đi Ashedale."
+    },
+    {
+     "en": "Our next stop is Bruxton, famous for being the birthplace of renowned painter Oliver Murray.",
+     "vi": "Ga tiếp theo của chúng ta là Bruxton, nổi tiếng là nơi sinh của họa sĩ lừng danh Oliver Murray.",
+     "cues": [
+      83
+     ]
+    },
+    {
+     "en": "As you may know, several of Mr. Murray's paintings hang in museums around the world.",
+     "vi": "Có thể quý khách đã biết, một số bức tranh của ông Murray được treo ở các bảo tàng trên khắp thế giới."
+    },
+    {
+     "en": "Please be advised that due to the short platform length, the doors of the last train car will not open.",
+     "vi": "Xin lưu ý, do sân ga ngắn, cửa của toa cuối cùng sẽ không mở.",
+     "cues": [
+      84
+     ]
+    },
+    {
+     "en": "If you are in that car, you'll need to walk forward to exit the train.",
+     "vi": "Nếu đang ở toa đó, quý khách cần đi lên phía trước để xuống tàu.",
+     "cues": [
+      84
+     ]
+    },
+    {
+     "en": "There will also be a short delay at this station while our new train crew comes on and gets situated.",
+     "vi": "Tàu cũng sẽ bị chậm một chút ở ga này trong lúc tổ tàu mới lên tàu và ổn định vị trí.",
+     "cues": [
+      85
+     ]
+    },
+    {
+     "en": "We apologize for any inconvenience.",
+     "vi": "Chúng tôi xin lỗi vì mọi sự bất tiện."
+    }
+   ],
+   "questions": [
+    {
+     "q": 83,
+     "en": "What does the speaker say Bruxton is known for?",
+     "vi": "Người nói cho biết Bruxton nổi tiếng về điều gì?",
+     "options": [
+      {
+       "en": "Its architectural landmarks",
+       "vi": "Các công trình kiến trúc tiêu biểu"
+      },
+      {
+       "en": "Its archaeological significance",
+       "vi": "Ý nghĩa khảo cổ"
+      },
+      {
+       "en": "Its connections to a renowned artist",
+       "vi": "Mối liên hệ với một nghệ sĩ lừng danh"
+      },
+      {
+       "en": "Its collection of botanical gardens",
+       "vi": "Các vườn bách thảo"
+      }
+     ]
+    },
+    {
+     "q": 84,
+     "en": "According to the speaker, what should some passengers in the last car do?",
+     "vi": "Theo người nói, một số hành khách ở toa cuối nên làm gì?",
+     "options": [
+      {
+       "en": "Present their tickets to the conductor",
+       "vi": "Xuất trình vé cho người soát vé"
+      },
+      {
+       "en": "Move to a car ahead of theirs",
+       "vi": "Di chuyển đến toa phía trước"
+      },
+      {
+       "en": "Store heavy luggage in another car",
+       "vi": "Để hành lý nặng ở toa khác"
+      },
+      {
+       "en": "Refrain from talking on mobile phones",
+       "vi": "Không nói chuyện điện thoại di động"
+      }
+     ]
+    },
+    {
+     "q": 85,
+     "en": "According to the speaker, why will there be a delay?",
+     "vi": "Theo người nói, tại sao sẽ có sự chậm trễ?",
+     "options": [
+      {
+       "en": "A staff change will take place.",
+       "vi": "Sẽ có sự thay đổi nhân viên."
+      },
+      {
+       "en": "An express train needs to pass.",
+       "vi": "Một chuyến tàu tốc hành cần đi qua."
+      },
+      {
+       "en": "Maintenance work is being done.",
+       "vi": "Công việc bảo trì đang được thực hiện."
+      },
+      {
+       "en": "Weather conditions require caution.",
+       "vi": "Điều kiện thời tiết đòi hỏi phải thận trọng."
+      }
+     ]
+    }
+   ]
+  },
+  "86-88": {
+   "speakers": "W-Am",
+   "lines": [
+    {
+     "en": "I have good news! We've signed a contract with Lammert Technologies to plan the gardens and landscaping around their new office building.",
+     "vi": "Tôi có tin vui! Chúng ta đã ký hợp đồng với Lammert Technologies để quy hoạch vườn và cảnh quan quanh tòa nhà văn phòng mới của họ.",
+     "cues": [
+      86
+     ]
+    },
+    {
+     "en": "I met with them last week to present our design proposals, and they agreed on a design plan.",
+     "vi": "Tuần trước tôi đã gặp họ để trình bày các đề xuất thiết kế, và họ đã đồng ý với một phương án."
+    },
+    {
+     "en": "They've decided to cover a lot of the open space with creeping thyme plantings instead of grass.",
+     "vi": "Họ quyết định phủ nhiều khoảng đất trống bằng cỏ xạ hương mọc lan thay vì cỏ thường.",
+     "cues": [
+      87
+     ]
+    },
+    {
+     "en": "Resource conservation is a priority for all of us.",
+     "vi": "Bảo tồn tài nguyên là ưu tiên của tất cả chúng ta.",
+     "cues": [
+      87
+     ]
+    },
+    {
+     "en": "And I must say, grass does require a lot of water.",
+     "vi": "Và tôi phải nói là cỏ thường đúng là cần rất nhiều nước.",
+     "cues": [
+      87
+     ]
+    },
+    {
+     "en": "The project will start in August. I'll need to make the work schedule soon.",
+     "vi": "Dự án sẽ bắt đầu vào tháng Tám. Tôi sẽ cần sớm lập lịch làm việc."
+    },
+    {
+     "en": "If you're planning to take any time off for vacation, send me those dates today, please.",
+     "vi": "Nếu các bạn định nghỉ phép, vui lòng gửi cho tôi những ngày đó trong hôm nay.",
+     "cues": [
+      88
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 86,
+     "en": "What industry does the speaker most likely work in?",
+     "vi": "Người nói có thể làm trong ngành nào?",
+     "options": [
+      {
+       "en": "Landscape design",
+       "vi": "Thiết kế cảnh quan"
+      },
+      {
+       "en": "Architecture",
+       "vi": "Kiến trúc"
+      },
+      {
+       "en": "Agriculture",
+       "vi": "Nông nghiệp"
+      },
+      {
+       "en": "Corporate catering",
+       "vi": "Cung cấp suất ăn doanh nghiệp"
+      }
+     ]
+    },
+    {
+     "q": 87,
+     "en": "What does the speaker mean when she says, “grass does require a lot of water”?",
+     "vi": "Người nói có ý gì khi nói “cỏ thường đúng là cần rất nhiều nước”?",
+     "options": [
+      {
+       "en": "She agrees with a choice.",
+       "vi": "Cô ấy đồng tình với một lựa chọn."
+      },
+      {
+       "en": "She needs volunteers to help.",
+       "vi": "Cô ấy cần tình nguyện viên giúp đỡ."
+      },
+      {
+       "en": "Water costs have increased.",
+       "vi": "Chi phí nước đã tăng."
+      },
+      {
+       "en": "A design plan should be changed.",
+       "vi": "Nên thay đổi một phương án thiết kế."
+      }
+     ]
+    },
+    {
+     "q": 88,
+     "en": "What does the speaker ask the listeners to send her?",
+     "vi": "Người nói yêu cầu người nghe gửi cho cô ấy điều gì?",
+     "options": [
+      {
+       "en": "Supply lists",
+       "vi": "Danh sách vật tư"
+      },
+      {
+       "en": "Photographs",
+       "vi": "Ảnh"
+      },
+      {
+       "en": "Vacation dates",
+       "vi": "Ngày nghỉ phép"
+      },
+      {
+       "en": "Travel recommendations",
+       "vi": "Gợi ý du lịch"
+      }
+     ]
+    }
+   ]
+  },
+  "89-91": {
+   "speakers": "M-Cn",
+   "lines": [
+    {
+     "en": "A market research firm has reported that the department store chain Willoughby is partnering with the beauty retailer Rossi.",
+     "vi": "Một công ty nghiên cứu thị trường cho biết chuỗi cửa hàng bách hóa Willoughby đang hợp tác với nhà bán lẻ mỹ phẩm Rossi.",
+     "cues": [
+      89
+     ]
+    },
+    {
+     "en": "By the end of the year, Rossi stores will be in place at 500 Willoughby locations.",
+     "vi": "Đến cuối năm, các cửa hàng Rossi sẽ có mặt tại 500 địa điểm của Willoughby."
+    },
+    {
+     "en": "Currently, most of the beauty retailer's sales come from small shops in urban areas.",
+     "vi": "Hiện nay, phần lớn doanh số của nhà bán lẻ mỹ phẩm này đến từ các cửa hàng nhỏ ở khu vực đô thị."
+    },
+    {
+     "en": "By joining forces with Willoughby, Rossi hopes to meet its goal of expanding its customer base by entering suburban markets.",
+     "vi": "Bằng việc bắt tay với Willoughby, Rossi hy vọng đạt mục tiêu mở rộng tệp khách hàng thông qua việc thâm nhập thị trường ngoại ô.",
+     "cues": [
+      90
+     ]
+    },
+    {
+     "en": "To accommodate the new retail spaces for Rossi, participating Willoughby stores will start renovations in July.",
+     "vi": "Để có chỗ cho các gian bán lẻ mới của Rossi, các cửa hàng Willoughby tham gia sẽ bắt đầu cải tạo vào tháng Bảy.",
+     "cues": [
+      91
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 89,
+     "en": "What is the broadcast mainly about?",
+     "vi": "Bản tin chủ yếu nói về điều gì?",
+     "options": [
+      {
+       "en": "A new company owner",
+       "vi": "Chủ sở hữu mới của một công ty"
+      },
+      {
+       "en": "A business partnership",
+       "vi": "Một quan hệ hợp tác kinh doanh"
+      },
+      {
+       "en": "Some store closings",
+       "vi": "Việc đóng cửa một số cửa hàng"
+      },
+      {
+       "en": "A product rebranding",
+       "vi": "Việc đổi thương hiệu một sản phẩm"
+      }
+     ]
+    },
+    {
+     "q": 90,
+     "en": "What goal does the speaker mention?",
+     "vi": "Người nói nhắc đến mục tiêu nào?",
+     "options": [
+      {
+       "en": "Introducing a new product line",
+       "vi": "Giới thiệu một dòng sản phẩm mới"
+      },
+      {
+       "en": "Becoming more environmentally friendly",
+       "vi": "Trở nên thân thiện với môi trường hơn"
+      },
+      {
+       "en": "Launching a social media campaign",
+       "vi": "Triển khai một chiến dịch mạng xã hội"
+      },
+      {
+       "en": "Expanding a customer base",
+       "vi": "Mở rộng tệp khách hàng"
+      }
+     ]
+    },
+    {
+     "q": 91,
+     "en": "What does the Willoughby store chain plan to do in July?",
+     "vi": "Chuỗi cửa hàng Willoughby dự định làm gì vào tháng Bảy?",
+     "options": [
+      {
+       "en": "Renovate some of its stores",
+       "vi": "Cải tạo một số cửa hàng của mình"
+      },
+      {
+       "en": "Display beachwear",
+       "vi": "Trưng bày đồ đi biển"
+      },
+      {
+       "en": "Host a grand opening event",
+       "vi": "Tổ chức sự kiện khai trương"
+      },
+      {
+       "en": "Distribute a customer survey",
+       "vi": "Phát phiếu khảo sát khách hàng"
+      }
+     ]
+    }
+   ]
+  },
+  "92-94": {
+   "speakers": "M-Au",
+   "lines": [
+    {
+     "en": "Today I want to discuss some ways we can improve our solar panel installation business.",
+     "vi": "Hôm nay tôi muốn bàn về một số cách để cải thiện hoạt động kinh doanh lắp đặt tấm pin mặt trời của chúng ta.",
+     "cues": [
+      92
+     ]
+    },
+    {
+     "en": "I'd like to pay for national certification for all of our installation techs, which will greatly improve our quality.",
+     "vi": "Tôi muốn chi trả để tất cả kỹ thuật viên lắp đặt của chúng ta lấy chứng chỉ quốc gia, việc này sẽ nâng cao chất lượng của chúng ta rất nhiều.",
+     "cues": [
+      93
+     ]
+    },
+    {
+     "en": "Let's not forget that the Business Council's yearly ratings will be published soon.",
+     "vi": "Đừng quên rằng bảng xếp hạng hằng năm của Hội đồng Doanh nghiệp sắp được công bố.",
+     "cues": [
+      93
+     ]
+    },
+    {
+     "en": "In addition, we can attract new customers by offering 25 percent off the installation charge.",
+     "vi": "Ngoài ra, chúng ta có thể thu hút khách hàng mới bằng cách giảm 25 phần trăm phí lắp đặt.",
+     "cues": [
+      94
+     ]
+    },
+    {
+     "en": "I suggest we begin the promotion next month.",
+     "vi": "Tôi đề xuất chúng ta bắt đầu chương trình khuyến mãi vào tháng sau.",
+     "cues": [
+      94
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 92,
+     "en": "What is the purpose of the meeting?",
+     "vi": "Mục đích của cuộc họp là gì?",
+     "options": [
+      {
+       "en": "To propose increasing an advertising budget",
+       "vi": "Để đề xuất tăng ngân sách quảng cáo"
+      },
+      {
+       "en": "To announce a company merger",
+       "vi": "Để thông báo việc sáp nhập công ty"
+      },
+      {
+       "en": "To discuss ways to improve a business",
+       "vi": "Để bàn về các cách cải thiện hoạt động kinh doanh"
+      },
+      {
+       "en": "To recommend developing new products",
+       "vi": "Để đề nghị phát triển sản phẩm mới"
+      }
+     ]
+    },
+    {
+     "q": 93,
+     "en": "Why does the speaker say, “Let's not forget that the Business Council's yearly ratings will be published soon”?",
+     "vi": "Tại sao người nói lại nói “Đừng quên rằng bảng xếp hạng hằng năm của Hội đồng Doanh nghiệp sắp được công bố”?",
+     "options": [
+      {
+       "en": "To offer to form a committee",
+       "vi": "Để đề nghị thành lập một ủy ban"
+      },
+      {
+       "en": "To support a proposal",
+       "vi": "Để củng cố một đề xuất"
+      },
+      {
+       "en": "To congratulate award winners",
+       "vi": "Để chúc mừng những người đoạt giải"
+      },
+      {
+       "en": "To suggest joining an organization",
+       "vi": "Để đề xuất gia nhập một tổ chức"
+      }
+     ]
+    },
+    {
+     "q": 94,
+     "en": "What does the speaker suggest doing next month?",
+     "vi": "Người nói đề xuất làm gì vào tháng sau?",
+     "options": [
+      {
+       "en": "Advertising on social media",
+       "vi": "Quảng cáo trên mạng xã hội"
+      },
+      {
+       "en": "Hiring additional employees",
+       "vi": "Tuyển thêm nhân viên"
+      },
+      {
+       "en": "Finalizing a production schedule",
+       "vi": "Hoàn tất lịch sản xuất"
+      },
+      {
+       "en": "Offering a discount to new customers",
+       "vi": "Giảm giá cho khách hàng mới"
+      }
+     ]
+    }
+   ]
+  },
+  "95-97": {
+   "speakers": "M-Cn",
+   "lines": [
+    {
+     "en": "Thank you for attending. Last fall, the city approved more funding for transportation projects.",
+     "vi": "Cảm ơn quý vị đã tham dự. Mùa thu năm ngoái, thành phố đã phê duyệt thêm kinh phí cho các dự án giao thông.",
+     "cues": [
+      95
+     ]
+    },
+    {
+     "en": "Today my department is happy to announce that we'll use some of those funds to install covered benches at city bus stops.",
+     "vi": "Hôm nay sở của tôi vui mừng thông báo rằng chúng tôi sẽ dùng một phần kinh phí đó để lắp ghế có mái che tại các trạm xe buýt trong thành phố.",
+     "cues": [
+      96
+     ]
+    },
+    {
+     "en": "They will give riders a place to rest and keep out of the sun, rain, or snow while they wait.",
+     "vi": "Hành khách sẽ có chỗ nghỉ chân và tránh nắng, mưa hoặc tuyết trong khi chờ xe."
+    },
+    {
+     "en": "This map shows the neighborhoods where we'll construct new bus shelters.",
+     "vi": "Bản đồ này cho thấy các khu dân cư nơi chúng tôi sẽ xây nhà chờ xe buýt mới."
+    },
+    {
+     "en": "We'll start with the neighborhood around the university since students make up a large portion of the overall ridership.",
+     "vi": "Chúng tôi sẽ bắt đầu với khu dân cư quanh trường đại học vì sinh viên chiếm một tỷ lệ lớn trong tổng số hành khách.",
+     "cues": [
+      97
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 95,
+     "en": "What happened last fall?",
+     "vi": "Điều gì đã xảy ra vào mùa thu năm ngoái?",
+     "options": [
+      {
+       "en": "An electric train line was added.",
+       "vi": "Một tuyến tàu điện đã được bổ sung."
+      },
+      {
+       "en": "A construction project was interrupted.",
+       "vi": "Một dự án xây dựng đã bị gián đoạn."
+      },
+      {
+       "en": "Some computer systems were upgraded.",
+       "vi": "Một số hệ thống máy tính đã được nâng cấp."
+      },
+      {
+       "en": "Some city funding was approved.",
+       "vi": "Một khoản kinh phí của thành phố đã được phê duyệt."
+      }
+     ]
+    },
+    {
+     "q": 96,
+     "en": "What department does the speaker most likely work in?",
+     "vi": "Người nói có thể làm việc ở sở nào?",
+     "options": [
+      {
+       "en": "Permits",
+       "vi": "Cấp phép"
+      },
+      {
+       "en": "Transportation",
+       "vi": "Giao thông"
+      },
+      {
+       "en": "Parks",
+       "vi": "Công viên"
+      },
+      {
+       "en": "Housing",
+       "vi": "Nhà ở"
+      }
+     ]
+    },
+    {
+     "q": 97,
+     "en": "Look at the graphic. Which neighborhood will be served first?",
+     "vi": "Nhìn vào hình. Khu dân cư nào sẽ được phục vụ đầu tiên?",
+     "options": [
+      {
+       "en": "Bradley Heights",
+       "vi": "Khu Bradley Heights"
+      },
+      {
+       "en": "Rosewood",
+       "vi": "Khu Rosewood"
+      },
+      {
+       "en": "Centerville",
+       "vi": "Khu Centerville"
+      },
+      {
+       "en": "Lakeview",
+       "vi": "Khu Lakeview"
+      }
+     ]
+    }
+   ]
+  },
+  "98-100": {
+   "speakers": "W-Br",
+   "lines": [
+    {
+     "en": "Hi, Andrew. This is Samantha Evans. It was great running into you at the flower trade show in Boston.",
+     "vi": "Chào Andrew. Tôi là Samantha Evans. Thật vui khi tình cờ gặp anh tại triển lãm thương mại hoa ở Boston."
+    },
+    {
+     "en": "And thanks for recommending that I visit the art museum while I was in town.",
+     "vi": "Và cảm ơn anh đã gợi ý tôi ghé thăm bảo tàng nghệ thuật khi tôi ở thành phố."
+    },
+    {
+     "en": "I really enjoyed seeing the modern art exhibit.",
+     "vi": "Tôi rất thích xem triển lãm nghệ thuật hiện đại.",
+     "cues": [
+      98
+     ]
+    },
+    {
+     "en": "I'm calling because I wanted to follow up with you right away about the tulips you're getting shipped from the Netherlands next week.",
+     "vi": "Tôi gọi vì muốn trao đổi ngay với anh về số hoa tulip anh sẽ nhận từ Hà Lan vào tuần sau."
+    },
+    {
+     "en": "I'd like to buy ten dozen tulips from you for my flower shop.",
+     "vi": "Tôi muốn mua của anh mười tá hoa tulip cho tiệm hoa của mình.",
+     "cues": [
+      99
+     ]
+    },
+    {
+     "en": "However, my budget is tight and I can't spend more than $250.00, so I'd like to order tulips in that price range.",
+     "vi": "Tuy nhiên, ngân sách của tôi eo hẹp và tôi không thể chi quá 250 đô la, nên tôi muốn đặt loại tulip trong khoảng giá đó.",
+     "cues": [
+      100
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 98,
+     "en": "What does the speaker say she enjoyed seeing while she was in Boston?",
+     "vi": "Người nói cho biết cô ấy thích xem gì khi ở Boston?",
+     "options": [
+      {
+       "en": "An art exhibit",
+       "vi": "Một triển lãm nghệ thuật"
+      },
+      {
+       "en": "A sports event",
+       "vi": "Một sự kiện thể thao"
+      },
+      {
+       "en": "A holiday parade",
+       "vi": "Một cuộc diễu hành ngày lễ"
+      },
+      {
+       "en": "A rock concert",
+       "vi": "Một buổi hòa nhạc rock"
+      }
+     ]
+    },
+    {
+     "q": 99,
+     "en": "Who most likely is the speaker?",
+     "vi": "Người nói có thể là ai?",
+     "options": [
+      {
+       "en": "An interior decorator",
+       "vi": "Một chuyên gia trang trí nội thất"
+      },
+      {
+       "en": "A shop owner",
+       "vi": "Một chủ cửa hàng"
+      },
+      {
+       "en": "A journalist",
+       "vi": "Một nhà báo"
+      },
+      {
+       "en": "A painter",
+       "vi": "Một họa sĩ"
+      }
+     ]
+    },
+    {
+     "q": 100,
+     "en": "Look at the graphic. What type of tulips will the speaker most likely order?",
+     "vi": "Nhìn vào hình. Người nói có thể sẽ đặt loại hoa tulip nào?",
+     "options": [
+      {
+       "en": "Fringed tulips",
+       "vi": "Tulip viền tua (Fringed)"
+      },
+      {
+       "en": "Triumph tulips",
+       "vi": "Tulip Triumph"
+      },
+      {
+       "en": "Double early tulips",
+       "vi": "Tulip kép nở sớm (Double early)"
+      },
+      {
+       "en": "Parrot tulips",
+       "vi": "Tulip vẹt (Parrot)"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
