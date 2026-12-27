@@ -1,0 +1,1161 @@
+{
+ "id": "ets-2026-rc-09",
+ "questions": {
+  "101": {
+   "point": "Từ loại: danh từ",
+   "why": "Sau tính từ sở hữu \"Our\" cần một danh từ làm chủ ngữ, và động từ \"indicate\" không có \"-s\" nên danh từ phải ở số nhiều: \"records\" (hồ sơ).",
+   "wrong": {
+    "B": "\"recording\" là danh từ số ít (bản ghi âm), không hòa hợp với động từ số nhiều \"indicate\".",
+    "C": "\"recorded\" là động từ quá khứ hoặc phân từ, không làm chủ ngữ sau \"Our\" được.",
+    "D": "\"recordable\" là tính từ, trong khi sau chỗ trống không có danh từ nào để nó bổ nghĩa."
+   }
+  },
+  "102": {
+   "point": "Từ vựng",
+   "why": "Cần tính từ mô tả lối vào của một tòa nhà. \"main entrance\" là cụm cố định nghĩa là \"lối vào chính\", hợp với thông báo đóng cửa do thi công.",
+   "wrong": {
+    "A": "\"next\" chỉ thứ tự tiếp theo, nhưng câu không nhắc đến lối vào nào trước đó để so thứ tự.",
+    "C": "\"sure\" diễn tả sự chắc chắn, không dùng để mô tả lối vào.",
+    "D": "\"early\" nói về thời gian, không đi với một địa điểm như \"entrance\"."
+   }
+  },
+  "103": {
+   "point": "Từ loại: trạng từ",
+   "why": "Cụm động từ bị động \"must be handled and stored\" đã đủ nghĩa, chỗ trống ở cuối câu cần trạng từ chỉ cách thức: \"carefully\" (một cách cẩn thận).",
+   "wrong": {
+    "A": "\"careful\" là tính từ, không bổ nghĩa cho động từ \"handled\" và \"stored\" được.",
+    "C": "\"carefulness\" là danh từ, không thể đứng ngay sau động từ bị động để chỉ cách thức.",
+    "D": "\"more careful\" là tính từ ở dạng so sánh hơn, vẫn không bổ nghĩa cho động từ, và câu cũng không so sánh gì."
+   }
+  },
+  "104": {
+   "point": "Từ vựng",
+   "why": "Sau chỗ trống là tân ngữ \"trains\" rồi đến \"to switch\", đúng cấu trúc \"allow + tân ngữ + to V\" (cho phép ai/cái gì làm gì).",
+   "wrong": {
+    "A": "\"rides trains\" là đi tàu; chủ ngữ \"technology\" không thể đi tàu.",
+    "B": "\"forms\" nghĩa là tạo thành, không dùng với cấu trúc \"tân ngữ + to V\".",
+    "D": "\"conducts\" nghĩa là tiến hành, thường đi với \"survey\" hay \"research\", không theo mẫu \"tân ngữ + to V\"."
+   }
+  },
+  "105": {
+   "point": "Từ loại: danh từ",
+   "why": "Sau số đếm \"28\" và tính từ \"new\" cần một danh từ đếm được ở số nhiều: \"28 new stores\" (28 cửa hàng mới).",
+   "wrong": {
+    "B": "\"storing\" là dạng V-ing chỉ việc cất giữ, không đếm được bằng \"28\".",
+    "C": "\"store\" là danh từ số ít, không đi với số đếm \"28\".",
+    "D": "\"storage\" là danh từ không đếm được, không dùng sau \"28\"."
+   }
+  },
+  "106": {
+   "point": "Từ vựng",
+   "why": "Trung tâm có mặt bằng trống (\"vacant retail space\") nên đang tìm khách thuê mới: \"seeking new tenants\" (tìm kiếm khách thuê mới).",
+   "wrong": {
+    "B": "\"growing\" nghĩa là phát triển hoặc trồng, không nhận \"tenants\" (người thuê) làm tân ngữ.",
+    "C": "\"facing\" thường đi với khó khăn, thử thách; khách thuê mới là điều trung tâm mong muốn chứ không phải vấn đề phải đối mặt.",
+    "D": "\"relating\" cần giới từ \"to\" và nghĩa là liên quan, không đi trực tiếp với \"new tenants\"."
+   }
+  },
+  "107": {
+   "point": "Đại từ",
+   "why": "Trước cụm danh từ \"distinctive style\" cần tính từ sở hữu chỉ phong cách của Marion Settimi: \"her distinctive style\".",
+   "wrong": {
+    "A": "\"herself\" là đại từ phản thân, không đứng trước danh từ để chỉ sở hữu.",
+    "B": "\"hers\" là đại từ sở hữu đứng một mình, không đi kèm danh từ phía sau.",
+    "D": "\"she\" là đại từ làm chủ ngữ, còn ở đây cần từ bổ nghĩa cho \"style\"."
+   }
+  },
+  "108": {
+   "point": "Giới từ",
+   "why": "Động từ \"end\" cần mốc thời gian kết thúc. \"around 4:00 P.M.\" là \"vào khoảng 4 giờ chiều\", dùng được ngay trước giờ cụ thể.",
+   "wrong": {
+    "B": "\"until\" dùng cho việc kéo dài đến một mốc, không đi với \"end\" vì kết thúc là hành động tại một thời điểm.",
+    "C": "\"outside\" chỉ vị trí hoặc phạm vi bên ngoài, không chỉ thời điểm kết thúc.",
+    "D": "\"within\" đi với một khoảng thời gian như \"within two hours\", không đi với một giờ cụ thể."
+   }
+  },
+  "109": {
+   "point": "Thì động từ",
+   "why": "\"Last Monday\" là mốc thời gian đã qua nên động từ phải ở quá khứ đơn: \"celebrated\".",
+   "wrong": {
+    "A": "\"will be celebrating\" là tương lai tiếp diễn, trái với mốc quá khứ \"Last Monday\".",
+    "C": "\"is celebrating\" diễn tả việc đang xảy ra hoặc sắp tới, không đi với \"Last Monday\".",
+    "D": "\"celebrates\" là hiện tại đơn, dùng cho thói quen hay sự thật, không dùng cho việc đã xảy ra thứ Hai tuần trước."
+   }
+  },
+  "110": {
+   "point": "Từ vựng",
+   "why": "Thứ đáng cân nhắc (\"worth considering\") và nhằm giảm tiêu thụ năng lượng phải là một ý tưởng được đưa ra: \"proposal for\" (đề xuất cho việc gì).",
+   "wrong": {
+    "A": "\"revision\" là bản sửa đổi của một thứ có sẵn, nhưng câu không nhắc đến tài liệu nào được sửa.",
+    "B": "\"attention\" đi với \"to\", và sự chú ý không phải là thứ để người khác cân nhắc.",
+    "C": "\"meaning\" thường đi với \"of\" và chỉ ý nghĩa của từ hay sự việc, không phải cách để giảm năng lượng."
+   }
+  },
+  "111": {
+   "point": "Từ loại: trạng từ",
+   "why": "Chỗ trống nằm giữa chủ ngữ \"Dr. Grayston\" và động từ \"accepted\" nên cần trạng từ bổ nghĩa cho động từ: \"enthusiastically\".",
+   "wrong": {
+    "A": "\"enthusiast\" là danh từ chỉ người, đặt sau tên riêng sẽ thừa một danh từ trong câu.",
+    "B": "\"enthusiastic\" là tính từ, không bổ nghĩa cho động từ \"accepted\".",
+    "D": "\"enthusiasm\" là danh từ, không đứng giữa chủ ngữ và động từ để chỉ cách thức được."
+   }
+  },
+  "112": {
+   "point": "Giới từ",
+   "why": "Cần giới từ chỉ vị trí của phòng tranh so với quán ăn. \"opposite\" đi thẳng với danh từ, không cần thêm giới từ: \"opposite the Verdigris Bistro\" (đối diện quán).",
+   "wrong": {
+    "B": "\"except\" nghĩa là ngoại trừ, không chỉ vị trí của một địa điểm.",
+    "C": "\"across\" muốn mang nghĩa \"đối diện\" phải có \"from\": \"across from the Verdigris Bistro\".",
+    "D": "\"plus\" nghĩa là cộng thêm, không dùng để mô tả vị trí."
+   }
+  },
+  "113": {
+   "point": "Dạng động từ",
+   "why": "Động từ \"promise\" đi với động từ nguyên mẫu có \"to\": \"promised to become\" (hứa sẽ trở thành).",
+   "wrong": {
+    "A": "\"became\" là động từ quá khứ đã chia, không thể đứng ngay sau động từ chính \"promised\" với cùng chủ ngữ.",
+    "B": "\"becoming\" là dạng V-ing, trong khi \"promise\" đòi hỏi \"to V\".",
+    "D": "\"had become\" là quá khứ hoàn thành đã chia, không nối trực tiếp sau \"promised\" như tân ngữ được."
+   }
+  },
+  "114": {
+   "point": "Từ vựng",
+   "why": "\"Once considered a specialty product\" đối lập với \"now\", nên hiện nay giày này phải dễ mua: \"widely available\" (được bán rộng rãi).",
+   "wrong": {
+    "A": "\"upward\" chỉ hướng đi lên, không bổ nghĩa cho \"available\".",
+    "C": "\"enough\" phải đứng sau tính từ (\"available enough\"), không đứng trước.",
+    "D": "\"closely\" nghĩa là chặt chẽ, sát sao, thường đi với \"monitor\" hay \"related\", không đi với \"available\"."
+   }
+  },
+  "115": {
+   "point": "Từ loại: danh từ",
+   "why": "Tân ngữ của \"has formed\" phải là thứ được thiết lập với doanh nghiệp: \"form partnerships with\" (thiết lập quan hệ đối tác với).",
+   "wrong": {
+    "A": "\"partner\" là danh từ đếm được số ít, thiếu mạo từ; hơn nữa người ta thiết lập quan hệ chứ không \"form\" một đối tác.",
+    "B": "\"partners\" chỉ các bên hợp tác; các doanh nghiệp vốn đã tồn tại, trường chỉ thiết lập quan hệ với họ.",
+    "C": "\"partnering\" chỉ hành động hợp tác, không dùng làm tân ngữ của \"formed\"."
+   }
+  },
+  "116": {
+   "point": "Từ vựng",
+   "why": "Người mua phải tìm thông tin từ chuyên gia vì biết ít về sản phẩm: \"limited knowledge of\" (hiểu biết hạn chế về) là kết hợp quen thuộc.",
+   "wrong": {
+    "B": "\"approval\" là sự chấp thuận; thiếu sự chấp thuận không giải thích vì sao người mua đi tìm thông tin.",
+    "C": "\"perception\" là cách nhìn nhận, cảm nhận, không phải lượng thông tin mà người mua đang thiếu và cần tìm thêm.",
+    "D": "\"consideration\" là sự cân nhắc, không diễn tả mức độ hiểu biết về sản phẩm."
+   }
+  },
+  "117": {
+   "point": "Đại từ",
+   "why": "Chỗ trống làm chủ ngữ của động từ số ít \"is preventing\" và chỉ một nguyên nhân chưa rõ: \"Something\" (có điều gì đó).",
+   "wrong": {
+    "A": "\"Many\" là số nhiều, không đi với động từ \"is\".",
+    "B": "\"Other\" cần danh từ theo sau, không đứng một mình làm chủ ngữ số ít.",
+    "D": "\"Whoever\" mở đầu một mệnh đề phụ thuộc, nên câu sẽ thiếu động từ chính."
+   }
+  },
+  "118": {
+   "point": "Giới từ",
+   "why": "Sau chỗ trống chỉ có cụm danh từ \"a delay\", và ý này trái ngược với việc hoàn thành sớm, nên cần giới từ chỉ nhượng bộ \"Despite\".",
+   "wrong": {
+    "A": "\"Although\" cùng nghĩa nhưng là liên từ, phải theo sau bằng mệnh đề có chủ ngữ và động từ.",
+    "C": "\"According to\" dẫn nguồn thông tin, mà \"a delay\" không phải là nguồn thông tin.",
+    "D": "\"However\" là trạng từ liên kết, không đi trực tiếp với cụm danh từ \"a delay\"."
+   }
+  },
+  "119": {
+   "point": "Từ loại: trạng từ",
+   "why": "Chỗ trống nằm giữa \"is\" và tính từ \"closed\" nên cần trạng từ: \"effectively closed\" nghĩa là \"trên thực tế coi như đóng cửa\".",
+   "wrong": {
+    "A": "\"effect\" là danh từ, không bổ nghĩa cho \"closed\".",
+    "B": "\"effecting\" là dạng V-ing của động từ \"effect\" (tạo ra), cần tân ngữ là danh từ chứ không phải \"closed\".",
+    "C": "\"effective\" là tính từ, không bổ nghĩa cho một tính từ khác như \"closed\"."
+   }
+  },
+  "120": {
+   "point": "Giới từ",
+   "why": "\"the last two years\" là một khoảng thời gian, nên dùng \"over\" để nói doanh số tăng trong suốt hai năm qua.",
+   "wrong": {
+    "A": "\"onto\" chỉ chuyển động lên một bề mặt, không dùng với thời gian.",
+    "B": "\"under\" chỉ vị trí bên dưới hoặc mức thấp hơn, không nói về việc xảy ra trong một giai đoạn.",
+    "C": "\"against\" nghĩa là chống lại hoặc tựa vào, không đi với khoảng thời gian."
+   }
+  },
+  "121": {
+   "point": "Dạng động từ",
+   "why": "Câu thiếu động từ chính. Chủ ngữ số nhiều \"groups\" tự nộp đơn nên cần thể chủ động: \"may submit\" (có thể nộp).",
+   "wrong": {
+    "A": "\"be submitted\" là nguyên mẫu bị động, chưa được chia nên không làm động từ chính; các tổ chức cũng là bên nộp chứ không bị nộp.",
+    "B": "\"submitting\" là V-ing đứng một mình, không làm động từ chính được.",
+    "C": "\"submits\" dùng cho chủ ngữ số ít, không hợp với \"groups\"."
+   }
+  },
+  "122": {
+   "point": "Từ vựng",
+   "why": "Phần sau cho biết giới phê bình khen (\"praising\") thiết kế và vũ đạo, nên phản ứng của họ là tích cực: \"reacted favorably\".",
+   "wrong": {
+    "A": "\"intentionally\" nghĩa là cố ý, không liên quan đến lời khen ở vế sau.",
+    "C": "\"uncertainly\" diễn tả sự không chắc chắn, trái với việc họ khen ngợi rõ ràng.",
+    "D": "\"continuously\" nghĩa là liên tục, không cho biết phản ứng tốt hay xấu như \"praising\" gợi ý."
+   }
+  },
+  "123": {
+   "point": "Giới từ",
+   "why": "Cần giới từ nối \"well-known\" với một nhóm người: \"well-known among writers and publishers\" (nổi tiếng trong giới nhà văn và nhà xuất bản).",
+   "wrong": {
+    "A": "\"owed to\" nghĩa là nợ hoặc có được nhờ, không ghép với \"well-known\" được.",
+    "B": "\"because\" là liên từ cần mệnh đề theo sau, còn ở đây chỉ có cụm danh từ.",
+    "D": "\"in between\" nói về vị trí hoặc thời gian ở giữa, không diễn tả sự nổi tiếng trong một nhóm người."
+   }
+  },
+  "124": {
+   "point": "Từ vựng",
+   "why": "Thiếu hụt gỗ cứng (\"shortage\") làm giá tăng mạnh. \"soar\" là nội động từ, đi với \"price\" với nghĩa \"tăng vọt\".",
+   "wrong": {
+    "A": "\"drain\" nghĩa là rút cạn, dùng cho chất lỏng hoặc nguồn lực, không dùng cho giá.",
+    "B": "\"loop\" nghĩa là lặp vòng, không diễn tả sự thay đổi của giá.",
+    "D": "\"fling\" nghĩa là ném mạnh, cần tân ngữ và không đi với \"price\"."
+   }
+  },
+  "125": {
+   "point": "Từ loại: tính từ",
+   "why": "Chỗ trống nằm giữa \"the\" và danh từ \"tray\" nên cần tính từ: \"magnetic tray\" (khay từ tính), gắn được lên mặt thép.",
+   "wrong": {
+    "B": "\"magnetize\" là động từ, không đứng giữa \"the\" và danh từ.",
+    "C": "\"magnets\" là danh từ số nhiều, không dùng để bổ nghĩa trước \"tray\".",
+    "D": "\"magnetically\" là trạng từ, không bổ nghĩa cho danh từ \"tray\"."
+   }
+  },
+  "126": {
+   "point": "Từ vựng",
+   "why": "Vì không mua gói bảo hành nên máy không được sửa miễn phí. \"neglect to do something\" nghĩa là không làm việc đáng lẽ nên làm, khớp với \"to buy\" phía sau.",
+   "wrong": {
+    "A": "\"rejected\" cần tân ngữ là danh từ như \"an offer\", không đi với \"to V\"; muốn nói từ chối làm gì phải dùng \"refused to\".",
+    "C": "\"omitted\" thường chỉ việc bỏ sót một mục trong danh sách, văn bản; dùng với \"to V\" hiếm và rất trang trọng, không tự nhiên bằng \"neglected to\".",
+    "D": "\"dismissed\" nghĩa là gạt bỏ một ý kiến hoặc sa thải ai, không đi với \"to V\"."
+   }
+  },
+  "127": {
+   "point": "Từ loại: tính từ",
+   "why": "\"remain\" là động từ nối nên theo sau là tính từ mô tả chủ ngữ \"the audience\": \"remain engaged\" (vẫn chăm chú).",
+   "wrong": {
+    "A": "\"engage\" là động từ nguyên mẫu, không đứng ngay sau \"remain\".",
+    "C": "\"engagingly\" là trạng từ, không mô tả trạng thái của chủ ngữ sau động từ nối.",
+    "D": "\"engagement\" là danh từ; khán giả không phải là \"sự gắn kết\" nên không làm bổ ngữ được."
+   }
+  },
+  "128": {
+   "point": "Giới từ",
+   "why": "Từ \"also\" ở vế sau cho thấy hàng thủ công được bán thêm bên cạnh rau quả, nên cần \"In addition to\" (ngoài ra còn).",
+   "wrong": {
+    "A": "\"Compared with\" dùng để so sánh, nhưng câu không so sánh rau quả với hàng thủ công.",
+    "C": "\"Rather than\" nghĩa là thay vì, tức không bán rau quả, mâu thuẫn với \"also\".",
+    "D": "\"As a result of\" chỉ nguyên nhân, nhưng rau quả không phải lý do họ bán hàng thủ công."
+   }
+  },
+  "129": {
+   "point": "Từ hạn định",
+   "why": "Vế sau đã là câu hoàn chỉnh, nên vế đầu phải là mệnh đề nhượng bộ. \"Whichever route they choose\" nghĩa là \"dù họ chọn tuyến nào\".",
+   "wrong": {
+    "A": "\"What route they choose\" là mệnh đề danh từ hoặc câu hỏi, không làm mệnh đề nhượng bộ đứng trước dấu phẩy được.",
+    "B": "\"Some\" không nối được mệnh đề; hai mệnh đề độc lập sẽ chỉ cách nhau bằng dấu phẩy.",
+    "C": "\"Somewhere\" là trạng từ chỉ nơi chốn, không đứng trước danh từ \"route\" và không nối mệnh đề."
+   }
+  },
+  "130": {
+   "point": "Từ vựng",
+   "why": "Kiểm tra để đảm bảo không có lỗi (\"free of defects\") thì phải kỹ và chặt: \"rigorous inspections\" (kiểm tra nghiêm ngặt).",
+   "wrong": {
+    "B": "\"negotiated\" nghĩa là đã thương lượng, dùng cho hợp đồng hay giá, không dùng cho việc kiểm tra chất lượng.",
+    "C": "\"returnable\" nghĩa là có thể trả lại, dùng cho hàng hóa, không dùng cho \"inspections\".",
+    "D": "\"portable\" nghĩa là mang theo được, có thể tả dụng cụ nhưng không tả cuộc kiểm tra."
+   }
+  },
+  "131": {
+   "point": "Từ vựng",
+   "why": "Câu sau nhắc đến \"small knots\" (mắt gỗ), \"tiny nicks\" và màu không đều, rồi kệ bằng gỗ sồi (\"oak\"), nên vật liệu tự nhiên ở đây là gỗ.",
+   "wrong": {
+    "A": "\"textiles\" là hàng dệt; bộ sưu tập được giới thiệu là hệ thống kệ bằng gỗ sồi (\"oak\"), không phải đồ vải.",
+    "C": "\"environment\" là môi trường, không phải vật liệu làm nên sản phẩm nội thất.",
+    "D": "\"light\" là ánh sáng, không liên quan đến mắt gỗ hay vết xước trên đồ nội thất."
+   },
+   "evidence": [
+    "To us, small knots, tiny nicks, and color variations are not imperfections.",
+    "Our latest collection features a wall-mounted oak shelving system with narrow rails."
+   ]
+  },
+  "132": {
+   "point": "Chọn câu phù hợp",
+   "why": "Câu trước nói mắt gỗ, vết xước và màu không đều \"are not imperfections\", nên câu tiếp phải nêu mặt tích cực: chính chúng làm mỗi món đồ trở nên độc nhất.",
+   "wrong": {
+    "A": "Công ty muốn làm nổi bật vẻ đẹp của gỗ tự nhiên, nên không khuyên dùng sơn che đi.",
+    "B": "Đây là đặc điểm tự nhiên được công ty đề cao, bài không nói chúng do bảo dưỡng kém.",
+    "C": "Nói chúng làm giảm giá trị món đồ thì trái với ý \"are not imperfections\" ngay trước đó."
+   },
+   "evidence": [
+    "Our products are crafted to highlight the beauty of natural {131}.",
+    "To us, small knots, tiny nicks, and color variations are not imperfections."
+   ]
+  },
+  "133": {
+   "point": "Từ nối",
+   "why": "Câu trước nêu lợi ích là hệ thống tùy chỉnh được, câu này thêm một lợi ích nữa là tiết kiệm diện tích sàn, nên dùng \"Moreover\" (hơn nữa).",
+   "wrong": {
+    "B": "\"Nevertheless\" báo hiệu ý tương phản, nhưng hai câu đều nêu ưu điểm.",
+    "C": "\"On the contrary\" dùng để bác bỏ ý trước, trong khi câu này không phủ nhận điều gì.",
+    "D": "\"Regardless\" nghĩa là dù sao đi nữa, cần một trở ngại nêu trước đó, mà ở đây không có."
+   },
+   "evidence": [
+    "The rails can support shelves, cabinets, drawers, and even a desktop to create a customizable system."
+   ]
+  },
+  "134": {
+   "point": "Từ loại: danh từ",
+   "why": "Sau \"carried by furniture\" cần danh từ chỉ bên bán hàng, ở số nhiều vì có ở \"many urban centers\": \"furniture retailers\" (các nhà bán lẻ nội thất).",
+   "wrong": {
+    "A": "\"retail\" chỉ hoạt động bán lẻ, không phải bên nhập và bày bán sản phẩm.",
+    "B": "\"retailing\" chỉ ngành hoặc việc bán lẻ, không phải các cửa hàng có mặt ở nhiều đô thị.",
+    "D": "\"retailed\" là động từ quá khứ hoặc phân từ, không làm danh từ sau \"by furniture\" được."
+   }
+  },
+  "135": {
+   "point": "Từ vựng",
+   "why": "Bài hướng dẫn vệ sinh một chiếc nồi cơm điện, gồm nồi trong tháo rời, nắp và vỏ ngoài, nên thứ cần để nguội là \"components\" (các bộ phận).",
+   "wrong": {
+    "A": "\"vehicles\" là xe cộ, không liên quan đến nồi cơm điện.",
+    "B": "\"appliances\" là các thiết bị gia dụng; bài chỉ nói về một thiết bị, không phải nhiều thiết bị.",
+    "C": "\"ingredients\" là nguyên liệu nấu ăn, trong khi bài đang nói về vệ sinh nồi chứ không phải nấu."
+   },
+   "evidence": [
+    "Before cleaning your rice cooker, detach the power cord from the electrical outlet.",
+    "Next, remove the detachable pot and hand-wash it in warm, soapy water, along with the lid and rice paddle."
+   ]
+  },
+  "136": {
+   "point": "Thể bị động",
+   "why": "Đây là lời cảnh báo chung về điều có thể xảy ra nếu dùng chất tẩy có tính mài mòn, nên dùng \"can be damaged\" (có thể bị hỏng).",
+   "wrong": {
+    "A": "\"was damaged\" nói về một việc đã xảy ra, không phù hợp với lời khuyên trong bản hướng dẫn.",
+    "C": "\"is being damaged\" nói bề mặt đang bị hỏng ngay lúc này, không phải lời cảnh báo chung.",
+    "D": "\"has been damaged\" nói bề mặt đã bị hỏng rồi, trong khi hướng dẫn chỉ nhằm phòng tránh."
+   }
+  },
+  "137": {
+   "point": "Chọn câu phù hợp",
+   "why": "Câu trước khuyên ngâm nồi trong nước xà phòng ấm mười phút, bước tiếp theo hợp lý là dùng bàn chải mềm hoặc miếng bọt biển làm sạch nốt; \"Then\" nối hai bước.",
+   "wrong": {
+    "B": "Bài đang hướng dẫn từng bước vệ sinh, không bàn đến việc mua dụng cụ.",
+    "C": "Chưa đến bước cuối vì câu sau còn hướng dẫn lau phần vỏ ngoài.",
+    "D": "Đèn báo cơm chín thuộc về cách nấu, không thuộc phần vệ sinh nồi."
+   },
+   "evidence": [
+    "Rather than scrape off any tough residue, soak the pot in warm, soapy water for ten minutes."
+   ]
+  },
+  "138": {
+   "point": "Từ nối",
+   "why": "Câu trước cấm nhúng vỏ nồi vào nước, câu này đưa ra cách làm thay thế là lau bằng khăn ẩm, nên dùng \"Instead\" (thay vào đó).",
+   "wrong": {
+    "A": "\"If not\" đặt điều kiện \"nếu không\", nhưng câu trước là lệnh cấm chứ không phải điều kiện.",
+    "C": "\"Meanwhile\" chỉ hai việc diễn ra cùng lúc, còn ở đây là cách làm thay thế.",
+    "D": "\"In that case\" sẽ hiểu là trong trường hợp nhúng nồi vào nước, điều mà bài vừa cấm."
+   },
+   "evidence": [
+    "The exterior of the rice cooker should never be submerged in water."
+   ]
+  },
+  "139": {
+   "point": "Từ loại: tính từ",
+   "why": "Chỗ trống đứng giữa động từ \"took\" và danh từ \"notes\" nên cần tính từ: \"extensive notes\" (ghi chép rất kỹ, nhiều).",
+   "wrong": {
+    "A": "\"extents\" là danh từ số nhiều, không bổ nghĩa cho \"notes\".",
+    "B": "\"extending\" nghĩa là đang kéo dài, mở rộng; ghi chép không tự mở rộng nên không mô tả \"notes\" được.",
+    "D": "\"extensively\" là trạng từ, không bổ nghĩa cho danh từ \"notes\"."
+   }
+  },
+  "140": {
+   "point": "Đại từ",
+   "why": "Câu trước nhắc đến \"five sketches\"; chủ ngữ của động từ số ít \"represents\" phải chỉ từng bản trong số đó: \"Each\" (mỗi bản).",
+   "wrong": {
+    "A": "\"Someone\" chỉ người, trong khi thứ thể hiện doanh nghiệp là các bản phác thảo.",
+    "B": "\"Mine\" ngụ ý so với bản của người khác, nhưng cả năm bản đều do người viết làm.",
+    "C": "\"Theirs\" nghĩa là cái của họ, mà trước đó không nhắc đến nhóm người nào."
+   },
+   "evidence": [
+    "I have attached five sketches for you."
+   ]
+  },
+  "141": {
+   "point": "Chọn câu phù hợp",
+   "why": "Câu trước nêu sự khác nhau: hai bản cổ điển, các bản còn lại tối giản hiện đại. \"Nonetheless, they all\" chuyển sang điểm chung của cả năm bản là vẻ đáng tin cậy và chính xác.",
+   "wrong": {
+    "B": "\"Those companies\" không có gì để chỉ về, vì email không nhắc đến công ty nào khác.",
+    "C": "Email không bàn về chi phí thiết kế logo.",
+    "D": "Email không nhắc đến số màu hay yêu cầu ban đầu về màu."
+   },
+   "evidence": [
+    "Two have a classic, timeless look, while the others are minimalist and modern."
+   ]
+  },
+  "142": {
+   "point": "Từ vựng",
+   "why": "Câu trước mời khách góp ý và yêu cầu chỉnh sửa trên bản phác thảo, nên bước tiếp theo là \"finalizing the design\" (hoàn thiện thiết kế).",
+   "wrong": {
+    "A": "\"researching\" là nghiên cứu, thuộc giai đoạn trước; bản phác thảo đã có rồi.",
+    "B": "\"publicizing\" là quảng bá ra công chúng, quá sớm khi thiết kế còn đang chờ góp ý.",
+    "C": "\"demonstrating\" là trình diễn, trong khi hai bên đang cùng chỉnh sửa để chốt mẫu."
+   },
+   "evidence": [
+    "Once you review the sketches, let me know which you like and what changes I should make, if any."
+   ]
+  },
+  "143": {
+   "point": "Từ vựng",
+   "why": "Bài báo không nêu con số nào về giá của thương vụ. \"for an undisclosed amount\" là cụm thường gặp, nghĩa là \"với số tiền không được tiết lộ\".",
+   "wrong": {
+    "A": "\"external\" nghĩa là bên ngoài, không mô tả một số tiền mua lại.",
+    "B": "\"arbitrary\" nghĩa là tùy ý, không có căn cứ; giá mua một công ty không được mô tả như vậy.",
+    "C": "\"indivisible\" nghĩa là không chia được, không liên quan đến giá thương vụ."
+   }
+  },
+  "144": {
+   "point": "Từ vựng",
+   "why": "Câu trước thông báo \"the acquisition of Shipley Designs\", nên \"The purchase\" (việc mua lại) là từ thay thế cho \"acquisition\".",
+   "wrong": {
+    "A": "\"trade\" là trao đổi, buôn bán qua lại, trong khi đây là một công ty mua lại một công ty khác.",
+    "B": "\"closure\" là việc đóng cửa, nhưng câu trước chỉ thông báo việc mua lại.",
+    "D": "\"appointment\" là cuộc hẹn hoặc sự bổ nhiệm, không ai được bổ nhiệm trong bài."
+   },
+   "evidence": [
+    "LONDON (2 June)—Locke and Jeeves, the owner of Fernsby Shoes and Athletic Footwear, announced today the acquisition of Shipley Designs for an {143} amount."
+   ]
+  },
+  "145": {
+   "point": "Chọn câu phù hợp",
+   "why": "Câu trước nói chỉ năm trong sáu cửa hàng Shipley nằm trong thương vụ, nên câu tiếp giải thích về cửa hàng còn lại: số phận cửa hàng ở Leeds vẫn chưa rõ.",
+   "wrong": {
+    "B": "Lịch sử thành lập công ty không nối được với câu đang nói về số cửa hàng trong thương vụ.",
+    "C": "\"great deal\" ở đây là ưu đãi cho khách mua, còn bài nói về thương vụ mua lại công ty.",
+    "D": "Giờ mở cửa không liên quan đến nội dung thương vụ, và bài chỉ nhắc một cửa hàng ở London."
+   },
+   "evidence": [
+    "Five of the six Shipley stores will be part of the Locke and Jeeves deal, including the flagship store here in London."
+   ]
+  },
+  "146": {
+   "point": "Thì động từ",
+   "why": "Thương vụ vừa được công bố hôm nay và CEO nói về đóng góp sắp tới của Shipley, nên cần thì tương lai: \"will be adding\".",
+   "wrong": {
+    "B": "\"had been adding\" chỉ việc diễn ra trước một mốc quá khứ, nhưng Shipley vừa mới được mua lại.",
+    "C": "\"must have added\" là suy đoán về việc đã xảy ra, trong khi đóng góp này còn ở phía trước.",
+    "D": "\"would have added\" nói về điều đã không xảy ra trong quá khứ, trái với giọng hào hứng của CEO."
+   },
+   "evidence": [
+    "LONDON (2 June)—Locke and Jeeves, the owner of Fernsby Shoes and Athletic Footwear, announced today the acquisition of Shipley Designs for an {143} amount.",
+    "Locke and Jeeves CEO Zachary Thayne has expressed enthusiasm about the deal."
+   ]
+  },
+  "147": {
+   "point": "Mục đích",
+   "why": "Thư mời đồng nghiệp đến dùng bánh và cà phê để chào đón (\"to welcome\") bà Misun Lee với chức Chief Financial Officer, tức là giới thiệu một lãnh đạo mới với nhân viên.",
+   "wrong": {
+    "A": "Bà Misun Lee đã giữ chức giám đốc tài chính, không có cuộc phỏng vấn ứng viên nào.",
+    "B": "Sự kiện nhằm chào đón (\"welcome\") người mới, không phải chia tay người nghỉ hưu.",
+    "C": "\"Conference Room\" chỉ là tên phòng; người được mời là đồng nghiệp trong công ty, không phải người dự hội nghị."
+   },
+   "evidence": [
+    "Join your colleagues for pastries and coffee to welcome",
+    "as Chief Financial Officer"
+   ]
+  },
+  "148": {
+   "point": "Câu hỏi chi tiết",
+   "why": "Thư mời ghi \"for pastries and coffee\" (bánh ngọt và cà phê), đáp án A diễn đạt lại bằng \"Refreshments\".",
+   "wrong": {
+    "B": "Văn phòng chủ tịch chỉ là bên tổ chức (\"Hosted by\"), thư không nói chủ tịch sẽ phát biểu.",
+    "C": "Từ \"Financial\" chỉ xuất hiện trong chức danh, không có báo cáo tài chính nào được nhắc đến.",
+    "D": "Giám đốc tài chính được chào đón, thư không nhắc đến giải thưởng."
+   },
+   "evidence": [
+    "Join your colleagues for pastries and coffee to welcome"
+   ]
+  },
+  "149": {
+   "point": "Câu hỏi suy luận",
+   "why": "Email ngày 20 tháng 6 nói ông Hong gần đây không đăng nhập; tài khoản bị đóng sau sáu tháng không hoạt động và hạn là 20 tháng 7. Vậy tài khoản đã vài tháng không được dùng.",
+   "wrong": {
+    "A": "Email chỉ hướng dẫn trong trường hợp ông quên mật khẩu, không nói tài khoản cần mật khẩu mới.",
+    "B": "Ngày 20 tháng 6 là ngày gửi email, không phải ngày tạo tài khoản.",
+    "C": "Email không nhắc đến đồng nghiệp nào của ông Hong."
+   },
+   "evidence": [
+    "It appears you have not logged in to your Topp Management online app recently.",
+    "After six months of inactivity, user accounts are automatically closed.",
+    "To avoid account deactivation on 20 July, simply sign in to the app before that date."
+   ]
+  },
+  "150": {
+   "point": "Câu hỏi chi tiết",
+   "why": "Để tránh bị khóa tài khoản vào ngày 20 tháng 7, ông Hong chỉ cần đăng nhập ứng dụng trước ngày đó (\"simply sign in to the app before that date\").",
+   "wrong": {
+    "A": "Email không yêu cầu trả lời, chỉ yêu cầu đăng nhập.",
+    "C": "Email không nhắc đến tư cách hội viên hằng năm hay việc gia hạn.",
+    "D": "Liên hệ nhóm hỗ trợ chỉ là lựa chọn khi cần giúp (\"Feel free to\"), không bắt buộc."
+   },
+   "evidence": [
+    "To avoid account deactivation on 20 July, simply sign in to the app before that date."
+   ]
+  },
+  "151": {
+   "point": "Mục đích",
+   "why": "Ông Dakers có lịch bảo dưỡng lò sưởi sáng nay và hỏi kỹ thuật viên đã lên đường chưa, tức là muốn chắc dịch vụ diễn ra đúng lịch.",
+   "wrong": {
+    "A": "Chưa có việc nào được làm nên ông không thể phàn nàn về chất lượng công việc.",
+    "B": "Ông đã xin nghỉ làm để ở nhà chờ, không liên hệ để xác nhận mình đi làm được.",
+    "D": "Ông vẫn cần dịch vụ và cảm ơn khi biết kỹ thuật viên sắp đến."
+   },
+   "evidence": [
+    "Hello. I have a furnace service appointment scheduled this morning.",
+    "Is a technician on the way to my house yet?"
+   ]
+  },
+  "152": {
+   "point": "Ý định người nói",
+   "why": "Nhân viên vừa nói kỹ thuật viên sẽ đến muộn hơn trong ngày, theo hệ thống là 3 đến 5 giờ chiều. Ông Dakers đáp \"But\" và nói sắp phải đến văn phòng, ý là lịch buổi chiều không được.",
+   "wrong": {
+    "A": "Ông không nhắc đến cấp trên hay câu hỏi nào cho họ.",
+    "B": "Ông nói về thời gian phải đi làm, không nói về khoảng cách từ nhà đến văn phòng.",
+    "C": "Lò sưởi cần bảo dưỡng ở nhà ông (\"my house\"), nên kỹ thuật viên không cần đến nơi làm việc."
+   },
+   "evidence": [
+    "Our system shows that someone will be there today between 3:00 P.M. and 5:00 P.M.",
+    "A technician will be there later today.",
+    "But I need to get to the office soon."
+   ]
+  },
+  "153": {
+   "point": "Từ đồng nghĩa",
+   "why": "Câu nói giai đoạn từ 1 tháng 6 đến 31 tháng 8 \"ordinarily\" là lúc bận nhất, còn hè này sẽ \"even busier than usual\". Vậy từ này chỉ điều thường thấy, đồng nghĩa với \"typically\".",
+   "wrong": {
+    "A": "\"dully\" nghĩa là một cách buồn tẻ, không nói về mức độ thường xuyên.",
+    "C": "\"acceptably\" nghĩa là ở mức chấp nhận được, còn câu nói về điều diễn ra như mọi năm.",
+    "D": "\"minimally\" nghĩa là ở mức tối thiểu, trái với ý \"busiest time\"."
+   },
+   "evidence": [
+    "As you know, the period from June 1 through August 31 is ordinarily our busiest time.",
+    "This summer promises to be even busier than usual, as business has increased by 15% since this time last year."
+   ]
+  },
+  "154": {
+   "point": "Câu hỏi chi tiết",
+   "why": "Bản ghi nhớ nói phục vụ với chất lượng cao nhất là chính sách khiến Bellerson Financial được khách hàng đánh giá cao (\"highly regarded by its customers\"), tức là có uy tín về dịch vụ.",
+   "wrong": {
+    "A": "Bà Hirano ký với chức Giám đốc nhân sự, nhưng bài không nói bà mới được thăng chức.",
+    "B": "Ngược lại, hoạt động kinh doanh tăng 15% so với cùng kỳ năm ngoái.",
+    "C": "Bài chỉ nói tháng 6 đến tháng 8 là lúc bận nhất, không nói kéo dài giờ phục vụ."
+   },
+   "evidence": [
+    "Still, we must have sufficient staff on hand to deliver service of the highest quality, a policy for which Bellerson Financial is highly regarded by its customers."
+   ]
+  },
+  "155": {
+   "point": "Câu hỏi chi tiết",
+   "why": "Nhân viên muốn nghỉ trong mùa hè phải nộp đơn \"by Friday, April 28\", nên hạn chót là 28 tháng 4.",
+   "wrong": {
+    "B": "Ngày 8 tháng 5 là hạn công ty trả lời đơn, không phải hạn nộp đơn.",
+    "C": "Ngày 1 tháng 6 là ngày bắt đầu giai đoạn cao điểm mùa hè.",
+    "D": "Ngày 31 tháng 8 là ngày kết thúc giai đoạn cao điểm mùa hè."
+   },
+   "evidence": [
+    "Therefore, if you are planning to take a vacation between June 1 and August 31, kindly submit your request by Friday, April 28."
+   ]
+  },
+  "156": {
+   "point": "Câu hỏi chi tiết",
+   "why": "Bài viết riêng mẫu Cirro có kèm \"an electronic stylus\" (bút cảm ứng điện tử) để viết hoặc vẽ lên màn hình, chính là \"an additional tool\".",
+   "wrong": {
+    "A": "Bài không nói mẫu nào mất bao lâu để phát triển.",
+    "C": "Cirro có dung lượng lưu trữ lớn nhất, nhưng bài không nói bộ nhớ mở rộng được.",
+    "D": "Màn hình chỉ được nhắc như chỗ để viết vẽ, không có thông tin về hai màn hình trước sau."
+   },
+   "evidence": [
+    "The Cirro model also includes an electronic stylus for writing or drawing on the screen."
+   ]
+  },
+  "157": {
+   "point": "Câu hỏi chi tiết",
+   "why": "Phần lớn thay đổi là nhỏ (\"minor\"), nhưng camera được nêu riêng là có \"a significant improvement\", nên đây là cải tiến lớn nhất.",
+   "wrong": {
+    "A": "Bài không nhắc đến hệ điều hành.",
+    "C": "Màn hình chỉ được nhắc khi nói về bút cảm ứng của Cirro, không được nêu là có cải tiến.",
+    "D": "Bài không nhắc đến loa."
+   },
+   "evidence": [
+    "Most of the changes from Teleteknic's previous phone models are minor.",
+    "However, users will be impressed by a significant improvement to the camera."
+   ]
+  },
+  "158": {
+   "point": "Câu hỏi chi tiết",
+   "why": "Bài nói hiện đang nhận đặt trước (\"Preorders are now being accepted\") tại cửa hàng trực tuyến của Teleteknic.",
+   "wrong": {
+    "A": "Điện thoại dự kiến đến tháng 11 mới có trên kệ cửa hàng, nên hiện chưa mua ở cửa hàng điện tử được.",
+    "B": "Bài không nhắc đến cửa hàng bách hóa, và hàng cũng chưa lên kệ.",
+    "C": "Triển lãm tháng sau chỉ là nơi xem tận mắt các mẫu máy, không phải nơi đặt mua lúc này."
+   },
+   "evidence": [
+    "Preorders are now being accepted at Teleteknic's online shop.",
+    "The new phones are expected to be on store shelves in November."
+   ]
+  },
+  "159": {
+   "point": "Ý chính",
+   "why": "Cô Finley làm phim tài liệu kể Tottenton đã chuyển từ thị trấn công nghiệp xuống cấp thành trung tâm xây dựng thân thiện môi trường, tức là sự chuyển mình của một thị trấn.",
+   "wrong": {
+    "A": "Phim kể về cả thị trấn, không về cuộc đời một nhân vật nào.",
+    "B": "Bài nói về xây dựng và kiến trúc bền vững, không nhắc đến việc trùng tu di tích.",
+    "D": "\"industrial\" mô tả thị trấn trước đây, không có công ty sản xuất nào được nêu."
+   },
+   "evidence": [
+    "I am a documentary filmmaker working to tell the story of how Tottenton evolved from a decaying industrial town into a hub for environmentally responsible building initiatives and sustainable architectural design."
+   ]
+  },
+  "160": {
+   "point": "Câu hỏi chi tiết",
+   "why": "Cô tìm cư dân từ 50 tuổi trở lên từng sống qua giai đoạn chuyển đổi và có thể kể lại lúc đó ra sao (\"tell me what it was like\"), tức là chia sẻ ký ức qua phỏng vấn.",
+   "wrong": {
+    "A": "Phim còn đang được làm, bài không mời ai đi xem.",
+    "C": "Cô cần câu chuyện của người dân, không xin lời góp ý phê bình.",
+    "D": "Bài không nhắc đến khu vực nào phải tránh khi quay phim."
+   },
+   "evidence": [
+    "I am seeking Tottenton residents at least 50 years of age who lived here during the period of transition and can tell me what it was like.",
+    "I'll then send you a personal release form to fill out, and we can arrange to meet for a 30- to 45-minute interview."
+   ]
+  },
+  "161": {
+   "point": "Câu hỏi suy luận",
+   "why": "Bài hướng dẫn cách viết \"personal statement\", được định nghĩa là bài viết ngắn nêu bật tài năng, thành tích và phẩm chất của người xin việc (\"a job applicant's\"). Vậy người đọc là người xin việc.",
+   "wrong": {
+    "B": "Bài hướng dẫn cách tự giới thiệu khi ứng tuyển, không nói về công việc quản lý.",
+    "C": "Người viết ở đây là ứng viên viết về chính mình, không phải người viết chuyên nghiệp.",
+    "D": "Nhà tuyển dụng chỉ được nhắc như bên đọc bài, còn hướng dẫn dành cho người viết bài."
+   },
+   "evidence": [
+    "Personal statements are brief pieces of writing that showcase a job applicant's most notable talents, accomplishments, and qualities.",
+    "Do not forget to mention the specific job you are applying for and explain why you would be a good fit."
+   ]
+  },
+  "162": {
+   "point": "Câu hỏi NOT",
+   "why": "Bài nói về độ dài, cách dùng từ và ví dụ vượt qua khó khăn, nhưng không chỗ nào nhắc đến học vấn của người viết, nên C là điều không được nêu.",
+   "wrong": {
+    "A": "Có nêu: nếu nhà tuyển dụng không quy định số từ thì nên viết khoảng 300 đến 500 từ.",
+    "B": "Có nêu: bài được đánh giá cả ở cách truyền đạt, nên phải chú ý cách chọn từ và giọng văn.",
+    "D": "Có nêu: nên đưa ví dụ cụ thể về lúc phải dựa vào phẩm chất của mình để cho thấy khả năng vượt qua thử thách."
+   },
+   "evidence": [
+    "Therefore, when you are composing a personal statement, it is important to be thoughtful about issues such as word choice and tone.",
+    "If the employer does not provide a word count, aim for between 300 and 500 words.",
+    "When crafting a personal statement, provide concrete examples of times when you had to rely on your unique qualities.",
+    "This can be an effective way of demonstrating to a prospective employer your ability to overcome challenges."
+   ]
+  },
+  "163": {
+   "point": "Câu hỏi suy luận",
+   "why": "Bài khuyên đưa thông tin về công việc cụ thể vào đoạn cuối vì có thể viết một phiên bản riêng của đoạn này cho từng vị trí, tức là đoạn cuối phải dễ tùy chỉnh.",
+   "wrong": {
+    "A": "Đoạn cuối là chỗ lý tưởng để nêu công việc ứng tuyển và lý do phù hợp, không phải để tóm tắt dữ kiện.",
+    "B": "Bài yêu cầu đọc soát kỹ toàn bộ bài viết, không trừ đoạn nào.",
+    "C": "Bài nói độ dài tối đa thường là một trang, nên không có trang thứ hai."
+   },
+   "evidence": [
+    "Do not forget to mention the specific job you are applying for and explain why you would be a good fit.",
+    "Your final paragraph is an ideal place for this information, as you can create a separate version of this paragraph for each position you apply for."
+   ]
+  },
+  "164": {
+   "point": "Chèn câu",
+   "why": "Câu cần chèn có \"for instance\" và nói về ảnh hưởng tốt của một người bạn kính trọng, tức là ví dụ cho ý \"work with or learn from others\" ngay trước vị trí [3].",
+   "wrong": {
+    "A": "Trước [1] nói về cách bài được đánh giá, sau đó \"Therefore\" rút ra kết luận từ ý này; chèn ví dụ về một người sẽ làm đứt mạch.",
+    "B": "Quanh [2] nói về độ dài và số từ, không liên quan đến người có ảnh hưởng đến bạn.",
+    "D": "Trước [4] nói về việc đọc soát trước khi nộp, một ví dụ về nội dung không hợp ở đây."
+   },
+   "evidence": [
+    "It is also a good idea to give examples of how you work with or learn from others. — [3] —."
+   ]
+  },
+  "165": {
+   "point": "Mục đích",
+   "why": "Cô Jeon nhắn từ cầu Crosley, và khi anh Scholz hỏi \"What do you think?\", cô báo tình trạng cầu cùng việc cần làm tiếp. Nội dung chính là cập nhật về cây cầu.",
+   "wrong": {
+    "A": "Việc cô Jeon có rảnh lúc 12:30 không chỉ xuất hiện ở phần sau, khi cô Vega mời họp trưa.",
+    "C": "Anh Scholz có hỏi về thuê ngoài, nhưng đó chỉ là một câu hỏi nhỏ và cô Jeon đáp \"Not sure yet\".",
+    "D": "Cô Vega chỉ khen báo cáo trước đây của cô Jeon khi nói về cầu Ninth Street, không phải lý do chính của cuộc trao đổi."
+   },
+   "evidence": [
+    "Karl, I am on-site at the Crosley Bridge now.",
+    "It definitely needs routine maintenance, and we may have to plan some additional work.",
+    "Nothing appears to be critical, but given its age, I expect some preventive work may be required."
+   ]
+  },
+  "166": {
+   "point": "Câu hỏi chi tiết",
+   "why": "Ngay tin đầu tiên cô Jeon viết \"I am on-site at the Crosley Bridge now\", nên cô đang ở cầu Crosley.",
+   "wrong": {
+    "A": "Bữa trưa 12:30 là cuộc họp sắp tới, không phải nơi cô đang có mặt.",
+    "B": "Cô Vega hỏi cô có thể quay về (\"be back here\") không, cho thấy cô không ở văn phòng.",
+    "D": "Hạt Lentox là nơi cô sẽ đến kiểm tra một cây cầu khác vào cuối buổi chiều."
+   },
+   "evidence": [
+    "Karl, I am on-site at the Crosley Bridge now."
+   ]
+  },
+  "167": {
+   "point": "Câu hỏi suy luận",
+   "why": "Anh Scholz là người đã bảo cô Jeon đi hạt Lentox và cho phép cô dời việc đó sang chiều muộn, nên anh là người chỉ đạo công việc của cô.",
+   "wrong": {
+    "A": "Không có chi tiết nào cho thấy anh giúp việc cho cô Vega.",
+    "B": "Cô Vega mời cô Jeon họp trưa; anh Scholz không nói mình sẽ tham dự.",
+    "C": "Cô Jeon đã có báo cáo chuyên sâu trước đây, và bài không nói gì về việc tuyển cô."
+   },
+   "evidence": [
+    "Ji-Min, I know I asked you to go to Lentox County to check out another bridge, but you can do that later this afternoon."
+   ]
+  },
+  "168": {
+   "point": "Ý định người nói",
+   "why": "Cô Vega hỏi cô Jeon có thể về dự \"a 12:30 lunch meeting\" không. Câu \"I'll be there by 12:30\" là lời nhận lời sẽ có mặt tại cuộc họp.",
+   "wrong": {
+    "A": "Cô còn phải làm xong việc ở đây (\"after I finish up here\") nên chưa rời công trường ngay.",
+    "B": "Việc kiểm tra cầu khác là lời anh Scholz nhắc và để chiều muộn, không phải điều cô trả lời.",
+    "D": "Cô đến để dự họp vào giờ trưa, không phải đến sau giờ nghỉ trưa."
+   },
+   "evidence": [
+    "Hi, Ji-Min. Would it be possible for you to be back here for a 12:30 lunch meeting?",
+    "I'll be there by 12:30, after I finish up here."
+   ]
+  },
+  "169": {
+   "point": "Mục đích",
+   "why": "Bà Acro hỏi ông Fukiyama có muốn tham gia hội đồng tuyển chọn không và sẽ trả công theo mức dành cho \"external consultants\", tức là đưa ra một cơ hội tư vấn.",
+   "wrong": {
+    "B": "Email không đề nghị ngày giờ cho cuộc họp phòng nào.",
+    "C": "Vị trí Senior Director đã trống rồi và chỉ là bối cảnh; email nhằm mời ông Fukiyama giúp tìm người.",
+    "D": "Ông Fukiyama đã nghỉ hưu bốn năm trước, không phải nhân viên mới."
+   },
+   "evidence": [
+    "I am writing to gauge your interest in becoming a part of a search committee for the newly vacated Senior Director of Graphic Design position here at Salvador Fashion Associates.",
+    "For your time and effort, we will compensate you at the standard rate for external consultants."
+   ]
+  },
+  "170": {
+   "point": "Câu hỏi suy luận",
+   "why": "Email nói ông từng giữ chính chức vụ này (\"held this role\") trước khi nghỉ hưu, mà đó là Senior Director of Graphic Design, nên ông từng là lãnh đạo cấp cao.",
+   "wrong": {
+    "A": "Bà Acro nói rất vui nếu được làm việc lại với ông, không nói hai người gặp nhau thường xuyên.",
+    "C": "Người rời đi mở doanh nghiệp riêng là Jake Harris, không phải ông Fukiyama.",
+    "D": "Đây là một lời mời tham gia hội đồng, email không nói ông thường làm việc này."
+   },
+   "evidence": [
+    "I am writing to gauge your interest in becoming a part of a search committee for the newly vacated Senior Director of Graphic Design position here at Salvador Fashion Associates.",
+    "As someone who held this role prior to your retirement four years ago, you know exactly what knowledge and skills are needed for this position, making you an ideal candidate for our search committee."
+   ]
+  },
+  "171": {
+   "point": "Câu hỏi chi tiết",
+   "why": "Nếu ông đồng ý tham gia, bà Acro sẽ gửi các đơn ứng tuyển kèm \"their respective résumés\", tức là một tập hồ sơ ứng viên.",
+   "wrong": {
+    "A": "Email chỉ nói trả công theo mức chuẩn; lịch được gửi là lịch của quy trình tuyển dụng, không phải lịch thanh toán.",
+    "B": "Bà nói ông đã biết rõ kỹ năng cần có, không đề nghị gửi danh sách kỹ năng.",
+    "D": "Email không nhắc đến chương trình họp nào."
+   },
+   "evidence": [
+    "At that point, I will send you the applications with their respective résumés and a timeline for the hiring process."
+   ]
+  },
+  "172": {
+   "point": "Câu hỏi chi tiết",
+   "why": "Các khu trưng bày nâng cấp mở cửa \"one week before the scheduled completion date\", tức là hoàn thành sớm hơn dự kiến.",
+   "wrong": {
+    "B": "Arnsby Metal Manufacturing là bên tài trợ kinh phí (\"funded by\"), không phải bên thiết kế.",
+    "C": "Bài không nhắc đến buổi họp báo nào.",
+    "D": "Bài không nói gì về giá vé."
+   },
+   "evidence": [
+    "The enhanced exhibitions opened on Monday, one week before the scheduled completion date."
+   ]
+  },
+  "173": {
+   "point": "Câu hỏi suy luận",
+   "why": "Bà Wert nói mỗi tuần bà phỏng vấn khách và ghi lại ý kiến của họ ngay tại sảnh bảo tàng, nên bà gặp trực tiếp khách tham quan.",
+   "wrong": {
+    "A": "Bài chỉ gọi bà là giám đốc, không nói bà mới được bổ nhiệm.",
+    "C": "Bà giúp xác định ưu tiên cho dự án nâng cấp, không có thông tin bà thiết kế khu trưng bày ban đầu.",
+    "D": "Bà giải thích công nghệ tương tác, nhưng bài không nói về công việc trước đây của bà."
+   },
+   "evidence": [
+    "“Every week in the museum lobby, I interview patrons and record their opinions,” said Ms. Wert."
+   ]
+  },
+  "174": {
+   "point": "Câu hỏi chi tiết",
+   "why": "Bà Wert gợi ý khách dạo quanh khu di sản liền kề (\"adjoining heritage district\") và ngắm kiến trúc cổ sau khi xem bảo tàng, tức là thăm một khu phố lịch sử gần đó.",
+   "wrong": {
+    "A": "Bài không nhắc đến cửa hàng quà lưu niệm; ở sảnh chỉ có bản đồ hướng dẫn.",
+    "B": "Bài không nói đến việc đăng ký hội viên.",
+    "D": "Bài không nhắc đến ảnh hay mạng xã hội."
+   },
+   "evidence": [
+    "Ms. Wert suggests that guests stroll around the city's adjoining heritage district and admire its vintage architecture after they visit the museum."
+   ]
+  },
+  "175": {
+   "point": "Chèn câu",
+   "why": "Câu cần chèn nói khách có thể chọn chủ đề muốn tìm hiểu. Nó làm rõ ý \"give the user control over the experience\" ngay trước [4], và câu sau giải thích cách làm bằng màn hình cảm ứng.",
+   "wrong": {
+    "A": "Trước [1] nói về thời gian lắp đặt, khi một số khu chưa xem được, chưa bàn đến lựa chọn của khách.",
+    "B": "Vị trí [2] nằm giữa thông tin về nhà tài trợ và lời giới thiệu chung về công nghệ tương tác, chưa nói đến quyền lựa chọn.",
+    "C": "Quanh [3] nói về việc bà Wert thu thập ý kiến khách để định ưu tiên cho dự án, không phải cách dùng khu trưng bày."
+   },
+   "evidence": [
+    "The improved RHM exhibits also give the user control over the experience. — [4] —.",
+    "A touchscreen allows visitors to communicate electronically with an exhibit's unique database and target their interests."
+   ]
+  },
+  "176": {
+   "point": "Câu hỏi suy luận",
+   "why": "Gian 101 bán bát trộn salad, dụng cụ múc thức ăn và thớt; gian 103 bán cốc, bát, đĩa và bình nước bằng gốm. Cả hai đều bán đồ dùng cho nhà bếp.",
+   "wrong": {
+    "A": "Chỉ gian 101 dùng gỗ tận dụng (\"salvaged\"); gian 103 làm đồ gốm và không nói gì về vật liệu tái chế.",
+    "B": "Bảng chỉ cho biết lễ hội diễn ra ở Springdale, không nói họ có cửa hàng ở đó.",
+    "C": "Đồ treo tường (\"wall hangings\") là của gian 102, Folding Designs."
+   },
+   "evidence": [
+    "Elegant salad bowls, serving utensils, cutting boards, and related items lovingly carved from salvaged, purified wood",
+    "Whimsical but functional ceramic mugs, bowls, plates, and water pitchers"
+   ]
+  },
+  "177": {
+   "point": "Câu hỏi chi tiết",
+   "why": "Xà phòng của Franny's Sensational Scents được pha \"herbs and flowers\" (thảo mộc và hoa) hái từ vườn nhà, nên sản phẩm có chứa các bộ phận của cây.",
+   "wrong": {
+    "A": "Nơi này bán xà phòng thơm, không phải nến thơm.",
+    "B": "Bảng chỉ liệt kê người bán của lễ hội lần thứ sáu, không nói họ tham gia hằng năm.",
+    "C": "Bảng không nhắc đến việc bán hàng trên mạng."
+   },
+   "evidence": [
+    "Natural, organic soaps in different colors, scents, and textures, all infused with herbs and flowers harvested from our own garden"
+   ]
+  },
+  "178": {
+   "point": "Mục đích",
+   "why": "Anh Cho từng dặn cô liên hệ nếu món đồ có vấn đề. Nay nó bị gãy một phần, cô viết để hỏi cách nhờ sửa, tức là hỏi tiếp về sự hỗ trợ anh đã đề nghị.",
+   "wrong": {
+    "B": "Cô đã mua mặt dây chuyền từ tháng trước, giờ chỉ cần sửa chứ không đặt hàng mới.",
+    "C": "Email không nói gì về tiếp thị.",
+    "D": "Cô viết với tư cách khách hàng, không đề xuất hợp tác kinh doanh."
+   },
+   "evidence": [
+    "Unfortunately, a piece of the item has broken, and I do not have the tools to repair it.",
+    "When you gave me your business card, you told me to contact you if I had any problems.",
+    "Please let me know how to proceed in having the item repaired."
+   ]
+  },
+  "179": {
+   "point": "Kết hợp nhiều bài",
+   "why": "Email mô tả mặt dây chuyền là \"an artistically folded page from a book\", tức trang sức làm bằng giấy gấp. Theo bảng, đồ nghệ thuật bằng giấy, gồm cả trang sức, là của Folding Designs ở gian 102.",
+   "wrong": {
+    "A": "Gian 101 bán đồ gỗ như bát và thớt, không bán trang sức giấy.",
+    "C": "Gian 104 bán xà phòng tự nhiên, không bán trang sức.",
+    "D": "Gian 105 cũng bán trang sức nhưng làm từ thủy tinh, còn món của cô McFarlan làm từ trang sách."
+   },
+   "evidence": [
+    "Anytime I wear the beautiful pendant you sold me, admirers are stunned when I tell them it is an artistically folded page from a book.",
+    "102",
+    "Stunning paper art items, such as jewelry, greeting cards, bookmarks, and wall hangings"
+   ]
+  },
+  "180": {
+   "point": "Kết hợp nhiều bài",
+   "why": "Cô McFarlan làm việc trên cùng con đường nơi lễ hội diễn ra (\"on the same street where the festival took place\"). Bảng ghi lễ hội ở Somerville Park, Broad Avenue, nên chỗ làm của cô nằm trên Broad Avenue.",
+   "wrong": {
+    "A": "Email không cho biết cô làm nghề gì; món thủ công là đồ cô mua ở lễ hội.",
+    "B": "Cô chưa biết anh Cho sống ở đâu, thể hiện qua \"if you live in the area\".",
+    "D": "\"page from a book\" chỉ là chất liệu của mặt dây chuyền, không nói về nơi cô làm việc."
+   },
+   "evidence": [
+    "Somerville Park, Broad Avenue, Springdale",
+    "I work in Springdale, just 3 kilometers north of Somerville Park, on the same street where the festival took place, in fact."
+   ]
+  },
+  "181": {
+   "point": "Câu hỏi suy luận",
+   "why": "Công ty gây dựng danh tiếng nhờ các gói dọn nhà hằng tuần, hai tuần một lần và hằng tháng, còn dịch vụ đặc biệt thì khách có thể chưa biết. Vậy họ nổi tiếng nhất với gói định kỳ.",
+   "wrong": {
+    "A": "Trang web không nói về loại vật liệu vệ sinh được dùng.",
+    "B": "Trang web không nhắc đến việc sáp nhập với công ty nào.",
+    "D": "Trang web chỉ nói giá phải chăng (\"priced affordably\"), không nói giá đã giảm."
+   },
+   "evidence": [
+    "We have built our reputation on our thorough weekly, biweekly, and monthly house cleaning packages.",
+    "However, customers may not be familiar with our intensive special cleaning services."
+   ]
+  },
+  "182": {
+   "point": "Câu hỏi chi tiết",
+   "why": "Cả ba dịch vụ dọn dẹp đều có người giám sát: đội hai người \"plus a supervisor\", đội ba người do giám sát trông coi, và đội hai người \"under the guidance of a supervisor\".",
+   "wrong": {
+    "B": "Trang web nói các dịch vụ này \"require no long-term contract\", tức không cần hợp đồng dài hạn.",
+    "C": "Trang web không nhắc đến lựa chọn phục vụ cuối tuần.",
+    "D": "Không có thông tin về giảm giá cho khách lần đầu; giá thay đổi theo diện tích."
+   },
+   "evidence": [
+    "• Post-event cleaning: A two-person cleaning crew, plus a supervisor, will clean up after a special event so the space looks the way it did before you arrived.",
+    "A supervisor will oversee a three-person cleaning team to ensure your home is sparkling clean.",
+    "Under the guidance of a supervisor, a two-person team will handle all the necessary dusting and scrubbing."
+   ]
+  },
+  "183": {
+   "point": "Câu hỏi chi tiết",
+   "why": "Trong hai tháng qua công ty đã đăng \"video tutorials\" về mẹo dọn dẹp, đáp án D diễn đạt lại là \"instructional content\" (nội dung hướng dẫn).",
+   "wrong": {
+    "A": "Trang web không nhắc đến khảo sát khách hàng.",
+    "B": "Trang web không nói về ngày kỷ niệm nào.",
+    "C": "Trang web nêu số người trong mỗi đội, nhưng không nói công ty tuyển thêm nhân viên."
+   },
+   "evidence": [
+    "• Free cleaning tips: Over the past two months, we have posted video tutorials featuring clever cleaning tips."
+   ]
+  },
+  "184": {
+   "point": "Kết hợp nhiều bài",
+   "why": "Ông Singh cần dọn nhà gấp vì bạn sắp đến chơi, đúng với \"One-time house cleaning\" dành cho người đón khách mà không kịp dọn. Dịch vụ này dùng đội ba người, nên đội ba người đã đến nhà ông.",
+   "wrong": {
+    "A": "Bài đánh giá không nói ông đưa vật liệu vệ sinh cho đội.",
+    "B": "Người hủy lịch là một khách hàng khác, nhờ vậy ông Singh mới có chỗ.",
+    "D": "Ông nói đây là lần đầu tiên dùng dịch vụ dọn dẹp chuyên nghiệp."
+   },
+   "evidence": [
+    "At the last minute, a friend informed me that he would be visiting the next day, and I had fallen behind on my house cleaning.",
+    "• One-time house cleaning: The ideal service for anyone who hosts guests but does not have time to tidy up beforehand.",
+    "A supervisor will oversee a three-person cleaning team to ensure your home is sparkling clean."
+   ]
+  },
+  "185": {
+   "point": "Từ đồng nghĩa",
+   "why": "Ông liên hệ đúng lúc có khách khác vừa hủy lịch, nên \"at just the right time\" nghĩa là \"vào đúng thời điểm\", \"just\" tương đương \"exactly\".",
+   "wrong": {
+    "A": "\"directly\" nói về cách làm trực tiếp, không nhấn mạnh sự chính xác của \"the right time\".",
+    "C": "\"simply\" là một nghĩa khác của \"just\" (chỉ đơn giản là), không hợp khi nói về thời điểm trùng khớp.",
+    "D": "\"possibly\" diễn tả sự không chắc chắn, trong khi thời điểm này rõ ràng là đúng lúc."
+   },
+   "evidence": [
+    "As it turned out, I managed to contact them at just the right time.",
+    "Luckily, another customer had canceled a cleaning an hour or so before my call, but otherwise, Superra was booked up for the entire week."
+   ]
+  },
+  "186": {
+   "point": "Mục đích",
+   "why": "Trang web nói cửa hàng đổi sách cũ lấy tín dụng mua hàng và liệt kê tiêu chuẩn nhận sách, tức là giải thích chính sách của cửa hàng.",
+   "wrong": {
+    "A": "Trang web nói về việc nhận sách cũ, không nói về đợt giảm giá nào.",
+    "C": "Trang web không nhắc đến câu lạc bộ sách.",
+    "D": "Người mang sách đến nhận \"store credit\" và sách được bán lại (\"resale\"), không phải quyên tặng."
+   },
+   "evidence": [
+    "Beachside Used Books will give you store credit for your old books!",
+    "Our standards for accepting a book for resale are as follows."
+   ]
+  },
+  "187": {
+   "point": "Câu hỏi suy luận",
+   "why": "Cửa hàng không nhận sách dạy nấu ăn trừ sách của \"a celebrity chef such as Ian Wu\", nghĩa là ông Wu là đầu bếp nổi tiếng.",
+   "wrong": {
+    "B": "Trang web chỉ gọi ông là đầu bếp, không nói ông sở hữu nhà hàng.",
+    "C": "Sách hỏng là loại cửa hàng không nhận, không liên quan đến ông Wu.",
+    "D": "Ông được nhắc làm ví dụ về tác giả, không phải khách hàng."
+   },
+   "evidence": [
+    "• No cookbooks except those by a celebrity chef such as Ian Wu"
+   ]
+  },
+  "188": {
+   "point": "Kết hợp nhiều bài",
+   "why": "Trang web ưu tiên sách in từ hai mươi năm trước trở lên và bản in đầu tiên (\"first editions\"). Ông Townsend có hai tiểu thuyết kinh điển bản in đầu, thừa hưởng từ bà cố, nên đây là loại phù hợp nhất.",
+   "wrong": {
+    "A": "Trang web ghi rõ không nhận sách tranh thiếu nhi.",
+    "B": "Đây là sách bìa mềm (\"paperbacks\") khá mới, còn cửa hàng nhận sách bìa cứng và ưu tiên sách cũ.",
+    "D": "Cửa hàng chỉ nhận sách nấu ăn của đầu bếp nổi tiếng, còn sách của ông gồm công thức do thành viên hội từ thiện gửi."
+   },
+   "evidence": [
+    "We welcome secondhand hardback books in exchange for shop credit.",
+    "Books published twenty or more years ago and first editions are favoured.",
+    "In addition to the picture books he has outgrown, I also have some newer science fiction paperbacks in good condition, two first-edition classic novels inherited from my great-grandmother, and three cookbooks filled with recipes submitted by members of a charity I run."
+   ]
+  },
+  "189": {
+   "point": "Câu hỏi chi tiết",
+   "why": "Ông viết các sách nấu ăn gồm công thức do thành viên của \"a charity I run\" gửi, tức là ông điều hành một tổ chức từ thiện.",
+   "wrong": {
+    "A": "Bà cố của ông để lại tiểu thuyết kinh điển, email không nói ai dạy ông nấu ăn.",
+    "B": "Ngược lại, một người hàng xóm đã nhắc đến cửa hàng với ông.",
+    "C": "Ông muốn mua sách cho con trai, không nhắc đến thư viện."
+   },
+   "evidence": [
+    "In addition to the picture books he has outgrown, I also have some newer science fiction paperbacks in good condition, two first-edition classic novels inherited from my great-grandmother, and three cookbooks filled with recipes submitted by members of a charity I run."
+   ]
+  },
+  "190": {
+   "point": "Kết hợp nhiều bài",
+   "why": "Ông muốn đến thứ Ba hoặc thứ Tư, hoặc trước 9 giờ sáng thứ Bảy hay Chủ nhật. Bảng giờ cho thấy thứ Ba đóng cửa và cuối tuần mở sau 9 giờ, nên chỉ còn thứ Tư.",
+   "wrong": {
+    "A": "Cửa hàng đóng cửa vào thứ Ba.",
+    "C": "Thứ Bảy cửa hàng mở lúc 10 giờ, còn ông chỉ đến được trước 9 giờ sáng.",
+    "D": "Chủ nhật cửa hàng mở từ trưa, muộn hơn thời gian ông có thể đến."
+   },
+   "evidence": [
+    "May I stop in next Tuesday or Wednesday?",
+    "If that's not possible, I could come on Saturday or Sunday before 9:00 A.M.",
+    "Wednesday",
+    "10:00 A.M. to 5:00 P.M.",
+    "Noon to 5:00 P.M."
+   ]
+  },
+  "191": {
+   "point": "Mục đích",
+   "why": "Email báo anh Rein bắt đầu làm ngày 6 tháng 5 và nhờ chuẩn bị giấy tờ, lịch hai tuần đầu, việc đi theo các trưởng nhóm, tức là kế hoạch cho một nhân viên mới.",
+   "wrong": {
+    "A": "Anh Rein đã được nhận vào làm (\"new employee\"), không còn là người xin việc cần giới thiệu.",
+    "B": "Đây là email nội bộ giữa hai nhân viên cùng công ty, không trả lời khách hàng.",
+    "D": "Kỳ nghỉ của ông Hillman chỉ được nhắc để xếp lịch, cô Seung không duyệt đơn nghỉ nào."
+   },
+   "evidence": [
+    "On May 6, we will welcome Mr. David Rein for his first day as a new employee.",
+    "Please prepare his initial onboarding paperwork and arrange a schedule for his first two weeks with Edwil Durables, Inc.",
+    "As part of his training for his new position, let's have him shadow our team leaders in several areas for a couple of days."
+   ]
+  },
+  "192": {
+   "point": "Câu hỏi suy luận",
+   "why": "Anh Aurinen dùng email của Edwil Durables và được cô Seung giao chuẩn bị giấy tờ, xếp lịch cho nhân viên mới. Đó là việc hành chính, nên anh có thể là trợ lý hành chính của công ty.",
+   "wrong": {
+    "A": "Đại học Northburg là nơi anh Rein tốt nghiệp, không liên quan đến anh Aurinen.",
+    "B": "Zelehost, Inc. là nơi làm việc cũ của anh Rein.",
+    "C": "Dorfax Industries cũng là nơi làm việc cũ của anh Rein, không phải công ty có quan hệ với anh Aurinen."
+   },
+   "evidence": [
+    "To: Max Aurinen <maurinen@edwildurables.com>",
+    "Please prepare his initial onboarding paperwork and arrange a schedule for his first two weeks with Edwil Durables, Inc."
+   ]
+  },
+  "193": {
+   "point": "Kết hợp nhiều bài",
+   "why": "Email nói anh Rein sẽ làm trợ lý giám sát sản xuất ở \"Large Appliance Division\". Danh sách liên hệ ghi giám đốc bộ phận này là Latisha Lake.",
+   "wrong": {
+    "A": "Ông Faraci phụ trách hệ thống thông tin, không phải bộ phận thiết bị gia dụng lớn.",
+    "B": "Bà Gazda phụ trách bộ phận bán lẻ; anh Rein chỉ đi theo bà một ngày để tìm hiểu.",
+    "D": "Ông Martin phụ trách bộ phận điện tử; anh Rein cũng chỉ đi theo ông một ngày."
+   },
+   "evidence": [
+    "Mr. Rein will fulfill the role of an assistant manufacturing supervisor in our Large Appliance Division.",
+    "Director, Large Appliance Division"
+   ]
+  },
+  "194": {
+   "point": "Câu hỏi suy luận",
+   "why": "Cột \"Building and Office\" ghi các tòa nhà khác nhau như Ardmore, Winston West, Winston East và Meisner, nên công ty có nhiều tòa nhà.",
+   "wrong": {
+    "B": "Mỗi người có số máy lẻ riêng, danh sách không nhắc đến nhân viên tổng đài.",
+    "C": "Mỗi người trong danh sách chỉ phụ trách một bộ phận.",
+    "D": "Mỗi người có số phòng riêng; hai người cùng ở Ardmore cũng ở phòng 210 và 323."
+   },
+   "evidence": [
+    "Ardmore, Room 210",
+    "Winston West, Room 07",
+    "Winston East, Room 102",
+    "Meisner, Room 410"
+   ]
+  },
+  "195": {
+   "point": "Kết hợp nhiều bài",
+   "why": "Email dặn chỉ xếp lịch học về phát triển nguyên mẫu nếu ông Hillman về đúng hẹn từ kỳ nghỉ ở Thái Lan. Lịch có tên ông vào ngày 9 tháng 5, cho thấy ông đã về kịp để gặp anh Rein.",
+   "wrong": {
+    "A": "Người mới là anh Rein; ông Hillman là người hướng dẫn anh.",
+    "C": "Không bài nào nói ông Hillman được thăng chức.",
+    "D": "Email gắn ông với việc phát triển nguyên mẫu trong phòng thí nghiệm sản phẩm, còn cô Seung mới ở phòng nhân sự."
+   },
+   "evidence": [
+    "Also, assuming Amos Hillman returns on the expected date from his vacation in Thailand, please schedule a day for Mr. Rein to learn how prototypes are developed in the product labs.",
+    "May 9",
+    "Amos Hillman"
+   ]
+  },
+  "196": {
+   "point": "Câu hỏi chi tiết",
+   "why": "Ông Maseko nói video của công ty dùng cho \"marketing, progress reporting, training, or something else\", tức là phục vụ nhiều mục đích kinh doanh.",
+   "wrong": {
+    "B": "Bài có nêu mức giá nhưng không so sánh với đối thủ.",
+    "C": "Bài gọi ông Yunus Maseko là CEO, không nói ông mới nhận chức.",
+    "D": "Công ty ký hợp đồng với hai người điều khiển drone, không tuyển người dựng phim."
+   },
+   "evidence": [
+    "“Whether for marketing, progress reporting, training, or something else, we offer our clients high-resolution videos from the sky."
+   ]
+  },
+  "197": {
+   "point": "Câu hỏi chi tiết",
+   "why": "Các bước lấy thẻ chứng nhận gồm \"completing an interview with a flight examiner\", nên người muốn điều khiển drone phải tham gia phỏng vấn.",
+   "wrong": {
+    "A": "Trang web không yêu cầu gọi đến văn phòng hiệp hội.",
+    "B": "Thứ làm trực tuyến là nộp đơn (\"filing an online application\"), không phải bài kiểm tra.",
+    "D": "Danh sách các bước không có thư giới thiệu nghề nghiệp."
+   },
+   "evidence": [
+    "Obtaining a certification card involves:",
+    "• completing an interview with a flight examiner to demonstrate knowledge of airspace regulations"
+   ]
+  },
+  "198": {
+   "point": "Câu hỏi chi tiết",
+   "why": "Phiếu ghi mục tiêu là cho thấy dự án đường cao tốc đang tiến triển ra sao và phần nào đã hoàn thành, tức là thể hiện tiến độ dự án cho nhà đầu tư xem.",
+   "wrong": {
+    "B": "Phiếu không nhắc đến kiểm tra an toàn.",
+    "C": "Đường cao tốc đang được thi công rồi, không còn ở bước tìm tuyến.",
+    "D": "Video quay công trình đường cao tốc, không nhằm lập bản đồ địa hình."
+   },
+   "evidence": [
+    "Videography: The client wants a video to show investors.",
+    "The objective is to present how the highway project is proceeding and highlight what has been completed thus far."
+   ]
+  },
+  "199": {
+   "point": "Kết hợp nhiều bài",
+   "why": "Phiếu ghi cô Rowley là người điều khiển drone theo hợp đồng và có \"Card No. 01562\". Theo trang web, muốn có thẻ chứng nhận phải đăng ký thiết bị với cơ quan hàng không dân dụng, nên cô đã làm việc này.",
+   "wrong": {
+    "A": "Khách hàng lâu năm là Lunsklip Construction với Blue Lapis; bài không nói cô Rowley quen cô Shabangu từ trước.",
+    "B": "Cô là người điều khiển drone do Blue Lapis thuê, không phải người của Lunsklip Construction.",
+    "D": "Giám khảo bay là người phỏng vấn để cấp chứng nhận, còn cô Rowley là người đã có thẻ."
+   },
+   "evidence": [
+    "Obtaining a certification card involves:",
+    "• registering your equipment with the appropriate civil aviation authority",
+    "Drone contractor: Olivia Rowley, Card No. 01562"
+   ]
+  },
+  "200": {
+   "point": "Kết hợp nhiều bài",
+   "why": "Bài báo nói phí theo giờ chỉ tính thêm khi cần dựng phim nhiều hoặc hiệu ứng đặc biệt. Phiếu yêu cầu ghi \"No special effects or extra editing is wanted\", nên Lunsklip không phải trả phí này.",
+   "wrong": {
+    "A": "Công ty nêu rất cụ thể nội dung quay, như bay dọc toàn tuyến, dừng trên đoạn đang thi công và quay cận cảnh.",
+    "C": "Kwanduma Realty Ltd. là một khách hàng khác của Blue Lapis, không có quan hệ nào với Lunsklip được nêu.",
+    "D": "Phiếu ghi Lunsklip là \"a long-time customer\", tức khách hàng lâu năm."
+   },
+   "evidence": [
+    "An additional hourly fee is charged if extensive editing or special effects are required.",
+    "Notes: No special effects or extra editing is wanted."
+   ]
+  }
+ }
+}
