@@ -3,16 +3,16 @@ import {
     renderZoomButtons,
     bindDocStageGestures,
     renderQuickFillMarkup,
-    bindQuickFillEvents
-} from './ets-shared.js?v=20261227b';
+    bindQuickFillEvents,
+    bindOmrRows
+} from './ets-shared.js?v=20261227c';
 import {
     loadRcTest,
     findGroupIndex,
     rcPageForQuestion,
-    scrollToQuestion,
     renderTranslationText
-} from './rc-translation.js?v=20261227b';
-import { renderLockableTabButton } from './parallel-text.js?v=20261227b';
+} from './rc-translation.js?v=20261227c';
+import { renderLockableTabButton, scrollToQuestion } from './parallel-text.js?v=20261227c';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 
@@ -171,17 +171,49 @@ export class EtsRcController {
 
     selectAnswer(qNum, letter) {
         const prog = this.getProgress();
-        if (prog.mode === 'test' && prog.submitted) return;
+        if (prog.mode === 'test' && prog.submitted) {
+            if (this.isTranslationView()) this.openQuestion(qNum);
+            return;
+        }
         prog.answers[String(qNum)] = letter;
         this.saveStore(this.store);
         this.renderOmrOnly();
         this.renderQuickFillOnly();
-        if (this.isTranslationView()) {
+        if (this.isTranslationView()) this.followQuestion(qNum);
+    }
+
+    /** Open the page of a question; on mobile this also switches to the doc tab. */
+    openQuestion(qNum) {
+        const test = this.loadedTests.get(this.activeTestId);
+        const isTranslation = this.isTranslationView();
+        const targetPage = rcPageForQuestion(test, qNum, isTranslation);
+        this.quickQ = qNum;
+        if (isMobileViewport() && this.mobileTab !== 'doc') {
+            this.currentPage = targetPage;
+            this.getProgress().lastPage = targetPage;
+            this.saveStore(this.store);
+            this.mobileTab = 'doc';
+            this.render();
+        } else {
+            this.openPage(test, targetPage);
+            this.renderQuickFillOnly();
+        }
+        if (isTranslation) scrollToQuestion('ets-doc-stage', qNum);
+    }
+
+    /** Refresh the translation on the question being answered, scrolling only when it is out of view. */
+    followQuestion(qNum) {
+        const test = this.loadedTests.get(this.activeTestId);
+        const targetPage = rcPageForQuestion(test, qNum, true);
+        if (test.translation[this.getCurrentPage() - 1].page === targetPage) {
             const stage = document.getElementById('ets-doc-stage');
             const { scrollTop } = stage;
             this.renderPageImageOnly();
             stage.scrollTop = scrollTop;
+        } else {
+            this.openPage(test, targetPage);
         }
+        scrollToQuestion('ets-doc-stage', qNum, 'nearest');
     }
 
     submitTest() {
@@ -433,6 +465,7 @@ export class EtsRcController {
             onStep: (delta) => {
                 this.quickQ = Math.max(101, Math.min(200, this.quickQ + delta));
                 this.renderQuickFillOnly();
+                if (this.isTranslationView()) this.followQuestion(this.quickQ);
             },
             onSelect: (letter) => {
                 if (locked) return;
@@ -462,6 +495,8 @@ export class EtsRcController {
             mobDocBtn.innerHTML = `<i class="fa-regular fa-file-image"></i> <span>${isTranslation ? 'Dịch' : 'Đề'} (${curPage}/${list.length})</span>`;
         }
 
+        document.getElementById('ets-omr-list')?.classList.toggle('omr-rows-clickable', isTranslation);
+
         // Parts 5-6 have one group per page, so these numbers hold for pages and groups alike.
         const p5Active = curPage <= 3;
         const p6Active = curPage >= 4 && curPage <= 7;
@@ -481,7 +516,7 @@ export class EtsRcController {
             ${test.translation ? `
                 <div class="flex items-center gap-1">
                     <button id="ets-rc-doc-q" class="px-2.5 py-1 rounded-lg text-[11px] font-bold ${!isTranslation ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">Đề thi</button>
-                    ${renderLockableTabButton({ id: 'ets-rc-doc-vi', label: 'Bản dịch', active: isTranslation, locked: !this.canViewTranslation() })}
+                    ${renderLockableTabButton({ id: 'ets-rc-doc-vi', label: test.explanations ? 'Dịch & giải thích' : 'Bản dịch', active: isTranslation, locked: !this.canViewTranslation() })}
                 </div>
             ` : ''}
 
@@ -499,6 +534,7 @@ export class EtsRcController {
         if (isTranslation) {
             stage.innerHTML = renderTranslationText({
                 group: list[curPage - 1],
+                explanations: test.explanations,
                 answers: this.getProgress().answers,
                 correctAnswers: test.answers,
                 isRevealed: (q) => this.isAnswerRevealed(q)
@@ -655,11 +691,11 @@ export class EtsRcController {
                 : '';
 
             rows.push(`
-                <div class="flex items-center justify-between gap-1.5 sm:gap-2 px-2 sm:px-2.5 py-2 rounded-xl border border-slate-100 dark:border-slate-800/80 hover:bg-slate-50 dark:hover:bg-slate-850/70">
+                <div data-omr-row="${q}" class="flex items-center justify-between gap-1.5 sm:gap-2 px-2 sm:px-2.5 py-2 rounded-xl border border-slate-100 dark:border-slate-800/80 hover:bg-slate-50 dark:hover:bg-slate-850/70">
                     <button data-q-jump="${q}" class="w-8 sm:w-10 text-left text-xs font-extrabold text-slate-700 dark:text-slate-200 hover:text-blue-600 shrink-0" title="Mở trang chứa câu ${q}">
                         ${q}
                     </button>
-                    <div class="flex items-center gap-1.5 sm:gap-2">${bubbles}</div>
+                    <div data-omr-bubbles class="flex items-center gap-1.5 sm:gap-2">${bubbles}</div>
                     <div class="w-11 sm:w-12 text-right shrink-0">${statusBadge}</div>
                 </div>
             `);
@@ -671,28 +707,16 @@ export class EtsRcController {
 
         listEl.querySelectorAll('[data-q]').forEach(btn => {
             btn.addEventListener('click', () => {
-                this.selectAnswer(btn.dataset.q, btn.dataset.letter);
+                this.selectAnswer(Number(btn.dataset.q), btn.dataset.letter);
             });
         });
 
         listEl.querySelectorAll('[data-q-jump]').forEach(btn => {
-            btn.addEventListener('click', () => {
-                const qNum = parseInt(btn.dataset.qJump, 10);
-                this.quickQ = qNum;
-                const isTranslation = this.isTranslationView();
-                const targetPage = rcPageForQuestion(test, qNum, isTranslation);
-                if (isMobileViewport() && this.mobileTab !== 'doc') {
-                    this.currentPage = targetPage;
-                    prog.lastPage = targetPage;
-                    this.saveStore(this.store);
-                    this.mobileTab = 'doc';
-                    this.render();
-                } else {
-                    this.openPage(test, targetPage);
-                    this.renderQuickFillOnly();
-                }
-                if (isTranslation) scrollToQuestion('ets-doc-stage', qNum);
-            });
+            btn.addEventListener('click', () => this.openQuestion(Number(btn.dataset.qJump)));
+        });
+        bindOmrRows(listEl, {
+            isTextView: () => this.isTranslationView(),
+            onOpen: (qNum) => this.openQuestion(qNum)
         });
     }
 }

@@ -200,7 +200,7 @@
     {
      "q": 109,
      "en": "The Seaborne Inn has {109} beautiful guest rooms that can be booked on a monthly basis.",
-     "vi": "Seaborne Inn có {109|nhiều loại} phòng khách đẹp có thể đặt theo tháng.",
+     "vi": "Seaborne Inn có {109|nhiều loại} phòng nghỉ đẹp có thể đặt theo tháng.",
      "options": [
       {
        "en": "various",
@@ -1532,7 +1532,7 @@
         },
         {
          "en": "Local artists have been commissioned to submit proposals in March.",
-         "vi": "Các họa sĩ địa phương đã được đặt hàng nộp đề xuất vào tháng Ba."
+         "vi": "Các họa sĩ địa phương đã được mời nộp đề xuất vào tháng Ba."
         }
        ]
       },

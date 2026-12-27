@@ -15,6 +15,10 @@ button, select, label, [role="button"] {
     padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
 }
 
+.omr-rows-clickable [data-omr-row] {
+    cursor: pointer;
+}
+
 .omr-bubble {
     transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease;
 }
