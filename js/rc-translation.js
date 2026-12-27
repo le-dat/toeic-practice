@@ -1,5 +1,5 @@
-import { estimateRcPage } from './ets-shared.js?v=20261227b';
-import { escapeHtml, fetchJson, optionText, renderQuestion } from './parallel-text.js?v=20261227b';
+import { estimateRcPage } from './ets-shared.js?v=20261227c';
+import { escapeHtml, fetchJson, optionText, renderQuestion } from './parallel-text.js?v=20261227c';
 
 /**
  * Load an ETS Reading test. `translation` lists EN/VI question groups in page order,
@@ -22,10 +22,6 @@ export function findGroupIndex(groups, page) {
 export function rcPageForQuestion(test, qNum, isTranslation) {
     if (!isTranslation) return estimateRcPage(qNum);
     return test.translation.find(g => g.questions.some(q => q.q === qNum)).page;
-}
-
-export function scrollToQuestion(stageId, qNum) {
-    document.querySelector(`#${stageId} [data-tr-question="${qNum}"]`)?.scrollIntoView({ block: 'center' });
 }
 
 /**

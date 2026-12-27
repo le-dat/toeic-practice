@@ -1,4 +1,4 @@
-import { fetchJson, renderQuestion } from './parallel-text.js?v=20261227b';
+import { fetchJson, renderQuestion } from './parallel-text.js?v=20261227c';
 
 /**
  * Load an ETS Listening test. `transcript` maps track id -> EN/VI segment, or is null

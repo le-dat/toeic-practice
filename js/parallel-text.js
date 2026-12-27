@@ -14,6 +14,11 @@ export function optionText(question, letter, lang) {
     return question.options[LETTERS.indexOf(letter)][lang];
 }
 
+/** Bring a rendered question into view inside its doc stage. */
+export function scrollToQuestion(stageId, qNum, block = 'center') {
+    document.querySelector(`#${stageId} [data-tr-question="${qNum}"]`)?.scrollIntoView({ block });
+}
+
 /** Doc-pane tab that stays locked until its content may be shown. */
 export function renderLockableTabButton({ id, label, active, locked }) {
     const cls = active

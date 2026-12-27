@@ -7,22 +7,22 @@ import {
     syncAudioDeckProgress,
     bindCompactAudioDeck,
     renderQuickFillMarkup,
-    bindQuickFillEvents
-} from './ets-shared.js?v=20261227b';
+    bindQuickFillEvents,
+    bindOmrRows
+} from './ets-shared.js?v=20261227c';
 import {
     loadLcTest,
     estimateTranscriptPage,
     renderTranscriptPartPills,
     renderTranscriptText
-} from './lc-transcript.js?v=20261227b';
+} from './lc-transcript.js?v=20261227c';
 import {
     loadRcTest,
     findGroupIndex,
     rcPageForQuestion,
-    scrollToQuestion,
     renderTranslationText
-} from './rc-translation.js?v=20261227b';
-import { renderLockableTabButton } from './parallel-text.js?v=20261227b';
+} from './rc-translation.js?v=20261227c';
+import { renderLockableTabButton, scrollToQuestion } from './parallel-text.js?v=20261227c';
 
 const LETTERS_4 = ['A', 'B', 'C', 'D'];
 const LETTERS_3 = ['A', 'B', 'C'];
@@ -207,8 +207,7 @@ export class EtsFullController {
         if (this.section === 'lc') {
             if (this.isTranscriptView()) {
                 if (pair.lc.transcript) {
-                    const audio = document.getElementById('ets-full-audio');
-                    this.selectTrack(pageNum - 1, Boolean(audio && !audio.paused));
+                    this.selectTrack(pageNum - 1, this.isAudioPlaying());
                     return;
                 }
                 this.lcTranscriptPage = Math.max(1, Math.min(pair.lc.transcriptPages.length, pageNum));
@@ -274,9 +273,55 @@ export class EtsFullController {
         if (autoPlay) audio.play().catch(() => {});
     }
 
+    isAudioPlaying() {
+        const audio = document.getElementById('ets-full-audio');
+        return Boolean(audio && !audio.paused);
+    }
+
+    /** Whether the doc pane shows the transcript or the translation instead of the printed test. */
+    isTextView() {
+        return this.section === 'lc' ? this.isTranscriptView() : this.usesTranslation();
+    }
+
+    /** Open a question in its section; on mobile this also switches to the doc tab. */
+    openQuestion(qNum, autoPlay) {
+        const pair = this.loadedPairs.get(this.activeTestNum);
+        const isMobileOmr = isMobileViewport() && this.mobileTab !== 'doc';
+        this.quickQ = qNum;
+
+        if (qNum <= 100) {
+            const trackIdx = pair.lc.tracks.findIndex(t => t.questions.includes(qNum));
+            if (isMobileOmr) {
+                this.section = 'lc';
+                this.mobileTab = 'doc';
+                this.syncDocToTrack(pair.lc, trackIdx);
+                this.render();
+                this.updateAudioBar(pair.lc, autoPlay);
+            } else {
+                this.selectTrack(trackIdx, autoPlay);
+            }
+        } else {
+            this.rcPage = rcPageForQuestion(pair.rc, qNum, this.usesTranslation());
+            if (this.section !== 'rc' || isMobileOmr) {
+                if (this.isAudioPlaying()) document.getElementById('ets-full-audio').pause();
+                this.section = 'rc';
+                this.omrFilter = 'section';
+                if (isMobileOmr) this.mobileTab = 'doc';
+                this.render();
+            } else {
+                this.renderPageImageOnly();
+                this.renderQuickFillOnly();
+            }
+        }
+        if (this.isTextView()) scrollToQuestion('ets-full-doc-stage', qNum, qNum <= 100 ? 'nearest' : 'center');
+    }
+
     selectAnswer(qNum, letter) {
         const prog = this.getProgress();
-        if (prog.submitted) return;
+        if (prog.submitted) {
+            if (this.isTextView()) this.openQuestion(qNum, this.isAudioPlaying());
+            return;
+        }
         prog.answers[String(qNum)] = letter;
         this.saveStore(this.store);
         this.onProgressChange?.();
@@ -574,7 +619,8 @@ export class EtsFullController {
             controller: this,
             onStep: (delta) => {
                 this.quickQ = Math.max(minQ, Math.min(maxQ, this.quickQ + delta));
-                this.renderQuickFillOnly();
+                if (this.isTextView()) this.openQuestion(this.quickQ, this.isAudioPlaying());
+                else this.renderQuickFillOnly();
             },
             onSelect: (letter) => {
                 if (prog.submitted) return;
@@ -598,6 +644,7 @@ export class EtsFullController {
         const list = isLc ? lcList : (isTranslation ? pair.rc.translation : pair.rc.pages);
         const curPage = this.getCurrentPage();
         const pageLabel = isTranslation ? 'Dịch' : (isTr ? 'Script' : null);
+        document.getElementById('ets-full-omr-list')?.classList.toggle('omr-rows-clickable', this.isTextView());
 
         const mobDoc = document.getElementById('ets-full-mob-doc');
         if (mobDoc) {
@@ -819,9 +866,9 @@ export class EtsFullController {
                 : (isCurrentTrackQ ? '<i class="fa-solid fa-volume-high text-blue-500 text-xs"></i>' : '');
 
             rows.push(`
-                <div class="flex items-center justify-between gap-1.5 sm:gap-2 px-2 sm:px-2.5 py-2 rounded-xl border ${rowRing}">
+                <div data-omr-row="${q}" class="flex items-center justify-between gap-1.5 sm:gap-2 px-2 sm:px-2.5 py-2 rounded-xl border ${rowRing}">
                     <button data-fq-jump="${q}" class="w-9 sm:w-10 text-left text-xs font-extrabold text-slate-700 dark:text-slate-200 hover:text-blue-600 shrink-0">${q}</button>
-                    <div class="flex items-center gap-1.5 sm:gap-2">${bubbles}</div>
+                    <div data-omr-bubbles class="flex items-center gap-1.5 sm:gap-2">${bubbles}</div>
                     <div class="w-11 sm:w-12 text-right shrink-0">${statusBadge}</div>
                 </div>
             `);
@@ -831,42 +878,11 @@ export class EtsFullController {
             ? rows.join('')
             : '<div class="py-10 text-center text-xs text-slate-400">Không có câu nào khớp bộ lọc hiện tại.</div>';
 
-        listEl.querySelectorAll('[data-fq]').forEach(b => b.addEventListener('click', () => this.selectAnswer(b.dataset.fq, b.dataset.fl)));
-        listEl.querySelectorAll('[data-fq-jump]').forEach(b => b.addEventListener('click', () => {
-            const qNum = parseInt(b.dataset.fqJump, 10);
-            this.quickQ = qNum;
-            const mobile = isMobileViewport();
-
-            if (qNum <= 100) {
-                const tIdx = pair.lc.tracks.findIndex(t => t.questions.includes(qNum));
-                if (tIdx === -1) return;
-                if (mobile && this.mobileTab !== 'doc') {
-                    this.section = 'lc';
-                    this.mobileTab = 'doc';
-                    this.syncDocToTrack(pair.lc, tIdx);
-                    this.render();
-                    this.updateAudioBar(pair.lc, true);
-                } else {
-                    this.selectTrack(tIdx, true);
-                }
-            } else {
-                const isTranslation = this.usesTranslation();
-                const targetPage = rcPageForQuestion(pair.rc, qNum, isTranslation);
-                if (this.section !== 'rc' || (mobile && this.mobileTab !== 'doc')) {
-                    const audio = document.getElementById('ets-full-audio');
-                    if (audio && !audio.paused) audio.pause();
-                    this.section = 'rc';
-                    this.rcPage = targetPage;
-                    this.omrFilter = 'section';
-                    if (mobile) this.mobileTab = 'doc';
-                    this.render();
-                } else {
-                    this.rcPage = targetPage;
-                    this.renderPageImageOnly();
-                    this.renderQuickFillOnly();
-                }
-                if (isTranslation) scrollToQuestion('ets-full-doc-stage', qNum);
-            }
-        }));
+        listEl.querySelectorAll('[data-fq]').forEach(b => b.addEventListener('click', () => this.selectAnswer(Number(b.dataset.fq), b.dataset.fl)));
+        listEl.querySelectorAll('[data-fq-jump]').forEach(b => b.addEventListener('click', () => this.openQuestion(Number(b.dataset.fqJump), true)));
+        bindOmrRows(listEl, {
+            isTextView: () => this.isTextView(),
+            onOpen: (qNum) => this.openQuestion(qNum, this.isAudioPlaying())
+        });
     }
 }

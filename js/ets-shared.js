@@ -62,6 +62,19 @@ export function estimateRcPage(qNum) {
     return 8 + Math.min(20, Math.floor(((qNum - 147) * 20) / 53));
 }
 
+/**
+ * Let a click anywhere on an OMR row open its question while a text view is shown.
+ * Clicks on the row's buttons, or in the gaps between bubbles, are left alone.
+ */
+export function bindOmrRows(listEl, { isTextView, onOpen }) {
+    listEl.querySelectorAll('[data-omr-row]').forEach(row => {
+        row.addEventListener('click', (e) => {
+            if (!isTextView() || e.target.closest('button, [data-omr-bubbles]')) return;
+            onOpen(Number(row.dataset.omrRow));
+        });
+    });
+}
+
 export function renderZoomButtons(currentZoom, dataAttr) {
     return ZOOM_PRESETS.map(([val, label]) => {
         const cls = currentZoom === val
