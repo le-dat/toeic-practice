@@ -32,11 +32,11 @@
     {
      "q": 102,
      "en": "The first 150 visitors to the new fitness park will each receive a complimentary water {102}.",
-     "vi": "150 khách đầu tiên đến công viên thể dục mới sẽ được tặng miễn phí mỗi người một {102|chai} nước.",
+     "vi": "150 khách đầu tiên đến công viên thể dục mới sẽ được tặng miễn phí mỗi người một {102|bình} nước.",
      "options": [
       {
        "en": "bottle",
-       "vi": "chai, bình (danh từ)"
+       "vi": "bình, chai (danh từ)"
       },
       {
        "en": "bottled",

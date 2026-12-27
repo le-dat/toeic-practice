@@ -1342,7 +1342,7 @@
         },
         {
          "en": "Please reply to this e-mail by 16 February to let me know if you plan to attend.",
-         "vi": "Vui lòng trả lời e-mail này trước ngày 16 tháng 2 để cho tôi biết bạn có định tham dự hay không."
+         "vi": "Vui lòng trả lời e-mail này chậm nhất ngày 16 tháng 2 để cho tôi biết bạn có định tham dự hay không."
         },
         {
          "en": "The company will provide pizza and cake, and we want to make sure that there is enough food for everyone.",
@@ -1384,7 +1384,7 @@
     {
      "q": 148,
      "en": "According to the e-mail, what should staff members do by February 16 ?",
-     "vi": "Theo e-mail, nhân viên nên làm gì trước ngày 16 tháng 2?",
+     "vi": "Theo e-mail, nhân viên nên làm gì chậm nhất ngày 16 tháng 2?",
      "options": [
       {
        "en": "Make transfer requests",
@@ -3792,19 +3792,19 @@
      "options": [
       {
        "en": "By January 14",
-       "vi": "Trước ngày 14 tháng 1"
+       "vi": "Chậm nhất ngày 14 tháng 1"
       },
       {
        "en": "By March 18",
-       "vi": "Trước ngày 18 tháng 3"
+       "vi": "Chậm nhất ngày 18 tháng 3"
       },
       {
        "en": "By August 1",
-       "vi": "Trước ngày 1 tháng 8"
+       "vi": "Chậm nhất ngày 1 tháng 8"
       },
       {
        "en": "By December 31",
-       "vi": "Trước ngày 31 tháng 12"
+       "vi": "Chậm nhất ngày 31 tháng 12"
       }
      ]
     },
