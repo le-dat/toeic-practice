@@ -26,7 +26,7 @@
     { "id": "ets-2026-lc-06", "testNumber": 6, "title": "ETS 2026 Listening — Test 06", "questions": 100, "durationMinutes": 45, "path": "data/ets-2026-lc/test-06.json", "transcriptPath": "data/ets-2026-lc/transcript-06.json" },
     { "id": "ets-2026-lc-07", "testNumber": 7, "title": "ETS 2026 Listening — Test 07", "questions": 100, "durationMinutes": 45, "path": "data/ets-2026-lc/test-07.json", "transcriptPath": "data/ets-2026-lc/transcript-07.json" },
     { "id": "ets-2026-lc-08", "testNumber": 8, "title": "ETS 2026 Listening — Test 08", "questions": 100, "durationMinutes": 45, "path": "data/ets-2026-lc/test-08.json", "transcriptPath": "data/ets-2026-lc/transcript-08.json" },
-    { "id": "ets-2026-lc-09", "testNumber": 9, "title": "ETS 2026 Listening — Test 09", "questions": 100, "durationMinutes": 45, "path": "data/ets-2026-lc/test-09.json" },
+    { "id": "ets-2026-lc-09", "testNumber": 9, "title": "ETS 2026 Listening — Test 09", "questions": 100, "durationMinutes": 45, "path": "data/ets-2026-lc/test-09.json", "transcriptPath": "data/ets-2026-lc/transcript-09.json" },
     { "id": "ets-2026-lc-10", "testNumber": 10, "title": "ETS 2026 Listening — Test 10", "questions": 100, "durationMinutes": 45, "path": "data/ets-2026-lc/test-10.json" }
   ]
 }
