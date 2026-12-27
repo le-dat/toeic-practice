@@ -12,7 +12,7 @@
     { "id": "ets-2026-rc-04", "testNumber": 4, "title": "ETS 2026 Reading — Test 04", "questions": 100, "durationMinutes": 75, "path": "data/ets-2026-rc/test-04.json", "translationPath": "data/ets-2026-rc/translation-04.json" },
     { "id": "ets-2026-rc-05", "testNumber": 5, "title": "ETS 2026 Reading — Test 05", "questions": 100, "durationMinutes": 75, "path": "data/ets-2026-rc/test-05.json", "translationPath": "data/ets-2026-rc/translation-05.json" },
     { "id": "ets-2026-rc-06", "testNumber": 6, "title": "ETS 2026 Reading — Test 06", "questions": 100, "durationMinutes": 75, "path": "data/ets-2026-rc/test-06.json", "translationPath": "data/ets-2026-rc/translation-06.json" },
-    { "id": "ets-2026-rc-07", "testNumber": 7, "title": "ETS 2026 Reading — Test 07", "questions": 100, "durationMinutes": 75, "path": "data/ets-2026-rc/test-07.json" },
+    { "id": "ets-2026-rc-07", "testNumber": 7, "title": "ETS 2026 Reading — Test 07", "questions": 100, "durationMinutes": 75, "path": "data/ets-2026-rc/test-07.json", "translationPath": "data/ets-2026-rc/translation-07.json" },
     { "id": "ets-2026-rc-08", "testNumber": 8, "title": "ETS 2026 Reading — Test 08", "questions": 100, "durationMinutes": 75, "path": "data/ets-2026-rc/test-08.json" },
     { "id": "ets-2026-rc-09", "testNumber": 9, "title": "ETS 2026 Reading — Test 09", "questions": 100, "durationMinutes": 75, "path": "data/ets-2026-rc/test-09.json" },
     { "id": "ets-2026-rc-10", "testNumber": 10, "title": "ETS 2026 Reading — Test 10", "questions": 100, "durationMinutes": 75, "path": "data/ets-2026-rc/test-10.json" }
