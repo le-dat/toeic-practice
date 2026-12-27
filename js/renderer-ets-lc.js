@@ -8,14 +8,14 @@ import {
     bindCompactAudioDeck,
     renderQuickFillMarkup,
     bindQuickFillEvents
-} from './ets-shared.js?v=20261227a';
+} from './ets-shared.js?v=20261227b';
 import {
     loadLcTest,
     estimateTranscriptPage,
-    renderTranscriptTabButton,
     renderTranscriptPartPills,
     renderTranscriptText
-} from './lc-transcript.js?v=20261227a';
+} from './lc-transcript.js?v=20261227b';
+import { renderLockableTabButton } from './parallel-text.js?v=20261227b';
 
 const LETTERS_4 = ['A', 'B', 'C', 'D'];
 const LETTERS_3 = ['A', 'B', 'C'];
@@ -601,7 +601,7 @@ export class EtsLcController {
 
             <div class="flex items-center gap-1">
                 <button id="ets-lc-doc-q" class="px-2.5 py-1 rounded-lg text-[11px] font-bold ${!isTr ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">Đề thi</button>
-                ${renderTranscriptTabButton({ id: 'ets-lc-doc-tr', active: isTr, locked: !this.canViewTranscript() })}
+                ${renderLockableTabButton({ id: 'ets-lc-doc-tr', label: 'Transcript', active: isTr, locked: !this.canViewTranscript() })}
             </div>
 
             <div class="flex items-center gap-1">

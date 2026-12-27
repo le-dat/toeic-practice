@@ -1,11 +1,18 @@
 import {
-    estimateRcPage,
     isMobileViewport,
     renderZoomButtons,
     bindDocStageGestures,
     renderQuickFillMarkup,
     bindQuickFillEvents
-} from './ets-shared.js?v=20261227a';
+} from './ets-shared.js?v=20261227b';
+import {
+    loadRcTest,
+    findGroupIndex,
+    rcPageForQuestion,
+    scrollToQuestion,
+    renderTranslationText
+} from './rc-translation.js?v=20261227b';
+import { renderLockableTabButton } from './parallel-text.js?v=20261227b';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 
@@ -18,6 +25,7 @@ export class EtsRcController {
         this.loadedTests = new Map();
         this.activeTestId = null;
         this.currentPage = 1;
+        this.docTab = 'question'; // 'question' | 'translation'
         this.zoomPercent = 100;
         this.omrFilter = 'all'; // 'all' | 'p5' | 'p6' | 'p7' | 'unanswered' | 'wrong'
         this.mobileTab = 'doc'; // 'doc' | 'omr'
@@ -50,6 +58,27 @@ export class EtsRcController {
         return this.store.etsRc[testId];
     }
 
+    canViewTranslation() {
+        const prog = this.getProgress();
+        return prog.mode === 'practice' || prog.submitted;
+    }
+
+    isTranslationView() {
+        const test = this.loadedTests.get(this.activeTestId);
+        return this.docTab === 'translation' && this.canViewTranslation() && Boolean(test?.translation);
+    }
+
+    isAnswerRevealed(qNum) {
+        const prog = this.getProgress();
+        return prog.submitted || (prog.mode === 'practice' && Boolean(prog.answers[String(qNum)]));
+    }
+
+    /** Page shown in the doc pane; the translation has one page per question group. */
+    getCurrentPage() {
+        if (!this.isTranslationView()) return this.currentPage;
+        return findGroupIndex(this.loadedTests.get(this.activeTestId).translation, this.currentPage) + 1;
+    }
+
     async loadTest(testId) {
         this.stopTimer();
         this.activeTestId = testId;
@@ -57,13 +86,12 @@ export class EtsRcController {
         if (!this.loadedTests.has(testId)) {
             const meta = this.manifestTests.find(t => t.id === testId);
             if (!meta) throw new Error(`Không tìm thấy thông tin đề ${testId}`);
-            const resp = await fetch(meta.path);
-            if (!resp.ok) throw new Error(`Không tải được ${meta.path}`);
-            this.loadedTests.set(testId, await resp.json());
+            this.loadedTests.set(testId, await loadRcTest(meta));
         }
 
         const prog = this.getProgress(testId);
         this.currentPage = prog.lastPage || 1;
+        this.docTab = 'question';
         this.omrFilter = 'all';
         this.quickQ = 101;
         this.lastQuickFeedback = null;
@@ -115,16 +143,24 @@ export class EtsRcController {
     setPage(pageNum) {
         const test = this.loadedTests.get(this.activeTestId);
         if (!test) return;
-        const clamped = Math.max(1, Math.min(test.pages.length, pageNum));
-        this.currentPage = clamped;
-        const prog = this.getProgress();
-        prog.lastPage = clamped;
+        if (this.isTranslationView()) {
+            const groups = test.translation;
+            this.openPage(test, groups[Math.max(1, Math.min(groups.length, pageNum)) - 1].page);
+        } else {
+            this.openPage(test, Math.max(1, Math.min(test.pages.length, pageNum)));
+        }
+    }
+
+    openPage(test, page) {
+        this.currentPage = page;
+        this.getProgress().lastPage = page;
         this.saveStore(this.store);
         this.renderPageImageOnly();
-        this.prefetchAdjacentPages(test, clamped);
+        this.prefetchAdjacentPages(test, page);
     }
 
     prefetchAdjacentPages(test, pageNum) {
+        if (this.isTranslationView()) return;
         [pageNum + 1, pageNum - 1].forEach(p => {
             if (p >= 1 && p <= test.pages.length) {
                 const img = new Image();
@@ -140,6 +176,12 @@ export class EtsRcController {
         this.saveStore(this.store);
         this.renderOmrOnly();
         this.renderQuickFillOnly();
+        if (this.isTranslationView()) {
+            const stage = document.getElementById('ets-doc-stage');
+            const { scrollTop } = stage;
+            this.renderPageImageOnly();
+            stage.scrollTop = scrollTop;
+        }
     }
 
     submitTest() {
@@ -163,6 +205,7 @@ export class EtsRcController {
         prog.submitted = false;
         prog.elapsedSeconds = 0;
         prog.lastPage = 1;
+        this.docTab = 'question';
         this.currentPage = 1;
         this.quickQ = 101;
         this.lastQuickFeedback = null;
@@ -288,7 +331,7 @@ export class EtsRcController {
                 ${this.mobileTab === 'doc' ? '<div id="ets-rc-qf-bar"></div>' : ''}
                 <div class="px-3 pt-1.5 pb-safe flex items-center gap-2">
                     <button id="ets-mob-tab-doc" class="flex-1 h-10 rounded-xl text-xs font-bold border transition-all flex items-center justify-center gap-1.5 ${this.mobileTab === 'doc' ? 'bg-blue-600 border-blue-600 text-white' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'}">
-                        <i class="fa-regular fa-file-image"></i> <span>Đề (${this.currentPage}/28)</span>
+                        <i class="fa-regular fa-file-image"></i> <span>${this.isTranslationView() ? 'Dịch' : 'Đề'} (${this.getCurrentPage()})</span>
                     </button>
                     <button id="ets-mob-tab-omr" class="flex-1 h-10 rounded-xl text-xs font-bold border transition-all flex items-center justify-center gap-1.5 ${this.mobileTab === 'omr' ? 'bg-blue-600 border-blue-600 text-white' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'}">
                         <i class="fa-solid fa-list-check"></i> <span>OMR (${stats.answeredCount}/100)</span>
@@ -312,6 +355,7 @@ export class EtsRcController {
         document.getElementById('ets-mode-test')?.addEventListener('click', () => {
             if (prog.mode === 'test') return;
             prog.mode = 'test';
+            if (!prog.submitted) this.docTab = 'question';
             this.lastQuickFeedback = null;
             this.saveStore(this.store);
             if (!prog.submitted) {
@@ -409,25 +453,37 @@ export class EtsRcController {
         const stage = document.getElementById('ets-doc-stage');
         if (!test || !toolbar || !stage) return;
 
+        const isTranslation = this.isTranslationView();
+        const list = isTranslation ? test.translation : test.pages;
+        const curPage = this.getCurrentPage();
+
         const mobDocBtn = document.getElementById('ets-mob-tab-doc');
         if (mobDocBtn) {
-            mobDocBtn.innerHTML = `<i class="fa-regular fa-file-image"></i> <span>Đề (${this.currentPage}/${test.pages.length})</span>`;
+            mobDocBtn.innerHTML = `<i class="fa-regular fa-file-image"></i> <span>${isTranslation ? 'Dịch' : 'Đề'} (${curPage}/${list.length})</span>`;
         }
 
-        const p5Active = this.currentPage >= 1 && this.currentPage <= 3;
-        const p6Active = this.currentPage >= 4 && this.currentPage <= 7;
-        const p7Active = this.currentPage >= 8;
+        // Parts 5-6 have one group per page, so these numbers hold for pages and groups alike.
+        const p5Active = curPage <= 3;
+        const p6Active = curPage >= 4 && curPage <= 7;
+        const p7Active = curPage >= 8;
 
         toolbar.innerHTML = `
             <div class="flex items-center gap-1">
-                <button id="ets-prev-page" ${this.currentPage <= 1 ? 'disabled' : ''} class="h-8 px-2.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-semibold disabled:opacity-40 hover:bg-slate-100 dark:hover:bg-slate-700" title="Trang trước">
+                <button id="ets-prev-page" ${curPage <= 1 ? 'disabled' : ''} class="h-8 px-2.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-semibold disabled:opacity-40 hover:bg-slate-100 dark:hover:bg-slate-700" title="Trang trước">
                     <i class="fa-solid fa-chevron-left"></i>
                 </button>
-                <span class="px-2 text-xs font-bold text-slate-700 dark:text-slate-200">Trang ${this.currentPage}/${test.pages.length}</span>
-                <button id="ets-next-page" ${this.currentPage >= test.pages.length ? 'disabled' : ''} class="h-8 px-2.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-semibold disabled:opacity-40 hover:bg-slate-100 dark:hover:bg-slate-700" title="Trang sau">
+                <span class="px-2 text-xs font-bold text-slate-700 dark:text-slate-200">${isTranslation ? 'Dịch' : 'Trang'} ${curPage}/${list.length}</span>
+                <button id="ets-next-page" ${curPage >= list.length ? 'disabled' : ''} class="h-8 px-2.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-semibold disabled:opacity-40 hover:bg-slate-100 dark:hover:bg-slate-700" title="Trang sau">
                     <i class="fa-solid fa-chevron-right"></i>
                 </button>
             </div>
+
+            ${test.translation ? `
+                <div class="flex items-center gap-1">
+                    <button id="ets-rc-doc-q" class="px-2.5 py-1 rounded-lg text-[11px] font-bold ${!isTranslation ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">Đề thi</button>
+                    ${renderLockableTabButton({ id: 'ets-rc-doc-vi', label: 'Bản dịch', active: isTranslation, locked: !this.canViewTranslation() })}
+                </div>
+            ` : ''}
 
             <div class="flex items-center gap-1">
                 <button data-jump-page="1" class="px-2 py-1 rounded-lg text-[11px] font-bold ${p5Active ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">P5</button>
@@ -436,28 +492,46 @@ export class EtsRcController {
             </div>
 
             <div class="flex items-center gap-1">
-                ${renderZoomButtons(this.zoomPercent, 'data-zoom')}
+                ${isTranslation ? '' : renderZoomButtons(this.zoomPercent, 'data-zoom')}
             </div>
         `;
 
-        const imgSrc = test.pages[this.currentPage - 1];
-        const widthStyle = this.zoomPercent === 100 ? 'w-full max-w-[780px]' : 'max-w-none';
-        const inlineStyle = this.zoomPercent === 100 ? '' : `style="width: ${this.zoomPercent}%"`;
-        stage.innerHTML = `<img src="${imgSrc}" alt="${test.title} trang ${this.currentPage}" class="${widthStyle} h-auto rounded-lg shadow-md bg-white" ${inlineStyle}>`;
+        if (isTranslation) {
+            stage.innerHTML = renderTranslationText({
+                group: list[curPage - 1],
+                answers: this.getProgress().answers,
+                correctAnswers: test.answers,
+                isRevealed: (q) => this.isAnswerRevealed(q)
+            });
+        } else {
+            const widthStyle = this.zoomPercent === 100 ? 'w-full max-w-[780px]' : 'max-w-none';
+            const inlineStyle = this.zoomPercent === 100 ? '' : `style="width: ${this.zoomPercent}%"`;
+            stage.innerHTML = `<img src="${list[curPage - 1]}" alt="${test.title} trang ${curPage}" class="${widthStyle} h-auto rounded-lg shadow-md bg-white" ${inlineStyle}>`;
+        }
         stage.scrollTop = 0;
 
         bindDocStageGestures({
             stageEl: stage,
-            getZoom: () => this.zoomPercent,
+            getZoom: () => (this.isTranslationView() ? 100 : this.zoomPercent),
             onSetZoom: (z) => {
+                if (this.isTranslationView()) return;
                 this.zoomPercent = z;
                 this.renderPageImageOnly();
             },
-            onStepPage: (delta) => this.setPage(this.currentPage + delta)
+            onStepPage: (delta) => this.setPage(this.getCurrentPage() + delta)
         });
 
-        document.getElementById('ets-prev-page')?.addEventListener('click', () => this.setPage(this.currentPage - 1));
-        document.getElementById('ets-next-page')?.addEventListener('click', () => this.setPage(this.currentPage + 1));
+        document.getElementById('ets-prev-page')?.addEventListener('click', () => this.setPage(curPage - 1));
+        document.getElementById('ets-next-page')?.addEventListener('click', () => this.setPage(curPage + 1));
+        document.getElementById('ets-rc-doc-q')?.addEventListener('click', () => {
+            this.docTab = 'question';
+            this.renderPageImageOnly();
+            this.prefetchAdjacentPages(test, this.currentPage);
+        });
+        document.getElementById('ets-rc-doc-vi')?.addEventListener('click', () => {
+            this.docTab = 'translation';
+            this.renderPageImageOnly();
+        });
         toolbar.querySelectorAll('[data-jump-page]').forEach(btn => {
             btn.addEventListener('click', () => {
                 const p = parseInt(btn.dataset.jumpPage, 10);
@@ -605,7 +679,8 @@ export class EtsRcController {
             btn.addEventListener('click', () => {
                 const qNum = parseInt(btn.dataset.qJump, 10);
                 this.quickQ = qNum;
-                const targetPage = estimateRcPage(qNum);
+                const isTranslation = this.isTranslationView();
+                const targetPage = rcPageForQuestion(test, qNum, isTranslation);
                 if (isMobileViewport() && this.mobileTab !== 'doc') {
                     this.currentPage = targetPage;
                     prog.lastPage = targetPage;
@@ -613,9 +688,10 @@ export class EtsRcController {
                     this.mobileTab = 'doc';
                     this.render();
                 } else {
-                    this.setPage(targetPage);
+                    this.openPage(test, targetPage);
                     this.renderQuickFillOnly();
                 }
+                if (isTranslation) scrollToQuestion('ets-doc-stage', qNum);
             });
         });
     }

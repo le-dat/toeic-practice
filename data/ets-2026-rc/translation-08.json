@@ -1,0 +1,4657 @@
+{
+ "id": "ets-2026-rc-08",
+ "groups": [
+  {
+   "id": "101-108",
+   "page": 1,
+   "passages": [],
+   "questions": [
+    {
+     "q": 101,
+     "en": "Sydney Fashion Week drew thousands of {101} visitors to the city last week.",
+     "vi": "Tuần lễ thời trang Sydney đã thu hút hàng nghìn du khách {101|hào hứng} đến thành phố vào tuần trước.",
+     "options": [
+      {
+       "en": "excite",
+       "vi": "làm phấn khích (động từ)"
+      },
+      {
+       "en": "excited",
+       "vi": "hào hứng, phấn khích (tính từ)"
+      },
+      {
+       "en": "excites",
+       "vi": "làm phấn khích (động từ, ngôi thứ ba số ít)"
+      },
+      {
+       "en": "excitement",
+       "vi": "sự phấn khích (danh từ)"
+      }
+     ]
+    },
+    {
+     "q": 102,
+     "en": "Ms. Choi was pleased to learn that {102} is a finalist in the technology competition.",
+     "vi": "Cô Choi vui mừng khi biết {102|mình} lọt vào vòng chung kết cuộc thi công nghệ.",
+     "options": [
+      {
+       "en": "she",
+       "vi": "cô ấy (chủ ngữ)"
+      },
+      {
+       "en": "her",
+       "vi": "cô ấy (tân ngữ); của cô ấy (tính từ sở hữu)"
+      },
+      {
+       "en": "hers",
+       "vi": "cái của cô ấy (đại từ sở hữu)"
+      },
+      {
+       "en": "herself",
+       "vi": "chính cô ấy (đại từ phản thân)"
+      }
+     ]
+    },
+    {
+     "q": 103,
+     "en": "All visitors to the factory should use the {103} on the north side of the building.",
+     "vi": "Tất cả khách đến nhà máy nên sử dụng {103|lối vào} ở phía bắc tòa nhà.",
+     "options": [
+      {
+       "en": "enter",
+       "vi": "đi vào (động từ)"
+      },
+      {
+       "en": "entrance",
+       "vi": "lối vào (danh từ)"
+      },
+      {
+       "en": "entering",
+       "vi": "đang đi vào (dạng V-ing)"
+      },
+      {
+       "en": "entered",
+       "vi": "đã đi vào (quá khứ)"
+      }
+     ]
+    },
+    {
+     "q": 104,
+     "en": "Unfortunately, we cannot provide an {104} time for the delivery of the new laptops.",
+     "vi": "Rất tiếc, chúng tôi không thể cung cấp thời gian {104|chính xác} cho việc giao những chiếc máy tính xách tay mới.",
+     "options": [
+      {
+       "en": "exact",
+       "vi": "chính xác"
+      },
+      {
+       "en": "obvious",
+       "vi": "hiển nhiên"
+      },
+      {
+       "en": "absent",
+       "vi": "vắng mặt"
+      },
+      {
+       "en": "inspirational",
+       "vi": "truyền cảm hứng"
+      }
+     ]
+    },
+    {
+     "q": 105,
+     "en": "Tourists visiting Star Island are asked {105} the privacy of residents.",
+     "vi": "Du khách tham quan Star Island được yêu cầu {105|tôn trọng} sự riêng tư của cư dân.",
+     "options": [
+      {
+       "en": "respects",
+       "vi": "tôn trọng (động từ, ngôi thứ ba số ít)"
+      },
+      {
+       "en": "have respected",
+       "vi": "đã tôn trọng (hiện tại hoàn thành)"
+      },
+      {
+       "en": "to respect",
+       "vi": "tôn trọng (động từ nguyên mẫu có to)"
+      },
+      {
+       "en": "will respect",
+       "vi": "sẽ tôn trọng (tương lai)"
+      }
+     ]
+    },
+    {
+     "q": 106,
+     "en": "Rivlyn, Inc., has recycled {106} 11 million kilograms of paper waste over the past decade.",
+     "vi": "Công ty Rivlyn đã tái chế {106|gần} 11 triệu kilôgam giấy thải trong thập kỷ qua.",
+     "options": [
+      {
+       "en": "firmly",
+       "vi": "một cách chắc chắn, kiên quyết"
+      },
+      {
+       "en": "nearly",
+       "vi": "gần, gần như"
+      },
+      {
+       "en": "closely",
+       "vi": "một cách chặt chẽ, kỹ lưỡng"
+      },
+      {
+       "en": "freely",
+       "vi": "một cách tự do"
+      }
+     ]
+    },
+    {
+     "q": 107,
+     "en": "The new Dorvale 500 exercise machine is significantly heavier and sturdier than the previous {107}.",
+     "vi": "Máy tập thể dục Dorvale 500 mới nặng hơn và chắc chắn hơn đáng kể so với {107|mẫu} trước đó.",
+     "options": [
+      {
+       "en": "time",
+       "vi": "thời gian; lần"
+      },
+      {
+       "en": "model",
+       "vi": "mẫu, kiểu máy"
+      },
+      {
+       "en": "weight",
+       "vi": "trọng lượng"
+      },
+      {
+       "en": "class",
+       "vi": "lớp; hạng"
+      }
+     ]
+    },
+    {
+     "q": 108,
+     "en": "Beachside Inn is the perfect place to {108} an event for your corporate clients.",
+     "vi": "Beachside Inn là nơi hoàn hảo để {108|tổ chức} sự kiện cho các khách hàng doanh nghiệp của bạn.",
+     "options": [
+      {
+       "en": "entertain",
+       "vi": "giải trí, tiếp đãi"
+      },
+      {
+       "en": "gather",
+       "vi": "tụ họp, thu thập"
+      },
+      {
+       "en": "host",
+       "vi": "tổ chức, đăng cai"
+      },
+      {
+       "en": "stay",
+       "vi": "ở lại"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "109-120",
+   "page": 2,
+   "passages": [],
+   "questions": [
+    {
+     "q": 109,
+     "en": "{109} in cloud computing have transformed the gaming industry in many ways.",
+     "vi": "{109|Những tiến bộ} trong điện toán đám mây đã thay đổi ngành công nghiệp trò chơi theo nhiều cách.",
+     "options": [
+      {
+       "en": "Advance",
+       "vi": "tiến bộ (danh từ số ít); tiến lên (động từ)"
+      },
+      {
+       "en": "Advancing",
+       "vi": "đang tiến lên (dạng V-ing)"
+      },
+      {
+       "en": "Advancement",
+       "vi": "sự tiến bộ (danh từ số ít)"
+      },
+      {
+       "en": "Advancements",
+       "vi": "những tiến bộ (danh từ số nhiều)"
+      }
+     ]
+    },
+    {
+     "q": 110,
+     "en": "To provide feedback {110} your recent dental appointment, please respond to this brief survey.",
+     "vi": "Để góp ý {110|về} buổi khám nha khoa gần đây của bạn, vui lòng trả lời khảo sát ngắn này.",
+     "options": [
+      {
+       "en": "about",
+       "vi": "về"
+      },
+      {
+       "en": "below",
+       "vi": "bên dưới"
+      },
+      {
+       "en": "near",
+       "vi": "gần"
+      },
+      {
+       "en": "onto",
+       "vi": "lên trên"
+      }
+     ]
+    },
+    {
+     "q": 111,
+     "en": "If your company computer is not {111} functional, please call the IT Department at extension 12.",
+     "vi": "Nếu máy tính công ty của bạn không hoạt động {111|hoàn toàn} bình thường, vui lòng gọi phòng Công nghệ thông tin theo số máy lẻ 12.",
+     "options": [
+      {
+       "en": "complete",
+       "vi": "hoàn chỉnh (tính từ); hoàn thành (động từ)"
+      },
+      {
+       "en": "completed",
+       "vi": "đã hoàn thành"
+      },
+      {
+       "en": "completely",
+       "vi": "hoàn toàn (trạng từ)"
+      },
+      {
+       "en": "completing",
+       "vi": "đang hoàn thành (dạng V-ing)"
+      }
+     ]
+    },
+    {
+     "q": 112,
+     "en": "The {112} of electric buses to our current fleet has made commuting much more pleasant.",
+     "vi": "Việc {112|bổ sung} xe buýt điện vào đội xe hiện tại của chúng tôi đã khiến việc đi lại dễ chịu hơn nhiều.",
+     "options": [
+      {
+       "en": "replacement",
+       "vi": "sự thay thế"
+      },
+      {
+       "en": "addition",
+       "vi": "sự bổ sung, thêm vào"
+      },
+      {
+       "en": "substitution",
+       "vi": "sự thay, thế chỗ"
+      },
+      {
+       "en": "building",
+       "vi": "tòa nhà; việc xây dựng"
+      }
+     ]
+    },
+    {
+     "q": 113,
+     "en": "The Zwick Air Wave generates a powerful blast to cool your workspace {113}.",
+     "vi": "Zwick Air Wave tạo ra luồng gió mạnh để làm mát không gian làm việc của bạn {113|một cách nhanh chóng}.",
+     "options": [
+      {
+       "en": "quickness",
+       "vi": "sự nhanh chóng (danh từ)"
+      },
+      {
+       "en": "quicken",
+       "vi": "làm nhanh hơn (động từ)"
+      },
+      {
+       "en": "quickens",
+       "vi": "làm nhanh hơn (động từ, ngôi thứ ba số ít)"
+      },
+      {
+       "en": "quickly",
+       "vi": "một cách nhanh chóng (trạng từ)"
+      }
+     ]
+    },
+    {
+     "q": 114,
+     "en": "The Oak Hill Art Museum offers several {114} exhibits and a series of limited-time exhibits.",
+     "vi": "Bảo tàng Nghệ thuật Oak Hill có một số triển lãm {114|thường trực} và một loạt triển lãm có thời hạn.",
+     "options": [
+      {
+       "en": "previous",
+       "vi": "trước đây"
+      },
+      {
+       "en": "permanent",
+       "vi": "thường trực, lâu dài"
+      },
+      {
+       "en": "inevitable",
+       "vi": "không thể tránh khỏi"
+      },
+      {
+       "en": "entire",
+       "vi": "toàn bộ"
+      }
+     ]
+    },
+    {
+     "q": 115,
+     "en": "Any remote employees wanting an additional computer monitor should {115} Ms. Suzuki.",
+     "vi": "Nhân viên làm việc từ xa nào muốn có thêm màn hình máy tính nên {115|báo cho} cô Suzuki.",
+     "options": [
+      {
+       "en": "participate",
+       "vi": "tham gia"
+      },
+      {
+       "en": "activate",
+       "vi": "kích hoạt"
+      },
+      {
+       "en": "convene",
+       "vi": "triệu tập"
+      },
+      {
+       "en": "notify",
+       "vi": "thông báo cho"
+      }
+     ]
+    },
+    {
+     "q": 116,
+     "en": "Customer loyalty programs are {116} for many retail businesses.",
+     "vi": "Các chương trình khách hàng thân thiết {116|mang lại lợi nhuận} cho nhiều doanh nghiệp bán lẻ.",
+     "options": [
+      {
+       "en": "profited",
+       "vi": "đã có lợi (động từ, quá khứ)"
+      },
+      {
+       "en": "profitable",
+       "vi": "mang lại lợi nhuận (tính từ)"
+      },
+      {
+       "en": "profitably",
+       "vi": "một cách có lời (trạng từ)"
+      },
+      {
+       "en": "profitability",
+       "vi": "khả năng sinh lời (danh từ)"
+      }
+     ]
+    },
+    {
+     "q": 117,
+     "en": "Prompt submission of travel vouchers {117} the accounts department will expedite refunds.",
+     "vi": "Việc nộp sớm các phiếu chi phí đi lại {117|cho} phòng kế toán sẽ giúp đẩy nhanh việc hoàn tiền.",
+     "options": [
+      {
+       "en": "to",
+       "vi": "đến, cho"
+      },
+      {
+       "en": "as",
+       "vi": "như, với tư cách"
+      },
+      {
+       "en": "on",
+       "vi": "trên"
+      },
+      {
+       "en": "up",
+       "vi": "lên"
+      }
+     ]
+    },
+    {
+     "q": 118,
+     "en": "After extensively {118} our hiring policies, the consultant recommended a simpler process.",
+     "vi": "Sau khi {118|xem xét} kỹ các chính sách tuyển dụng của chúng tôi, chuyên gia tư vấn đã đề xuất một quy trình đơn giản hơn.",
+     "options": [
+      {
+       "en": "be reviewing",
+       "vi": "đang xem xét (dạng tiếp diễn nguyên mẫu)"
+      },
+      {
+       "en": "reviewed",
+       "vi": "đã xem xét (quá khứ)"
+      },
+      {
+       "en": "reviewing",
+       "vi": "xem xét (dạng V-ing)"
+      },
+      {
+       "en": "reviews",
+       "vi": "xem xét (động từ, ngôi thứ ba số ít); các bài đánh giá"
+      }
+     ]
+    },
+    {
+     "q": 119,
+     "en": "Under the {119} of Ms. Kenu, the historical society's fund-raiser went very well this year.",
+     "vi": "Dưới sự {119|chỉ đạo} của bà Kenu, sự kiện gây quỹ của hội lịch sử năm nay đã diễn ra rất tốt đẹp.",
+     "options": [
+      {
+       "en": "cover",
+       "vi": "vỏ bọc, bìa"
+      },
+      {
+       "en": "field",
+       "vi": "lĩnh vực; cánh đồng"
+      },
+      {
+       "en": "direction",
+       "vi": "sự chỉ đạo; phương hướng"
+      },
+      {
+       "en": "summary",
+       "vi": "bản tóm tắt"
+      }
+     ]
+    },
+    {
+     "q": 120,
+     "en": "The company decided to proceed {120} with plans to expand into new sales territories.",
+     "vi": "Công ty quyết định tiến hành {120|một cách thận trọng} kế hoạch mở rộng sang các khu vực bán hàng mới.",
+     "options": [
+      {
+       "en": "caution",
+       "vi": "sự thận trọng (danh từ)"
+      },
+      {
+       "en": "cautionary",
+       "vi": "mang tính cảnh báo (tính từ)"
+      },
+      {
+       "en": "cautious",
+       "vi": "thận trọng (tính từ)"
+      },
+      {
+       "en": "cautiously",
+       "vi": "một cách thận trọng (trạng từ)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "121-130",
+   "page": 3,
+   "passages": [],
+   "questions": [
+    {
+     "q": 121,
+     "en": "{121} access the building, enter the code listed on the tenant directory.",
+     "vi": "{121|Để} vào tòa nhà, hãy nhập mã ghi trên danh bạ người thuê.",
+     "options": [
+      {
+       "en": "In order to",
+       "vi": "để"
+      },
+      {
+       "en": "For instance",
+       "vi": "chẳng hạn"
+      },
+      {
+       "en": "Due to",
+       "vi": "do, bởi vì"
+      },
+      {
+       "en": "As a result of",
+       "vi": "là kết quả của, do"
+      }
+     ]
+    },
+    {
+     "q": 122,
+     "en": "Mr. Davis {122} the marketing department will attend Monday's meeting with the client.",
+     "vi": "Ông Davis {122|từ} phòng tiếp thị sẽ tham dự cuộc họp với khách hàng vào thứ Hai.",
+     "options": [
+      {
+       "en": "when",
+       "vi": "khi"
+      },
+      {
+       "en": "into",
+       "vi": "vào trong"
+      },
+      {
+       "en": "so",
+       "vi": "vì vậy"
+      },
+      {
+       "en": "from",
+       "vi": "từ, thuộc"
+      }
+     ]
+    },
+    {
+     "q": 123,
+     "en": "Several {123} reviews helped make the debut novel a best seller.",
+     "vi": "Một số bài đánh giá {123|xuất sắc} đã góp phần đưa cuốn tiểu thuyết đầu tay trở thành sách bán chạy.",
+     "options": [
+      {
+       "en": "pending",
+       "vi": "đang chờ xử lý"
+      },
+      {
+       "en": "resolved",
+       "vi": "đã được giải quyết"
+      },
+      {
+       "en": "outstanding",
+       "vi": "xuất sắc, nổi bật"
+      },
+      {
+       "en": "equivalent",
+       "vi": "tương đương"
+      }
+     ]
+    },
+    {
+     "q": 124,
+     "en": "Please {124} us in welcoming Dr. Sito, who brings ten years of experience in the aerospace industry to his new position.",
+     "vi": "Hãy {124|cùng} chúng tôi chào đón Tiến sĩ Sito, người mang theo mười năm kinh nghiệm trong ngành hàng không vũ trụ đến với vị trí mới.",
+     "options": [
+      {
+       "en": "join",
+       "vi": "tham gia, cùng (động từ nguyên mẫu)"
+      },
+      {
+       "en": "joins",
+       "vi": "tham gia (động từ, ngôi thứ ba số ít)"
+      },
+      {
+       "en": "joining",
+       "vi": "đang tham gia (dạng V-ing)"
+      },
+      {
+       "en": "joined",
+       "vi": "đã tham gia (quá khứ)"
+      }
+     ]
+    },
+    {
+     "q": 125,
+     "en": "A survey of new car buyers asked them to {125} features in order from most to least important.",
+     "vi": "Một khảo sát người mua xe mới yêu cầu họ {125|xếp hạng} các tính năng theo thứ tự từ quan trọng nhất đến ít quan trọng nhất.",
+     "options": [
+      {
+       "en": "opt",
+       "vi": "lựa chọn"
+      },
+      {
+       "en": "turn",
+       "vi": "xoay, rẽ"
+      },
+      {
+       "en": "rank",
+       "vi": "xếp hạng"
+      },
+      {
+       "en": "guide",
+       "vi": "hướng dẫn"
+      }
+     ]
+    },
+    {
+     "q": 126,
+     "en": "As head of the Poels Museum, Mr. Ahuja oversaw the {126} of several significant works of art.",
+     "vi": "Với vai trò người đứng đầu Bảo tàng Poels, ông Ahuja đã giám sát {126|việc mua lại} một số tác phẩm nghệ thuật quan trọng.",
+     "options": [
+      {
+       "en": "acquires",
+       "vi": "mua lại, có được (động từ, ngôi thứ ba số ít)"
+      },
+      {
+       "en": "acquired",
+       "vi": "đã mua lại, đã có được (quá khứ)"
+      },
+      {
+       "en": "acquisition",
+       "vi": "việc mua lại, thu nhận (danh từ)"
+      },
+      {
+       "en": "acquisitional",
+       "vi": "thuộc về việc thu nhận (tính từ)"
+      }
+     ]
+    },
+    {
+     "q": 127,
+     "en": "Later today, we will hold a meeting to discuss changes to protocols {127} they go into effect next month.",
+     "vi": "Cuối ngày hôm nay, chúng ta sẽ họp để thảo luận về những thay đổi trong quy trình {127|trước khi} chúng có hiệu lực vào tháng tới.",
+     "options": [
+      {
+       "en": "rather than",
+       "vi": "thay vì"
+      },
+      {
+       "en": "as well as",
+       "vi": "cũng như"
+      },
+      {
+       "en": "despite",
+       "vi": "mặc dù (theo sau là danh từ)"
+      },
+      {
+       "en": "before",
+       "vi": "trước khi"
+      }
+     ]
+    },
+    {
+     "q": 128,
+     "en": "Customer service representatives can be reached {128} calling 800-555-0121 between 8:00 A.M. and 4:00 P.M.",
+     "vi": "Có thể liên hệ với nhân viên chăm sóc khách hàng {128|bằng cách} gọi số 800-555-0121 từ 8 giờ sáng đến 4 giờ chiều.",
+     "options": [
+      {
+       "en": "by",
+       "vi": "bằng cách, bởi"
+      },
+      {
+       "en": "because",
+       "vi": "bởi vì"
+      },
+      {
+       "en": "ever",
+       "vi": "từng, bao giờ"
+      },
+      {
+       "en": "at",
+       "vi": "tại, lúc"
+      }
+     ]
+    },
+    {
+     "q": 129,
+     "en": "Collaboration between multiple agencies is {129} challenging, but our project-based consulting can simplify the process for you.",
+     "vi": "Việc hợp tác giữa nhiều cơ quan {129|thường} đầy thử thách, nhưng dịch vụ tư vấn theo dự án của chúng tôi có thể giúp bạn đơn giản hóa quy trình.",
+     "options": [
+      {
+       "en": "well",
+       "vi": "tốt, giỏi"
+      },
+      {
+       "en": "often",
+       "vi": "thường, thường xuyên"
+      },
+      {
+       "en": "deliberately",
+       "vi": "một cách cố ý"
+      },
+      {
+       "en": "finally",
+       "vi": "cuối cùng"
+      }
+     ]
+    },
+    {
+     "q": 130,
+     "en": "The desserts we had at Giovanni's Bistro were not as delicious as {130} we enjoyed at Monteverdi's Taverna.",
+     "vi": "Các món tráng miệng chúng tôi ăn ở Giovanni's Bistro không ngon bằng {130|những món} chúng tôi đã thưởng thức ở Monteverdi's Taverna.",
+     "options": [
+      {
+       "en": "whose",
+       "vi": "của người mà (đại từ quan hệ)"
+      },
+      {
+       "en": "those",
+       "vi": "những cái đó, những món đó"
+      },
+      {
+       "en": "which",
+       "vi": "cái mà (đại từ quan hệ)"
+      },
+      {
+       "en": "them",
+       "vi": "chúng, họ (tân ngữ)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "131-134",
+   "page": 4,
+   "passages": [
+    {
+     "label": {
+      "en": "Directions",
+      "vi": "Chỉ đường"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Directions to the Carrill Laboratory",
+         "vi": "Đường đến Phòng thí nghiệm Carrill"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Enter through the main door at 3017 Bowman Street and sign in with the {131} guard.",
+         "vi": "Vào bằng cửa chính ở số 3017 đường Bowman và ký tên vào sổ với nhân viên {131|an ninh}."
+        },
+        {
+         "en": "Take the elevator to the second floor.",
+         "vi": "Đi thang máy lên tầng hai."
+        },
+        {
+         "en": "{132}, you may use the stairs to the left of the elevator.",
+         "vi": "{132|Hoặc}, bạn có thể đi cầu thang bộ ở bên trái thang máy."
+        },
+        {
+         "en": "Once you reach the second floor, turn left {133}, then continue straight until you reach the double doors.",
+         "vi": "Khi lên đến tầng hai, hãy rẽ trái {133|ngay}, rồi đi thẳng cho đến khi gặp cửa đôi."
+        },
+        {
+         "en": "Proceed through the doors and pass the visitors' lounge.",
+         "vi": "Đi qua cửa và đi ngang qua phòng chờ dành cho khách."
+        },
+        {
+         "en": "{134}",
+         "vi": "{134|Phòng thí nghiệm là cánh cửa tiếp theo ở bên phải.}"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 131,
+     "options": [
+      {
+       "en": "secure",
+       "vi": "an toàn (tính từ); bảo vệ (động từ)"
+      },
+      {
+       "en": "security",
+       "vi": "an ninh (danh từ)"
+      },
+      {
+       "en": "securely",
+       "vi": "một cách an toàn (trạng từ)"
+      },
+      {
+       "en": "securing",
+       "vi": "đang bảo vệ (dạng V-ing)"
+      }
+     ]
+    },
+    {
+     "q": 132,
+     "options": [
+      {
+       "en": "Alternatively",
+       "vi": "Hoặc, một cách khác"
+      },
+      {
+       "en": "Consequently",
+       "vi": "Do đó"
+      },
+      {
+       "en": "Furthermore",
+       "vi": "Hơn nữa"
+      },
+      {
+       "en": "Nevertheless",
+       "vi": "Tuy nhiên"
+      }
+     ]
+    },
+    {
+     "q": 133,
+     "options": [
+      {
+       "en": "temporarily",
+       "vi": "tạm thời"
+      },
+      {
+       "en": "responsibly",
+       "vi": "một cách có trách nhiệm"
+      },
+      {
+       "en": "patiently",
+       "vi": "một cách kiên nhẫn"
+      },
+      {
+       "en": "immediately",
+       "vi": "ngay lập tức"
+      }
+     ]
+    },
+    {
+     "q": 134,
+     "options": [
+      {
+       "en": "The laboratory is the next door on the right.",
+       "vi": "Phòng thí nghiệm là cánh cửa tiếp theo ở bên phải."
+      },
+      {
+       "en": "The visitors' parking area is usually full on weekdays.",
+       "vi": "Bãi đỗ xe dành cho khách thường kín chỗ vào các ngày trong tuần."
+      },
+      {
+       "en": "The laboratory's speaker series is open to the public.",
+       "vi": "Chuỗi buổi diễn thuyết của phòng thí nghiệm mở cửa cho công chúng."
+      },
+      {
+       "en": "This year marks the laboratory's thirty-fifth anniversary.",
+       "vi": "Năm nay đánh dấu kỷ niệm 35 năm thành lập phòng thí nghiệm."
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 131-134 refer to the following directions.",
+    "vi": "Câu 131–134 dựa vào phần chỉ đường sau."
+   }
+  },
+  {
+   "id": "135-138",
+   "page": 5,
+   "passages": [
+    {
+     "label": {
+      "en": "Notice",
+      "vi": "Thông báo"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Mapleglen University",
+         "vi": "Đại học Mapleglen"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Master of Business Administration",
+         "vi": "Thạc sĩ Quản trị Kinh doanh"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "At Mapleglen University, we understand that December is a {135} time of year for undergraduates.",
+         "vi": "Tại Đại học Mapleglen, chúng tôi hiểu rằng tháng Mười Hai là thời điểm {135|bận rộn} trong năm đối với sinh viên đại học."
+        },
+        {
+         "en": "That is why we are giving you extra time to submit your application for our Master of Business Administration (MBA) program.",
+         "vi": "Đó là lý do chúng tôi cho bạn thêm thời gian để nộp hồ sơ vào chương trình Thạc sĩ Quản trị Kinh doanh (MBA)."
+        },
+        {
+         "en": "We have extended our initial deadline to December 31.",
+         "vi": "Chúng tôi đã gia hạn thời hạn ban đầu đến ngày 31 tháng 12."
+        },
+        {
+         "en": "{136} for admission to the March semester, please ensure that we receive your official undergraduate transcripts by the same date.",
+         "vi": "{136|Để được xét} tuyển vào học kỳ tháng Ba, vui lòng đảm bảo chúng tôi nhận được bảng điểm đại học chính thức của bạn trước cùng thời hạn đó."
+        },
+        {
+         "en": "Please contact our admissions department at apply@mapleglen.edu if you have any questions {137} the MBA program requirements.",
+         "vi": "Vui lòng liên hệ phòng tuyển sinh của chúng tôi tại apply@mapleglen.edu nếu bạn có bất kỳ câu hỏi nào {137|về} các yêu cầu của chương trình MBA."
+        },
+        {
+         "en": "{138}",
+         "vi": "{138|Chúng tôi mong được đọc hồ sơ của bạn.}"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 135,
+     "options": [
+      {
+       "en": "cold",
+       "vi": "lạnh"
+      },
+      {
+       "en": "long",
+       "vi": "dài"
+      },
+      {
+       "en": "busy",
+       "vi": "bận rộn"
+      },
+      {
+       "en": "sure",
+       "vi": "chắc chắn"
+      }
+     ]
+    },
+    {
+     "q": 136,
+     "options": [
+      {
+       "en": "Being considered",
+       "vi": "Đang được xem xét (dạng V-ing bị động)"
+      },
+      {
+       "en": "To be considered",
+       "vi": "Để được xem xét (nguyên mẫu bị động)"
+      },
+      {
+       "en": "Having been considered",
+       "vi": "Đã được xem xét (phân từ hoàn thành bị động)"
+      },
+      {
+       "en": "Considering",
+       "vi": "Xét đến (dạng V-ing)"
+      }
+     ]
+    },
+    {
+     "q": 137,
+     "options": [
+      {
+       "en": "between",
+       "vi": "giữa"
+      },
+      {
+       "en": "after",
+       "vi": "sau"
+      },
+      {
+       "en": "except",
+       "vi": "ngoại trừ"
+      },
+      {
+       "en": "regarding",
+       "vi": "về, liên quan đến"
+      }
+     ]
+    },
+    {
+     "q": 138,
+     "options": [
+      {
+       "en": "We look forward to reading your application.",
+       "vi": "Chúng tôi mong được đọc hồ sơ của bạn."
+      },
+      {
+       "en": "Undergraduate programs frequently require personal statements.",
+       "vi": "Các chương trình đại học thường yêu cầu bài luận cá nhân."
+      },
+      {
+       "en": "We have added a course in public health.",
+       "vi": "Chúng tôi đã bổ sung một khóa học về y tế công cộng."
+      },
+      {
+       "en": "A record number of prospective students have applied.",
+       "vi": "Số sinh viên tương lai nộp hồ sơ đã đạt mức kỷ lục."
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 135-138 refer to the following notice.",
+    "vi": "Câu 135–138 dựa vào thông báo sau."
+   }
+  },
+  {
+   "id": "139-142",
+   "page": 6,
+   "passages": [
+    {
+     "label": {
+      "en": "E-mail"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "To: Senior executive staff",
+         "vi": "Đến: Ban lãnh đạo cấp cao"
+        },
+        {
+         "en": "From: Seok Kang"
+        },
+        {
+         "en": "Date: 15 September",
+         "vi": "Ngày: 15 tháng 9"
+        },
+        {
+         "en": "Subject: App update",
+         "vi": "Tiêu đề: Cập nhật ứng dụng"
+        },
+        {
+         "en": "Attachment: App_specs; Press_release",
+         "vi": "Tệp đính kèm: App_specs (thông số ứng dụng); Press_release (thông cáo báo chí)"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "As you all know, to coincide with the upcoming launch of the restaurant's new menu, we have made several changes to our mobile app.",
+         "vi": "Như mọi người đã biết, nhân dịp nhà hàng sắp ra mắt thực đơn mới, chúng tôi đã thực hiện một số thay đổi đối với ứng dụng di động."
+        },
+        {
+         "en": "{139}, we have corrected several issues with the previous version.",
+         "vi": "{139|Quan trọng nhất}, chúng tôi đã khắc phục một số lỗi của phiên bản trước."
+        },
+        {
+         "en": "{140}",
+         "vi": "{140|Một trong những vấn đề này là màn hình hay bị treo.}"
+        },
+        {
+         "en": "I am delighted to report that our focus group members gave the redesigned app great reviews.",
+         "vi": "Tôi vui mừng thông báo rằng các thành viên nhóm khảo sát đã đánh giá rất cao ứng dụng được thiết kế lại."
+        },
+        {
+         "en": "In particular, {141} commented on how simple it is to use the different features.",
+         "vi": "Đặc biệt, {141|họ} nhận xét rằng các tính năng khác nhau rất dễ sử dụng."
+        },
+        {
+         "en": "I have attached the app's specifications and a draft of the press release to this e-mail.",
+         "vi": "Tôi đã đính kèm thông số kỹ thuật của ứng dụng và bản nháp thông cáo báo chí vào e-mail này."
+        },
+        {
+         "en": "If you have any questions or suggestions, please let me know by 17 September.",
+         "vi": "Nếu có câu hỏi hoặc đề xuất nào, vui lòng cho tôi biết trước ngày 17 tháng 9."
+        },
+        {
+         "en": "The official launch for the app and menu {142} on Thursday, 25 September.",
+         "vi": "Việc ra mắt chính thức ứng dụng và thực đơn {142|sẽ được công bố} vào thứ Năm, ngày 25 tháng 9."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 139,
+     "options": [
+      {
+       "en": "After all",
+       "vi": "Suy cho cùng"
+      },
+      {
+       "en": "In any case",
+       "vi": "Dù sao đi nữa"
+      },
+      {
+       "en": "On the contrary",
+       "vi": "Trái lại"
+      },
+      {
+       "en": "Most significantly",
+       "vi": "Quan trọng nhất"
+      }
+     ]
+    },
+    {
+     "q": 140,
+     "options": [
+      {
+       "en": "I hope to have an update soon concerning the new location.",
+       "vi": "Tôi hy vọng sớm có tin cập nhật về địa điểm mới."
+      },
+      {
+       "en": "Among these problems was a tendency for the screen to freeze.",
+       "vi": "Một trong những vấn đề này là màn hình hay bị treo."
+      },
+      {
+       "en": "Many restaurant apps now include online ordering.",
+       "vi": "Nhiều ứng dụng nhà hàng hiện nay có tính năng đặt món trực tuyến."
+      },
+      {
+       "en": "The new items will be added to the menu next month.",
+       "vi": "Các món mới sẽ được thêm vào thực đơn vào tháng tới."
+      }
+     ]
+    },
+    {
+     "q": 141,
+     "options": [
+      {
+       "en": "we",
+       "vi": "chúng tôi"
+      },
+      {
+       "en": "you",
+       "vi": "bạn, các bạn"
+      },
+      {
+       "en": "they",
+       "vi": "họ"
+      },
+      {
+       "en": "none",
+       "vi": "không ai, không cái nào"
+      }
+     ]
+    },
+    {
+     "q": 142,
+     "options": [
+      {
+       "en": "has been announced",
+       "vi": "đã được công bố (hiện tại hoàn thành bị động)"
+      },
+      {
+       "en": "will be announced",
+       "vi": "sẽ được công bố (tương lai bị động)"
+      },
+      {
+       "en": "announcing",
+       "vi": "đang công bố (dạng V-ing)"
+      },
+      {
+       "en": "announces",
+       "vi": "công bố (động từ, ngôi thứ ba số ít)"
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 139-142 refer to the following e-mail.",
+    "vi": "Câu 139–142 dựa vào e-mail sau."
+   }
+  },
+  {
+   "id": "143-146",
+   "page": 7,
+   "passages": [
+    {
+     "label": {
+      "en": "Product review",
+      "vi": "Bài đánh giá sản phẩm"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Let me disclose up front that I received a free Tipti PX200 digital camera in exchange for this post.",
+         "vi": "Tôi xin nói rõ ngay từ đầu rằng tôi được tặng một chiếc máy ảnh kỹ thuật số Tipti PX200 để đổi lấy bài đăng này."
+        },
+        {
+         "en": "{143}, I never hesitate to share my candid opinion, even when I receive free cameras and equipment.",
+         "vi": "{143|Tuy nhiên}, tôi không bao giờ ngần ngại chia sẻ ý kiến thẳng thắn của mình, ngay cả khi được tặng máy ảnh và thiết bị."
+        },
+        {
+         "en": "{144}",
+         "vi": "{144|Tôi luôn trung thực khi đánh giá một sản phẩm.}"
+        },
+        {
+         "en": "The Tipti PX200 is intended for video bloggers and online content creators, but it is unsuitable for filmmakers needing a greater range of features.",
+         "vi": "Tipti PX200 dành cho những người làm video blog và người sáng tạo nội dung trực tuyến, nhưng không phù hợp với các nhà làm phim cần nhiều tính năng hơn."
+        },
+        {
+         "en": "This is an important {145}.",
+         "vi": "Đây là một {145|điểm khác biệt} quan trọng."
+        },
+        {
+         "en": "If you are looking for a compact camera that makes it {146} to post short videos online, this is an excellent option for the price.",
+         "vi": "Nếu bạn đang tìm một chiếc máy ảnh nhỏ gọn giúp việc đăng video ngắn lên mạng trở nên {146|dễ dàng}, đây là lựa chọn tuyệt vời trong tầm giá."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "—Sonja Stanberry"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 143,
+     "options": [
+      {
+       "en": "In fact",
+       "vi": "Thực ra"
+      },
+      {
+       "en": "However",
+       "vi": "Tuy nhiên"
+      },
+      {
+       "en": "Therefore",
+       "vi": "Vì vậy"
+      },
+      {
+       "en": "To the contrary",
+       "vi": "Ngược lại"
+      }
+     ]
+    },
+    {
+     "q": 144,
+     "options": [
+      {
+       "en": "I am always honest when I review a product.",
+       "vi": "Tôi luôn trung thực khi đánh giá một sản phẩm."
+      },
+      {
+       "en": "I am curious about other similarly sized cameras.",
+       "vi": "Tôi tò mò về những chiếc máy ảnh khác có kích thước tương tự."
+      },
+      {
+       "en": "Many people take photographs with their phones.",
+       "vi": "Nhiều người chụp ảnh bằng điện thoại của mình."
+      },
+      {
+       "en": "Publishers also regularly offer free books to reviewers.",
+       "vi": "Các nhà xuất bản cũng thường xuyên tặng sách cho người viết đánh giá."
+      }
+     ]
+    },
+    {
+     "q": 145,
+     "options": [
+      {
+       "en": "event",
+       "vi": "sự kiện"
+      },
+      {
+       "en": "policy",
+       "vi": "chính sách"
+      },
+      {
+       "en": "credential",
+       "vi": "chứng chỉ, bằng cấp"
+      },
+      {
+       "en": "distinction",
+       "vi": "điểm khác biệt, sự phân biệt"
+      }
+     ]
+    },
+    {
+     "q": 146,
+     "options": [
+      {
+       "en": "easy",
+       "vi": "dễ dàng (tính từ)"
+      },
+      {
+       "en": "ease",
+       "vi": "sự dễ dàng (danh từ); làm dịu bớt (động từ)"
+      },
+      {
+       "en": "easing",
+       "vi": "đang làm dịu bớt (dạng V-ing)"
+      },
+      {
+       "en": "to ease",
+       "vi": "để làm dịu bớt (động từ nguyên mẫu)"
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 143-146 refer to the following product review.",
+    "vi": "Câu 143–146 dựa vào bài đánh giá sản phẩm sau."
+   }
+  },
+  {
+   "id": "147-148",
+   "page": 8,
+   "passages": [
+    {
+     "label": {
+      "en": "E-mail"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "To: All Staff",
+         "vi": "Đến: Toàn thể nhân viên"
+        },
+        {
+         "en": "From: Karina Rybak, Marketing Dept.",
+         "vi": "Từ: Karina Rybak, Phòng Tiếp thị"
+        },
+        {
+         "en": "Date: 2 February",
+         "vi": "Ngày: 2 tháng 2"
+        },
+        {
+         "en": "Subject: Information",
+         "vi": "Tiêu đề: Thông tin"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "As some of you know, Sun-Yi Pak is transferring to our Seoul office.",
+         "vi": "Như một số bạn đã biết, Sun-Yi Pak sắp chuyển đến văn phòng Seoul của chúng ta."
+        },
+        {
+         "en": "Her going-away party will take place at 3:00 P.M. on 21 February in the second-floor conference room.",
+         "vi": "Tiệc chia tay cô ấy sẽ diễn ra lúc 3 giờ chiều ngày 21 tháng 2 tại phòng họp tầng hai."
+        },
+        {
+         "en": "Please reply to this e-mail by 16 February to let me know if you plan to attend.",
+         "vi": "Vui lòng trả lời e-mail này trước ngày 16 tháng 2 để cho tôi biết bạn có định tham dự hay không."
+        },
+        {
+         "en": "The company will provide pizza and cake, and we want to make sure that there is enough food for everyone.",
+         "vi": "Công ty sẽ chuẩn bị pizza và bánh ngọt, và chúng tôi muốn đảm bảo có đủ đồ ăn cho mọi người."
+        },
+        {
+         "en": "I hope to see you there to celebrate Sun-Yi!",
+         "vi": "Hy vọng được gặp các bạn ở đó để chúc mừng Sun-Yi!"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 147,
+     "en": "What is the purpose of the e-mail?",
+     "vi": "Mục đích của e-mail là gì?",
+     "options": [
+      {
+       "en": "To ask for help in planning a conference",
+       "vi": "Để nhờ giúp đỡ lên kế hoạch cho một hội nghị"
+      },
+      {
+       "en": "To introduce a new employee",
+       "vi": "Để giới thiệu một nhân viên mới"
+      },
+      {
+       "en": "To invite staff to a social event",
+       "vi": "Để mời nhân viên dự một buổi giao lưu"
+      },
+      {
+       "en": "To announce the opening of the Seoul office",
+       "vi": "Để thông báo khai trương văn phòng Seoul"
+      }
+     ]
+    },
+    {
+     "q": 148,
+     "en": "According to the e-mail, what should staff members do by February 16 ?",
+     "vi": "Theo e-mail, nhân viên nên làm gì trước ngày 16 tháng 2?",
+     "options": [
+      {
+       "en": "Make transfer requests",
+       "vi": "Gửi yêu cầu thuyên chuyển"
+      },
+      {
+       "en": "E-mail Ms. Rybak",
+       "vi": "Gửi e-mail cho cô Rybak"
+      },
+      {
+       "en": "Sign a card",
+       "vi": "Ký vào một tấm thiệp"
+      },
+      {
+       "en": "Submit catering orders",
+       "vi": "Gửi đơn đặt đồ ăn"
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 147-148 refer to the following e-mail.",
+    "vi": "Câu 147–148 dựa vào e-mail sau."
+   }
+  },
+  {
+   "id": "149-150",
+   "page": 9,
+   "passages": [
+    {
+     "label": {
+      "en": "Flyer",
+      "vi": "Tờ rơi"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Johan's Power Washing",
+         "vi": "Johan's Power Washing (dịch vụ rửa áp lực cao)"
+        },
+        {
+         "en": "Serving the Meadowbrook community for over 25 years!",
+         "vi": "Phục vụ cộng đồng Meadowbrook hơn 25 năm!"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Power washing beautifies your home and helps maintain the integrity of your structure!",
+         "vi": "Rửa áp lực cao làm đẹp ngôi nhà của bạn và giúp giữ cho công trình luôn bền vững!"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "The services we offer include:",
+         "vi": "Các dịch vụ chúng tôi cung cấp gồm:"
+        },
+        {
+         "en": "• Power washing of siding, porches, decks, and more",
+         "vi": "• Rửa áp lực cao cho vách ốp ngoài, hiên nhà, sàn ngoài trời và nhiều hạng mục khác"
+        },
+        {
+         "en": "• Gutter cleaning and brightening",
+         "vi": "• Làm sạch và làm sáng máng xối"
+        },
+        {
+         "en": "• Concrete scrubbing and sealing",
+         "vi": "• Chà sạch và phủ chống thấm bê tông"
+        },
+        {
+         "en": "• Window washing",
+         "vi": "• Rửa cửa sổ"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Johan G. Matey"
+        },
+        {
+         "en": "506-555-0193"
+        },
+        {
+         "en": "www.johanspowerwashing.ca"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Call now for a free estimate or to schedule a cleaning.",
+         "vi": "Hãy gọi ngay để được báo giá miễn phí hoặc đặt lịch làm sạch."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 149,
+     "en": "What is the purpose of the flyer?",
+     "vi": "Mục đích của tờ rơi là gì?",
+     "options": [
+      {
+       "en": "To advertise a local business",
+       "vi": "Để quảng cáo một doanh nghiệp địa phương"
+      },
+      {
+       "en": "To announce a community meeting",
+       "vi": "Để thông báo một cuộc họp cộng đồng"
+      },
+      {
+       "en": "To request feedback on a company's services",
+       "vi": "Để xin ý kiến về dịch vụ của một công ty"
+      },
+      {
+       "en": "To notify residents about home maintenance regulations",
+       "vi": "Để thông báo cho cư dân về quy định bảo trì nhà ở"
+      }
+     ]
+    },
+    {
+     "q": 150,
+     "en": "What information is NOT included in the flyer?",
+     "vi": "Thông tin nào KHÔNG có trong tờ rơi?",
+     "options": [
+      {
+       "en": "A Web address",
+       "vi": "Địa chỉ trang web"
+      },
+      {
+       "en": "A list of services",
+       "vi": "Danh sách dịch vụ"
+      },
+      {
+       "en": "A phone number",
+       "vi": "Số điện thoại"
+      },
+      {
+       "en": "A mailing address",
+       "vi": "Địa chỉ gửi thư"
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 149-150 refer to the following flyer.",
+    "vi": "Câu 149–150 dựa vào tờ rơi sau."
+   }
+  },
+  {
+   "id": "151-152",
+   "page": 10,
+   "passages": [
+    {
+     "label": {
+      "en": "Text-message chain",
+      "vi": "Chuỗi tin nhắn"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Mei Kim (10:02 A.M.)"
+        },
+        {
+         "en": "Hi, Stan. Do you have lunch plans?",
+         "vi": "Chào Stan. Trưa nay anh có kế hoạch gì chưa?"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Stan Snyder (10:05 A.M.)"
+        },
+        {
+         "en": "I was just going to grab a sandwich from the company café and eat at my desk.",
+         "vi": "Tôi chỉ định mua một cái bánh sandwich ở quán cà phê của công ty rồi ăn tại bàn làm việc."
+        },
+        {
+         "en": "Why do you ask?",
+         "vi": "Sao chị hỏi vậy?"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Mei Kim (10:06 A.M.)"
+        },
+        {
+         "en": "How about joining me at the Sunny Owl Restaurant?",
+         "vi": "Anh đi ăn với tôi ở Sunny Owl Restaurant nhé?"
+        },
+        {
+         "en": "I'd love to talk to you about the McMillan project before we meet with the client this afternoon.",
+         "vi": "Tôi rất muốn trao đổi với anh về dự án McMillan trước khi chúng ta gặp khách hàng chiều nay."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Stan Snyder (10:09 A.M.)"
+        },
+        {
+         "en": "That's a good idea.",
+         "vi": "Ý hay đấy."
+        },
+        {
+         "en": "I have some questions too—about the project's budget.",
+         "vi": "Tôi cũng có vài câu hỏi, về ngân sách của dự án."
+        },
+        {
+         "en": "Maybe we should ask Maria Trujillo to join us as well?",
+         "vi": "Hay là chúng ta rủ cả Maria Trujillo đi cùng?"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Mei Kim (10:10 A.M.)"
+        },
+        {
+         "en": "I'll handle it.",
+         "vi": "Tôi sẽ lo việc đó."
+        },
+        {
+         "en": "Shall we meet in the lobby at 11:45?",
+         "vi": "Chúng ta gặp nhau ở sảnh lúc 11:45 nhé?"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Stan Snyder (10:11 A.M.)"
+        },
+        {
+         "en": "That's perfect. I'll see you then.",
+         "vi": "Tuyệt. Hẹn gặp chị lúc đó."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 151,
+     "en": "What is most likely true about Ms. Trujillo?",
+     "vi": "Điều gì có thể đúng về cô Trujillo?",
+     "options": [
+      {
+       "en": "She is Mr. Snyder's and Ms. Kim's supervisor.",
+       "vi": "Cô ấy là cấp trên của anh Snyder và cô Kim."
+      },
+      {
+       "en": "She eats lunch regularly at the company café.",
+       "vi": "Cô ấy thường xuyên ăn trưa ở quán cà phê của công ty."
+      },
+      {
+       "en": "She has information about a project's budget.",
+       "vi": "Cô ấy có thông tin về ngân sách của một dự án."
+      },
+      {
+       "en": "She is unable to meet with the client in the afternoon.",
+       "vi": "Cô ấy không thể gặp khách hàng vào buổi chiều."
+      }
+     ]
+    },
+    {
+     "q": 152,
+     "en": "At 10:10 A.M., what does Ms. Kim most likely mean when she writes, “I'll handle it”?",
+     "vi": "Lúc 10:10 sáng, cô Kim có thể có ý gì khi viết “Tôi sẽ lo việc đó”?",
+     "options": [
+      {
+       "en": "She is on her way to the client's office.",
+       "vi": "Cô ấy đang trên đường đến văn phòng của khách hàng."
+      },
+      {
+       "en": "She will invite a colleague to lunch.",
+       "vi": "Cô ấy sẽ mời một đồng nghiệp đi ăn trưa."
+      },
+      {
+       "en": "She will ask the Sunny Owl Restaurant to deliver some food.",
+       "vi": "Cô ấy sẽ nhờ Sunny Owl Restaurant giao đồ ăn."
+      },
+      {
+       "en": "She remembered something she should bring to the client meeting.",
+       "vi": "Cô ấy nhớ ra một thứ cần mang đến cuộc họp với khách hàng."
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 151-152 refer to the following text-message chain.",
+    "vi": "Câu 151–152 dựa vào chuỗi tin nhắn sau."
+   }
+  },
+  {
+   "id": "153-154",
+   "page": 11,
+   "passages": [
+    {
+     "label": {
+      "en": "Notice",
+      "vi": "Thông báo"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Welcome to the Westover Zoo!",
+         "vi": "Chào mừng đến với Sở thú Westover!"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "• Admission tickets are required for all visitors, including infants.",
+         "vi": "• Tất cả khách tham quan, kể cả trẻ sơ sinh, đều phải có vé vào cổng."
+        },
+        {
+         "en": "Tickets may be printed or presented electronically.",
+         "vi": "Có thể in vé ra hoặc xuất trình vé điện tử."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "• Your ticket is good only on the date indicated.",
+         "vi": "• Vé của bạn chỉ có giá trị vào ngày ghi trên vé."
+        },
+        {
+         "en": "Exchanges may be requested up to 24 hours before the date on your ticket.",
+         "vi": "Bạn có thể yêu cầu đổi vé chậm nhất 24 giờ trước ngày ghi trên vé."
+        },
+        {
+         "en": "For exchanges and other information, visit our Web site, westoverzoo.org.",
+         "vi": "Để đổi vé và biết thêm thông tin, hãy truy cập trang web của chúng tôi, westoverzoo.org."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "• Our parking area is free but fills quickly.",
+         "vi": "• Bãi đỗ xe của chúng tôi miễn phí nhưng nhanh hết chỗ."
+        },
+        {
+         "en": "We encourage visitors to take public transportation.",
+         "vi": "Chúng tôi khuyến khích khách tham quan sử dụng phương tiện công cộng."
+        },
+        {
+         "en": "Buses on both the orange and the blue routes stop at the zoo entrance.",
+         "vi": "Xe buýt của cả tuyến màu cam và tuyến màu xanh dương đều dừng ở cổng sở thú."
+        },
+        {
+         "en": "During the summer months, extra buses run on these routes to accommodate visitors.",
+         "vi": "Trong các tháng hè, các tuyến này có thêm xe buýt để phục vụ khách tham quan."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 153,
+     "en": "What is NOT indicated about the Westover Zoo?",
+     "vi": "Điều gì KHÔNG được cho biết về Sở thú Westover?",
+     "options": [
+      {
+       "en": "Children visiting the zoo are required to have tickets.",
+       "vi": "Trẻ em đến sở thú phải có vé."
+      },
+      {
+       "en": "The zoo is open only in the summer months.",
+       "vi": "Sở thú chỉ mở cửa vào các tháng hè."
+      },
+      {
+       "en": "The zoo has a Web site.",
+       "vi": "Sở thú có trang web."
+      },
+      {
+       "en": "Visitors to the zoo may use paper or electronic tickets.",
+       "vi": "Khách đến sở thú có thể dùng vé giấy hoặc vé điện tử."
+      }
+     ]
+    },
+    {
+     "q": 154,
+     "en": "What is mentioned about transportation in the notice?",
+     "vi": "Điều gì được nhắc đến về việc đi lại trong thông báo?",
+     "options": [
+      {
+       "en": "Visitors must pay an additional fee to park at the zoo.",
+       "vi": "Khách phải trả thêm phí để đỗ xe tại sở thú."
+      },
+      {
+       "en": "Visitors may ride public buses for free.",
+       "vi": "Khách có thể đi xe buýt công cộng miễn phí."
+      },
+      {
+       "en": "There is limited parking available for visitors.",
+       "vi": "Chỗ đỗ xe dành cho khách có hạn."
+      },
+      {
+       "en": "There is a taxi stand for visitors at the zoo entrance.",
+       "vi": "Có điểm đón taxi cho khách ở cổng sở thú."
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 153-154 refer to the following notice.",
+    "vi": "Câu 153–154 dựa vào thông báo sau."
+   }
+  },
+  {
+   "id": "155-157",
+   "page": 12,
+   "passages": [
+    {
+     "label": {
+      "en": "Article",
+      "vi": "Bài báo"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Construction Projects Planned",
+         "vi": "Các dự án xây dựng được lên kế hoạch"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "HILLSDALE (July 7)—To accommodate Hillsdale's ever-growing population, the town council announced on Thursday that two major construction projects are planned.",
+         "vi": "HILLSDALE (7 tháng 7) — Để đáp ứng dân số không ngừng tăng của Hillsdale, hội đồng thị trấn hôm thứ Năm thông báo đã lên kế hoạch cho hai dự án xây dựng lớn."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "The first project is the construction of a new commercial area at the south end of town, since the downtown commercial district has no room to expand. — [1] —.",
+         "vi": "Dự án thứ nhất là xây dựng một khu thương mại mới ở đầu phía nam thị trấn, vì khu thương mại trung tâm không còn chỗ để mở rộng. — [1] —."
+        },
+        {
+         "en": "One section of the area will be dedicated exclusively to restaurants and small stores, while the other will be reserved for office space. — [2] —.",
+         "vi": "Một phần của khu này sẽ chỉ dành cho nhà hàng và cửa hàng nhỏ, còn phần kia sẽ dành cho văn phòng. — [2] —."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "The second project will build residential housing on a large empty lot at the south end. — [3] —.",
+         "vi": "Dự án thứ hai sẽ xây nhà ở trên một khu đất trống lớn ở đầu phía nam. — [3] —."
+        },
+        {
+         "en": "The new residential area and the new commercial area will be connected by a park with paved pathways.",
+         "vi": "Khu dân cư mới và khu thương mại mới sẽ được nối với nhau bằng một công viên có lối đi lát."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "City planners hope both projects will begin within the next month, with businesses and residents moving in late next year. — [4] —.",
+         "vi": "Các nhà quy hoạch đô thị hy vọng cả hai dự án sẽ khởi công trong vòng một tháng tới, và các doanh nghiệp cùng cư dân sẽ dọn vào cuối năm sau. — [4] —."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 155,
+     "en": "What is suggested about the town of Hillsdale?",
+     "vi": "Có thể suy ra điều gì về thị trấn Hillsdale?",
+     "options": [
+      {
+       "en": "It has no restaurants downtown.",
+       "vi": "Thị trấn không có nhà hàng nào ở trung tâm."
+      },
+      {
+       "en": "It is bordered by a large park on its south side.",
+       "vi": "Thị trấn giáp một công viên lớn ở phía nam."
+      },
+      {
+       "en": "It needs more housing.",
+       "vi": "Thị trấn cần thêm nhà ở."
+      },
+      {
+       "en": "It has undergone much construction in recent years.",
+       "vi": "Thị trấn đã có nhiều công trình xây dựng trong những năm gần đây."
+      }
+     ]
+    },
+    {
+     "q": 156,
+     "en": "What is indicated about the proposed commercial area?",
+     "vi": "Điều gì được cho biết về khu thương mại được đề xuất?",
+     "options": [
+      {
+       "en": "It will be within walking distance of the new homes.",
+       "vi": "Khu này sẽ nằm trong khoảng cách đi bộ được từ các ngôi nhà mới."
+      },
+      {
+       "en": "It will cost less to build than the new residential area.",
+       "vi": "Khu này sẽ tốn ít chi phí xây dựng hơn khu dân cư mới."
+      },
+      {
+       "en": "It will be built after the new housing is finished.",
+       "vi": "Khu này sẽ được xây sau khi nhà ở mới hoàn thành."
+      },
+      {
+       "en": "It will be built on land currently used as a park.",
+       "vi": "Khu này sẽ được xây trên khu đất hiện là công viên."
+      }
+     ]
+    },
+    {
+     "q": 157,
+     "en": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? “This area will include apartments as well as single-family homes.”",
+     "vi": "Câu sau phù hợp nhất với vị trí nào trong các vị trí [1], [2], [3] và [4]? “Khu này sẽ có cả căn hộ lẫn nhà riêng cho một gia đình.”",
+     "options": [
+      {
+       "en": "[1]"
+      },
+      {
+       "en": "[2]"
+      },
+      {
+       "en": "[3]"
+      },
+      {
+       "en": "[4]"
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 155-157 refer to the following article.",
+    "vi": "Câu 155–157 dựa vào bài báo sau."
+   }
+  },
+  {
+   "id": "158-160",
+   "page": 13,
+   "passages": [
+    {
+     "label": {
+      "en": "Information",
+      "vi": "Thông tin"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Mirei Hair Care"
+        },
+        {
+         "en": "a Japanese subsidiary of Khalinde Global Cosmetics, Inc.",
+         "vi": "công ty con tại Nhật Bản của Khalinde Global Cosmetics, Inc."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Investment Options for Mirei Hair Care",
+         "vi": "Các phương án đầu tư cho Mirei Hair Care"
+        }
+       ]
+      },
+      {
+       "rows": [
+        {
+         "cells": [
+          {
+           "en": "Option",
+           "vi": "Phương án"
+          },
+          {
+           "en": "Estimated Cost",
+           "vi": "Chi phí ước tính"
+          },
+          {
+           "en": "Main Benefit",
+           "vi": "Lợi ích chính"
+          }
+         ],
+         "header": true
+        },
+        {
+         "cells": [
+          {
+           "en": "1. Construct bigger manufacturing facility",
+           "vi": "1. Xây cơ sở sản xuất lớn hơn"
+          },
+          {
+           "en": "¥418 million",
+           "vi": "418 triệu yên"
+          },
+          {
+           "en": "Larger production capacity",
+           "vi": "Công suất sản xuất lớn hơn"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "en": "2. Increase advertising budget",
+           "vi": "2. Tăng ngân sách quảng cáo"
+          },
+          {
+           "en": "¥210 million",
+           "vi": "210 triệu yên"
+          },
+          {
+           "en": "Better brand awareness",
+           "vi": "Thương hiệu được biết đến nhiều hơn"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "en": "3. Buy out leading competitor",
+           "vi": "3. Mua lại đối thủ cạnh tranh hàng đầu"
+          },
+          {
+           "en": "¥180 million",
+           "vi": "180 triệu yên"
+          },
+          {
+           "en": "Reduced competition",
+           "vi": "Giảm cạnh tranh"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "en": "4. Expand distribution",
+           "vi": "4. Mở rộng phân phối"
+          },
+          {
+           "en": "¥148 million",
+           "vi": "148 triệu yên"
+          },
+          {
+           "en": "Increased sales",
+           "vi": "Tăng doanh số"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "en": "5. Redesign packaging",
+           "vi": "5. Thiết kế lại bao bì"
+          },
+          {
+           "en": "¥129 million",
+           "vi": "129 triệu yên"
+          },
+          {
+           "en": "Lower per-item cost",
+           "vi": "Chi phí trên mỗi sản phẩm thấp hơn"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 158,
+     "en": "For whom is the information most likely intended?",
+     "vi": "Thông tin này có thể dành cho ai?",
+     "options": [
+      {
+       "en": "Individuals who invest in the hair-care industry",
+       "vi": "Các cá nhân đầu tư vào ngành chăm sóc tóc"
+      },
+      {
+       "en": "Researchers who develop cosmetics products",
+       "vi": "Các nhà nghiên cứu phát triển mỹ phẩm"
+      },
+      {
+       "en": "The executives who lead an international company",
+       "vi": "Các giám đốc lãnh đạo một công ty quốc tế"
+      },
+      {
+       "en": "The customers who buy Mirei Hair Care products",
+       "vi": "Các khách hàng mua sản phẩm của Mirei Hair Care"
+      }
+     ]
+    },
+    {
+     "q": 159,
+     "en": "What strategy is proposed to make the company more widely known by the public?",
+     "vi": "Chiến lược nào được đề xuất để công chúng biết đến công ty rộng rãi hơn?",
+     "options": [
+      {
+       "en": "Option 2",
+       "vi": "Phương án 2"
+      },
+      {
+       "en": "Option 3",
+       "vi": "Phương án 3"
+      },
+      {
+       "en": "Option 4",
+       "vi": "Phương án 4"
+      },
+      {
+       "en": "Option 5",
+       "vi": "Phương án 5"
+      }
+     ]
+    },
+    {
+     "q": 160,
+     "en": "What is NOT listed as a potential benefit?",
+     "vi": "Điều gì KHÔNG được liệt kê là lợi ích tiềm năng?",
+     "options": [
+      {
+       "en": "Increased production capability",
+       "vi": "Tăng năng lực sản xuất"
+      },
+      {
+       "en": "Fewer job vacancies",
+       "vi": "Ít vị trí tuyển dụng còn trống hơn"
+      },
+      {
+       "en": "Lower costs",
+       "vi": "Chi phí thấp hơn"
+      },
+      {
+       "en": "Higher sales",
+       "vi": "Doanh số cao hơn"
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 158-160 refer to the following information.",
+    "vi": "Câu 158–160 dựa vào thông tin sau."
+   }
+  },
+  {
+   "id": "161-163",
+   "page": 14,
+   "passages": [
+    {
+     "label": {
+      "en": "Policy",
+      "vi": "Chính sách"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "https://www.barbadosairlines.com/baggage"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Barbados Airlines Baggage Policies",
+         "vi": "Chính sách hành lý của Barbados Airlines"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "All Barbados Airlines passengers may bring one personal item (for example, a handbag or laptop bag) into the cabin with them. — [1] —.",
+         "vi": "Mọi hành khách của Barbados Airlines được mang theo một vật dụng cá nhân (ví dụ: túi xách tay hoặc túi đựng máy tính xách tay) vào khoang hành khách. — [1] —."
+        },
+        {
+         "en": "Personal items must fit under the seat; therefore, they cannot be larger than 45 × 35 × 20 centimetres.",
+         "vi": "Vật dụng cá nhân phải để vừa dưới ghế, vì vậy không được lớn hơn 45 × 35 × 20 xăng-ti-mét."
+        },
+        {
+         "en": "Child safety seats do not count toward a passenger's personal item allowance. — [2] —.",
+         "vi": "Ghế an toàn cho trẻ em không tính vào hạn mức vật dụng cá nhân của hành khách. — [2] —."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "For a fee of €20, a passenger may take on board a carry-on item such as a suitcase or duffel bag.",
+         "vi": "Với mức phí 20 euro, hành khách có thể mang lên máy bay một kiện hành lý xách tay như va li hoặc túi du lịch."
+        },
+        {
+         "en": "To fit in the overhead storage compartment, carry-on items must not exceed 56 × 36 × 23 centimetres, including handles, straps, and wheels.",
+         "vi": "Để vừa ngăn chứa đồ phía trên, hành lý xách tay không được vượt quá 56 × 36 × 23 xăng-ti-mét, tính cả tay cầm, dây đeo và bánh xe."
+        },
+        {
+         "en": "Any carry-on item larger than these dimensions will be checked into the baggage hold and will incur a fee of €50.",
+         "vi": "Hành lý xách tay lớn hơn kích thước này sẽ phải ký gửi vào khoang hành lý và chịu phí 50 euro."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "— [3] —. With special permission, oversized items like sporting equipment and musical instruments can be taken into the cabin as carry-on items. — [4] —.",
+         "vi": "— [3] —. Nếu được cho phép đặc biệt, các vật dụng quá khổ như dụng cụ thể thao và nhạc cụ có thể được mang vào khoang hành khách làm hành lý xách tay. — [4] —."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 161,
+     "en": "According to the policy, what is considered a personal item?",
+     "vi": "Theo chính sách, thứ gì được coi là vật dụng cá nhân?",
+     "options": [
+      {
+       "en": "A purse",
+       "vi": "Túi xách tay"
+      },
+      {
+       "en": "A guitar",
+       "vi": "Đàn ghi-ta"
+      },
+      {
+       "en": "A large suitcase",
+       "vi": "Va li lớn"
+      },
+      {
+       "en": "A child seat",
+       "vi": "Ghế trẻ em"
+      }
+     ]
+    },
+    {
+     "q": 162,
+     "en": "What is indicated about carry-on items?",
+     "vi": "Điều gì được cho biết về hành lý xách tay?",
+     "options": [
+      {
+       "en": "They are free for all passengers.",
+       "vi": "Chúng miễn phí cho mọi hành khách."
+      },
+      {
+       "en": "They have a maximum allowable size.",
+       "vi": "Chúng có kích thước tối đa cho phép."
+      },
+      {
+       "en": "They cannot have wheels.",
+       "vi": "Chúng không được có bánh xe."
+      },
+      {
+       "en": "They do not include sporting equipment.",
+       "vi": "Chúng không bao gồm dụng cụ thể thao."
+      }
+     ]
+    },
+    {
+     "q": 163,
+     "en": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? “Before bringing large items like these on board, please contact a customer service representative.”",
+     "vi": "Câu sau phù hợp nhất với vị trí nào trong các vị trí [1], [2], [3] và [4]? “Trước khi mang những vật dụng lớn như thế này lên máy bay, vui lòng liên hệ nhân viên chăm sóc khách hàng.”",
+     "options": [
+      {
+       "en": "[1]"
+      },
+      {
+       "en": "[2]"
+      },
+      {
+       "en": "[3]"
+      },
+      {
+       "en": "[4]"
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 161-163 refer to the following policy.",
+    "vi": "Câu 161–163 dựa vào chính sách sau."
+   }
+  },
+  {
+   "id": "164-167",
+   "page": 15,
+   "passages": [
+    {
+     "label": {
+      "en": "Invitation",
+      "vi": "Thư mời"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Madson Industrial Supply Virtual Staff Event",
+         "vi": "Sự kiện trực tuyến dành cho nhân viên Madson Industrial Supply"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "11 April, 7 to 10 P.M.",
+         "vi": "Ngày 11 tháng 4, từ 7 đến 10 giờ tối"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Calling all Madson Industrial Supply employees!",
+         "vi": "Kêu gọi toàn thể nhân viên Madson Industrial Supply!"
+        },
+        {
+         "en": "This year's staff gathering features a new twist: an online trivia competition to test your knowledge of popular culture, sports, and entertainment.",
+         "vi": "Buổi họp mặt nhân viên năm nay có một điểm mới: cuộc thi đố vui trực tuyến để thử kiến thức của bạn về văn hóa đại chúng, thể thao và giải trí."
+        },
+        {
+         "en": "To foster company-wide collaboration, employees based in the London and Glasgow offices will sign into the Z-Hype room from their homes and be combined into virtual teams for this friendly competition.",
+         "vi": "Để thúc đẩy sự hợp tác trong toàn công ty, nhân viên làm việc tại văn phòng London và Glasgow sẽ đăng nhập vào phòng Z-Hype từ nhà và được ghép thành các đội trực tuyến cho cuộc thi giao hữu này."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Our virtual trivia night will last roughly two hours.",
+         "vi": "Đêm đố vui trực tuyến của chúng ta sẽ kéo dài khoảng hai giờ."
+        },
+        {
+         "en": "Day passes to Good Stuff Theme Park in Manchester will be awarded to the winning team.",
+         "vi": "Đội thắng cuộc sẽ được tặng vé vào cửa cả ngày tại công viên giải trí Good Stuff Theme Park ở Manchester."
+        },
+        {
+         "en": "Once the trivia competition has finished, we will keep the Z-Hype room open for another hour so that employees can mingle.",
+         "vi": "Khi cuộc thi đố vui kết thúc, chúng tôi sẽ mở phòng Z-Hype thêm một giờ để nhân viên giao lưu."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "In addition to the trivia competition, we are excited to feature two contests that are old favourites: an award for the employee wearing the finest festive attire and an award for the most creative Z-Hype virtual background.",
+         "vi": "Ngoài cuộc thi đố vui, chúng tôi rất vui được tổ chức hai cuộc thi vốn được yêu thích từ lâu: giải cho nhân viên mặc trang phục lễ hội đẹp nhất và giải cho phông nền ảo Z-Hype sáng tạo nhất."
+        },
+        {
+         "en": "We've seen many people work from a virtual beach, but how about from a famous World Heritage site or an extraterrestrial universe?",
+         "vi": "Chúng ta đã thấy nhiều người làm việc từ một bãi biển ảo, nhưng còn từ một Di sản Thế giới nổi tiếng hay một vũ trụ ngoài Trái Đất thì sao?"
+        },
+        {
+         "en": "Remember last year when Gerard Baxter sported a white tuxedo while phoning in from the rings of Saturn?",
+         "vi": "Bạn còn nhớ năm ngoái Gerard Baxter diện bộ tuxedo trắng khi gọi vào từ vành đai Sao Thổ không?"
+        },
+        {
+         "en": "Use your imagination to come up with something unexpected!",
+         "vi": "Hãy dùng trí tưởng tượng để nghĩ ra điều gì đó bất ngờ!"
+        },
+        {
+         "en": "Each prize winner will receive a gift card for a meal at Sondra's Grill.",
+         "vi": "Mỗi người đoạt giải sẽ nhận được thẻ quà tặng cho một bữa ăn tại Sondra's Grill."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "If you plan to join the fun, please complete the questionnaire on the company Web site by 28 March.",
+         "vi": "Nếu bạn định tham gia cuộc vui, vui lòng điền bảng câu hỏi trên trang web của công ty trước ngày 28 tháng 3."
+        },
+        {
+         "en": "Friends and family are welcome to participate.",
+         "vi": "Bạn bè và người thân cũng được chào đón tham gia."
+        },
+        {
+         "en": "We look forward to seeing you there!",
+         "vi": "Chúng tôi mong được gặp bạn!"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 164,
+     "en": "What is indicated about the staff event?",
+     "vi": "Điều gì được cho biết về sự kiện dành cho nhân viên?",
+     "options": [
+      {
+       "en": "It will last for one hour.",
+       "vi": "Sự kiện sẽ kéo dài một giờ."
+      },
+      {
+       "en": "It will be held in the London office.",
+       "vi": "Sự kiện sẽ được tổ chức tại văn phòng London."
+      },
+      {
+       "en": "It will be open only to employees.",
+       "vi": "Sự kiện chỉ dành cho nhân viên."
+      },
+      {
+       "en": "It will take place on April 11.",
+       "vi": "Sự kiện sẽ diễn ra vào ngày 11 tháng 4."
+      }
+     ]
+    },
+    {
+     "q": 165,
+     "en": "What do the event's three competitions have in common?",
+     "vi": "Ba cuộc thi của sự kiện có điểm gì chung?",
+     "options": [
+      {
+       "en": "They require participants to join a team.",
+       "vi": "Chúng yêu cầu người tham gia vào một đội."
+      },
+      {
+       "en": "They award prizes to the winners.",
+       "vi": "Chúng trao giải thưởng cho người thắng."
+      },
+      {
+       "en": "They involve responding to trivia questions.",
+       "vi": "Chúng yêu cầu trả lời câu hỏi đố vui."
+      },
+      {
+       "en": "They have been featured at previous staff events.",
+       "vi": "Chúng từng có trong các sự kiện nhân viên trước đây."
+      }
+     ]
+    },
+    {
+     "q": 166,
+     "en": "Why does the invitation mention Mr. Baxter?",
+     "vi": "Tại sao thư mời nhắc đến anh Baxter?",
+     "options": [
+      {
+       "en": "To introduce a new leader",
+       "vi": "Để giới thiệu một lãnh đạo mới"
+      },
+      {
+       "en": "To address an attendee's concerns",
+       "vi": "Để giải đáp lo ngại của một người tham dự"
+      },
+      {
+       "en": "To give an example of how people have participated in the past",
+       "vi": "Để nêu ví dụ về cách mọi người từng tham gia trước đây"
+      },
+      {
+       "en": "To announce a longtime employee's promotion",
+       "vi": "Để thông báo việc thăng chức của một nhân viên lâu năm"
+      }
+     ]
+    },
+    {
+     "q": 167,
+     "en": "What most likely is Z-Hype?",
+     "vi": "Z-Hype có thể là gì?",
+     "options": [
+      {
+       "en": "A video conferencing platform",
+       "vi": "Một nền tảng họp trực tuyến qua video"
+      },
+      {
+       "en": "An amusement park",
+       "vi": "Một công viên giải trí"
+      },
+      {
+       "en": "An e-mail service",
+       "vi": "Một dịch vụ e-mail"
+      },
+      {
+       "en": "An online survey company",
+       "vi": "Một công ty khảo sát trực tuyến"
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 164-167 refer to the following invitation.",
+    "vi": "Câu 164–167 dựa vào thư mời sau."
+   }
+  },
+  {
+   "id": "168-171",
+   "page": 16,
+   "passages": [
+    {
+     "label": {
+      "en": "Contract",
+      "vi": "Hợp đồng"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Grotel Corporation"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "EVENT SPEAKER AGREEMENT",
+         "vi": "HỢP ĐỒNG DIỄN GIẢ SỰ KIỆN"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "This agreement is between Grotel Corporation and Jack Kolman (Event Speaker).",
+         "vi": "Hợp đồng này được ký giữa Grotel Corporation và Jack Kolman (Diễn giả sự kiện)."
+        },
+        {
+         "en": "The parties agree that the Event Speaker shall deliver a speech lasting 60 minutes for the following:",
+         "vi": "Các bên thỏa thuận rằng Diễn giả sự kiện sẽ trình bày bài phát biểu dài 60 phút cho sự kiện sau:"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Name: Annual Employee Recognition and Honors",
+         "vi": "Tên: Lễ ghi nhận và vinh danh nhân viên thường niên"
+        },
+        {
+         "en": "Date and Time: September 12, 7:00–8:00 P.M.",
+         "vi": "Ngày giờ: 12 tháng 9, 7:00–8:00 tối"
+        },
+        {
+         "en": "Location: Millar Conference Hall",
+         "vi": "Địa điểm: Hội trường Millar"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "1. Compensation and Expenses.",
+         "vi": "1. Thù lao và chi phí."
+        },
+        {
+         "en": "Upon fulfillment of the agreement, Grotel Corporation agrees to pay the Event Speaker a fee of $1,250.",
+         "vi": "Khi hợp đồng được thực hiện xong, Grotel Corporation đồng ý trả cho Diễn giả sự kiện khoản thù lao 1.250 đô la."
+        },
+        {
+         "en": "Grotel Corporation will reimburse the Event Speaker for lodging and transportation up to $500, provided that original receipts are submitted.",
+         "vi": "Grotel Corporation sẽ hoàn trả cho Diễn giả sự kiện chi phí chỗ ở và đi lại tối đa 500 đô la, với điều kiện nộp hóa đơn gốc."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "2. Equipment.",
+         "vi": "2. Thiết bị."
+        },
+        {
+         "en": "Grotel Corporation will provide the Event Speaker with the following equipment: projector, large screen, Internet connection, microphone.",
+         "vi": "Grotel Corporation sẽ cung cấp cho Diễn giả sự kiện các thiết bị sau: máy chiếu, màn hình lớn, kết nối Internet, micrô."
+        },
+        {
+         "en": "(Please see accompanying document for specific information.)",
+         "vi": "(Vui lòng xem tài liệu kèm theo để biết thông tin cụ thể.)"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "3. Cancellation.",
+         "vi": "3. Hủy hợp đồng."
+        },
+        {
+         "en": "Either party may cancel the agreement without obligation to the other as long as written notice of intent to cancel is provided at least 30 days before the date of the event.",
+         "vi": "Mỗi bên có thể hủy hợp đồng mà không phải chịu nghĩa vụ với bên kia, miễn là gửi thông báo bằng văn bản về ý định hủy ít nhất 30 ngày trước ngày diễn ra sự kiện."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Event Speaker Signature: Jack Kolman",
+         "vi": "Chữ ký Diễn giả sự kiện: Jack Kolman"
+        },
+        {
+         "en": "Date: June 2",
+         "vi": "Ngày: 2 tháng 6"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Grotel Corporation Representative: Ezra Tan",
+         "vi": "Đại diện Grotel Corporation: Ezra Tan"
+        },
+        {
+         "en": "Date: June 4",
+         "vi": "Ngày: 4 tháng 6"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 168,
+     "en": "For what type of event has Mr. Kolman most likely been hired?",
+     "vi": "Ông Kolman có thể đã được thuê cho loại sự kiện nào?",
+     "options": [
+      {
+       "en": "An academic conference",
+       "vi": "Một hội nghị học thuật"
+      },
+      {
+       "en": "An industry trade show",
+       "vi": "Một triển lãm thương mại của ngành"
+      },
+      {
+       "en": "An awards ceremony",
+       "vi": "Một lễ trao giải"
+      },
+      {
+       "en": "A corporate training workshop",
+       "vi": "Một buổi đào tạo của công ty"
+      }
+     ]
+    },
+    {
+     "q": 169,
+     "en": "What is indicated about the payment Mr. Kolman will receive?",
+     "vi": "Điều gì được cho biết về khoản tiền ông Kolman sẽ nhận?",
+     "options": [
+      {
+       "en": "It will be deposited directly to his bank.",
+       "vi": "Khoản tiền sẽ được chuyển thẳng vào ngân hàng của ông ấy."
+      },
+      {
+       "en": "It will be issued to him in advance.",
+       "vi": "Khoản tiền sẽ được trả trước cho ông ấy."
+      },
+      {
+       "en": "It may be increased if the event takes longer than an hour.",
+       "vi": "Khoản tiền có thể tăng nếu sự kiện kéo dài hơn một giờ."
+      },
+      {
+       "en": "It may include transportation costs.",
+       "vi": "Khoản tiền có thể bao gồm chi phí đi lại."
+      }
+     ]
+    },
+    {
+     "q": 170,
+     "en": "What information is included with the contract?",
+     "vi": "Thông tin nào được gửi kèm hợp đồng?",
+     "options": [
+      {
+       "en": "Details about equipment that will be provided",
+       "vi": "Chi tiết về thiết bị sẽ được cung cấp"
+      },
+      {
+       "en": "Instructions for submitting original receipts",
+       "vi": "Hướng dẫn nộp hóa đơn gốc"
+      },
+      {
+       "en": "Driving directions to the venue",
+       "vi": "Chỉ dẫn lái xe đến địa điểm"
+      },
+      {
+       "en": "An agenda for the event",
+       "vi": "Chương trình của sự kiện"
+      }
+     ]
+    },
+    {
+     "q": 171,
+     "en": "What is indicated about an event cancellation?",
+     "vi": "Điều gì được cho biết về việc hủy sự kiện?",
+     "options": [
+      {
+       "en": "It may incur an administrative fee.",
+       "vi": "Việc hủy có thể phát sinh phí hành chính."
+      },
+      {
+       "en": "It may be announced by phone.",
+       "vi": "Việc hủy có thể được thông báo qua điện thoại."
+      },
+      {
+       "en": "It will not be accepted unless a valid reason is provided.",
+       "vi": "Việc hủy sẽ không được chấp nhận nếu không có lý do chính đáng."
+      },
+      {
+       "en": "It will not be permitted if the event is two weeks away.",
+       "vi": "Việc hủy sẽ không được phép nếu chỉ còn hai tuần nữa là đến sự kiện."
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 168-171 refer to the following contract.",
+    "vi": "Câu 168–171 dựa vào hợp đồng sau."
+   }
+  },
+  {
+   "id": "172-175",
+   "page": 17,
+   "passages": [
+    {
+     "label": {
+      "en": "Online chat",
+      "vi": "Trò chuyện trực tuyến"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Brett Tennison (8:16 A.M.)"
+        },
+        {
+         "en": "Hi, Lianne and Shruthi.",
+         "vi": "Chào Lianne và Shruthi."
+        },
+        {
+         "en": "Did you two get the e-mail I sent yesterday?",
+         "vi": "Hai chị có nhận được e-mail tôi gửi hôm qua không?"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Lianne Gammon (8:17 A.M.)"
+        },
+        {
+         "en": "About the company video you want to make?",
+         "vi": "Về video công ty mà anh muốn làm à?"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Brett Tennison (8:18 A.M.)"
+        },
+        {
+         "en": "Yes. People want to feel a personal connection to the companies they work with.",
+         "vi": "Đúng vậy. Mọi người muốn cảm thấy có sự gắn kết cá nhân với những công ty mà họ hợp tác."
+        },
+        {
+         "en": "A video could help potential clients relate better to our team and generate business.",
+         "vi": "Một video có thể giúp khách hàng tiềm năng thấy gần gũi hơn với đội ngũ của chúng ta và mang lại hợp đồng."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Shruthi Mehta (8:19 A.M.)"
+        },
+        {
+         "en": "I drafted an e-mail in response, but I haven't sent it yet.",
+         "vi": "Tôi đã soạn một e-mail trả lời nhưng chưa gửi."
+        },
+        {
+         "en": "I wanted to go over it in my mind before sharing.",
+         "vi": "Tôi muốn suy nghĩ kỹ trước khi chia sẻ."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Lianne Gammon (8:20 A.M.)"
+        },
+        {
+         "en": "I like the idea.",
+         "vi": "Tôi thích ý tưởng này."
+        },
+        {
+         "en": "We'll have to be creative to get people interested, though.",
+         "vi": "Nhưng chúng ta sẽ phải sáng tạo thì mới khiến mọi người quan tâm."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Shruthi Mehta (8:21 A.M.)"
+        },
+        {
+         "en": "I'm not convinced that a video about us is a good idea.",
+         "vi": "Tôi không chắc làm video về chúng ta là ý hay."
+        },
+        {
+         "en": "I just work at my computer all day.",
+         "vi": "Tôi chỉ làm việc bên máy tính cả ngày."
+        },
+        {
+         "en": "Who would want to watch that?",
+         "vi": "Ai mà muốn xem chuyện đó chứ?"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Brett Tennison (8:22 A.M.)"
+        },
+        {
+         "en": "That's why I asked for input.",
+         "vi": "Đó là lý do tôi xin ý kiến."
+        },
+        {
+         "en": "We'll want the video to show our personalities as well as what it is that we do.",
+         "vi": "Chúng ta sẽ muốn video thể hiện cá tính của mình cũng như công việc chúng ta làm."
+        },
+        {
+         "en": "We can hire professionals to edit it.",
+         "vi": "Chúng ta có thể thuê người chuyên nghiệp dựng video."
+        },
+        {
+         "en": "But let's first decide how we want it to be structured and then record it ourselves.",
+         "vi": "Nhưng trước hết hãy quyết định bố cục của video rồi tự quay."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Lianne Gammon (8:23 A.M.)"
+        },
+        {
+         "en": "Why don't we make a few—so that we can reach different audiences?",
+         "vi": "Sao chúng ta không làm vài video, để tiếp cận được nhiều nhóm khán giả khác nhau?"
+        },
+        {
+         "en": "How about a short one to use as a paid ad and a longer one to post on our Web site?",
+         "vi": "Một video ngắn để làm quảng cáo trả phí và một video dài hơn để đăng lên trang web của chúng ta thì sao?"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 172,
+     "en": "Why does Mr. Tennison want to make a video?",
+     "vi": "Tại sao anh Tennison muốn làm video?",
+     "options": [
+      {
+       "en": "To generate new business",
+       "vi": "Để có thêm khách hàng và hợp đồng mới"
+      },
+      {
+       "en": "To highlight an innovative product",
+       "vi": "Để làm nổi bật một sản phẩm sáng tạo"
+      },
+      {
+       "en": "To train employees in a new process",
+       "vi": "Để đào tạo nhân viên về một quy trình mới"
+      },
+      {
+       "en": "To announce a change in leadership",
+       "vi": "Để thông báo thay đổi trong ban lãnh đạo"
+      }
+     ]
+    },
+    {
+     "q": 173,
+     "en": "Why did Ms. Mehta not respond to an e-mail?",
+     "vi": "Tại sao cô Mehta chưa trả lời một e-mail?",
+     "options": [
+      {
+       "en": "She needed more time to think about it.",
+       "vi": "Cô ấy cần thêm thời gian để suy nghĩ."
+      },
+      {
+       "en": "She was too busy with other work.",
+       "vi": "Cô ấy quá bận với công việc khác."
+      },
+      {
+       "en": "She believed her input was not needed.",
+       "vi": "Cô ấy cho rằng không cần đến ý kiến của mình."
+      },
+      {
+       "en": "She misunderstood the contents of the e-mail.",
+       "vi": "Cô ấy hiểu nhầm nội dung e-mail."
+      }
+     ]
+    },
+    {
+     "q": 174,
+     "en": "At 8:21 A.M., what does Ms. Mehta imply when she writes, “I just work at my computer all day”?",
+     "vi": "Lúc 8:21 sáng, cô Mehta ngụ ý gì khi viết “Tôi chỉ làm việc bên máy tính cả ngày”?",
+     "options": [
+      {
+       "en": "She is not satisfied with her job.",
+       "vi": "Cô ấy không hài lòng với công việc của mình."
+      },
+      {
+       "en": "She is not qualified to assist potential clients.",
+       "vi": "Cô ấy không đủ năng lực để hỗ trợ khách hàng tiềm năng."
+      },
+      {
+       "en": "She has very few work responsibilities.",
+       "vi": "Cô ấy có rất ít trách nhiệm trong công việc."
+      },
+      {
+       "en": "She thinks a video about her job would be boring.",
+       "vi": "Cô ấy nghĩ video về công việc của mình sẽ nhàm chán."
+      }
+     ]
+    },
+    {
+     "q": 175,
+     "en": "What does Ms. Gammon suggest the writers do with a video?",
+     "vi": "Cô Gammon đề xuất những người trong cuộc trò chuyện làm gì với video?",
+     "options": [
+      {
+       "en": "Edit it in the office",
+       "vi": "Dựng video tại văn phòng"
+      },
+      {
+       "en": "Add original music to it",
+       "vi": "Thêm nhạc tự sáng tác vào video"
+      },
+      {
+       "en": "Make multiple versions of it",
+       "vi": "Làm nhiều phiên bản video"
+      },
+      {
+       "en": "Include a company history in it",
+       "vi": "Đưa lịch sử công ty vào video"
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 172-175 refer to the following online chat discussion.",
+    "vi": "Câu 172–175 dựa vào cuộc trò chuyện trực tuyến sau."
+   }
+  },
+  {
+   "id": "176-180",
+   "page": 19,
+   "passages": [
+    {
+     "label": {
+      "en": "Advertisement",
+      "vi": "Quảng cáo"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Coming soon from Meridian Press!",
+         "vi": "Sắp ra mắt từ Meridian Press!"
+        },
+        {
+         "en": "A Life in the Spotlight: The True Story of Ibra Maalim",
+         "vi": "A Life in the Spotlight: The True Story of Ibra Maalim (Cuộc đời dưới ánh đèn sân khấu: Câu chuyện thật về Ibra Maalim)"
+        },
+        {
+         "en": "by Helena Mackay",
+         "vi": "Tác giả: Helena Mackay"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "A Life in the Spotlight is the first biography of Ibra Maalim, who created some of the most memorable characters on the big screen.",
+         "vi": "A Life in the Spotlight là cuốn tiểu sử đầu tiên về Ibra Maalim, người đã tạo nên một số nhân vật đáng nhớ nhất trên màn ảnh rộng."
+        },
+        {
+         "en": "The son of a politician and a newspaper reporter, Mr. Maalim had originally planned to be an archaeologist.",
+         "vi": "Là con của một chính trị gia và một phóng viên báo chí, ông Maalim ban đầu định trở thành nhà khảo cổ học."
+        },
+        {
+         "en": "While he was a university student, he had a chance encounter with the director Nina Chen, who cast Mr. Maalim in a small role in her film The Winds of Sorrento.",
+         "vi": "Khi còn là sinh viên đại học, ông tình cờ gặp đạo diễn Nina Chen, người đã giao cho ông một vai nhỏ trong bộ phim The Winds of Sorrento của bà."
+        },
+        {
+         "en": "He quickly rose to fame.",
+         "vi": "Ông nhanh chóng nổi tiếng."
+        },
+        {
+         "en": "Over the next 30 years, Mr. Maalim became a household name, regularly appearing in motion pictures in Britain and the United States.",
+         "vi": "Trong 30 năm tiếp theo, ông Maalim trở thành cái tên quen thuộc với mọi nhà, thường xuyên xuất hiện trong các bộ phim điện ảnh ở Anh và Mỹ."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Ms. Mackay is known for giving balanced, objective views of her numerous biographical subjects, and A Life in the Spotlight is no exception.",
+         "vi": "Bà Mackay nổi tiếng với cái nhìn cân bằng, khách quan về rất nhiều nhân vật mà bà viết tiểu sử, và A Life in the Spotlight cũng không ngoại lệ."
+        },
+        {
+         "en": "She sheds light on previously unknown details of Mr. Maalim's life, gathered from extensive interviews with his longtime agent.",
+         "vi": "Bà làm sáng tỏ những chi tiết trước đây chưa ai biết về cuộc đời ông Maalim, thu thập từ các cuộc phỏng vấn chuyên sâu với người đại diện lâu năm của ông."
+        },
+        {
+         "en": "Written in straightforward and accessible prose by an award-winning author, this book explores Mr. Maalim's life beginning with his childhood in India.",
+         "vi": "Được một tác giả từng đoạt giải thưởng viết bằng lối văn thẳng thắn và dễ hiểu, cuốn sách này khám phá cuộc đời ông Maalim bắt đầu từ thời thơ ấu ở Ấn Độ."
+        },
+        {
+         "en": "It is sure to inform and entertain all of his fans.",
+         "vi": "Cuốn sách chắc chắn sẽ mang đến thông tin và niềm vui cho tất cả người hâm mộ ông."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Review",
+      "vi": "Bài đánh giá"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "★★★★☆ A must-read for Maalim fans!",
+         "vi": "★★★★☆ Cuốn sách phải đọc đối với người hâm mộ Maalim!"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "As a longtime fan of Ibra Maalim, I was looking forward to reading A Life in the Spotlight.",
+         "vi": "Là người hâm mộ lâu năm của Ibra Maalim, tôi đã rất mong được đọc A Life in the Spotlight."
+        },
+        {
+         "en": "I was not disappointed.",
+         "vi": "Tôi đã không thất vọng."
+        },
+        {
+         "en": "Mackay paints a fascinating portrait of this enigmatic figure.",
+         "vi": "Mackay khắc họa một bức chân dung đầy cuốn hút về nhân vật bí ẩn này."
+        },
+        {
+         "en": "There are dozens of interesting anecdotes about his life on and off set, most of which were told to Mackay in interviews with Alidia Lugo, who knew Maalim well.",
+         "vi": "Có hàng chục giai thoại thú vị về cuộc sống của ông trong và ngoài phim trường, phần lớn được Alidia Lugo, người biết rõ Maalim, kể cho Mackay trong các cuộc phỏng vấn."
+        },
+        {
+         "en": "Mackay reveals Maalim's strengths and shortcomings, making the book more credible.",
+         "vi": "Mackay cho thấy cả điểm mạnh lẫn khuyết điểm của Maalim, khiến cuốn sách đáng tin hơn."
+        },
+        {
+         "en": "I only have two complaints.",
+         "vi": "Tôi chỉ có hai điều chưa hài lòng."
+        },
+        {
+         "en": "The book says almost nothing about his childhood years or his relationships with his fellow University of Leeds students.",
+         "vi": "Cuốn sách hầu như không nói gì về những năm thơ ấu của ông hay mối quan hệ của ông với các bạn sinh viên cùng trường Đại học Leeds."
+        },
+        {
+         "en": "I also wish there were more than two photographs, especially considering how much Maalim's reputation was based on his photogenic qualities.",
+         "vi": "Tôi cũng ước có nhiều hơn hai bức ảnh, nhất là khi danh tiếng của Maalim dựa rất nhiều vào vẻ ăn ảnh của ông."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "—Salvador Guerrero"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 176,
+     "en": "What is Mr. Maalim most famous for doing?",
+     "vi": "Ông Maalim nổi tiếng nhất vì làm gì?",
+     "options": [
+      {
+       "en": "Making archaeological discoveries",
+       "vi": "Có những phát hiện khảo cổ"
+      },
+      {
+       "en": "Writing fictional books",
+       "vi": "Viết sách hư cấu"
+      },
+      {
+       "en": "Being a politician",
+       "vi": "Làm chính trị gia"
+      },
+      {
+       "en": "Acting in films",
+       "vi": "Đóng phim"
+      }
+     ]
+    },
+    {
+     "q": 177,
+     "en": "What does the advertisement indicate about Ms. Mackay?",
+     "vi": "Quảng cáo cho biết điều gì về bà Mackay?",
+     "options": [
+      {
+       "en": "She interviewed Mr. Maalim several times.",
+       "vi": "Bà ấy đã phỏng vấn ông Maalim nhiều lần."
+      },
+      {
+       "en": "She has written many biographies.",
+       "vi": "Bà ấy đã viết nhiều cuốn tiểu sử."
+      },
+      {
+       "en": "She worked as a newspaper reporter.",
+       "vi": "Bà ấy từng làm phóng viên báo chí."
+      },
+      {
+       "en": "She has collaborated on projects with Ms. Chen.",
+       "vi": "Bà ấy từng hợp tác trong các dự án với bà Chen."
+      }
+     ]
+    },
+    {
+     "q": 178,
+     "en": "In the advertisement, the word “accessible” in paragraph 2, line 4, is closest in meaning to",
+     "vi": "Trong quảng cáo, từ “accessible” ở đoạn 2, dòng 4 gần nghĩa nhất với",
+     "options": [
+      {
+       "en": "understandable",
+       "vi": "dễ hiểu"
+      },
+      {
+       "en": "open",
+       "vi": "mở"
+      },
+      {
+       "en": "popular",
+       "vi": "được ưa chuộng"
+      },
+      {
+       "en": "fashionable",
+       "vi": "hợp thời trang"
+      }
+     ]
+    },
+    {
+     "q": 179,
+     "en": "How most likely did Ms. Lugo know Mr. Maalim?",
+     "vi": "Bà Lugo có thể quen biết ông Maalim như thế nào?",
+     "options": [
+      {
+       "en": "She was his university classmate.",
+       "vi": "Bà ấy là bạn học đại học của ông."
+      },
+      {
+       "en": "She was his childhood friend.",
+       "vi": "Bà ấy là bạn thuở nhỏ của ông."
+      },
+      {
+       "en": "She was his agent.",
+       "vi": "Bà ấy là người đại diện của ông."
+      },
+      {
+       "en": "She was his favorite director.",
+       "vi": "Bà ấy là đạo diễn ông yêu thích."
+      }
+     ]
+    },
+    {
+     "q": 180,
+     "en": "According to the review, what is one problem with A Life in the Spotlight ?",
+     "vi": "Theo bài đánh giá, một vấn đề của A Life in the Spotlight là gì?",
+     "options": [
+      {
+       "en": "It does not have enough photographs.",
+       "vi": "Sách không có đủ ảnh."
+      },
+      {
+       "en": "It has not won any awards.",
+       "vi": "Sách chưa đoạt giải thưởng nào."
+      },
+      {
+       "en": "It is too expensive.",
+       "vi": "Sách quá đắt."
+      },
+      {
+       "en": "It repeats too many well-known anecdotes.",
+       "vi": "Sách lặp lại quá nhiều giai thoại đã được biết đến rộng rãi."
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 176-180 refer to the following advertisement and review.",
+    "vi": "Câu 176–180 dựa vào quảng cáo và bài đánh giá sau."
+   }
+  },
+  {
+   "id": "181-185",
+   "page": 21,
+   "passages": [
+    {
+     "label": {
+      "en": "Advertisement",
+      "vi": "Quảng cáo"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Big Strike Lanes"
+        },
+        {
+         "en": "20 Fortune Way, Glasgow, G41 4LM"
+        },
+        {
+         "en": "(0141) 496 0184"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "The excitement is all around you at Big Strike Lanes!",
+         "vi": "Niềm vui ở khắp quanh bạn tại Big Strike Lanes!"
+        },
+        {
+         "en": "Bring your family and friends to bowl, play video games, try out our unique virtual-reality station, and savour delicious meals at our own restaurant.",
+         "vi": "Hãy đưa gia đình và bạn bè đến chơi bowling, chơi trò chơi điện tử, thử khu thực tế ảo độc đáo và thưởng thức những bữa ăn ngon tại nhà hàng của chính chúng tôi."
+        },
+        {
+         "en": "With 18 bowling lanes, state-of-the-art gaming consoles, and award-winning food, Big Strike Lanes has something for everyone.",
+         "vi": "Với 18 làn bowling, máy chơi game hiện đại nhất và đồ ăn từng đoạt giải thưởng, Big Strike Lanes có thứ dành cho tất cả mọi người."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Visit us for one of our deals today; they will not be available after 31 May!",
+         "vi": "Hãy đến ngay hôm nay để hưởng một trong các ưu đãi của chúng tôi; ưu đãi sẽ không còn sau ngày 31 tháng 5!"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Gold Deal",
+         "vi": "Ưu đãi Vàng"
+        },
+        {
+         "en": "Enjoy one hour of bowling and a £25 gaming credit.",
+         "vi": "Tận hưởng một giờ chơi bowling và 25 bảng tiền chơi game."
+        },
+        {
+         "en": "A £40 value for only £30!",
+         "vi": "Trị giá 40 bảng, nay chỉ còn 30 bảng!"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Platinum Deal",
+         "vi": "Ưu đãi Bạch kim"
+        },
+        {
+         "en": "Enjoy two hours of bowling and two virtual-reality experiences.",
+         "vi": "Tận hưởng hai giờ chơi bowling và hai lượt trải nghiệm thực tế ảo."
+        },
+        {
+         "en": "A £50 value for only £40!",
+         "vi": "Trị giá 50 bảng, nay chỉ còn 40 bảng!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Review",
+      "vi": "Bài đánh giá"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Big Strike Lanes: Plenty To Enjoy",
+         "vi": "Big Strike Lanes: Rất nhiều thứ để tận hưởng"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "16 May",
+         "vi": "Ngày 16 tháng 5"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "I was very sad when Freeside Bowling shut its doors last year.",
+         "vi": "Tôi đã rất buồn khi Freeside Bowling đóng cửa hồi năm ngoái."
+        },
+        {
+         "en": "Rustic, quaint, and run by the same family for three generations, it had the type of charm that only an old establishment can provide.",
+         "vi": "Mộc mạc, cổ kính và do cùng một gia đình điều hành suốt ba thế hệ, nơi đó có nét quyến rũ mà chỉ một cơ sở lâu đời mới có được."
+        },
+        {
+         "en": "I have many happy memories of good times there.",
+         "vi": "Tôi có nhiều kỷ niệm đẹp về những lúc vui vẻ ở đó."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Then Big Strike Lanes opened a few months ago, and I wondered how it would compare.",
+         "vi": "Rồi Big Strike Lanes khai trương cách đây vài tháng, và tôi tự hỏi nơi này so ra sẽ thế nào."
+        },
+        {
+         "en": "A few friends and I decided to visit and take advantage of a promotional offer, and I'm happy to say that our experience was better than expected.",
+         "vi": "Tôi và vài người bạn quyết định đến thử và tận dụng một ưu đãi khuyến mãi, và tôi vui mừng cho biết trải nghiệm của chúng tôi tốt hơn mong đợi."
+        },
+        {
+         "en": "The bowling was great, and I really enjoyed the virtual reality, which I had never tried before.",
+         "vi": "Chơi bowling rất tuyệt, và tôi thật sự thích thực tế ảo, thứ mà trước đây tôi chưa từng thử."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "At the restaurant, our servers were friendly, and the food was delicious.",
+         "vi": "Ở nhà hàng, nhân viên phục vụ thân thiện và đồ ăn rất ngon."
+        },
+        {
+         "en": "My only criticism of the place is the location.",
+         "vi": "Điều duy nhất tôi chê ở nơi này là vị trí."
+        },
+        {
+         "en": "Big Strike Lanes is situated in a large shopping centre next to a busy motorway, so the surroundings are not exactly inviting.",
+         "vi": "Big Strike Lanes nằm trong một trung tâm mua sắm lớn cạnh đường cao tốc đông đúc, nên khung cảnh xung quanh không hẳn là hấp dẫn."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "—Sophie Shaw"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 181,
+     "en": "What can customers do at Big Strike Lanes?",
+     "vi": "Khách hàng có thể làm gì tại Big Strike Lanes?",
+     "options": [
+      {
+       "en": "Purchase movies",
+       "vi": "Mua phim"
+      },
+      {
+       "en": "Eat on-site",
+       "vi": "Ăn uống tại chỗ"
+      },
+      {
+       "en": "Take bowling lessons",
+       "vi": "Học chơi bowling"
+      },
+      {
+       "en": "Reserve the site for parties",
+       "vi": "Đặt địa điểm để tổ chức tiệc"
+      }
+     ]
+    },
+    {
+     "q": 182,
+     "en": "According to the advertisement, what will happen on May 31 ?",
+     "vi": "Theo quảng cáo, điều gì sẽ diễn ra vào ngày 31 tháng 5?",
+     "options": [
+      {
+       "en": "A price reduction will end.",
+       "vi": "Một đợt giảm giá sẽ kết thúc."
+      },
+      {
+       "en": "A review will be posted online.",
+       "vi": "Một bài đánh giá sẽ được đăng lên mạng."
+      },
+      {
+       "en": "A special menu will become available.",
+       "vi": "Một thực đơn đặc biệt sẽ được phục vụ."
+      },
+      {
+       "en": "A game arcade will open.",
+       "vi": "Một khu trò chơi điện tử sẽ khai trương."
+      }
+     ]
+    },
+    {
+     "q": 183,
+     "en": "What does Ms. Shaw suggest in her review?",
+     "vi": "Cô Shaw cho thấy điều gì trong bài đánh giá của mình?",
+     "options": [
+      {
+       "en": "She has participated in virtual reality experiences before.",
+       "vi": "Cô ấy đã từng tham gia trải nghiệm thực tế ảo trước đây."
+      },
+      {
+       "en": "She prefers modern buildings to older ones.",
+       "vi": "Cô ấy thích các tòa nhà hiện đại hơn những tòa nhà cũ."
+      },
+      {
+       "en": "She regrets that an entertainment business closed.",
+       "vi": "Cô ấy tiếc vì một cơ sở giải trí đã đóng cửa."
+      },
+      {
+       "en": "She used to work in a restaurant as a server.",
+       "vi": "Cô ấy từng làm nhân viên phục vụ ở nhà hàng."
+      }
+     ]
+    },
+    {
+     "q": 184,
+     "en": "How much did Ms. Shaw pay for entertainment activities?",
+     "vi": "Cô Shaw đã trả bao nhiêu cho các hoạt động giải trí?",
+     "options": [
+      {
+       "en": "£25",
+       "vi": "25 bảng"
+      },
+      {
+       "en": "£30",
+       "vi": "30 bảng"
+      },
+      {
+       "en": "£40",
+       "vi": "40 bảng"
+      },
+      {
+       "en": "£50",
+       "vi": "50 bảng"
+      }
+     ]
+    },
+    {
+     "q": 185,
+     "en": "In the review, the word “situated” in paragraph 3, line 2, is closest in meaning to",
+     "vi": "Trong bài đánh giá, từ “situated” ở đoạn 3, dòng 2 gần nghĩa nhất với",
+     "options": [
+      {
+       "en": "established",
+       "vi": "được thành lập"
+      },
+      {
+       "en": "arranged",
+       "vi": "được sắp xếp"
+      },
+      {
+       "en": "parked",
+       "vi": "được đỗ (xe)"
+      },
+      {
+       "en": "positioned",
+       "vi": "được đặt ở vị trí"
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 181-185 refer to the following advertisement and review.",
+    "vi": "Câu 181–185 dựa vào quảng cáo và bài đánh giá sau."
+   }
+  },
+  {
+   "id": "186-190",
+   "page": 23,
+   "passages": [
+    {
+     "label": {
+      "en": "Meeting minutes",
+      "vi": "Biên bản họp"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Minutes of the Special Meeting of the Arlford City Council",
+         "vi": "Biên bản cuộc họp đặc biệt của Hội đồng thành phố Arlford"
+        },
+        {
+         "en": "14 January",
+         "vi": "Ngày 14 tháng 1"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "1. Call to Order",
+         "vi": "1. Khai mạc"
+        },
+        {
+         "en": "Mayor Tremblay called the meeting to order at 6:30 P.M.",
+         "vi": "Thị trưởng Tremblay tuyên bố khai mạc cuộc họp lúc 6:30 tối."
+        },
+        {
+         "en": "All members were present.",
+         "vi": "Tất cả thành viên đều có mặt."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "2. Vote Taken on Resolution No. 2023-167B",
+         "vi": "2. Biểu quyết Nghị quyết số 2023-167B"
+        },
+        {
+         "en": "The council approved a resolution to earmark $1.5 million for costs related to establishing Winglite Airlines service at the Arlford Regional Airport.",
+         "vi": "Hội đồng đã thông qua nghị quyết dành riêng 1,5 triệu đô la cho các chi phí liên quan đến việc đưa dịch vụ của Winglite Airlines vào hoạt động tại Sân bay Khu vực Arlford."
+        },
+        {
+         "en": "The resolution, authorising an adjustment to the Airport Operating Fund, was passed by a vote of 7–0.",
+         "vi": "Nghị quyết, cho phép điều chỉnh Quỹ Vận hành Sân bay, được thông qua với tỷ lệ phiếu 7–0."
+        },
+        {
+         "en": "Winglite Airlines and the city will bear some costs equally.",
+         "vi": "Winglite Airlines và thành phố sẽ chia đều một số chi phí."
+        },
+        {
+         "en": "Costs to be split include recruitment and training of additional security and emergency services workers.",
+         "vi": "Các chi phí được chia gồm tuyển dụng và đào tạo thêm nhân viên an ninh và dịch vụ khẩn cấp."
+        },
+        {
+         "en": "Other expenses will be covered 100 percent by the city of Arlford.",
+         "vi": "Các chi phí khác sẽ do thành phố Arlford chi trả 100 phần trăm."
+        },
+        {
+         "en": "Chief among these is the construction of another lane on Aviation Boulevard to accommodate the expected increase in airport traffic.",
+         "vi": "Lớn nhất trong số này là việc xây thêm một làn đường trên đại lộ Aviation để đáp ứng lưu lượng xe đến sân bay dự kiến sẽ tăng."
+        },
+        {
+         "en": "Work on the boulevard will start immediately so that it will be finished before the airline begins its service.",
+         "vi": "Công việc trên đại lộ sẽ bắt đầu ngay để hoàn thành trước khi hãng hàng không bắt đầu khai thác."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "3. Adjournment",
+         "vi": "3. Bế mạc"
+        },
+        {
+         "en": "The meeting was adjourned at 7:25 P.M.",
+         "vi": "Cuộc họp bế mạc lúc 7:25 tối."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Article",
+      "vi": "Bài báo"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Winglite Airlines to Begin Service from Arlford Regional Airport",
+         "vi": "Winglite Airlines sắp khai thác các chuyến bay từ Sân bay Khu vực Arlford"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "ARLFORD (18 March)—Darwin-based carrier Winglite Airlines has announced plans to begin nonstop daily flights between Arlford Regional Airport and Cranton.",
+         "vi": "ARLFORD (18 tháng 3) — Hãng hàng không Winglite Airlines có trụ sở tại Darwin đã công bố kế hoạch mở các chuyến bay thẳng hằng ngày giữa Sân bay Khu vực Arlford và Cranton."
+        },
+        {
+         "en": "Winglite Airlines is one of several recent start-ups specialising in flying to smaller markets in Australia that are not served by the main airlines.",
+         "vi": "Winglite Airlines là một trong số các hãng mới thành lập gần đây chuyên bay đến những thị trường nhỏ hơn ở Úc mà các hãng hàng không lớn không phục vụ."
+        },
+        {
+         "en": "“We look forward to providing the region's residents with affordable, convenient service to Cranton,” stated Savita Grewal, public relations director at Winglite Airlines.",
+         "vi": "“Chúng tôi mong được mang đến cho cư dân trong vùng dịch vụ bay đến Cranton thuận tiện với giá phải chăng,” Savita Grewal, giám đốc quan hệ công chúng của Winglite Airlines, phát biểu."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "According to Ms. Grewal, the airline has scheduled its inaugural flight from Arlford Regional Airport for 1 August.",
+         "vi": "Theo bà Grewal, hãng đã lên lịch chuyến bay khai trương từ Sân bay Khu vực Arlford vào ngày 1 tháng 8."
+        },
+        {
+         "en": "Initially, Winglite will offer two daily flights to Cranton.",
+         "vi": "Ban đầu, Winglite sẽ có hai chuyến bay mỗi ngày đến Cranton."
+        },
+        {
+         "en": "Additional destinations are being considered for the future, including Eider Bay and West Linport.",
+         "vi": "Các điểm đến khác đang được cân nhắc cho tương lai, gồm Eider Bay và West Linport."
+        },
+        {
+         "en": "A decision regarding added routes is expected by 31 December.",
+         "vi": "Quyết định về các đường bay bổ sung dự kiến sẽ có trước ngày 31 tháng 12."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "E-mail"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "To: oliverp01@roommateroundup.com"
+        },
+        {
+         "en": "From: sgirard@emailcloud.com"
+        },
+        {
+         "en": "Date: 15 July",
+         "vi": "Ngày: 15 tháng 7"
+        },
+        {
+         "en": "Subject: Room in downtown Arlford",
+         "vi": "Tiêu đề: Phòng ở trung tâm Arlford"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Hello, Oliver,",
+         "vi": "Chào Oliver,"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "I am interested in sharing the apartment you listed on the Roommate Roundup Web site.",
+         "vi": "Tôi muốn ở chung căn hộ anh đăng trên trang web Roommate Roundup."
+        },
+        {
+         "en": "I'm looking for a fully furnished space with a private bathroom, and I see that yours has all that plus the bonus of reserved parking.",
+         "vi": "Tôi đang tìm chỗ ở đầy đủ nội thất có phòng tắm riêng, và tôi thấy căn hộ của anh có đủ những thứ đó, lại thêm chỗ đỗ xe dành riêng."
+        },
+        {
+         "en": "At $850, including utilities, the monthly rent is just within my budget.",
+         "vi": "Với giá 850 đô la đã gồm điện nước, tiền thuê hằng tháng vừa đúng trong ngân sách của tôi."
+        },
+        {
+         "en": "I agree to give you the required security deposit of one month's rent in advance.",
+         "vi": "Tôi đồng ý đưa trước cho anh khoản tiền đặt cọc bắt buộc bằng một tháng tiền thuê."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "I am quiet, easygoing, and reasonably neat.",
+         "vi": "Tôi là người trầm tính, dễ chịu và khá gọn gàng."
+        },
+        {
+         "en": "I work as a flight attendant with Winglite Airlines.",
+         "vi": "Tôi là tiếp viên hàng không của Winglite Airlines."
+        },
+        {
+         "en": "I have been assigned to the airline's new route out of Arlford that begins next month.",
+         "vi": "Tôi được phân công vào đường bay mới của hãng xuất phát từ Arlford, bắt đầu vào tháng sau."
+        },
+        {
+         "en": "I will be in Arlford only half the time and will stay in a hotel near my destination airport for the rest of the week.",
+         "vi": "Tôi sẽ chỉ ở Arlford một nửa thời gian, phần còn lại của tuần tôi sẽ ở khách sạn gần sân bay điểm đến."
+        },
+        {
+         "en": "That means you would have the apartment to yourself much of the time.",
+         "vi": "Như vậy phần lớn thời gian anh sẽ được dùng căn hộ một mình."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "I'm currently in Eider Bay but will be back next week.",
+         "vi": "Hiện tôi đang ở Eider Bay nhưng tuần sau sẽ về."
+        },
+        {
+         "en": "Could we set a time when I can meet you and look at the apartment?",
+         "vi": "Chúng ta có thể hẹn một buổi để tôi gặp anh và xem căn hộ không?"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Many thanks,",
+         "vi": "Cảm ơn anh nhiều,"
+        },
+        {
+         "en": "Stuart Girard"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 186,
+     "en": "For what activity will Winglite Airlines and the city of Arlford share expenses?",
+     "vi": "Winglite Airlines và thành phố Arlford sẽ chia sẻ chi phí cho hoạt động nào?",
+     "options": [
+      {
+       "en": "Extending a runway",
+       "vi": "Kéo dài đường băng"
+      },
+      {
+       "en": "Collecting data about airport usage",
+       "vi": "Thu thập dữ liệu về việc sử dụng sân bay"
+      },
+      {
+       "en": "Improving roads near the airport",
+       "vi": "Cải thiện đường sá gần sân bay"
+      },
+      {
+       "en": "Paying for more security personnel",
+       "vi": "Chi trả cho việc có thêm nhân viên an ninh"
+      }
+     ]
+    },
+    {
+     "q": 187,
+     "en": "What does the article indicate about Winglite Airlines?",
+     "vi": "Bài báo cho biết điều gì về Winglite Airlines?",
+     "options": [
+      {
+       "en": "It is headed by Ms. Grewal.",
+       "vi": "Hãng do bà Grewal đứng đầu."
+      },
+      {
+       "en": "It flies to less popular airports.",
+       "vi": "Hãng bay đến những sân bay ít phổ biến hơn."
+      },
+      {
+       "en": "It has been in operation for many decades.",
+       "vi": "Hãng đã hoạt động nhiều thập kỷ."
+      },
+      {
+       "en": "It currently offers flights from Arlford to several destinations.",
+       "vi": "Hãng hiện có các chuyến bay từ Arlford đến nhiều điểm đến."
+      }
+     ]
+    },
+    {
+     "q": 188,
+     "en": "When should the Aviation Boulevard project be completed?",
+     "vi": "Dự án đại lộ Aviation phải hoàn thành khi nào?",
+     "options": [
+      {
+       "en": "By January 14",
+       "vi": "Trước ngày 14 tháng 1"
+      },
+      {
+       "en": "By March 18",
+       "vi": "Trước ngày 18 tháng 3"
+      },
+      {
+       "en": "By August 1",
+       "vi": "Trước ngày 1 tháng 8"
+      },
+      {
+       "en": "By December 31",
+       "vi": "Trước ngày 31 tháng 12"
+      }
+     ]
+    },
+    {
+     "q": 189,
+     "en": "According to the e-mail, what will Mr. Girard do if he moves into the apartment?",
+     "vi": "Theo e-mail, anh Girard sẽ làm gì nếu chuyển vào căn hộ?",
+     "options": [
+      {
+       "en": "Park his car on the street",
+       "vi": "Đỗ xe trên đường"
+      },
+      {
+       "en": "Provide his own furniture",
+       "vi": "Tự mang nội thất đến"
+      },
+      {
+       "en": "Pay a deposit of $850",
+       "vi": "Trả tiền đặt cọc 850 đô la"
+      },
+      {
+       "en": "Share a bathroom",
+       "vi": "Dùng chung phòng tắm"
+      }
+     ]
+    },
+    {
+     "q": 190,
+     "en": "Where will Mr. Girard usually stay when he is not in Arlford?",
+     "vi": "Anh Girard thường sẽ ở đâu khi không ở Arlford?",
+     "options": [
+      {
+       "en": "In Darwin",
+       "vi": "Ở Darwin"
+      },
+      {
+       "en": "In Cranton",
+       "vi": "Ở Cranton"
+      },
+      {
+       "en": "In Eider Bay",
+       "vi": "Ở Eider Bay"
+      },
+      {
+       "en": "In West Linport",
+       "vi": "Ở West Linport"
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 186-190 refer to the following meeting minutes, article, and e-mail.",
+    "vi": "Câu 186–190 dựa vào biên bản họp, bài báo và e-mail sau."
+   }
+  },
+  {
+   "id": "191-195",
+   "page": 25,
+   "passages": [
+    {
+     "label": {
+      "en": "Web page 1",
+      "vi": "Trang web 1"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "https://forklifttrainingacademy.com/certification"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Forklift Operation Training and Certifications",
+         "vi": "Đào tạo và cấp chứng chỉ vận hành xe nâng"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "The Forklift Training Academy's one-day courses satisfy all requirements for certification in Canada and the United States.",
+         "vi": "Các khóa học một ngày của Forklift Training Academy đáp ứng mọi yêu cầu để được cấp chứng chỉ tại Canada và Hoa Kỳ."
+        },
+        {
+         "en": "We offer courses for first timers needing initial certification and for experienced operators needing recertification.",
+         "vi": "Chúng tôi có khóa học cho người mới cần chứng chỉ lần đầu và cho người vận hành có kinh nghiệm cần cấp lại chứng chỉ."
+        },
+        {
+         "en": "A passing score on a final examination is required for certification.",
+         "vi": "Phải đạt điểm đậu trong bài thi cuối khóa mới được cấp chứng chỉ."
+        },
+        {
+         "en": "Certification is valid for three years.",
+         "vi": "Chứng chỉ có giá trị trong ba năm."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "We have recently transitioned from in-person to online courses only, available on mobile devices, tablets, or computers.",
+         "vi": "Gần đây chúng tôi đã chuyển từ học trực tiếp sang chỉ dạy trực tuyến, có thể học trên thiết bị di động, máy tính bảng hoặc máy tính."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Visit our registration page for more information or to sign up.",
+         "vi": "Hãy vào trang đăng ký của chúng tôi để biết thêm thông tin hoặc ghi danh."
+        },
+        {
+         "en": "All reservations must be booked and paid for at least three days in advance of the selected course date.",
+         "vi": "Mọi chỗ học phải được đặt và thanh toán ít nhất ba ngày trước ngày học đã chọn."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Web page 2",
+      "vi": "Trang web 2"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "https://forklifttrainingacademy.com/registration"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Registration Form",
+         "vi": "Mẫu đăng ký"
+        },
+        {
+         "en": "Name: Philippe Durand",
+         "vi": "Tên: Philippe Durand"
+        },
+        {
+         "en": "E-mail: philippe.durand@silkmail.com"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Select your preferred course date:",
+         "vi": "Chọn ngày học bạn muốn:"
+        }
+       ]
+      },
+      {
+       "rows": [
+        {
+         "cells": [
+          {
+           "en": "• Certification—Instructor: Mr. Harris / April 4, 8:00 A.M.–4:00 P.M.",
+           "vi": "• Cấp chứng chỉ — Giảng viên: ông Harris / 4 tháng 4, 8:00 sáng–4:00 chiều"
+          },
+          {
+           "en": "☐"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "en": "• Recertification—Instructor: Ms. Gogh / April 7, 8:30 A.M.–2:30 P.M.",
+           "vi": "• Cấp lại chứng chỉ — Giảng viên: cô Gogh / 7 tháng 4, 8:30 sáng–2:30 chiều"
+          },
+          {
+           "en": "☐"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "en": "• Certification—Instructor: Ms. Baldwin / April 10, 8:00 A.M.–4:00 P.M.",
+           "vi": "• Cấp chứng chỉ — Giảng viên: cô Baldwin / 10 tháng 4, 8:00 sáng–4:00 chiều"
+          },
+          {
+           "en": "☒"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "en": "• Recertification—Instructor: Ms. Baldwin / April 14, 8:30 A.M.–2:30 P.M.",
+           "vi": "• Cấp lại chứng chỉ — Giảng viên: cô Baldwin / 14 tháng 4, 8:30 sáng–2:30 chiều"
+          },
+          {
+           "en": "☐"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "en": "• Certification—Instructor: Mr. Minors / April 21, 8:00 A.M.–4:00 P.M.",
+           "vi": "• Cấp chứng chỉ — Giảng viên: ông Minors / 21 tháng 4, 8:00 sáng–4:00 chiều"
+          },
+          {
+           "en": "☐"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Online review",
+      "vi": "Bài đánh giá trực tuyến"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Review: Forklift Training Classes",
+         "vi": "Đánh giá: Các lớp đào tạo lái xe nâng"
+        },
+        {
+         "en": "By Julie Dye",
+         "vi": "Người viết: Julie Dye"
+        },
+        {
+         "en": "May 18",
+         "vi": "Ngày 18 tháng 5"
+        },
+        {
+         "en": "★★★★☆"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "I took the forklift training class for recertification for my job at Able Industries last month.",
+         "vi": "Tháng trước tôi đã học lớp đào tạo lái xe nâng để được cấp lại chứng chỉ cho công việc của tôi tại Able Industries."
+        },
+        {
+         "en": "I was concerned about taking the course online; however, it covered all the material from the on-site training that I had for my original certification—and more.",
+         "vi": "Tôi đã lo ngại về việc học trực tuyến; tuy nhiên, khóa học bao quát toàn bộ nội dung của buổi đào tạo trực tiếp mà tôi từng học để lấy chứng chỉ ban đầu, và còn hơn thế."
+        },
+        {
+         "en": "It was also great that I did not have to travel to take the course and that I received my recertification that very same day!",
+         "vi": "Thật tuyệt là tôi không phải đi xa để học và được cấp lại chứng chỉ ngay trong ngày hôm đó!"
+        },
+        {
+         "en": "The trainer, Ms. Gogh, was excellent.",
+         "vi": "Giảng viên, cô Gogh, rất xuất sắc."
+        },
+        {
+         "en": "She answered all my questions and was attuned to the challenges that forklift operators face.",
+         "vi": "Cô ấy trả lời mọi câu hỏi của tôi và thấu hiểu những khó khăn mà người lái xe nâng gặp phải."
+        },
+        {
+         "en": "My only recommendation for the Forklift Training Academy is that they offer more variety in course days and times.",
+         "vi": "Góp ý duy nhất của tôi cho Forklift Training Academy là nên có nhiều lựa chọn hơn về ngày và giờ học."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 191,
+     "en": "What is indicated about Forklift Training Academy courses?",
+     "vi": "Điều gì được cho biết về các khóa học của Forklift Training Academy?",
+     "options": [
+      {
+       "en": "They are conducted online.",
+       "vi": "Các khóa học được dạy trực tuyến."
+      },
+      {
+       "en": "They take longer than one day.",
+       "vi": "Các khóa học kéo dài hơn một ngày."
+      },
+      {
+       "en": "They require an in-person examination.",
+       "vi": "Các khóa học yêu cầu thi trực tiếp."
+      },
+      {
+       "en": "They are difficult to pass.",
+       "vi": "Các khóa học khó đậu."
+      }
+     ]
+    },
+    {
+     "q": 192,
+     "en": "What is suggested about Mr. Durand?",
+     "vi": "Có thể suy ra điều gì về ông Durand?",
+     "options": [
+      {
+       "en": "He took his course to get a promotion.",
+       "vi": "Ông ấy học khóa này để được thăng chức."
+      },
+      {
+       "en": "He paid for his course at least three days in advance.",
+       "vi": "Ông ấy đã trả tiền khóa học trước ít nhất ba ngày."
+      },
+      {
+       "en": "His exam scores were posted online.",
+       "vi": "Điểm thi của ông ấy được đăng lên mạng."
+      },
+      {
+       "en": "His certification was about to expire.",
+       "vi": "Chứng chỉ của ông ấy sắp hết hạn."
+      }
+     ]
+    },
+    {
+     "q": 193,
+     "en": "Who taught the course on April 14 ?",
+     "vi": "Ai đã dạy khóa học ngày 14 tháng 4?",
+     "options": [
+      {
+       "en": "Mr. Harris",
+       "vi": "Ông Harris"
+      },
+      {
+       "en": "Ms. Gogh",
+       "vi": "Cô Gogh"
+      },
+      {
+       "en": "Ms. Baldwin",
+       "vi": "Cô Baldwin"
+      },
+      {
+       "en": "Mr. Minors",
+       "vi": "Ông Minors"
+      }
+     ]
+    },
+    {
+     "q": 194,
+     "en": "When did Ms. Dye take her course?",
+     "vi": "Cô Dye đã học khóa của mình khi nào?",
+     "options": [
+      {
+       "en": "On April 4",
+       "vi": "Ngày 4 tháng 4"
+      },
+      {
+       "en": "On April 7",
+       "vi": "Ngày 7 tháng 4"
+      },
+      {
+       "en": "On April 10",
+       "vi": "Ngày 10 tháng 4"
+      },
+      {
+       "en": "On April 21",
+       "vi": "Ngày 21 tháng 4"
+      }
+     ]
+    },
+    {
+     "q": 195,
+     "en": "What can be concluded about Ms. Dye?",
+     "vi": "Có thể kết luận gì về cô Dye?",
+     "options": [
+      {
+       "en": "She was unhappy with her training.",
+       "vi": "Cô ấy không hài lòng với khóa đào tạo."
+      },
+      {
+       "en": "She taught an online course.",
+       "vi": "Cô ấy đã dạy một khóa học trực tuyến."
+      },
+      {
+       "en": "She writes reviews for a living.",
+       "vi": "Cô ấy kiếm sống bằng nghề viết bài đánh giá."
+      },
+      {
+       "en": "She is an experienced forklift operator.",
+       "vi": "Cô ấy là người lái xe nâng có kinh nghiệm."
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 191-195 refer to the following Web pages and online review.",
+    "vi": "Câu 191–195 dựa vào các trang web và bài đánh giá trực tuyến sau."
+   }
+  },
+  {
+   "id": "196-200",
+   "page": 27,
+   "passages": [
+    {
+     "label": {
+      "en": "E-mail 1"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "To: Janice Bledstone <jbledstone@nickbeatsband.com>"
+        },
+        {
+         "en": "From: Michael Cheung <mcheung@stickersbeyours.com>"
+        },
+        {
+         "en": "Date: June 13",
+         "vi": "Ngày: 13 tháng 6"
+        },
+        {
+         "en": "Subject: Nick Beats promotional stickers",
+         "vi": "Tiêu đề: Nhãn dán quảng bá cho Nick Beats"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Dear Ms. Bledstone:",
+         "vi": "Kính gửi cô Bledstone:"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Congratulations on your remarkable success managing the Nick Beats band.",
+         "vi": "Chúc mừng cô đã thành công rực rỡ trong việc quản lý ban nhạc Nick Beats."
+        },
+        {
+         "en": "I have a proposal for you.",
+         "vi": "Tôi có một đề xuất dành cho cô."
+        },
+        {
+         "en": "Why not have your group's logo made into bumper stickers, roll stickers, paper stickers, or vinyl stickers?",
+         "vi": "Sao cô không cho in logo của nhóm thành nhãn dán cản xe, nhãn dán dạng cuộn, nhãn dán giấy hoặc nhãn dán vinyl?"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Stickers, or decals, are a great way to promote your band.",
+         "vi": "Nhãn dán, hay đề can, là cách tuyệt vời để quảng bá ban nhạc của cô."
+        },
+        {
+         "en": "They are a very affordable product that you can sell to your audiences.",
+         "vi": "Đây là sản phẩm có giá rất phải chăng mà cô có thể bán cho khán giả."
+        },
+        {
+         "en": "You could also give them away after a show.",
+         "vi": "Cô cũng có thể tặng chúng sau buổi diễn."
+        },
+        {
+         "en": "Whether you want to use stickers as giveaways or to make extra cash, Stickers Be Yours has you covered.",
+         "vi": "Dù cô muốn dùng nhãn dán làm quà tặng hay để kiếm thêm tiền, Stickers Be Yours đều đáp ứng được."
+        },
+        {
+         "en": "Our stickers are waterproof and resist fading.",
+         "vi": "Nhãn dán của chúng tôi chống nước và khó phai màu."
+        },
+        {
+         "en": "They last a long time and will adhere to any surface.",
+         "vi": "Chúng bền lâu và dính được trên mọi bề mặt."
+        },
+        {
+         "en": "You can choose from hundreds of templates or upload your own artwork.",
+         "vi": "Cô có thể chọn từ hàng trăm mẫu có sẵn hoặc tải lên hình ảnh của riêng mình."
+        },
+        {
+         "en": "For more information, please call me at 863-555-0128 or visit our Web site at stickersbeyours.com.",
+         "vi": "Để biết thêm thông tin, vui lòng gọi cho tôi theo số 863-555-0128 hoặc truy cập trang web của chúng tôi tại stickersbeyours.com."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "By the way, I am a personal fan of Matt Grimm.",
+         "vi": "Nhân tiện, bản thân tôi là người hâm mộ Matt Grimm."
+        },
+        {
+         "en": "In fact, I play in a band myself, and I try to model my style of playing after his.",
+         "vi": "Thật ra, chính tôi cũng chơi trong một ban nhạc, và tôi cố gắng học theo phong cách chơi của anh ấy."
+        },
+        {
+         "en": "Please send him my regards, whether or not we do business together.",
+         "vi": "Xin cô chuyển lời hỏi thăm của tôi đến anh ấy, dù chúng ta có hợp tác với nhau hay không."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Sincerely,",
+         "vi": "Trân trọng,"
+        },
+        {
+         "en": "Michael Cheung"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "Chart",
+      "vi": "Bảng"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "Nick Beats Vinyl Stickers",
+         "vi": "Nhãn dán vinyl Nick Beats"
+        }
+       ]
+      },
+      {
+       "rows": [
+        {
+         "cells": [
+          {
+           "en": "Item Number",
+           "vi": "Mã hàng"
+          },
+          {
+           "en": "Sticker Name",
+           "vi": "Tên nhãn dán"
+          },
+          {
+           "en": "Description",
+           "vi": "Mô tả"
+          },
+          {
+           "en": "Retail Price",
+           "vi": "Giá bán lẻ"
+          }
+         ],
+         "header": true
+        },
+        {
+         "cells": [
+          {
+           "en": "1022"
+          },
+          {
+           "en": "Signed Drum Set",
+           "vi": "Bộ trống có chữ ký"
+          },
+          {
+           "en": "Matt Grimm's drum set and signature",
+           "vi": "Bộ trống và chữ ký của Matt Grimm"
+          },
+          {
+           "en": "$1.99",
+           "vi": "1,99 đô la"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "en": "1028"
+          },
+          {
+           "en": "Portrait Shots",
+           "vi": "Ảnh chân dung"
+          },
+          {
+           "en": "Collage showing all five musicians",
+           "vi": "Ảnh ghép có cả năm nhạc công"
+          },
+          {
+           "en": "$2.25",
+           "vi": "2,25 đô la"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "en": "1035"
+          },
+          {
+           "en": "Tour Bus",
+           "vi": "Xe buýt lưu diễn"
+          },
+          {
+           "en": "The group's famous striped bus",
+           "vi": "Chiếc xe buýt kẻ sọc nổi tiếng của nhóm"
+          },
+          {
+           "en": "$2.99",
+           "vi": "2,99 đô la"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "en": "1042"
+          },
+          {
+           "en": "Album Cover",
+           "vi": "Bìa album"
+          },
+          {
+           "en": "Cover art from Laurel in Love",
+           "vi": "Hình bìa của album Laurel in Love"
+          },
+          {
+           "en": "$3.45",
+           "vi": "3,45 đô la"
+          }
+         ]
+        },
+        {
+         "cells": [
+          {
+           "en": "1056"
+          },
+          {
+           "en": "Nick Beats Band",
+           "vi": "Ban nhạc Nick Beats"
+          },
+          {
+           "en": "The group's logo and name in flaming colors",
+           "vi": "Logo và tên nhóm với màu sắc rực lửa"
+          },
+          {
+           "en": "$4.99",
+           "vi": "4,99 đô la"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": {
+      "en": "E-mail 2"
+     },
+     "blocks": [
+      {
+       "lines": [
+        {
+         "en": "To: Michael Cheung <mcheung@stickersbeyours.com>"
+        },
+        {
+         "en": "From: Janice Bledstone <jbledstone@nickbeatsband.com>"
+        },
+        {
+         "en": "Date: August 4",
+         "vi": "Ngày: 4 tháng 8"
+        },
+        {
+         "en": "Subject: Reorder",
+         "vi": "Tiêu đề: Đặt hàng thêm"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Dear Mr. Cheung,",
+         "vi": "Kính gửi anh Cheung,"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Thank you again for the outstanding work you did for Nick Beats.",
+         "vi": "Một lần nữa cảm ơn anh vì công việc xuất sắc anh đã làm cho Nick Beats."
+        },
+        {
+         "en": "Matt Grimm and the other band members love the stickers, which are selling very well.",
+         "vi": "Matt Grimm và các thành viên khác trong ban nhạc rất thích những nhãn dán này, và chúng đang bán rất chạy."
+        },
+        {
+         "en": "They received the most comments on the group collage.",
+         "vi": "Họ nhận được nhiều lời nhận xét nhất về ảnh ghép cả nhóm."
+        },
+        {
+         "en": "It really came out beautifully, and we appreciate your help with it.",
+         "vi": "Nhãn dán đó thật sự rất đẹp, và chúng tôi cảm kích sự giúp đỡ của anh trong việc thực hiện nó."
+        },
+        {
+         "en": "Lorraine Farina, who did the original photography, thinks you could have a second career in graphic art!",
+         "vi": "Lorraine Farina, người chụp những bức ảnh gốc, nghĩ rằng anh có thể có thêm nghề thứ hai là đồ họa!"
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "We still have plenty of them left from our first order, but I do need 500 more of item 1056.",
+         "vi": "Chúng tôi vẫn còn nhiều nhãn dán đó từ đơn hàng đầu tiên, nhưng tôi cần thêm 500 chiếc mã hàng 1056."
+        }
+       ]
+      },
+      {
+       "lines": [
+        {
+         "en": "Gratefully,",
+         "vi": "Chân thành cảm ơn,"
+        },
+        {
+         "en": "Janice Bledstone"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "questions": [
+    {
+     "q": 196,
+     "en": "What is suggested in the first e-mail about products made by Stickers Be Yours?",
+     "vi": "E-mail thứ nhất cho thấy điều gì về sản phẩm của Stickers Be Yours?",
+     "options": [
+      {
+       "en": "They appeal mainly to children.",
+       "vi": "Chúng chủ yếu thu hút trẻ em."
+      },
+      {
+       "en": "They cannot be used on surfaces made of brick or concrete.",
+       "vi": "Chúng không dùng được trên bề mặt gạch hoặc bê tông."
+      },
+      {
+       "en": "They are intended solely for advertising purposes.",
+       "vi": "Chúng chỉ dành cho mục đích quảng cáo."
+      },
+      {
+       "en": "They remain sticky even in wet weather.",
+       "vi": "Chúng vẫn dính ngay cả khi thời tiết ẩm ướt."
+      }
+     ]
+    },
+    {
+     "q": 197,
+     "en": "What is most likely true about Mr. Cheung?",
+     "vi": "Điều gì có thể đúng về anh Cheung?",
+     "options": [
+      {
+       "en": "He plays the drums.",
+       "vi": "Anh ấy chơi trống."
+      },
+      {
+       "en": "He manages a band.",
+       "vi": "Anh ấy quản lý một ban nhạc."
+      },
+      {
+       "en": "He and Mr. Grimm attended the same school.",
+       "vi": "Anh ấy và anh Grimm học cùng trường."
+      },
+      {
+       "en": "He met Ms. Bledstone at a Nick Beats performance.",
+       "vi": "Anh ấy gặp cô Bledstone tại một buổi diễn của Nick Beats."
+      }
+     ]
+    },
+    {
+     "q": 198,
+     "en": "How much does a sticker that features a vehicle cost?",
+     "vi": "Nhãn dán có hình xe giá bao nhiêu?",
+     "options": [
+      {
+       "en": "$2.25",
+       "vi": "2,25 đô la"
+      },
+      {
+       "en": "$2.99",
+       "vi": "2,99 đô la"
+      },
+      {
+       "en": "$3.45",
+       "vi": "3,45 đô la"
+      },
+      {
+       "en": "$4.99",
+       "vi": "4,99 đô la"
+      }
+     ]
+    },
+    {
+     "q": 199,
+     "en": "What can be concluded about Nick Beats' most popular sticker?",
+     "vi": "Có thể kết luận gì về nhãn dán được yêu thích nhất của Nick Beats?",
+     "options": [
+      {
+       "en": "It is given out for free to the audience at Nick Beats concerts.",
+       "vi": "Nó được phát miễn phí cho khán giả tại các buổi hòa nhạc của Nick Beats."
+      },
+      {
+       "en": "It will be changed to make Mr. Grimm's portrait bigger.",
+       "vi": "Nó sẽ được sửa để ảnh chân dung của anh Grimm to hơn."
+      },
+      {
+       "en": "It was designed with the help of Mr. Cheung.",
+       "vi": "Nó được thiết kế với sự giúp đỡ của anh Cheung."
+      },
+      {
+       "en": "It features Ms. Farina's signature.",
+       "vi": "Nó có chữ ký của cô Farina."
+      }
+     ]
+    },
+    {
+     "q": 200,
+     "en": "What is indicated about the sticker ordered by Ms. Bledstone?",
+     "vi": "Điều gì được cho biết về nhãn dán mà cô Bledstone đặt?",
+     "options": [
+      {
+       "en": "It is smaller than the other stickers.",
+       "vi": "Nó nhỏ hơn các nhãn dán khác."
+      },
+      {
+       "en": "It was based on an album cover.",
+       "vi": "Nó dựa trên một bìa album."
+      },
+      {
+       "en": "It has been reordered before.",
+       "vi": "Nó đã từng được đặt thêm trước đây."
+      },
+      {
+       "en": "It is the most expensive sticker sold.",
+       "vi": "Nó là nhãn dán đắt nhất được bán."
+      }
+     ]
+    }
+   ],
+   "intro": {
+    "en": "Questions 196-200 refer to the following e-mails and chart.",
+    "vi": "Câu 196–200 dựa vào các e-mail và bảng sau."
+   }
+  }
+ ]
+}
