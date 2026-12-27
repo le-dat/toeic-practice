@@ -5,16 +5,16 @@ import {
     parseImportedProgress,
     getSavedTheme,
     setSavedTheme
-} from './storage.js?v=20261213e';
-import { AudioPlayer } from './audio-player.js?v=20261213e';
+} from './storage.js?v=20261227a';
+import { AudioPlayer } from './audio-player.js?v=20261227a';
 import {
     renderPracticeQuestionCard,
     renderReadingJsonSplit,
     updateAudioControlsUI
-} from './renderer-practice.js?v=20261213e';
-import { EtsRcController } from './renderer-ets-rc.js?v=20261213e';
-import { EtsLcController } from './renderer-ets-lc.js?v=20261213e';
-import { EtsFullController } from './renderer-ets-full.js?v=20261213e';
+} from './renderer-practice.js?v=20261227a';
+import { EtsRcController } from './renderer-ets-rc.js?v=20261227a';
+import { EtsLcController } from './renderer-ets-lc.js?v=20261227a';
+import { EtsFullController } from './renderer-ets-full.js?v=20261227a';
 
 let store = loadStore();
 let manifest = null;
@@ -683,8 +683,9 @@ function bindEvents() {
             return;
         }
         if (state.mode === 'ets-lc') {
-            if (e.key === 'ArrowRight' || e.key === ']') etsLc.setPage((etsLc.docTab === 'transcript' ? etsLc.currentTranscriptPage : etsLc.currentPage) + 1);
-            else if (e.key === 'ArrowLeft' || e.key === '[') etsLc.setPage((etsLc.docTab === 'transcript' ? etsLc.currentTranscriptPage : etsLc.currentPage) - 1);
+            const cur = etsLc.getCurrentPage();
+            if (e.key === 'ArrowRight' || e.key === ']') etsLc.setPage(cur + 1);
+            else if (e.key === 'ArrowLeft' || e.key === '[') etsLc.setPage(cur - 1);
             return;
         }
         if (state.mode === 'ets-full') {

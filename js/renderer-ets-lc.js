@@ -8,7 +8,14 @@ import {
     bindCompactAudioDeck,
     renderQuickFillMarkup,
     bindQuickFillEvents
-} from './ets-shared.js?v=20261213e';
+} from './ets-shared.js?v=20261227a';
+import {
+    loadLcTest,
+    estimateTranscriptPage,
+    renderTranscriptTabButton,
+    renderTranscriptPartPills,
+    renderTranscriptText
+} from './lc-transcript.js?v=20261227a';
 
 const LETTERS_4 = ['A', 'B', 'C', 'D'];
 const LETTERS_3 = ['A', 'B', 'C'];
@@ -62,6 +69,27 @@ export class EtsLcController {
         return this.store.etsLc[testId];
     }
 
+    canViewTranscript() {
+        const prog = this.getProgress();
+        return prog.mode === 'practice' || prog.submitted;
+    }
+
+    isTranscriptView() {
+        return this.docTab === 'transcript' && this.canViewTranscript();
+    }
+
+    isAnswerRevealed(qNum) {
+        const prog = this.getProgress();
+        return prog.submitted || (prog.mode === 'practice' && Boolean(prog.answers[String(qNum)]));
+    }
+
+    /** Page shown in the doc pane; the EN/VI transcript has one page per track. */
+    getCurrentPage() {
+        if (!this.isTranscriptView()) return this.currentPage;
+        const test = this.loadedTests.get(this.activeTestId);
+        return test?.transcript ? this.currentTrackIdx + 1 : this.currentTranscriptPage;
+    }
+
     async loadTest(testId) {
         this.stopAllAudioAndTimers();
         this.activeTestId = testId;
@@ -69,16 +97,14 @@ export class EtsLcController {
         if (!this.loadedTests.has(testId)) {
             const meta = this.manifestTests.find(t => t.id === testId);
             if (!meta) throw new Error(`Không tìm thấy đề Listening ${testId}`);
-            const resp = await fetch(meta.path);
-            if (!resp.ok) throw new Error(`Không tải được ${meta.path}`);
-            this.loadedTests.set(testId, await resp.json());
+            this.loadedTests.set(testId, await loadLcTest(meta));
         }
 
         const test = this.loadedTests.get(testId);
         const prog = this.getProgress(testId);
         this.currentPage = prog.lastPage || 1;
         this.currentTrackIdx = prog.lastTrackIdx || 0;
-        this.currentTranscriptPage = 1;
+        this.currentTranscriptPage = estimateTranscriptPage(test.tracks[this.currentTrackIdx], test.transcriptPages.length);
         this.docTab = 'question';
         this.omrFilter = 'all';
         this.quickQ = test?.tracks?.[this.currentTrackIdx]?.questions?.[0] || 1;
@@ -137,7 +163,12 @@ export class EtsLcController {
     setPage(pageNum) {
         const test = this.loadedTests.get(this.activeTestId);
         if (!test) return;
-        if (this.docTab === 'transcript') {
+        if (this.isTranscriptView()) {
+            if (test.transcript) {
+                const audio = document.getElementById('ets-lc-audio');
+                this.selectTrack(pageNum - 1, Boolean(audio && !audio.paused));
+                return;
+            }
             this.currentTranscriptPage = Math.max(1, Math.min(test.transcriptPages.length, pageNum));
         } else {
             this.currentPage = Math.max(1, Math.min(test.pages.length, pageNum));
@@ -150,8 +181,10 @@ export class EtsLcController {
     }
 
     prefetchAdjacentPages(test) {
-        const list = this.docTab === 'transcript' ? test.transcriptPages : test.pages;
-        const cur = this.docTab === 'transcript' ? this.currentTranscriptPage : this.currentPage;
+        const isTr = this.isTranscriptView();
+        if (isTr && test.transcript) return;
+        const list = isTr ? test.transcriptPages : test.pages;
+        const cur = this.getCurrentPage();
         [cur + 1, cur - 1].forEach(p => {
             if (p >= 1 && p <= list.length) {
                 const img = new Image();
@@ -160,22 +193,26 @@ export class EtsLcController {
         });
     }
 
+    syncDocToTrack(test, idx) {
+        const track = test.tracks[idx];
+        const prog = this.getProgress();
+        this.currentTrackIdx = idx;
+        this.currentPage = track.page;
+        this.currentTranscriptPage = estimateTranscriptPage(track, test.transcriptPages.length);
+        prog.lastTrackIdx = idx;
+        prog.lastPage = track.page;
+        this.saveStore(this.store);
+    }
+
     selectTrack(idx, autoPlay = false) {
         const test = this.loadedTests.get(this.activeTestId);
         if (!test || idx < 0 || idx >= test.tracks.length) return;
 
-        this.currentTrackIdx = idx;
         const track = test.tracks[idx];
-        const prog = this.getProgress();
-        prog.lastTrackIdx = idx;
         if (track.questions?.length && !track.questions.includes(this.quickQ)) {
             this.quickQ = track.questions[0];
         }
-        if (this.docTab === 'question') {
-            this.currentPage = track.page;
-            prog.lastPage = track.page;
-        }
-        this.saveStore(this.store);
+        this.syncDocToTrack(test, idx);
 
         this.updateAudioBar(test, autoPlay);
         this.renderPageImageOnly();
@@ -214,6 +251,12 @@ export class EtsLcController {
         this.saveStore(this.store);
         this.renderOmrOnly();
         this.renderQuickFillOnly();
+        if (this.isTranscriptView()) {
+            const stage = document.getElementById('ets-lc-doc-stage');
+            const { scrollTop } = stage;
+            this.renderPageImageOnly();
+            stage.scrollTop = scrollTop;
+        }
     }
 
     submitTest() {
@@ -238,7 +281,9 @@ export class EtsLcController {
         prog.elapsedSeconds = 0;
         prog.lastPage = 1;
         prog.lastTrackIdx = 0;
+        this.docTab = 'question';
         this.currentPage = 1;
+        this.currentTranscriptPage = 1;
         this.currentTrackIdx = 0;
         this.quickQ = 1;
         this.lastQuickFeedback = null;
@@ -383,7 +428,7 @@ export class EtsLcController {
                         <i class="fa-solid fa-play"></i> <span>Phát</span>
                     </button>
                     <button id="ets-lc-mob-doc" class="flex-1 h-10 rounded-xl text-xs font-bold border transition-all flex items-center justify-center gap-1 ${this.mobileTab === 'doc' ? 'bg-slate-900 dark:bg-slate-100 border-slate-900 dark:border-slate-100 text-white dark:text-slate-900' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'}">
-                        <i class="fa-regular fa-file-image"></i> <span>${this.docTab === 'transcript' ? `Script (${this.currentTranscriptPage})` : `Đề (${this.currentPage}/12)`}</span>
+                        <i class="fa-regular fa-file-image"></i> <span>${this.isTranscriptView() ? 'Script' : 'Đề'} (${this.getCurrentPage()})</span>
                     </button>
                     <button id="ets-lc-mob-omr" class="flex-1 h-10 rounded-xl text-xs font-bold border transition-all flex items-center justify-center gap-1 ${this.mobileTab === 'omr' ? 'bg-slate-900 dark:bg-slate-100 border-slate-900 dark:border-slate-100 text-white dark:text-slate-900' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'}">
                         <i class="fa-solid fa-list-check"></i> <span>OMR (${stats.answeredCount}/100)</span>
@@ -409,6 +454,7 @@ export class EtsLcController {
         document.getElementById('ets-lc-mode-test')?.addEventListener('click', () => {
             if (prog.mode === 'test') return;
             prog.mode = 'test';
+            if (!prog.submitted) this.docTab = 'question';
             this.lastQuickFeedback = null;
             this.saveStore(this.store);
             if (!prog.submitted) {
@@ -450,7 +496,7 @@ export class EtsLcController {
             if (!audio) return;
             if (audio.paused) {
                 const track = test.tracks[this.currentTrackIdx];
-                if (track && this.docTab === 'question' && this.currentPage !== track.page) {
+                if (track && !this.isTranscriptView() && this.currentPage !== track.page) {
                     this.setPage(track.page);
                 }
                 audio.play().catch(() => {});
@@ -532,9 +578,10 @@ export class EtsLcController {
         const stage = document.getElementById('ets-lc-doc-stage');
         if (!test || !toolbar || !stage) return;
 
-        const isTr = this.docTab === 'transcript';
-        const list = isTr ? test.transcriptPages : test.pages;
-        const curPage = isTr ? this.currentTranscriptPage : this.currentPage;
+        const isTr = this.isTranscriptView();
+        const isText = isTr && Boolean(test.transcript);
+        const list = isText ? test.tracks : (isTr ? test.transcriptPages : test.pages);
+        const curPage = this.getCurrentPage();
 
         const mobDocBtn = document.getElementById('ets-lc-mob-doc');
         if (mobDocBtn) {
@@ -554,11 +601,11 @@ export class EtsLcController {
 
             <div class="flex items-center gap-1">
                 <button id="ets-lc-doc-q" class="px-2.5 py-1 rounded-lg text-[11px] font-bold ${!isTr ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">Đề thi</button>
-                <button id="ets-lc-doc-tr" class="px-2.5 py-1 rounded-lg text-[11px] font-bold ${isTr ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">Transcript</button>
+                ${renderTranscriptTabButton({ id: 'ets-lc-doc-tr', active: isTr, locked: !this.canViewTranscript() })}
             </div>
 
             <div class="flex items-center gap-1">
-                ${isTr ? `
+                ${isText ? renderTranscriptPartPills(test.tracks, this.currentTrackIdx, 'data-lc-jump') : isTr ? `
                     <button data-lc-jump="1" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage <= 2 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">P1</button>
                     <button data-lc-jump="3" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage >= 3 && curPage <= 7 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">P2</button>
                     <button data-lc-jump="8" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage >= 8 && curPage <= 19 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">P3</button>
@@ -572,27 +619,36 @@ export class EtsLcController {
             </div>
 
             <div class="flex items-center gap-1">
-                ${renderZoomButtons(this.zoomPercent, 'data-lc-zoom')}
+                ${isText ? '' : renderZoomButtons(this.zoomPercent, 'data-lc-zoom')}
             </div>
         `;
 
-        const imgSrc = list[curPage - 1];
-        const widthCls = this.zoomPercent === 100 ? 'w-full max-w-[780px]' : 'max-w-none';
-        const inlineStyle = this.zoomPercent === 100 ? '' : `style="width: ${this.zoomPercent}%"`;
-        stage.innerHTML = `<img src="${imgSrc}" alt="${test.title} ${isTr ? 'transcript' : 'trang'} ${curPage}" class="${widthCls} h-auto rounded-lg shadow-md bg-white" ${inlineStyle}>`;
+        if (isText) {
+            const track = test.tracks[this.currentTrackIdx];
+            stage.innerHTML = renderTranscriptText({
+                track,
+                segment: test.transcript[track.id],
+                answers: this.getProgress().answers,
+                correctAnswers: test.answers,
+                isRevealed: (q) => this.isAnswerRevealed(q)
+            });
+        } else {
+            const widthCls = this.zoomPercent === 100 ? 'w-full max-w-[780px]' : 'max-w-none';
+            const inlineStyle = this.zoomPercent === 100 ? '' : `style="width: ${this.zoomPercent}%"`;
+            stage.innerHTML = `<img src="${list[curPage - 1]}" alt="${test.title} ${isTr ? 'transcript' : 'trang'} ${curPage}" class="${widthCls} h-auto rounded-lg shadow-md bg-white" ${inlineStyle}>`;
+        }
         stage.scrollTop = 0;
 
+        const isTextView = () => this.isTranscriptView() && Boolean(this.loadedTests.get(this.activeTestId).transcript);
         bindDocStageGestures({
             stageEl: stage,
-            getZoom: () => this.zoomPercent,
+            getZoom: () => (isTextView() ? 100 : this.zoomPercent),
             onSetZoom: (z) => {
+                if (isTextView()) return;
                 this.zoomPercent = z;
                 this.renderPageImageOnly();
             },
-            onStepPage: (delta) => {
-                const cur = this.docTab === 'transcript' ? this.currentTranscriptPage : this.currentPage;
-                this.setPage(cur + delta);
-            }
+            onStepPage: (delta) => this.setPage(this.getCurrentPage() + delta)
         });
 
         document.getElementById('ets-lc-prev-page')?.addEventListener('click', () => this.setPage(curPage - 1));
@@ -756,14 +812,8 @@ export class EtsLcController {
 
                 this.quickQ = qNum;
                 if (isMobileViewport() && this.mobileTab !== 'doc') {
-                    const track = test.tracks[tIdx];
-                    this.currentTrackIdx = tIdx;
                     this.mobileTab = 'doc';
-                    this.docTab = 'question';
-                    this.currentPage = track.page;
-                    prog.lastTrackIdx = tIdx;
-                    prog.lastPage = track.page;
-                    this.saveStore(this.store);
+                    this.syncDocToTrack(test, tIdx);
                     this.render();
                     this.updateAudioBar(test, true);
                 } else {

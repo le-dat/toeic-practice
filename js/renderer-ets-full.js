@@ -9,7 +9,14 @@ import {
     bindCompactAudioDeck,
     renderQuickFillMarkup,
     bindQuickFillEvents
-} from './ets-shared.js?v=20261213e';
+} from './ets-shared.js?v=20261227a';
+import {
+    loadLcTest,
+    estimateTranscriptPage,
+    renderTranscriptTabButton,
+    renderTranscriptPartPills,
+    renderTranscriptText
+} from './lc-transcript.js?v=20261227a';
 
 const LETTERS_4 = ['A', 'B', 'C', 'D'];
 const LETTERS_3 = ['A', 'B', 'C'];
@@ -78,9 +85,16 @@ export class EtsFullController {
         return this.store.etsFull[key];
     }
 
+    isTranscriptView() {
+        return this.section === 'lc' && this.lcDocTab === 'transcript' && this.getProgress().submitted;
+    }
+
+    /** Page shown in the doc pane; the EN/VI transcript has one page per track. */
     getCurrentPage() {
         if (this.section === 'rc') return this.rcPage;
-        return this.lcDocTab === 'transcript' ? this.lcTranscriptPage : this.lcPage;
+        if (!this.isTranscriptView()) return this.lcPage;
+        const pair = this.loadedPairs.get(this.activeTestNum);
+        return pair?.lc.transcript ? this.currentTrackIdx + 1 : this.lcTranscriptPage;
     }
 
     async loadTest(testNum = this.activeTestNum) {
@@ -91,12 +105,9 @@ export class EtsFullController {
             const lcMeta = this.lcTests.find(t => t.testNumber === this.activeTestNum);
             const rcMeta = this.rcTests.find(t => t.testNumber === this.activeTestNum);
             if (!lcMeta || !rcMeta) throw new Error(`Không tìm thấy Full Test ${this.activeTestNum}`);
-            const [lcRes, rcRes] = await Promise.all([fetch(lcMeta.path), fetch(rcMeta.path)]);
-            if (!lcRes.ok || !rcRes.ok) throw new Error(`Không tải được dữ liệu Full Test ${this.activeTestNum}`);
-            this.loadedPairs.set(this.activeTestNum, {
-                lc: await lcRes.json(),
-                rc: await rcRes.json()
-            });
+            const [lc, rcRes] = await Promise.all([loadLcTest(lcMeta), fetch(rcMeta.path)]);
+            if (!rcRes.ok) throw new Error(`Không tải được dữ liệu Full Test ${this.activeTestNum}`);
+            this.loadedPairs.set(this.activeTestNum, { lc, rc: await rcRes.json() });
         }
 
         const prog = this.getProgress();
@@ -179,7 +190,12 @@ export class EtsFullController {
         const pair = this.loadedPairs.get(this.activeTestNum);
         if (!pair) return;
         if (this.section === 'lc') {
-            if (this.lcDocTab === 'transcript') {
+            if (this.isTranscriptView()) {
+                if (pair.lc.transcript) {
+                    const audio = document.getElementById('ets-full-audio');
+                    this.selectTrack(pageNum - 1, Boolean(audio && !audio.paused));
+                    return;
+                }
                 this.lcTranscriptPage = Math.max(1, Math.min(pair.lc.transcriptPages.length, pageNum));
             } else {
                 this.lcPage = Math.max(1, Math.min(pair.lc.pages.length, pageNum));
@@ -190,17 +206,21 @@ export class EtsFullController {
         this.renderPageImageOnly();
     }
 
+    syncDocToTrack(lcTest, idx) {
+        const track = lcTest.tracks[idx];
+        this.currentTrackIdx = idx;
+        this.lcPage = track.page;
+        this.lcTranscriptPage = estimateTranscriptPage(track, lcTest.transcriptPages.length);
+    }
+
     selectTrack(idx, autoPlay = false) {
         const pair = this.loadedPairs.get(this.activeTestNum);
         if (!pair || idx < 0 || idx >= pair.lc.tracks.length) return;
-        this.currentTrackIdx = idx;
         const track = pair.lc.tracks[idx];
         if (track.questions?.length && !track.questions.includes(this.quickQ)) {
             this.quickQ = track.questions[0];
         }
-        if (this.lcDocTab === 'question') {
-            this.lcPage = track.page;
-        }
+        this.syncDocToTrack(pair.lc, idx);
         if (this.section !== 'lc') {
             this.section = 'lc';
             this.render();
@@ -424,7 +444,7 @@ export class EtsFullController {
                         </button>
                     ` : ''}
                     <button id="ets-full-mob-doc" class="flex-1 h-10 rounded-xl text-xs font-bold border transition-all flex items-center justify-center gap-1 ${this.mobileTab === 'doc' ? 'bg-slate-900 dark:bg-slate-100 border-slate-900 dark:border-slate-100 text-white dark:text-slate-900' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'}">
-                        <i class="fa-regular fa-file-image"></i> <span>Đề (${this.getCurrentPage()}/${this.section === 'lc' ? (this.lcDocTab === 'transcript' ? pair.lc.transcriptPages.length : pair.lc.pages.length) : pair.rc.pages.length})</span>
+                        <i class="fa-regular fa-file-image"></i> <span>${this.isTranscriptView() ? 'Script' : 'Đề'} (${this.getCurrentPage()})</span>
                     </button>
                     <button id="ets-full-mob-omr" class="flex-1 h-10 rounded-xl text-xs font-bold border transition-all flex items-center justify-center gap-1 ${this.mobileTab === 'omr' ? 'bg-slate-900 dark:bg-slate-100 border-slate-900 dark:border-slate-100 text-white dark:text-slate-900' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'}">
                         <i class="fa-solid fa-list-check"></i> <span>OMR (${stats.answeredCount}/200)</span>
@@ -472,7 +492,7 @@ export class EtsFullController {
             if (!audio) return;
             if (audio.paused) {
                 const track = pair.lc.tracks[this.currentTrackIdx];
-                if (track && this.lcDocTab === 'question' && this.lcPage !== track.page) this.setPage(track.page);
+                if (track && !this.isTranscriptView() && this.lcPage !== track.page) this.setPage(track.page);
                 audio.play().catch(() => {});
             } else {
                 audio.pause();
@@ -552,16 +572,20 @@ export class EtsFullController {
         if (!pair || !toolbar || !stage) return;
 
         const isLc = this.section === 'lc';
-        const isTr = isLc && this.lcDocTab === 'transcript';
-        const list = isLc ? (isTr ? pair.lc.transcriptPages : pair.lc.pages) : pair.rc.pages;
-        const curPage = isLc ? (isTr ? this.lcTranscriptPage : this.lcPage) : this.rcPage;
+        const isTr = this.isTranscriptView();
+        const isText = isTr && Boolean(pair.lc.transcript);
+        const lcList = isText ? pair.lc.tracks : (isTr ? pair.lc.transcriptPages : pair.lc.pages);
+        const list = isLc ? lcList : pair.rc.pages;
+        const curPage = this.getCurrentPage();
 
         const mobDoc = document.getElementById('ets-full-mob-doc');
         if (mobDoc) {
             mobDoc.innerHTML = `<i class="fa-regular fa-file-image"></i> <span>${isTr ? `Script (${curPage}/${list.length})` : `Đề (${curPage}/${list.length})`}</span>`;
         }
 
-        const partPills = isLc
+        const partPills = isText
+            ? renderTranscriptPartPills(pair.lc.tracks, this.currentTrackIdx, 'data-fj')
+            : isLc
             ? (isTr
                 ? `<button data-fj="1" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage <= 2 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700'}">P1</button>
                    <button data-fj="3" class="px-2 py-1 rounded-lg text-[11px] font-bold ${curPage >= 3 && curPage <= 7 ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900' : 'bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700'}">P2</button>
@@ -588,25 +612,37 @@ export class EtsFullController {
             ${isLc ? `
                 <div class="flex items-center gap-1">
                     <button id="ets-full-doc-q" class="px-2.5 py-1 rounded-lg text-[11px] font-bold ${!isTr ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">Đề thi</button>
-                    <button id="ets-full-doc-tr" class="px-2.5 py-1 rounded-lg text-[11px] font-bold ${isTr ? 'bg-blue-600 text-white' : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">Transcript</button>
+                    ${renderTranscriptTabButton({ id: 'ets-full-doc-tr', active: isTr, locked: !this.getProgress().submitted })}
                 </div>
             ` : ''}
             <div class="flex items-center gap-1">${partPills}</div>
             <div class="flex items-center gap-1">
-                ${renderZoomButtons(this.zoomPercent, 'data-fz')}
+                ${isText ? '' : renderZoomButtons(this.zoomPercent, 'data-fz')}
             </div>
         `;
 
-        const imgSrc = list[curPage - 1];
-        const widthCls = this.zoomPercent === 100 ? 'w-full max-w-[780px]' : 'max-w-none';
-        const inlineStyle = this.zoomPercent === 100 ? '' : `style="width: ${this.zoomPercent}%"`;
-        stage.innerHTML = `<img src="${imgSrc}" alt="Full Test ${this.activeTestNum} ${isTr ? 'transcript' : 'trang'} ${curPage}" class="${widthCls} h-auto rounded-lg shadow-md bg-white" ${inlineStyle}>`;
+        if (isText) {
+            const track = pair.lc.tracks[this.currentTrackIdx];
+            stage.innerHTML = renderTranscriptText({
+                track,
+                segment: pair.lc.transcript[track.id],
+                answers: this.getProgress().answers,
+                correctAnswers: pair.lc.answers,
+                isRevealed: () => true
+            });
+        } else {
+            const widthCls = this.zoomPercent === 100 ? 'w-full max-w-[780px]' : 'max-w-none';
+            const inlineStyle = this.zoomPercent === 100 ? '' : `style="width: ${this.zoomPercent}%"`;
+            stage.innerHTML = `<img src="${list[curPage - 1]}" alt="Full Test ${this.activeTestNum} ${isTr ? 'transcript' : 'trang'} ${curPage}" class="${widthCls} h-auto rounded-lg shadow-md bg-white" ${inlineStyle}>`;
+        }
         stage.scrollTop = 0;
 
+        const isTextView = () => this.isTranscriptView() && Boolean(this.loadedPairs.get(this.activeTestNum).lc.transcript);
         bindDocStageGestures({
             stageEl: stage,
-            getZoom: () => this.zoomPercent,
+            getZoom: () => (isTextView() ? 100 : this.zoomPercent),
             onSetZoom: (z) => {
+                if (isTextView()) return;
                 this.zoomPercent = z;
                 this.renderPageImageOnly();
             },
@@ -760,13 +796,10 @@ export class EtsFullController {
             if (qNum <= 100) {
                 const tIdx = pair.lc.tracks.findIndex(t => t.questions.includes(qNum));
                 if (tIdx === -1) return;
-                const track = pair.lc.tracks[tIdx];
-                this.lcDocTab = 'question';
                 if (mobile && this.mobileTab !== 'doc') {
                     this.section = 'lc';
                     this.mobileTab = 'doc';
-                    this.currentTrackIdx = tIdx;
-                    this.lcPage = track.page;
+                    this.syncDocToTrack(pair.lc, tIdx);
                     this.render();
                     this.updateAudioBar(pair.lc, true);
                 } else {
