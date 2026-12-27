@@ -5,7 +5,7 @@ import {
     bindDocStageGestures,
     renderQuickFillMarkup,
     bindQuickFillEvents
-} from './ets-shared.js?v=20261213e';
+} from './ets-shared.js?v=20261227a';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 
