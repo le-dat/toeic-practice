@@ -7,7 +7,8 @@ const SPEEDS = [[0.85, '0.85x'], [1, '1x'], [1.15, '1.15x']];
 const ADVANCE_DELAY_MS = 250;
 const TAP_GUARD_MS = 400;
 const NOTICE_MS = 7000;
-// Longest option that still fits half the width of a phone on two lines.
+const SAVE_EVERY_SECONDS = 10;
+// Longest option that fits half of a 390px screen on two lines, at the default text size.
 const HALF_WIDTH_CHARS = 26;
 
 const byId = (id) => document.getElementById(id);
@@ -113,12 +114,18 @@ export class Player {
         this.stopTimer();
         const { timer } = this.session;
         if (!timer || !this.isExamRunning) return;
+        // Ticks stop while the phone is locked or another app is open, so the clock goes by real time.
+        let countedUntil = Date.now();
         this.timer = setInterval(() => {
-            timer.left--;
+            const passed = Math.floor((Date.now() - countedUntil) / 1000);
+            if (passed <= 0) return;
+            countedUntil += passed * 1000;
+            const before = timer.left;
+            timer.left = Math.max(0, before - passed);
             timer.onTick(timer.left);
             this.renderStatus();
-            if (timer.left % 10 === 0) this.save();
-            if (timer.left <= 0) this.submit();
+            if (Math.floor(before / SAVE_EVERY_SECONDS) !== Math.floor(timer.left / SAVE_EVERY_SECONDS)) this.save();
+            if (timer.left === 0) this.submit();
         }, 1000);
     }
 
