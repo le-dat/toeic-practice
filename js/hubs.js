@@ -1,10 +1,10 @@
 import {
     ETS_TEST_NUMBERS, KINDS, PART_RANGES,
     attemptState, countAnswers, formatClock, getAttempt, secondsLeft
-} from './ets-attempts.js?v=20261231b';
-import { MINI_SETS, PART5_SETS, PART_NAMES, parseRoute, resumeInfo, routeQuery, routeTitle } from './routes.js?v=20261231b';
-import { reviewKeys } from './sessions.js?v=20261231b';
-import { BTN_PRIMARY, BTN_SECONDARY, CARD, SELECT } from './ui.js?v=20261231b';
+} from './ets-attempts.js?v=20261231c';
+import { MINI_SETS, PART5_SETS, PART_NAMES, parseRoute, resumeInfo, routeQuery, routeTitle } from './routes.js?v=20261231c';
+import { reviewKeys } from './sessions.js?v=20261231c';
+import { BTN_PRIMARY, BTN_SECONDARY, CARD, SELECT } from './ui.js?v=20261231c';
 
 const PARTS = Object.keys(PART_NAMES).map(Number);
 const MUTED = 'text-slate-500 dark:text-slate-400';
@@ -129,7 +129,8 @@ function reviewHub(context) {
     const empty = (text) => `<p class="text-sm ${MUTED}">${text}</p>`;
 
     return `
-        ${heading('Ôn lại', 'Gồm câu từ kho nền tảng, mini test và đề ETS. Làm đúng lại thì câu sai tự rời danh sách.')}
+        ${heading('Ôn lại', 'Gồm câu từ kho nền tảng, mini test và đề ETS. Mỗi lượt khoảng 10 câu, làm đúng lại thì câu sai rời danh sách.')}
+        ${resumeCard(context, (route) => route.mode === 'practice' && route.source !== 'bank')}
         ${byPart('wrong', 'Câu làm sai', 'Chưa có câu sai nào.')}
         ${byPart('flagged', 'Câu đánh dấu', 'Bấm lá cờ ở góc dưới khi làm bài để lưu câu vào đây.')}
         ${section('Đề đã nộp', done.length === 0

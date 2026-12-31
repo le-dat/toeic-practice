@@ -11,6 +11,7 @@ export function createDefaultStore() {
         etsFull: {},
         etsPractice: {},
         mini: null,
+        review: null,
         recent: [],
         flagged: []
     };
@@ -39,7 +40,7 @@ function migrateAttempts(store) {
 
 function normalizeStore(saved) {
     const store = createDefaultStore();
-    for (const key of ['history', 'etsRc', 'etsLc', 'etsFull', 'etsPractice', 'mini']) {
+    for (const key of ['history', 'etsRc', 'etsLc', 'etsFull', 'etsPractice', 'mini', 'review']) {
         if (saved?.[key] && typeof saved[key] === 'object') store[key] = saved[key];
     }
     for (const key of ['recent', 'flagged']) {

@@ -1,9 +1,10 @@
-import { savedSelection, shuffleList, shuffleOptions, toDisplayedIndex, toOriginalIndex, withOrder } from './question-bank.js?v=20261231b';
+import { savedSelection, shuffleList, shuffleOptions, toDisplayedIndex, toOriginalIndex, withOrder } from './question-bank.js?v=20261231c';
 import {
     ETS_TEST_NUMBERS, KINDS,
     countAnswers, formatClock, getAttempt, gradeAttempt, partOf, secondsLeft
-} from './ets-attempts.js?v=20261231b';
-import { bankGroupUnit, bankUnit, etsKey, etsUnits, parseEtsKey, pickQuestions } from './units.js?v=20261231b';
+} from './ets-attempts.js?v=20261231c';
+import { activeReview } from './routes.js?v=20261231c';
+import { bankGroupUnit, bankUnit, etsKey, etsUnits, parseEtsKey, pickQuestions } from './units.js?v=20261231c';
 
 /*
  * A session is what the player runs. All of them share one shape:
@@ -13,21 +14,31 @@ import { bankGroupUnit, bankUnit, etsKey, etsUnits, parseEtsKey, pickQuestions }
  *   isSubmitted
  *   isNumbered         questions are called by their printed number instead of their position
  *   answerOf(q)        displayed option index, or undefined
- *   setAnswer(q, idx)
+ *   setAnswer(q, idx)  outside exams, returns a function that takes the answer back
  *   startKey           question to open first
  *   onMove(q)          the question now on screen
  *   timer              { left, onTick(left) } for exams
  *   submit()           grade the exam
  *   result()           { headline, lines } once submitted
  *   restart            { message, run() } when it can be started over from inside
+ *   countDue()         review only: questions still waiting after this round
  */
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 const MINI_SECONDS = 900;
+const REVIEW_SIZE = 10;
 
-/** `history` holds the latest result of every question; wrong ones are what "Ôn lại" lists. */
+/**
+ * `history` holds the latest result of every question; wrong ones are what "Ôn lại" lists.
+ * Returns a function that restores the result from before.
+ */
 function record(store, q, idx) {
-    store.history[q.key] = { choice: toOriginalIndex(q, idx), correct: idx === q.correct };
+    const previous = store.history[q.key];
+    store.history[q.key] = { choice: toOriginalIndex(q, idx), correct: idx === q.correct, at: Date.now() };
+    return () => {
+        if (previous) store.history[q.key] = previous;
+        else delete store.history[q.key];
+    };
 }
 
 function allQuestions(units) {
@@ -53,7 +64,11 @@ function bankSession(route, { store, bank }) {
         answerOf: (q) => answers.get(q.key),
         setAnswer: (q, idx) => {
             answers.set(q.key, idx);
-            record(store, q, idx);
+            const restore = record(store, q, idx);
+            return () => {
+                answers.delete(q.key);
+                restore();
+            };
         },
         restart: {
             message: 'Kết quả đã làm trong phần này sẽ bị xóa.',
@@ -144,7 +159,12 @@ async function etsSession(route, { store, library }) {
         answerOf,
         setAnswer: (q, idx) => {
             attempt.answers[q.num] = LETTERS[idx];
-            if (route.practice) record(store, q, idx);
+            if (!route.practice) return undefined;
+            const restore = record(store, q, idx);
+            return () => {
+                delete attempt.answers[q.num];
+                restore();
+            };
         },
         onMove: (q) => { attempt.lastQ = q.num; }
     };
@@ -206,33 +226,74 @@ export function reviewKeys(source, { store, bank }) {
     return new Map([...byPart].sort(([a], [b]) => a - b));
 }
 
-async function reviewSession(route, context) {
-    const { store, bank, library } = context;
-    const byPart = reviewKeys(route.source, context);
-    const keys = new Set(route.part ? byPart.get(route.part) : [...byPart.values()].flat());
-
-    const ets = new Set([...keys].map(parseEtsKey).filter(Boolean).map(({ section, testNum }) => `${section}-${testNum}`));
-    const etsLists = await Promise.all([...ets].map(async (id) => {
+/** Units containing any of `keys`, showing only the questions that pass `isPicked`. */
+async function loadReviewUnits(keys, isPicked, { bank, library }) {
+    const wanted = new Set(keys);
+    const tests = new Set(keys.map(parseEtsKey).filter(Boolean).map(({ section, testNum }) => `${section}-${testNum}`));
+    const etsLists = await Promise.all([...tests].map(async (id) => {
         const [section, testNum] = [id.slice(0, 2), Number(id.slice(3))];
         const units = etsUnits(section, testNum, await library.section(section, testNum));
         allQuestions(units).forEach(q => { q.source = `Test ${String(testNum).padStart(2, '0')}, câu ${q.num}`; });
         return units;
     }));
-    const bankUnits = [
-        ...bank.all.filter(q => q.part <= 5 && keys.has(String(q.id))).map(q => bankUnit(bank, shuffleOptions(q))),
-        ...[6, 7].map(part => bankGroupUnit(bank.readingGroup(part), shuffleOptions))
-    ];
-    const units = pickQuestions([...bankUnits, ...etsLists.flat()], q => keys.has(q.key)).sort((a, b) => a.part - b.part);
+    const units = [
+        ...bank.all.filter(q => q.part <= 5 && wanted.has(String(q.id))).map(q => bankUnit(bank, shuffleOptions(q))),
+        ...[6, 7].map(part => bankGroupUnit(bank.readingGroup(part), shuffleOptions)),
+        ...etsLists.flat()
+    ].filter(unit => unit.questions.some(q => wanted.has(q.key)));
+    return pickQuestions(units, isPicked);
+}
 
-    // These are here to be tried again, so they start unanswered.
-    const answers = new Map();
+/**
+ * Pick the next round: about REVIEW_SIZE questions, starting with those not seen for longest.
+ * Questions sharing a recording or passage stay together.
+ */
+async function drawReview(due, context) {
+    const { history } = context.store;
+    const age = (key) => history[key]?.at ?? 0;
+    const oldest = [...due].sort((a, b) => age(a) - age(b)).slice(0, REVIEW_SIZE);
+    const rank = new Map(oldest.map((key, i) => [key, i]));
+    const isDue = new Set(due);
+    const units = await loadReviewUnits(oldest, q => isDue.has(q.key), context);
+    const firstRank = (unit) => Math.min(...unit.questions.map(q => rank.get(q.key) ?? Infinity));
+
+    const round = [];
+    for (const unit of units.sort((a, b) => firstRank(a) - firstRank(b))) {
+        if (allQuestions(round).length >= REVIEW_SIZE) break;
+        round.push(unit);
+    }
+    return round;
+}
+
+async function reviewSession(route, context) {
+    const { store } = context;
+    const { source, part } = route;
+    const dueKeys = () => {
+        const byPart = reviewKeys(source, context);
+        return part ? byPart.get(part) ?? [] : [...byPart.values()].flat();
+    };
+
+    const saved = activeReview(route, store);
+    const savedKeys = new Set(saved?.keys);
+    const units = saved
+        ? await loadReviewUnits(saved.keys, q => savedKeys.has(q.key), context)
+        : await drawReview(dueKeys(), context);
+    units.sort((a, b) => a.part - b.part);
+    // Answers start empty: these questions are here to be tried again.
+    const review = saved ?? { source, part, keys: allQuestions(units).map(q => q.key), answers: {} };
+    if (units.length > 0) store.review = review;
     return {
         units,
-        answerOf: (q) => answers.get(q.key),
+        answerOf: (q) => (q.key in review.answers ? toDisplayedIndex(q, review.answers[q.key]) : undefined),
         setAnswer: (q, idx) => {
-            answers.set(q.key, idx);
-            record(store, q, idx);
-        }
+            review.answers[q.key] = toOriginalIndex(q, idx);
+            const restore = record(store, q, idx);
+            return () => {
+                delete review.answers[q.key];
+                restore();
+            };
+        },
+        countDue: () => dueKeys().filter(key => !review.keys.includes(key)).length
     };
 }
 

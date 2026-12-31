@@ -9,7 +9,7 @@
 - **Một màn làm bài cho mọi kiểu bài**: đề hiện dạng chữ (không cần phóng to), cùng một thanh điều khiển gồm đánh dấu, câu trước, danh sách câu, câu sau. Ảnh Part 1 và biểu đồ Part 3–4 nằm cạnh câu hỏi; trang đề gốc mở từ nút ⋮.
 - **Luyện**: chọn một Part (1–7), làm từ kho nền tảng hoặc từ 10 đề ETS 2026, có đáp án và giải thích ngay sau mỗi câu. Phần nghe ở kho nền tảng do trình duyệt đọc; đề ETS dùng file MP3 thật.
 - **Thi thử**: 10 đề ETS 2026, mỗi đề làm riêng **Nghe** (100 câu / 45 phút), **Đọc** (100 câu / 75 phút) hoặc **Full** (200 câu / 120 phút), cùng **Mini Test 15 phút**. Đồng hồ chỉ chạy sau khi bấm Bắt đầu, thoát ra là tạm dừng và làm tiếp được.
-- **Ôn lại**: câu làm sai và câu đánh dấu từ mọi nguồn, lọc theo Part; đề ETS đã nộp kèm lời thoại, bản dịch, giải thích.
+- **Ôn lại**: câu làm sai và câu đánh dấu từ mọi nguồn, lọc theo Part, chia lượt khoảng 10 câu bắt đầu từ câu lâu chưa gặp nhất và làm tiếp được; đề ETS đã nộp kèm lời thoại, bản dịch, giải thích.
 - **Lưu tiến độ cục bộ & Sao lưu**: Lưu tự động vào `localStorage` (`toeic_master_2026_v4`), hỗ trợ **sao lưu / khôi phục bằng file JSON** (trong Cài đặt) để giữ bản dự phòng hoặc chuyển thiết bị, cùng chế độ **Sáng / Tối** (`toeic_theme`).
 
 ---

@@ -1,11 +1,14 @@
-import { AudioPlayer } from './audio-player.js?v=20261231b';
-import { formatClock } from './ets-attempts.js?v=20261231b';
-import { closeDialogs, closeSheet, openConfirm, openSheet, segmented, setSessionBar, BTN_SECONDARY, SELECT } from './ui.js?v=20261231b';
+import { AudioPlayer } from './audio-player.js?v=20261231c';
+import { formatClock } from './ets-attempts.js?v=20261231c';
+import { closeDialogs, closeSheet, openConfirm, openSheet, segmented, setSessionBar, BTN_PRIMARY, BTN_SECONDARY, SELECT } from './ui.js?v=20261231c';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 const SPEEDS = [[0.85, '0.85x'], [1, '1x'], [1.15, '1.15x']];
 const ADVANCE_DELAY_MS = 250;
 const TAP_GUARD_MS = 400;
+const NOTICE_MS = 7000;
+// Longest option that still fits half the width of a phone on two lines.
+const HALF_WIDTH_CHARS = 26;
 
 const byId = (id) => document.getElementById(id);
 
@@ -21,11 +24,12 @@ function toSteps(units) {
  * steps: what fits on screen together, moved through with the same dock everywhere.
  */
 export class Player {
-    constructor({ store, save, onExit, onRestart }) {
+    constructor({ store, save, onExit, onRestart, onReview }) {
         this.store = store;
         this.save = save;
         this.onExit = onExit;
         this.onRestart = onRestart;
+        this.onReview = onReview;
         this.session = null;
         this.autoNext = true;
         this.audio = new AudioPlayer({
@@ -43,6 +47,7 @@ export class Player {
         this.unit = null;
         this.showScript = new Map(); // unit -> chosen by the user; otherwise it follows the answers
         this.isListening = false;
+        this.isPanelFolded = false;
         this.guardUntil = 0;
         this.filter = 'all';
 
@@ -56,6 +61,7 @@ export class Player {
         if (!this.session) return;
         this.stopTimer();
         clearTimeout(this.advanceTimer);
+        this.hideNotice();
         this.audio.load(null);
         this.session = null;
         this.save();
@@ -125,6 +131,8 @@ export class Player {
 
     goTo(idx, { play = this.isListening } = {}) {
         clearTimeout(this.advanceTimer);
+        this.hideNotice();
+        this.isPanelFolded = false;
         this.guardUntil = 0;
         this.stepIdx = idx;
         const { unit, questions } = this.step;
@@ -145,12 +153,12 @@ export class Player {
         this.save();
     }
 
-    /** Next at the end hands in the exam, or leaves. */
+    /** Next at the end hands in the exam, or sums up the practice. */
     move(delta) {
         const next = this.stepIdx + delta;
         if (next >= 0 && next < this.steps.length) this.goTo(next);
         else if (delta > 0 && this.isExamRunning) this.confirmSubmit();
-        else if (delta > 0) this.onExit();
+        else if (delta > 0) this.openList({ isFinished: true });
     }
 
     openQuestion(q) {
@@ -167,7 +175,18 @@ export class Player {
 
     onAudioEnded() {
         this.renderAudio();
-        if (this.isExamRunning && this.autoNext) this.advance();
+        if (!this.isExamRunning || !this.autoNext) return;
+        const { stepIdx } = this;
+        const blanks = this.step.questions.filter(q => !this.isAnswered(q));
+        const label = this.stepLabel();
+        this.advance();
+        if (blanks.length > 0 && this.stepIdx !== stepIdx) {
+            this.showNotice(
+                this.steps[stepIdx].questions.length > 1 ? `Câu ${label} còn ${blanks.length} câu trống.` : `Câu ${label} chưa trả lời.`,
+                'Quay lại',
+                () => this.goTo(stepIdx, { play: false })
+            );
+        }
     }
 
     scrollToBlank() {
@@ -181,9 +200,16 @@ export class Player {
         if (this.isRevealed(q) || Date.now() < this.guardUntil) return;
         const isFirstAnswer = !this.isAnswered(q);
         const hadFocus = document.activeElement.matches('[data-option]');
-        this.session.setAnswer(q, idx);
+        const undo = this.session.setAnswer(q, idx);
         this.save();
         this.render();
+        if (undo) {
+            this.showNotice(idx === q.correct ? 'Đúng rồi.' : 'Chưa đúng.', 'Hoàn tác', () => {
+                undo();
+                this.save();
+                this.render();
+            });
+        }
         if (hadFocus) document.querySelector(`[data-question="${q.key}"] [data-option="${idx}"]`).focus({ preventScroll: true });
 
         const isStepDone = this.step.questions.every(item => this.isAnswered(item));
@@ -220,6 +246,7 @@ export class Player {
     submit() {
         this.stopTimer();
         clearTimeout(this.advanceTimer);
+        this.hideNotice();
         this.guardUntil = 0;
         this.audio.pause();
         closeDialogs();
@@ -227,6 +254,26 @@ export class Player {
         this.save();
         this.render();
         this.openList();
+    }
+
+    /* ---------- Notice: one short message with a way to act on it ---------- */
+
+    showNotice(text, actionLabel, onAction) {
+        clearTimeout(this.noticeTimer);
+        byId('notice-text').textContent = text;
+        const btn = byId('notice-action');
+        btn.textContent = actionLabel;
+        btn.onclick = () => {
+            this.hideNotice();
+            onAction();
+        };
+        byId('player-notice').classList.remove('hidden');
+        this.noticeTimer = setTimeout(() => this.hideNotice(), NOTICE_MS);
+    }
+
+    hideNotice() {
+        clearTimeout(this.noticeTimer);
+        byId('player-notice').classList.add('hidden');
     }
 
     /* ---------- Rendering ---------- */
@@ -246,6 +293,7 @@ export class Player {
         const stageHtml = unit.stage?.(context);
         stage.classList.toggle('hidden', !stageHtml);
         byId('player-body').dataset.layout = stageHtml ? 'split' : 'single';
+        byId('player-body').classList.toggle('is-folded', this.isPanelFolded);
         const { scrollTop } = stage;
         stage.innerHTML = stageHtml
             ? `<div class="max-w-2xl mx-auto text-base leading-relaxed">${unit.hasVi ? this.scriptToggle('Bản dịch') : ''}${stageHtml}</div>`
@@ -255,7 +303,7 @@ export class Player {
         const panel = byId('player-panel');
         const panelTop = panel.scrollTop;
         panel.innerHTML = `
-            <div class="max-w-2xl mx-auto space-y-5">
+            <div class="max-w-2xl mx-auto ${questions.length > 1 ? 'space-y-3.5' : 'space-y-5'}">
                 ${unit.figure ?? ''}
                 ${questions.map(q => this.questionHtml(q, context)).join('')}
                 ${unit.script && !this.isExamRunning ? `
@@ -283,11 +331,18 @@ export class Player {
         const chosen = this.session.answerOf(q);
         const prompt = q.prompt(context);
         const isBlankAnswer = isRevealed && chosen === undefined;
+        const isGrouped = this.step.questions.length > 1;
+        const isPassage = q.part >= 6;
         const number = q.num && !q.source ? `<b class="mr-1.5 text-blue-700 dark:text-blue-400">${q.num}.</b>` : '';
         return `
-            <section data-question="${q.key}" class="space-y-2" aria-label="Câu ${this.labelOf(q)}">
+            <section data-question="${q.key}" class="${isGrouped ? 'space-y-1.5' : 'space-y-2'}" aria-label="Câu ${this.labelOf(q)}">
                 ${q.source ? `<div class="text-xs font-semibold text-slate-500 dark:text-slate-400">${q.source}</div>` : ''}
-                ${prompt || number ? `<h2 class="text-base font-medium leading-relaxed text-slate-900 dark:text-white">${number}${prompt || (isRevealed ? '' : 'Chọn đáp án')}</h2>` : ''}
+                <div data-heading class="flex items-start gap-2">
+                    ${prompt || number ? `<h2 class="flex-1 min-w-0 text-base font-medium ${isGrouped ? 'leading-snug' : 'leading-relaxed'} text-slate-900 dark:text-white">${number}${prompt || (isRevealed ? '' : 'Chọn đáp án')}</h2>` : ''}
+                    ${isPassage ? `<button data-fold aria-expanded="${!this.isPanelFolded}" class="md:hidden shrink-0 h-11 -my-2 -mr-2 px-2 text-sm font-semibold text-blue-700 dark:text-blue-400">${this.isPanelFolded
+                        ? 'Đáp án <i class="fa-solid fa-chevron-up ml-0.5"></i>'
+                        : 'Thu gọn <i class="fa-solid fa-chevron-down ml-0.5"></i>'}</button>` : ''}
+                </div>
                 ${isRevealed && q.vi ? `<p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${q.vi}</p>` : ''}
                 ${q.isSpoken && !isRevealed ? this.letterTiles(q, chosen) : this.optionList(q, chosen, isRevealed)}
                 ${isBlankAnswer ? '<p class="text-sm font-semibold text-amber-700 dark:text-amber-400">Bạn chưa trả lời câu này.</p>' : ''}
@@ -309,8 +364,11 @@ export class Player {
     }
 
     optionList(q, chosen, isRevealed) {
+        // Three questions share the screen here, so short options sit side by side.
+        const isCompact = this.step.questions.length > 1 && !isRevealed;
+        const isPaired = isCompact && q.options.every(({ en }) => en.length <= HALF_WIDTH_CHARS);
         return `
-            <div class="space-y-1.5">
+            <div data-options class="grid ${isPaired ? 'grid-cols-2' : 'grid-cols-1'} ${isCompact ? 'gap-1' : 'gap-1.5'}">
                 ${q.options.map(({ en, vi, note }, idx) => {
                     let cls = 'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900';
                     let badge = 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200';
@@ -328,10 +386,10 @@ export class Player {
                         badge = 'bg-blue-600 text-white';
                     }
                     return `
-                        <button data-option="${idx}" aria-pressed="${idx === chosen}" ${isRevealed ? 'aria-disabled="true"' : ''} class="w-full min-h-[2.75rem] px-2.5 py-2 flex items-start gap-2.5 text-left rounded-xl border ${cls} ${isRevealed ? 'cursor-default select-text' : ''}">
+                        <button data-option="${idx}" aria-pressed="${idx === chosen}" ${isRevealed ? 'aria-disabled="true"' : ''} class="w-full min-h-[2.75rem] ${isCompact ? 'px-2 py-1 items-center gap-2' : 'px-2.5 py-2 items-start gap-2.5'} flex text-left rounded-xl border ${cls} ${isRevealed ? 'cursor-default select-text' : ''}">
                             <span class="w-6 h-6 shrink-0 rounded-md flex items-center justify-center text-xs font-bold ${badge}">${mark}</span>
                             <span class="min-w-0 flex-1">
-                                <span class="block text-base leading-6 break-words text-slate-900 dark:text-white">${en}</span>
+                                <span class="block ${isCompact ? 'text-[15px] leading-5' : 'text-base leading-6'} break-words text-slate-900 dark:text-white">${en}</span>
                                 ${isRevealed && vi ? `<span class="block text-sm text-slate-600 dark:text-slate-300">${vi}</span>` : ''}
                                 ${isRevealed && note ? `<span class="block mt-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">${note}</span>` : ''}
                             </span>
@@ -375,13 +433,17 @@ export class Player {
         byId('audio-voice').classList.toggle('hidden', !this.audio.isSynthetic);
     }
 
+    stepLabel() {
+        const { questions } = this.step;
+        const first = this.labelOf(questions[0]);
+        return questions.length > 1 ? `${first}–${this.labelOf(questions.at(-1))}` : String(first);
+    }
+
     renderDock() {
         const { questions } = this.step;
         const isLast = this.stepIdx === this.steps.length - 1;
         const isFlagged = questions.some(q => this.isFlagged(q));
-        const labels = questions.length > 1
-            ? `${this.labelOf(questions[0])}–${this.labelOf(questions.at(-1))}`
-            : this.labelOf(questions[0]);
+        const labels = this.stepLabel();
 
         const flag = byId('dock-flag');
         flag.setAttribute('aria-pressed', isFlagged);
@@ -397,7 +459,33 @@ export class Player {
 
     /* ---------- Sheets ---------- */
 
-    openList() {
+    /** Result box: after an exam is handed in, or at the end of a practice. */
+    resultHtml() {
+        const { session } = this;
+        const answered = this.questions.filter(q => this.isAnswered(q));
+        const wrong = answered.filter(q => this.isWrong(q));
+        const { headline, lines } = session.isSubmitted ? session.result() : {
+            headline: `Đúng ${answered.length - wrong.length}/${answered.length} câu đã làm`,
+            lines: answered.length < this.questions.length ? [`Còn ${this.questions.length - answered.length} câu chưa làm`] : []
+        };
+        const due = session.countDue?.() ?? 0;
+        const actions = [
+            due > 0 && ['next-round', `Ôn lượt tiếp (còn ${due} câu)`],
+            wrong.length > 0 && ['retry-wrong', `Làm lại ${wrong.length} câu sai`],
+            ['leave', 'Về danh sách']
+        ].filter(Boolean);
+        return `
+            <div class="p-3 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 text-emerald-900 dark:text-emerald-200">
+                <div class="text-base font-bold">${headline}</div>
+                <div class="mt-1 text-sm grid grid-cols-2 gap-x-3">${lines.map(line => `<span>${line}</span>`).join('')}</div>
+            </div>
+            <div class="flex flex-wrap gap-2">
+                ${actions.map(([action, label], i) => `<button data-action="${action}" class="${i === 0 ? BTN_PRIMARY : BTN_SECONDARY} flex-1 whitespace-nowrap">${label}</button>`).join('')}
+            </div>
+        `;
+    }
+
+    openList({ isFinished = this.session.isSubmitted } = {}) {
         const parts = [...new Set(this.questions.map(q => q.part))];
         const filters = [
             ['all', 'Tất cả', () => true],
@@ -423,14 +511,8 @@ export class Player {
                 </button>
             `;
         };
-        const result = this.session.isSubmitted ? this.session.result() : null;
-        const body = openSheet('Danh sách câu', `
-            ${result ? `
-                <div class="p-3 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 text-emerald-900 dark:text-emerald-200">
-                    <div class="text-base font-bold">${result.headline}</div>
-                    <div class="mt-1 text-sm grid grid-cols-2 gap-x-3">${result.lines.map(line => `<span>${line}</span>`).join('')}</div>
-                </div>
-            ` : ''}
+        const body = openSheet(isFinished ? 'Kết quả' : 'Danh sách câu', `
+            ${isFinished ? this.resultHtml() : ''}
             <div class="sticky -top-4 z-10 -mx-4 px-4 py-2 flex gap-1.5 overflow-x-auto no-scrollbar bg-white dark:bg-slate-900">
                 ${filters.map(({ key, label, questions }) => `
                     <button data-filter="${key}" aria-pressed="${key === active.key}" class="h-11 px-3 shrink-0 rounded-xl border text-sm font-semibold ${key === active.key
@@ -450,13 +532,22 @@ export class Player {
         `);
         body.querySelectorAll('[data-filter]').forEach(btn => btn.addEventListener('click', () => {
             this.filter = btn.dataset.filter;
-            this.openList();
+            this.openList({ isFinished });
         }));
         body.querySelectorAll('[data-key]').forEach(btn => btn.addEventListener('click', () => {
             closeSheet();
             this.openQuestion(this.questions.find(q => q.key === btn.dataset.key));
         }));
-        if (!result) body.querySelector('[aria-current]')?.scrollIntoView({ block: 'center' });
+        const actions = {
+            'next-round': () => {
+                this.store.review = null;
+                this.onRestart();
+            },
+            'retry-wrong': () => this.onReview(this.questions.filter(q => this.isWrong(q)).map(q => q.key)),
+            leave: this.onExit
+        };
+        body.querySelectorAll('[data-action]').forEach(btn => btn.addEventListener('click', actions[btn.dataset.action]));
+        if (!isFinished) body.querySelector('[aria-current]')?.scrollIntoView({ block: 'center' });
     }
 
     hasMenu() {
@@ -561,7 +652,11 @@ export class Player {
             const line = e.target.closest('[data-line]');
             if (option) this.answer(this.questionAt(option), Number(option.dataset.option));
             else if (line && this.audio.isSynthetic) this.audio.playLine(Number(line.dataset.line));
-            else if (e.target.closest('[data-script]')) {
+            else if (e.target.closest('[data-fold]')) {
+                this.isPanelFolded = !this.isPanelFolded;
+                this.render();
+                byId('player-panel').querySelector('[data-fold]').focus({ preventScroll: true });
+            } else if (e.target.closest('[data-script]')) {
                 this.showScript.set(this.unit, !this.isScriptShown());
                 this.render();
             }
