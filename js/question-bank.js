@@ -51,9 +51,9 @@ export function savedSelection(q, record) {
 export class QuestionBank {
     constructor(raw) {
         this.raw = raw;
-        this.cards = [...raw.LISTENING_BANK, ...raw.PART5_BANK];
         this.all = [
-            ...this.cards,
+            ...raw.LISTENING_BANK,
+            ...raw.PART5_BANK,
             ...raw.READING_GROUPS.flatMap(g => g.questions.map(q => ({ ...q, part: g.part })))
         ];
         this.byId = new Map(this.all.map(q => [String(q.id), q]));
@@ -64,15 +64,10 @@ export class QuestionBank {
     }
 
     /** Questions of a practice route, in their original option order. */
-    select({ source = 'bank', part, set, topic }, store) {
-        if (source === 'bank') {
-            return this.all.filter(q => q.part === part
-                && (!set || q.set === set)
-                && (!topic || q.topic === topic));
-        }
-        const flagged = new Set(store.flagged);
-        return this.cards.filter(q => (!part || q.part === part)
-            && (source === 'wrong' ? store.history[q.id]?.correct === false : flagged.has(String(q.id))));
+    select({ part, set, topic }) {
+        return this.all.filter(q => q.part === part
+            && (!set || q.set === set)
+            && (!topic || q.topic === topic));
     }
 
     progress(questions, store) {

@@ -1,245 +1,203 @@
+const FEMALE_HINTS = ['aria', 'jenny', 'sonia', 'female', 'zira', 'samantha', 'victoria', 'karen'];
+const MALE_HINTS = ['guy', 'andrew', 'ryan', 'david', 'daniel', 'mark', 'uk english male'];
+const LINE_PAUSE_MS = 320;
+
+function voiceScore({ name, lang }) {
+    const lower = name.toLowerCase();
+    let score = 0;
+    if (/natural|neural|online/.test(lower)) score += 100;
+    if (/google (us|uk) english/.test(lower)) score += 85;
+    if (/aria|jenny|guy|andrew|sonia/.test(lower)) score += 50;
+    if (/^en-(us|gb|au|ca)$/i.test(lang)) score += 20;
+    return score;
+}
+
+function formatTime(seconds) {
+    return `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, '0')}`;
+}
+
 /**
- * Hybrid Audio Engine: supports static MP3 URLs, user-uploaded MP3 files,
- * and Web Speech API neural TTS fallback with speaker matching.
+ * One player for every listening question: recordings (`{ url }`) and transcripts read aloud by
+ * the device (`{ lines }`). A file picked by the user replaces the device voice until cleared.
  */
 export class AudioPlayer {
-    constructor({ onStateChange }) {
-        this.onStateChange = onStateChange;
-        this.isPlaying = false;
-        this.currentLineIndex = 0;
-        this.playbackToken = 0;
-        this.availableVoices = [];
-        this.selectedVoiceMode = 'auto_neural';
-        this.rate = 0.95;
-        this.currentQuestion = null;
-        this.customObjectUrl = null;
-    }
+    constructor({ onChange, onEnded }) {
+        this.onChange = onChange;
+        this.onEnded = onEnded;
+        this.source = null;
+        this.fileUrl = null;
+        this.speed = 1;
 
-    initVoices() {
-        if (!('speechSynthesis' in window)) return;
-        this.loadVoices();
-        window.speechSynthesis.onvoiceschanged = () => this.loadVoices();
-    }
+        this.voices = [];
+        this.voiceIdx = null; // null picks a voice per speaker
+        this.line = 0;
+        this.isSpeaking = false;
+        this.speechToken = 0;
+        this.wakeLock = null;
 
-    getVoiceQualityScore(voice) {
-        const name = (voice.name || '').toLowerCase();
-        const lang = (voice.lang || '').toLowerCase();
-        if (!lang.startsWith('en')) return -1;
-        let score = 0;
-        if (name.includes('natural') || name.includes('neural') || name.includes('online')) score += 100;
-        if (name.includes('google us english') || name.includes('google uk english')) score += 85;
-        if (['aria', 'jenny', 'guy', 'andrew', 'sonia'].some(k => name.includes(k))) score += 50;
-        if (['en-us', 'en-gb', 'en-au', 'en-ca'].includes(lang)) score += 20;
-        return score;
-    }
+        this.media = new Audio();
+        this.media.preload = 'none';
+        ['play', 'pause'].forEach(type => this.media.addEventListener(type, () => this.changed()));
+        ['timeupdate', 'loadedmetadata', 'emptied'].forEach(type => this.media.addEventListener(type, () => this.onChange()));
+        this.media.addEventListener('ended', () => this.onEnded());
 
-    loadVoices() {
-        this.availableVoices = window.speechSynthesis.getVoices()
-            .filter(v => (v.lang || '').toLowerCase().startsWith('en'))
-            .sort((a, b) => this.getVoiceQualityScore(b) - this.getVoiceQualityScore(a));
-    }
-
-    setRate(rate) {
-        this.rate = rate;
-        if (this.isPlaying) this.restart();
-    }
-
-    setVoiceMode(mode) {
-        this.selectedVoiceMode = mode;
-        if (this.isPlaying) this.restart();
-    }
-
-    setQuestion(question) {
-        this.stop();
-        this.currentQuestion = question;
-        this.currentLineIndex = 0;
-
-        const wrap = document.getElementById('custom-mp3-player-wrap');
-        const nameEl = document.getElementById('custom-mp3-name');
-        const audioEl = document.getElementById('custom-mp3-audio');
-        if (question?.audioUrl && wrap && nameEl && audioEl && !this.customObjectUrl) {
-            nameEl.textContent = question.audioLabel || 'Audio đề thi';
-            audioEl.src = question.audioUrl;
-            wrap.classList.remove('hidden');
-        } else if (!this.customObjectUrl && wrap && audioEl) {
-            audioEl.pause();
-            audioEl.removeAttribute('src');
-            wrap.classList.add('hidden');
-        }
-    }
-
-    pickVoiceForSpeaker(speaker) {
-        if (this.availableVoices.length === 0) return null;
-        if (this.selectedVoiceMode !== 'auto_neural') {
-            const idx = parseInt(this.selectedVoiceMode, 10);
-            return this.availableVoices[idx] || this.availableVoices[0];
-        }
-        const femaleHints = ['aria', 'jenny', 'sonia', 'female', 'zira', 'samantha', 'victoria', 'karen', 'uk english female'];
-        const maleHints = ['guy', 'andrew', 'ryan', 'male', 'david', 'daniel', 'mark', 'uk english male'];
-        const spk = (speaker || '').toLowerCase();
-
-        if (spk === 'woman') {
-            const found = this.availableVoices.find(v => femaleHints.some(h => v.name.toLowerCase().includes(h)));
-            if (found) return found;
-        } else if (spk === 'man' || spk === 'speaker') {
-            const found = this.availableVoices.find(v => maleHints.some(h => v.name.toLowerCase().includes(h)));
-            if (found) return found;
-        }
-        return this.availableVoices[0];
-    }
-
-    stop() {
-        this.playbackToken++;
-        this.isPlaying = false;
         if ('speechSynthesis' in window) {
-            window.speechSynthesis.cancel();
+            const loadVoices = () => {
+                this.voices = speechSynthesis.getVoices()
+                    .filter(v => v.lang.toLowerCase().startsWith('en'))
+                    .sort((a, b) => voiceScore(b) - voiceScore(a));
+            };
+            loadVoices();
+            speechSynthesis.addEventListener('voiceschanged', loadVoices);
         }
-        const customAudio = document.getElementById('custom-mp3-audio');
-        if (customAudio && !customAudio.paused) customAudio.pause();
-        this.onStateChange?.();
+        document.addEventListener('visibilitychange', () => {
+            if (document.visibilityState === 'visible') this.updateWakeLock();
+        });
+    }
+
+    /** Whether the current source is read by the device rather than a recording. */
+    get isSynthetic() {
+        return Boolean(this.source?.lines) && !this.fileUrl;
+    }
+
+    get isPlaying() {
+        return this.isSpeaking || !this.media.paused;
+    }
+
+    load(source) {
+        this.pause();
+        this.source = source ?? null;
+        this.line = 0;
+        const url = this.source && (this.source.url ?? this.fileUrl);
+        if (url) {
+            this.media.src = url;
+            this.media.playbackRate = this.speed;
+        } else if (this.media.hasAttribute('src')) {
+            this.media.removeAttribute('src');
+            this.media.load();
+        }
+        this.onChange();
     }
 
     toggle() {
-        const audioEl = document.getElementById('custom-mp3-audio');
-        if (audioEl && audioEl.getAttribute('src')) {
-            if (audioEl.paused) {
-                audioEl.play().catch(() => {});
-                this.isPlaying = true;
-            } else {
-                audioEl.pause();
-                this.isPlaying = false;
-            }
-            this.onStateChange?.();
-            return;
-        }
+        if (this.isPlaying) this.pause();
+        else this.play();
+    }
 
+    play() {
+        if (this.isSynthetic) this.speakFrom(this.line);
+        else this.media.play().catch(() => this.changed());
+    }
+
+    pause() {
+        this.media.pause();
+        if (this.isSpeaking) {
+            this.stopSpeech();
+            this.changed();
+        }
+    }
+
+    /** `value` runs from 0 to 1. */
+    seek(value) {
+        if (this.isSynthetic) this.playLine(Math.min(this.source.lines.length - 1, Math.floor(value * this.source.lines.length)));
+        else if (this.media.duration > 0) this.media.currentTime = value * this.media.duration;
+    }
+
+    playLine(line) {
+        this.speakFrom(line);
+    }
+
+    progress() {
+        if (this.isSynthetic) {
+            const { length } = this.source.lines;
+            return { value: this.line / length, label: `${this.line + 1}/${length}` };
+        }
+        const { currentTime, duration } = this.media;
+        return duration > 0
+            ? { value: currentTime / duration, label: `${formatTime(currentTime)}/${formatTime(duration)}` }
+            : { value: 0, label: '0:00' };
+    }
+
+    setSpeed(speed) {
+        this.speed = speed;
+        this.media.playbackRate = speed;
+        if (this.isSpeaking) this.speakFrom(this.line);
+    }
+
+    setVoice(idx) {
+        this.voiceIdx = idx;
+        if (this.isSpeaking) this.speakFrom(this.line);
+    }
+
+    /** Pass null to return to the device voice. */
+    useFile(file) {
+        if (this.fileUrl) URL.revokeObjectURL(this.fileUrl);
+        this.fileUrl = file ? URL.createObjectURL(file) : null;
+        this.load(this.source);
+    }
+
+    changed() {
+        this.updateWakeLock();
+        this.onChange();
+    }
+
+    /** Keep the screen on while something is playing. The browser may refuse, which is harmless. */
+    async updateWakeLock() {
+        if (!('wakeLock' in navigator)) return;
         if (this.isPlaying) {
-            this.stop();
-        } else {
-            this.playFrom(this.currentLineIndex);
+            if (this.wakeLock && !this.wakeLock.released) return;
+            this.wakeLock = await navigator.wakeLock.request('screen').catch(() => null);
+            if (this.isPlaying) return;
         }
+        this.wakeLock?.release();
+        this.wakeLock = null;
     }
 
-    restart() {
-        this.stop();
-        this.currentLineIndex = 0;
-        const audioEl = document.getElementById('custom-mp3-audio');
-        if (audioEl && audioEl.getAttribute('src')) {
-            audioEl.currentTime = 0;
-            audioEl.play().catch(() => {});
-            this.isPlaying = true;
-            this.onStateChange?.();
-            return;
-        }
-        this.playFrom(0);
+    stopSpeech() {
+        this.speechToken++;
+        this.isSpeaking = false;
+        if ('speechSynthesis' in window) speechSynthesis.cancel();
     }
 
-    stepLine(delta) {
-        const lines = this.currentQuestion?.transcript;
-        if (!lines) return;
-        const nextLine = Math.max(0, Math.min(lines.length - 1, this.currentLineIndex + delta));
-        this.stop();
-        this.currentLineIndex = nextLine;
-        this.playFrom(nextLine);
+    voiceFor(speaker) {
+        if (this.voiceIdx !== null) return this.voices[this.voiceIdx];
+        const hints = { woman: FEMALE_HINTS, man: MALE_HINTS, speaker: MALE_HINTS }[speaker.toLowerCase()] ?? [];
+        return this.voices.find(v => hints.some(hint => v.name.toLowerCase().includes(hint))) ?? this.voices[0];
     }
 
-    playSingleLine(lineIdx) {
-        this.stop();
-        this.currentLineIndex = lineIdx;
-        this.playFrom(lineIdx, true);
-    }
+    speakFrom(line) {
+        if (!('speechSynthesis' in window)) return;
+        this.stopSpeech();
+        const token = this.speechToken;
+        const { lines } = this.source;
+        this.isSpeaking = true;
+        this.line = line;
+        this.changed();
 
-    playFrom(startIdx, singleOnly = false) {
-        const q = this.currentQuestion;
-        if (!q?.transcript || !('speechSynthesis' in window)) return;
-
-        window.speechSynthesis.cancel();
-        const token = ++this.playbackToken;
-        this.isPlaying = true;
-        this.currentLineIndex = startIdx;
-        this.onStateChange?.();
-
-        const speakNext = (idx) => {
-            if (token !== this.playbackToken || idx >= q.transcript.length) {
-                if (token === this.playbackToken) {
-                    this.isPlaying = false;
-                    this.currentLineIndex = 0;
-                    this.onStateChange?.();
-                }
+        const { speaker, en } = lines[line];
+        const utterance = new SpeechSynthesisUtterance(en.replace(/^(\([A-D]\)|Question:)\s*/i, ''));
+        const voice = this.voiceFor(speaker);
+        if (voice) utterance.voice = voice;
+        utterance.lang = voice?.lang ?? 'en-US';
+        utterance.rate = this.speed * 0.95;
+        utterance.onend = () => {
+            if (token !== this.speechToken) return;
+            if (line + 1 < lines.length) {
+                setTimeout(() => {
+                    if (token === this.speechToken) this.speakFrom(line + 1);
+                }, LINE_PAUSE_MS);
                 return;
             }
-
-            this.currentLineIndex = idx;
-            this.onStateChange?.();
-
-            const line = q.transcript[idx];
-            const cleanText = line.en.replace(/^\([A-D]\)\s*/i, '').replace(/^Question:\s*/i, '');
-            const utter = new SpeechSynthesisUtterance(cleanText);
-            const voice = this.pickVoiceForSpeaker(line.speaker);
-            if (voice) {
-                utter.voice = voice;
-                utter.lang = voice.lang;
-            } else {
-                utter.lang = 'en-US';
-            }
-            utter.rate = this.rate;
-
-            utter.onend = () => {
-                if (token !== this.playbackToken) return;
-                if (singleOnly) {
-                    this.isPlaying = false;
-                    this.onStateChange?.();
-                } else {
-                    setTimeout(() => speakNext(idx + 1), 320);
-                }
-            };
-            utter.onerror = () => {
-                if (token === this.playbackToken) {
-                    this.isPlaying = false;
-                    this.onStateChange?.();
-                }
-            };
-
-            window.speechSynthesis.speak(utter);
+            this.stopSpeech();
+            this.line = 0;
+            this.changed();
+            this.onEnded();
         };
-
-        speakNext(startIdx);
-    }
-
-    loadCustomMp3File(file) {
-        if (!file) return;
-        this.stop();
-        if (this.customObjectUrl) URL.revokeObjectURL(this.customObjectUrl);
-        this.customObjectUrl = URL.createObjectURL(file);
-
-        const wrap = document.getElementById('custom-mp3-player-wrap');
-        const nameEl = document.getElementById('custom-mp3-name');
-        const audioEl = document.getElementById('custom-mp3-audio');
-        if (wrap && nameEl && audioEl) {
-            nameEl.textContent = file.name;
-            audioEl.src = this.customObjectUrl;
-            wrap.classList.remove('hidden');
-            audioEl.play().catch(() => {});
-            this.isPlaying = true;
-            this.onStateChange?.();
-        }
-    }
-
-    clearCustomMp3() {
-        const wrap = document.getElementById('custom-mp3-player-wrap');
-        const audioEl = document.getElementById('custom-mp3-audio');
-        const inputEl = document.getElementById('custom-mp3-input');
-        if (this.customObjectUrl) {
-            URL.revokeObjectURL(this.customObjectUrl);
-            this.customObjectUrl = null;
-        }
-        if (audioEl) {
-            audioEl.pause();
-            audioEl.removeAttribute('src');
-        }
-        if (inputEl) inputEl.value = '';
-        if (wrap) wrap.classList.add('hidden');
-        this.isPlaying = false;
-        this.onStateChange?.();
+        utterance.onerror = () => {
+            if (token !== this.speechToken) return;
+            this.stopSpeech();
+            this.changed();
+        };
+        speechSynthesis.speak(utterance);
     }
 }

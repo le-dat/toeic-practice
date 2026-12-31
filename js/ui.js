@@ -5,14 +5,14 @@ export const CARD = 'rounded-2xl border border-slate-200 dark:border-slate-800 b
 
 const byId = (id) => document.getElementById(id);
 
-/** Row of mutually exclusive buttons; each carries `data-<name>="<value>"`. `wide` fills the row evenly. */
-export function segmented(name, options, current, { wide = false } = {}) {
+/** Full-width row of mutually exclusive buttons; each carries `data-<name>="<value>"`. */
+export function segmented(name, options, current) {
     return `
-        <div role="group" class="inline-flex rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 divide-x divide-slate-200 dark:divide-slate-700 ${wide ? 'w-full' : ''}">
+        <div role="group" class="flex rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 divide-x divide-slate-200 dark:divide-slate-700">
             ${options.map(([value, label]) => `
-                <button data-${name}="${value}" aria-pressed="${value === current}" class="${wide ? 'flex-1' : ''} h-11 min-w-[2.75rem] px-3 text-xs font-bold whitespace-nowrap transition-colors ${value === current
+                <button data-${name}="${value}" aria-pressed="${value === current}" class="flex-1 h-11 px-3 text-sm font-semibold ${value === current
                     ? 'bg-blue-600 text-white'
-                    : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700'}">${label}</button>
+                    : 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200'}">${label}</button>
             `).join('')}
         </div>
     `;
@@ -44,14 +44,21 @@ export function closeSheet() {
     byId('sheet').close();
 }
 
-export function openConfirm(title, desc, onConfirm) {
+/** `alternative` ({ label, onClick }) adds a third way out, next to cancelling. */
+export function openConfirm({ title, desc, confirmLabel, onConfirm, alternative }) {
     const dialog = byId('confirm-modal');
     byId('modal-title').textContent = title;
     byId('modal-desc').textContent = desc;
-    byId('modal-confirm-btn').onclick = () => {
-        dialog.close();
-        onConfirm();
+    const bind = (id, label, onClick) => {
+        byId(id).textContent = label;
+        byId(id).onclick = () => {
+            dialog.close();
+            onClick?.();
+        };
     };
+    bind('modal-confirm-btn', confirmLabel, onConfirm);
+    byId('modal-alternative-btn').classList.toggle('hidden', !alternative);
+    if (alternative) bind('modal-alternative-btn', alternative.label, alternative.onClick);
     if (!dialog.open) dialog.showModal();
 }
 
@@ -60,26 +67,14 @@ export function closeDialogs() {
     closeSheet();
 }
 
-/**
- * Top bar shared by every session. Omitted fields hide their control.
- * `compactTitle` drops the title on phones, where `tabs` needs the room.
- */
-export function setSessionBar({ title, compactTitle = false, tabs = '', timer = false, action, onMenu }) {
+/** Top bar of the player. Omitted fields hide their control. */
+export function setSessionBar({ title, action, onMenu }) {
     byId('session-title').textContent = title;
-    byId('session-title').classList.toggle('max-md:hidden', compactTitle);
-    byId('session-tabs').innerHTML = tabs;
-    byId('session-timer').classList.toggle('hidden', !timer);
     const actionBtn = byId('session-action');
     actionBtn.classList.toggle('hidden', !action);
-    if (action) {
-        actionBtn.textContent = action.label;
-        actionBtn.onclick = action.onClick;
-    }
+    actionBtn.textContent = action?.label ?? '';
+    actionBtn.onclick = action?.onClick ?? null;
     const menuBtn = byId('session-menu');
     menuBtn.classList.toggle('hidden', !onMenu);
     menuBtn.onclick = onMenu ?? null;
-}
-
-export function setSessionTimer(text) {
-    byId('session-timer').textContent = text;
 }

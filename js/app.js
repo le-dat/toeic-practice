@@ -6,23 +6,25 @@ import {
     parseImportedProgress,
     saveStore,
     setSavedTheme
-} from './storage.js?v=20261231a';
-import { QuestionBank } from './question-bank.js?v=20261231a';
-import { PracticeSession, createMini } from './practice-session.js?v=20261231a';
-import { EtsSession } from './ets-session.js?v=20261231a';
-import { attemptState, getAttempt, startAttempt } from './ets-attempts.js?v=20261231a';
-import { PART_NAMES, parseRoute, routeQuery, routeTab, routeTitle } from './routes.js?v=20261231a';
-import { examSheet, miniSheet, partSheet, renderHub, settingsSheet } from './hubs.js?v=20261231a';
-import { bindDialog, closeDialogs, closeSheet, openConfirm, openSheet } from './ui.js?v=20261231a';
-import { fetchJson } from './parallel-text.js?v=20261231a';
+} from './storage.js?v=20261231b';
+import { QuestionBank } from './question-bank.js?v=20261231b';
+import { EtsLibrary } from './ets-library.js?v=20261231b';
+import { backfillHistory, createMini, createSession } from './sessions.js?v=20261231b';
+import { Player } from './player.js?v=20261231b';
+import { attemptState, getAttempt, startAttempt } from './ets-attempts.js?v=20261231b';
+import { PART_NAMES, parseRoute, routeQuery, routeTab, routeTitle } from './routes.js?v=20261231b';
+import { examSheet, miniSheet, partSheet, renderHub, settingsSheet } from './hubs.js?v=20261231b';
+import { bindDialog, closeDialogs, closeSheet, openConfirm, openSheet } from './ui.js?v=20261231b';
+import { fetchJson } from './html.js?v=20261231b';
 
 const MAX_RECENT = 8;
 
 const byId = (id) => document.getElementById(id);
 const store = loadStore();
+const save = () => saveStore(store);
 let bank;
-let practice;
-let ets;
+let library;
+let player;
 let route;
 
 /* ---------- Router: the URL decides what is on screen ---------- */
@@ -39,10 +41,9 @@ function leaveSession() {
     else navigate({ tab: routeTab(route) }, { replace: true });
 }
 
-function show(next) {
+async function show(next) {
     closeDialogs();
-    practice.close();
-    ets.close();
+    player.close();
     route = next;
 
     if (route.tab) {
@@ -52,47 +53,64 @@ function show(next) {
     if (route.mode === 'ets') {
         if (route.practice && !getAttempt(store, route)) startAttempt(store, route);
         if (attemptState(getAttempt(store, route)) === 'new') {
-            const requested = route;
             navigate({ tab: 'exam' }, { replace: true });
-            openExamSheet(requested);
+            openExamSheet(next);
             return;
         }
-        document.body.dataset.view = 'ets';
-        ets.open(route);
-    } else if (route.mode === 'test') {
-        if (!store.mini) {
-            navigate({ tab: 'exam' }, { replace: true });
-            openMiniSheet();
-            return;
-        }
-        document.body.dataset.view = 'card';
-        practice.openMini();
-    } else {
-        document.body.dataset.view = 'card';
-        if (!practice.openPractice(route)) {
-            navigate({ tab: routeTab(route) }, { replace: true });
-            return;
-        }
+    } else if (route.mode === 'test' && !store.mini) {
+        navigate({ tab: 'exam' }, { replace: true });
+        openMiniSheet();
+        return;
     }
+
+    document.body.dataset.view = 'loading';
     document.title = `${routeTitle(route)} | TOEIC Master 2026`;
+    byId('loading-text').textContent = 'Đang tải...';
+    let session;
+    try {
+        session = await createSession(route, { store, bank, library });
+    } catch (err) {
+        console.error(err);
+        if (route === next) byId('loading-text').textContent = 'Không tải được bài. Kiểm tra mạng rồi mở lại.';
+        return;
+    }
+    if (route !== next) return;
+    // Nothing to review, e.g. every wrong answer has been fixed since.
+    if (session.units.length === 0) {
+        navigate({ tab: routeTab(route) }, { replace: true });
+        return;
+    }
+    document.body.dataset.view = 'player';
+    player.open(session, routeTitle(route));
     remember(route);
 }
 
 function showHub() {
     document.body.dataset.view = 'hub';
     document.title = 'TOEIC Master 2026';
+    renderCurrentHub();
+    window.scrollTo(0, 0);
+    if (route.tab === 'review') {
+        backfillHistory({ store, library }).then(isChanged => {
+            if (!isChanged) return;
+            save();
+            if (route.tab === 'review') renderCurrentHub();
+        }).catch(console.error);
+    }
+}
+
+function renderCurrentHub() {
     byId('hub-container').innerHTML = renderHub(route.tab, { store, bank });
     document.querySelectorAll('[data-tab]').forEach(btn => {
         if (btn.dataset.tab === route.tab) btn.setAttribute('aria-current', 'page');
         else btn.removeAttribute('aria-current');
     });
-    window.scrollTo(0, 0);
 }
 
 function remember(current) {
     const query = routeQuery(current);
     store.recent = [query, ...store.recent.filter(q => q !== query)].slice(0, MAX_RECENT);
-    saveStore(store);
+    save();
 }
 
 /* ---------- Sheets ---------- */
@@ -109,29 +127,19 @@ function openPartSheet(part) {
         topic: topicSelect?.value || undefined
     });
     const refresh = () => {
-        const { done, total } = bank.progress(bank.select(chosenRoute(), store), store);
+        const { done, total } = bank.progress(bank.select(chosenRoute()), store);
         body.querySelector('#part-progress').textContent = total === 0 ? 'Không có câu nào khớp.' : `Đã làm ${done}/${total} câu`;
         const start = body.querySelector('#part-start');
         start.disabled = total === 0;
         start.textContent = done === 0 ? 'Bắt đầu' : (done < total ? 'Làm tiếp' : 'Xem lại');
-        body.querySelector('#part-restart').classList.toggle('hidden', done === 0);
     };
 
     if (topicSelect) {
-        const topics = new Set(bank.select({ part }, store).map(q => q.topic));
+        const topics = new Set(bank.select({ part }).map(q => q.topic));
         topicSelect.insertAdjacentHTML('beforeend', [...topics].map(t => `<option value="${t}">${bank.raw.TOPIC_NAMES[t]}</option>`).join(''));
         [setSelect, topicSelect].forEach(select => select.addEventListener('change', refresh));
     }
     body.querySelector('#part-start').addEventListener('click', () => navigate(chosenRoute()));
-    body.querySelector('#part-restart').addEventListener('click', () => {
-        const questions = bank.select(chosenRoute(), store);
-        const { done } = bank.progress(questions, store);
-        openConfirm('Làm lại từ đầu?', `Kết quả của ${done} câu đã làm trong phần này sẽ bị xóa.`, () => {
-            questions.forEach(q => delete store.history[q.id]);
-            saveStore(store);
-            navigate(chosenRoute());
-        });
-    });
     refresh();
 }
 
@@ -139,18 +147,19 @@ function openExamSheet(target) {
     const body = openSheet(`ETS ${routeTitle(target)}`, examSheet(target, { store }));
     const start = () => {
         startAttempt(store, target);
-        saveStore(store);
+        save();
         navigate(target);
     };
     body.querySelector('#exam-go').addEventListener('click', () => {
         if (attemptState(getAttempt(store, target)) === 'new') start();
         else navigate(target);
     });
-    body.querySelector('#exam-restart')?.addEventListener('click', () => openConfirm(
-        'Làm lại từ đầu?',
-        'Mọi đáp án của lần làm này sẽ bị xóa. Điểm cao nhất vẫn được giữ lại.',
-        start
-    ));
+    body.querySelector('#exam-restart')?.addEventListener('click', () => openConfirm({
+        title: 'Làm lại từ đầu?',
+        desc: 'Mọi đáp án của lần làm này sẽ bị xóa. Điểm cao nhất vẫn được giữ lại.',
+        confirmLabel: 'Làm lại',
+        onConfirm: start
+    }));
 }
 
 function openMiniSheet() {
@@ -158,7 +167,7 @@ function openMiniSheet() {
     body.querySelector('#mini-resume')?.addEventListener('click', () => navigate({ mode: 'test' }));
     body.querySelector('#mini-start').addEventListener('click', () => {
         createMini(store, bank, body.querySelector('#mini-set').value);
-        saveStore(store);
+        save();
         navigate({ mode: 'test' });
     });
 }
@@ -178,16 +187,17 @@ function openSettings() {
     });
     body.querySelector('#set-export').addEventListener('click', () => exportProgressJson(store));
     body.querySelector('#set-import').addEventListener('click', () => byId('import-json-input').click());
-    body.querySelector('#set-reset').addEventListener('click', () => openConfirm(
-        'Xóa toàn bộ tiến độ?',
-        'Kết quả luyện tập, mini test, mọi đề ETS Nghe, Đọc, Full và các câu đánh dấu sẽ bị xóa. Không thể hoàn tác nếu chưa sao lưu.',
-        () => replaceStore(createDefaultStore())
-    ));
+    body.querySelector('#set-reset').addEventListener('click', () => openConfirm({
+        title: 'Xóa toàn bộ tiến độ?',
+        desc: 'Kết quả luyện tập, mini test, mọi đề ETS Nghe, Đọc, Full và các câu đánh dấu sẽ bị xóa. Không thể hoàn tác nếu chưa sao lưu.',
+        confirmLabel: 'Xóa hết',
+        onConfirm: () => replaceStore(createDefaultStore())
+    }));
 }
 
 function replaceStore(next) {
     Object.assign(store, next);
-    saveStore(store);
+    save();
     closeSheet();
     showHub();
 }
@@ -198,9 +208,14 @@ async function importProgress(e) {
     if (!file) return;
     try {
         const imported = await parseImportedProgress(file);
-        openConfirm('Khôi phục tiến độ?', 'Tiến độ hiện tại trên máy này sẽ được thay bằng dữ liệu trong file.', () => replaceStore(imported));
+        openConfirm({
+            title: 'Khôi phục tiến độ?',
+            desc: 'Tiến độ hiện tại trên máy này sẽ được thay bằng dữ liệu trong file.',
+            confirmLabel: 'Khôi phục',
+            onConfirm: () => replaceStore(imported)
+        });
     } catch (err) {
-        openConfirm('Không đọc được file', err.message, () => {});
+        openConfirm({ title: 'Không đọc được file', desc: err.message, confirmLabel: 'Đã hiểu' });
     }
 }
 
@@ -222,15 +237,14 @@ function bindEvents() {
         else if (btn.dataset.go) navigate(parseRoute(btn.dataset.go));
         else SHEETS[btn.dataset.sheet](btn.dataset);
     });
-    byId('session-back').addEventListener('click', leaveSession);
+    document.querySelectorAll('[data-leave]').forEach(btn => btn.addEventListener('click', leaveSession));
     byId('import-json-input').addEventListener('change', importProgress);
     window.addEventListener('popstate', () => show(parseRoute(location.search)));
     window.addEventListener('pagehide', () => saveStore(store));
     document.addEventListener('keydown', (e) => {
         if (['INPUT', 'SELECT', 'TEXTAREA'].includes(e.target.tagName) || document.querySelector('dialog:modal')) return;
         if (e.ctrlKey || e.metaKey || e.altKey) return;
-        if (document.body.dataset.view === 'card') practice.handleKey(e);
-        else if (document.body.dataset.view === 'ets') ets.handleKey(e);
+        player.handleKey(e);
     });
 }
 
@@ -239,9 +253,8 @@ async function bootstrap() {
     try {
         const manifest = await fetchJson('data/manifest.json');
         bank = new QuestionBank(await fetchJson(manifest.practiceBase.path));
-        practice = new PracticeSession({ store, saveStore, bank, onExit: leaveSession });
-        ets = new EtsSession({ container: byId('ets-container'), store, saveStore });
-        ets.setManifest(manifest);
+        library = new EtsLibrary(manifest);
+        player = new Player({ store, save, onExit: leaveSession, onRestart: () => show(route) });
         bindEvents();
         show(parseRoute(location.search));
     } catch (err) {

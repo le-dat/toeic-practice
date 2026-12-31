@@ -1,9 +1,10 @@
 import {
     ETS_TEST_NUMBERS, KINDS, PART_RANGES,
     attemptState, countAnswers, formatClock, getAttempt, secondsLeft
-} from './ets-attempts.js?v=20261231a';
-import { MINI_SETS, PART5_SETS, PART_NAMES, parseRoute, resumeInfo, routeQuery, routeTitle } from './routes.js?v=20261231a';
-import { BTN_PRIMARY, BTN_SECONDARY, CARD, SELECT } from './ui.js?v=20261231a';
+} from './ets-attempts.js?v=20261231b';
+import { MINI_SETS, PART5_SETS, PART_NAMES, parseRoute, resumeInfo, routeQuery, routeTitle } from './routes.js?v=20261231b';
+import { reviewKeys } from './sessions.js?v=20261231b';
+import { BTN_PRIMARY, BTN_SECONDARY, CARD, SELECT } from './ui.js?v=20261231b';
 
 const PARTS = Object.keys(PART_NAMES).map(Number);
 const MUTED = 'text-slate-500 dark:text-slate-400';
@@ -41,7 +42,7 @@ function learnHub(context) {
     const { store, bank } = context;
     const overall = bank.progress(bank.all, store);
     const row = (part) => {
-        const { done, total } = bank.progress(bank.select({ part }, store), store);
+        const { done, total } = bank.progress(bank.select({ part }), store);
         return `
             <button data-sheet="part" data-part="${part}" class="w-full min-h-[3.5rem] px-4 py-2 flex items-center gap-3 text-left hover:bg-slate-50 dark:hover:bg-slate-800/60 transition-colors">
                 <span class="w-14 text-sm font-bold text-blue-600 dark:text-blue-400 shrink-0">Part ${part}</span>
@@ -106,34 +107,33 @@ function examHub(context) {
     `;
 }
 
-function reviewHub({ store, bank }) {
-    const wrongCount = (part) => bank.select({ part }, store).filter(q => store.history[q.id]?.correct === false).length;
-    const wrongParts = PARTS.map(part => ({ part, count: wrongCount(part) })).filter(({ count }) => count > 0);
-    const wrongCards = bank.select({ source: 'wrong' }, store).length;
-    const flagged = bank.select({ source: 'flagged' }, store).length;
-    const done = ETS_TEST_NUMBERS.flatMap(testNum => Object.keys(KINDS)
-        .map(kind => ({ mode: 'ets', kind, testNum, practice: false }))
-        .filter(route => attemptState(getAttempt(store, route)) === 'done'));
-
+function reviewHub(context) {
+    const { store } = context;
     const go = (route, label, count) => `
         <button data-go="${routeAttr(route)}" class="${BTN_SECONDARY}">${label} <span class="ml-1 tabular-nums ${MUTED}">${count}</span></button>
     `;
+    const byPart = (source, title, emptyText) => {
+        const parts = [...reviewKeys(source, context)].map(([part, keys]) => ({ part, count: keys.length }));
+        const total = parts.reduce((sum, { count }) => sum + count, 0);
+        return section(title, total === 0 ? empty(emptyText) : `
+            <div class="flex flex-wrap gap-2">
+                ${parts.length > 1 ? go({ mode: 'practice', source }, 'Tất cả', total) : ''}
+                ${parts.map(({ part, count }) => go({ mode: 'practice', source, part }, `Part ${part}`, count)).join('')}
+            </div>
+        `);
+    };
+    const done = ETS_TEST_NUMBERS.flatMap(testNum => Object.keys(KINDS)
+        .map(kind => ({ mode: 'ets', kind, testNum, practice: false }))
+        .filter(route => attemptState(getAttempt(store, route)) === 'done'));
     const section = (title, content) => `<section class="${CARD} p-4 space-y-3"><h2 class="${H2}">${title}</h2>${content}</section>`;
     const empty = (text) => `<p class="text-sm ${MUTED}">${text}</p>`;
 
     return `
-        ${heading('Ôn lại', 'Câu sai và câu đánh dấu lấy từ kho luyện tập và mini test.')}
-        ${section('Câu làm sai', wrongParts.length === 0
-            ? empty('Chưa có câu sai nào.')
-            : `<div class="flex flex-wrap gap-2">
-                ${wrongParts.length > 1 && wrongCards > 0 ? go({ mode: 'practice', source: 'wrong' }, 'Part 1–5', wrongCards) : ''}
-                ${wrongParts.map(({ part, count }) => go({ mode: 'practice', source: part <= 5 ? 'wrong' : 'bank', part }, `Part ${part}`, count)).join('')}
-            </div>`)}
-        ${section('Câu đánh dấu', flagged === 0
-            ? empty('Bấm "Đánh dấu" ở góc câu hỏi khi luyện tập để lưu câu vào đây.')
-            : go({ mode: 'practice', source: 'flagged' }, 'Xem câu đã đánh dấu', flagged))}
+        ${heading('Ôn lại', 'Gồm câu từ kho nền tảng, mini test và đề ETS. Làm đúng lại thì câu sai tự rời danh sách.')}
+        ${byPart('wrong', 'Câu làm sai', 'Chưa có câu sai nào.')}
+        ${byPart('flagged', 'Câu đánh dấu', 'Bấm lá cờ ở góc dưới khi làm bài để lưu câu vào đây.')}
         ${section('Đề đã nộp', done.length === 0
-            ? empty('Sau khi nộp một đề ở mục Thi thử, bạn xem lại đáp án, transcript và bản dịch tại đây.')
+            ? empty('Sau khi nộp một đề ở mục Thi thử, bạn xem lại đáp án, lời thoại và bản dịch tại đây.')
             : `<div class="-mx-4 -mb-4 border-t border-slate-100 dark:border-slate-800 divide-y divide-slate-100 dark:divide-slate-800">
                 ${done.map(route => `
                     <button data-go="${routeAttr(route)}" class="w-full min-h-[3.25rem] px-4 flex items-center gap-3 text-left hover:bg-slate-50 dark:hover:bg-slate-800/60">
@@ -156,19 +156,16 @@ export function partSheet(part, { store }) {
     `;
     return `
         <section class="space-y-3">
-            <h3 class="${H2}">Kho nền tảng</h3>
+            <h3 class="${H2}">Kho nền tảng</h3>${part <= 4 ? `<p class="text-xs ${MUTED}">Lời thoại do máy đọc. Muốn nghe giọng thật, chọn đề ETS bên dưới.</p>` : ''}
             ${part === 5 ? `
                 ${field('Bộ đề', 'part-set', `${Object.entries(PART5_SETS).map(([value, label]) => `<option value="${value}">${label}</option>`).join('')}<option value="">Cả 3 đề</option>`)}
                 ${field('Chuyên đề', 'part-topic', '<option value="">Tất cả chuyên đề</option>')}
             ` : ''}
             <p id="part-progress" class="text-sm ${MUTED}"></p>
-            <div class="flex gap-2">
-                <button id="part-start" class="${BTN_PRIMARY} flex-1"></button>
-                <button id="part-restart" class="${BTN_SECONDARY}">Làm lại từ đầu</button>
-            </div>
+            <button id="part-start" class="${BTN_PRIMARY} w-full"></button>
         </section>
         <section class="space-y-3 pt-4 border-t border-slate-100 dark:border-slate-800">
-            <div><h3 class="${H2}">Đề ETS 2026</h3><p class="text-xs ${MUTED}">Chấm từng câu, không tính giờ, xem được ${kind === 'lc' ? 'transcript' : 'bản dịch'} ngay.</p></div>
+            <div><h3 class="${H2}">Đề ETS 2026</h3><p class="text-xs ${MUTED}">Có đáp án ngay sau mỗi câu, không tính giờ.</p></div>
             <div class="grid grid-cols-5 gap-2">
                 ${ETS_TEST_NUMBERS.map(testNum => {
                     const done = countAnswers(getAttempt(store, { kind, testNum, practice: true }), [min, max]);
