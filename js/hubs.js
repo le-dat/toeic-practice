@@ -1,10 +1,10 @@
 import {
     ETS_TEST_NUMBERS, KINDS, PART_RANGES,
     attemptState, countAnswers, formatClock, getAttempt, secondsLeft
-} from './ets-attempts.js?v=20261231c';
-import { MINI_SETS, PART5_SETS, PART_NAMES, parseRoute, resumeInfo, routeQuery, routeTitle } from './routes.js?v=20261231c';
-import { reviewKeys } from './sessions.js?v=20261231c';
-import { BTN_PRIMARY, BTN_SECONDARY, CARD, SELECT } from './ui.js?v=20261231c';
+} from './ets-attempts.js?v=20261231d';
+import { MINI_SETS, PART5_SETS, PART_NAMES, parseRoute, resumeInfo, routeQuery, routeTitle } from './routes.js?v=20261231d';
+import { reviewKeys } from './sessions.js?v=20261231d';
+import { BTN_PRIMARY, BTN_SECONDARY, CARD, SELECT } from './ui.js?v=20261231d';
 
 const PARTS = Object.keys(PART_NAMES).map(Number);
 const MUTED = 'text-slate-500 dark:text-slate-400';
@@ -15,7 +15,15 @@ const testName = (num) => `ETS Test ${String(num).padStart(2, '0')}`;
 /* ---------- Hubs. Buttons carry `data-go` (a route query) or `data-sheet`; app.js handles both. ---------- */
 
 export function renderHub(tab, context) {
-    return { learn: learnHub, exam: examHub, review: reviewHub }[tab](context);
+    return offlineBanner(context) + { learn: learnHub, exam: examHub, review: reviewHub }[tab](context);
+}
+
+function offlineBanner({ offline }) {
+    if (navigator.onLine) return '';
+    const usable = offline.saved.size > 0
+        ? `kho nền tảng, mini test và đề ETS đã tải: ${[...offline.saved].sort((a, b) => a - b).join(', ')}.`
+        : 'kho nền tảng và mini test. Chưa có đề ETS nào được tải về máy.';
+    return `<p role="status" class="p-3 rounded-xl bg-amber-50 dark:bg-amber-950/40 text-sm text-amber-900 dark:text-amber-200"><b>Đang mất mạng.</b> Bạn vẫn làm được ${usable}</p>`;
 }
 
 function heading(title, detail) {
@@ -78,10 +86,10 @@ function attemptLabel(kind, attempt) {
 }
 
 function examHub(context) {
-    const { store } = context;
+    const { store, offline } = context;
     const card = (testNum) => `
         <article class="${CARD} p-3 space-y-2">
-            <h2 class="${H2} px-1">${testName(testNum)}</h2>
+            <h2 class="${H2} px-1 flex items-center justify-between">${testName(testNum)}${offline.saved.has(testNum) ? `<span class="text-xs font-medium ${MUTED}"><i class="fa-solid fa-circle-check mr-1"></i>Đã tải về máy</span>` : ''}</h2>
             <div class="grid grid-cols-3 gap-2">
                 ${Object.keys(KINDS).map(kind => {
                     const { text, cls } = attemptLabel(kind, getAttempt(store, { kind, testNum }));
@@ -214,16 +222,42 @@ export function miniSheet({ store, bank }) {
     `;
 }
 
-export function settingsSheet(isDark) {
+export function settingsSheet({ isDark, canDownload }) {
     const row = (id, icon, label, cls = '') => `
         <button id="${id}" class="w-full min-h-[3rem] flex items-center gap-3 text-left text-sm font-medium ${cls}"><i class="${icon} w-6 text-center"></i>${label}</button>
     `;
     return `
         <div class="divide-y divide-slate-100 dark:divide-slate-800">
             ${row('set-theme', isDark ? 'fa-solid fa-sun' : 'fa-solid fa-moon', isDark ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối')}
+            ${canDownload ? row('set-offline', 'fa-solid fa-cloud-arrow-down', 'Tải đề để học khi mất mạng') : ''}
             ${row('set-export', 'fa-solid fa-download', 'Sao lưu tiến độ ra file')}
             ${row('set-import', 'fa-solid fa-upload', 'Khôi phục tiến độ từ file')}
             ${row('set-reset', 'fa-solid fa-trash-can', 'Xóa toàn bộ tiến độ', 'text-rose-600 dark:text-rose-400')}
         </div>
+    `;
+}
+
+export function offlineSheet({ saved, downloads }) {
+    const row = (testNum) => {
+        const progress = downloads.get(testNum);
+        let status = 'Chưa tải';
+        let button = `<button data-action="download" data-test="${testNum}" class="${BTN_SECONDARY} w-24">Tải</button>`;
+        if (progress) {
+            status = progress.total > 0 ? `Đang tải ${Math.round((progress.done / progress.total) * 100)}%` : 'Đang chuẩn bị...';
+            button = `<button data-action="stop" data-test="${testNum}" class="${BTN_SECONDARY} w-24">Dừng</button>`;
+        } else if (saved.has(testNum)) {
+            status = '<span class="text-emerald-700 dark:text-emerald-400 font-semibold">Đã tải về máy</span>';
+            button = `<button data-action="remove" data-test="${testNum}" class="${BTN_SECONDARY} w-24">Xóa</button>`;
+        }
+        return `
+            <li class="py-2 flex items-center justify-between gap-3">
+                <span><span class="block text-sm font-bold">${testName(testNum)}</span><span class="block text-xs tabular-nums ${MUTED}">${status}</span></span>
+                ${button}
+            </li>
+        `;
+    };
+    return `
+        <p class="text-sm text-slate-600 dark:text-slate-300">Mỗi đề nặng khoảng 20 MB, gồm cả phần nghe. Nên tải khi có Wi-Fi. Kho nền tảng và mini test dùng được mà không cần tải.</p>
+        <ul class="divide-y divide-slate-100 dark:divide-slate-800">${ETS_TEST_NUMBERS.map(row).join('')}</ul>
     `;
 }

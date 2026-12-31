@@ -44,7 +44,7 @@ export function closeSheet() {
     byId('sheet').close();
 }
 
-/** `alternative` ({ label, onClick }) adds a third way out, next to cancelling. */
+/** Without `onConfirm` it only informs. `alternative` ({ label, onClick }) adds a third way out, next to cancelling. */
 export function openConfirm({ title, desc, confirmLabel, onConfirm, alternative }) {
     const dialog = byId('confirm-modal');
     byId('modal-title').textContent = title;
@@ -57,6 +57,7 @@ export function openConfirm({ title, desc, confirmLabel, onConfirm, alternative 
         };
     };
     bind('modal-confirm-btn', confirmLabel, onConfirm);
+    dialog.querySelector('[data-close]').classList.toggle('hidden', !onConfirm);
     byId('modal-alternative-btn').classList.toggle('hidden', !alternative);
     if (alternative) bind('modal-alternative-btn', alternative.label, alternative.onClick);
     if (!dialog.open) dialog.showModal();

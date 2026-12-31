@@ -1,6 +1,6 @@
-import { AudioPlayer } from './audio-player.js?v=20261231c';
-import { formatClock } from './ets-attempts.js?v=20261231c';
-import { closeDialogs, closeSheet, openConfirm, openSheet, segmented, setSessionBar, BTN_PRIMARY, BTN_SECONDARY, SELECT } from './ui.js?v=20261231c';
+import { AudioPlayer } from './audio-player.js?v=20261231d';
+import { formatClock } from './ets-attempts.js?v=20261231d';
+import { closeDialogs, closeSheet, openConfirm, openSheet, segmented, setSessionBar, BTN_PRIMARY, BTN_SECONDARY, SELECT } from './ui.js?v=20261231d';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 const SPEEDS = [[0.85, '0.85x'], [1, '1x'], [1.15, '1.15x']];
