@@ -33,9 +33,71 @@ button, select, label, [role="button"] {
     overscroll-behavior: contain;
 }
 
-.ets-page-stage img {
-    transform-origin: top left;
-    transition: width 0.2s ease;
+/* ---------- Dialog sheets: bottom sheet on phones, centred on wide screens ---------- */
+.sheet {
+    position: fixed;
+    inset: auto 0 0 0;
+    width: 100%;
+    max-width: none;
+    max-height: 85dvh;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 1rem 1rem 0 0;
+    overflow: hidden;
+}
+
+.sheet[open] {
+    display: flex;
+    flex-direction: column;
+}
+
+.sheet::backdrop {
+    background: rgb(15 23 42 / 0.5);
+}
+
+.sheet.omr-pane {
+    height: 85dvh;
+}
+
+@media (min-width: 768px) {
+    .sheet {
+        inset: 0;
+        margin: auto;
+        width: min(30rem, calc(100% - 2rem));
+        height: fit-content;
+        border-radius: 1rem;
+    }
+
+    /* The answer sheet is never opened as a dialog here: it is a permanent side pane. */
+    .sheet.omr-pane {
+        position: static;
+        display: flex;
+        flex-direction: column;
+        flex: 0 0 min(26rem, 40%);
+        height: auto;
+        max-height: none;
+        margin: 0;
+        border: 1px solid rgb(226 232 240);
+    }
+
+    .dark .sheet.omr-pane {
+        border-color: rgb(30 41 59);
+    }
+}
+
+/* ---------- Screens: `data-view` on <body> is 'hub', 'card' or 'ets' ---------- */
+body:not([data-view='hub']) .hub-only,
+body[data-view='hub'] .session-only,
+body:not([data-view='card']) .card-only,
+body:not([data-view='ets']) .ets-only {
+    display: none !important;
+}
+
+body[data-view='ets'] {
+    height: 100dvh;
+    min-height: 0;
+    overflow: hidden;
 }
 
 @media (prefers-reduced-motion: reduce) {
