@@ -47,6 +47,7 @@ export class Player {
         this.unit = null;
         this.showScript = new Map(); // unit -> chosen by the user; otherwise it follows the answers
         this.isListening = false;
+        this.isPanelFolded = false;
         this.guardUntil = 0;
         this.filter = 'all';
 
@@ -292,6 +293,7 @@ export class Player {
         const stageHtml = unit.stage?.(context);
         stage.classList.toggle('hidden', !stageHtml);
         byId('player-body').dataset.layout = stageHtml ? 'split' : 'single';
+        byId('player-body').classList.toggle('is-folded', this.isPanelFolded);
         const { scrollTop } = stage;
         stage.innerHTML = stageHtml
             ? `<div class="max-w-2xl mx-auto text-base leading-relaxed">${unit.hasVi ? this.scriptToggle('Bản dịch') : ''}${stageHtml}</div>`
@@ -301,7 +303,7 @@ export class Player {
         const panel = byId('player-panel');
         const panelTop = panel.scrollTop;
         panel.innerHTML = `
-            <div class="max-w-2xl mx-auto space-y-5">
+            <div class="max-w-2xl mx-auto ${questions.length > 1 ? 'space-y-3.5' : 'space-y-5'}">
                 ${unit.figure ?? ''}
                 ${questions.map(q => this.questionHtml(q, context)).join('')}
                 ${unit.script && !this.isExamRunning ? `
@@ -329,11 +331,18 @@ export class Player {
         const chosen = this.session.answerOf(q);
         const prompt = q.prompt(context);
         const isBlankAnswer = isRevealed && chosen === undefined;
+        const isGrouped = this.step.questions.length > 1;
+        const isPassage = q.part >= 6;
         const number = q.num && !q.source ? `<b class="mr-1.5 text-blue-700 dark:text-blue-400">${q.num}.</b>` : '';
         return `
-            <section data-question="${q.key}" class="space-y-2" aria-label="Câu ${this.labelOf(q)}">
+            <section data-question="${q.key}" class="${isGrouped ? 'space-y-1.5' : 'space-y-2'}" aria-label="Câu ${this.labelOf(q)}">
                 ${q.source ? `<div class="text-xs font-semibold text-slate-500 dark:text-slate-400">${q.source}</div>` : ''}
-                ${prompt || number ? `<h2 class="text-base font-medium leading-relaxed text-slate-900 dark:text-white">${number}${prompt || (isRevealed ? '' : 'Chọn đáp án')}</h2>` : ''}
+                <div data-heading class="flex items-start gap-2">
+                    ${prompt || number ? `<h2 class="flex-1 min-w-0 text-base font-medium ${isGrouped ? 'leading-snug' : 'leading-relaxed'} text-slate-900 dark:text-white">${number}${prompt || (isRevealed ? '' : 'Chọn đáp án')}</h2>` : ''}
+                    ${isPassage ? `<button data-fold aria-expanded="${!this.isPanelFolded}" class="md:hidden shrink-0 h-11 -my-2 -mr-2 px-2 text-sm font-semibold text-blue-700 dark:text-blue-400">${this.isPanelFolded
+                        ? 'Đáp án <i class="fa-solid fa-chevron-up ml-0.5"></i>'
+                        : 'Thu gọn <i class="fa-solid fa-chevron-down ml-0.5"></i>'}</button>` : ''}
+                </div>
                 ${isRevealed && q.vi ? `<p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${q.vi}</p>` : ''}
                 ${q.isSpoken && !isRevealed ? this.letterTiles(q, chosen) : this.optionList(q, chosen, isRevealed)}
                 ${isBlankAnswer ? '<p class="text-sm font-semibold text-amber-700 dark:text-amber-400">Bạn chưa trả lời câu này.</p>' : ''}
@@ -355,8 +364,11 @@ export class Player {
     }
 
     optionList(q, chosen, isRevealed) {
+        // Three questions share the screen here, so short options sit side by side.
+        const isCompact = this.step.questions.length > 1 && !isRevealed;
+        const isPaired = isCompact && q.options.every(({ en }) => en.length <= HALF_WIDTH_CHARS);
         return `
-            <div class="space-y-1.5">
+            <div data-options class="grid ${isPaired ? 'grid-cols-2' : 'grid-cols-1'} ${isCompact ? 'gap-1' : 'gap-1.5'}">
                 ${q.options.map(({ en, vi, note }, idx) => {
                     let cls = 'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900';
                     let badge = 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200';
@@ -374,10 +386,10 @@ export class Player {
                         badge = 'bg-blue-600 text-white';
                     }
                     return `
-                        <button data-option="${idx}" aria-pressed="${idx === chosen}" ${isRevealed ? 'aria-disabled="true"' : ''} class="w-full min-h-[2.75rem] px-2.5 py-2 flex items-start gap-2.5 text-left rounded-xl border ${cls} ${isRevealed ? 'cursor-default select-text' : ''}">
+                        <button data-option="${idx}" aria-pressed="${idx === chosen}" ${isRevealed ? 'aria-disabled="true"' : ''} class="w-full min-h-[2.75rem] ${isCompact ? 'px-2 py-1 items-center gap-2' : 'px-2.5 py-2 items-start gap-2.5'} flex text-left rounded-xl border ${cls} ${isRevealed ? 'cursor-default select-text' : ''}">
                             <span class="w-6 h-6 shrink-0 rounded-md flex items-center justify-center text-xs font-bold ${badge}">${mark}</span>
                             <span class="min-w-0 flex-1">
-                                <span class="block text-base leading-6 break-words text-slate-900 dark:text-white">${en}</span>
+                                <span class="block ${isCompact ? 'text-[15px] leading-5' : 'text-base leading-6'} break-words text-slate-900 dark:text-white">${en}</span>
                                 ${isRevealed && vi ? `<span class="block text-sm text-slate-600 dark:text-slate-300">${vi}</span>` : ''}
                                 ${isRevealed && note ? `<span class="block mt-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">${note}</span>` : ''}
                             </span>
@@ -611,7 +623,11 @@ export class Player {
             const line = e.target.closest('[data-line]');
             if (option) this.answer(this.questionAt(option), Number(option.dataset.option));
             else if (line && this.audio.isSynthetic) this.audio.playLine(Number(line.dataset.line));
-            else if (e.target.closest('[data-script]')) {
+            else if (e.target.closest('[data-fold]')) {
+                this.isPanelFolded = !this.isPanelFolded;
+                this.render();
+                byId('player-panel').querySelector('[data-fold]').focus({ preventScroll: true });
+            } else if (e.target.closest('[data-script]')) {
                 this.showScript.set(this.unit, !this.isScriptShown());
                 this.render();
             }

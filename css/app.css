@@ -88,6 +88,13 @@ body[data-view='player'] {
     border-top: 2px solid rgb(37 99 235);
 }
 
+/* Folded on phones: only the question stays, leaving the rest of the screen to the passage. */
+@media (max-width: 767.98px) {
+    #player-body.is-folded [data-question] > :not([data-heading]) {
+        display: none;
+    }
+}
+
 @media (min-width: 768px) {
     #player-body[data-layout='split'] {
         flex-direction: row;
