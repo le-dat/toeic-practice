@@ -1,4 +1,4 @@
-import { KINDS, PART_RANGES, attemptState, countAnswers, formatClock, getAttempt, secondsLeft } from './ets-attempts.js?v=20261231b';
+import { KINDS, PART_RANGES, attemptState, countAnswers, formatClock, getAttempt, secondsLeft } from './ets-attempts.js?v=20261231c';
 
 export const PART_NAMES = {
     1: 'Mô tả tranh', 2: 'Hỏi đáp', 3: 'Hội thoại', 4: 'Bài nói', 5: 'Ngữ pháp', 6: 'Điền đoạn văn', 7: 'Đọc hiểu'
@@ -70,6 +70,12 @@ export function routeTitle(route) {
     return route.set ? `Part ${route.part}, Đề ${route.set}` : `Part ${route.part}`;
 }
 
+/** The unfinished review round of a route, if that is the one in `store.review`. */
+export function activeReview({ source, part }, { review }) {
+    const isSame = review?.source === source && review.part === part;
+    return isSame && Object.keys(review.answers).length < review.keys.length ? review : null;
+}
+
 /** What "Làm tiếp" shows for a route, or null when there is nothing left to continue. */
 export function resumeInfo(route, store, bank) {
     const title = routeTitle(route);
@@ -88,7 +94,11 @@ export function resumeInfo(route, store, bank) {
         }
         return { title, detail: `${countAnswers(attempt)}/${KINDS[route.kind].total} câu, còn ${formatClock(secondsLeft(route.kind, attempt))}` };
     }
-    if (route.mode !== 'practice' || route.source !== 'bank') return null;
+    if (route.mode !== 'practice') return null;
+    if (route.source !== 'bank') {
+        const review = activeReview(route, store);
+        return review && { title, detail: `${Object.keys(review.answers).length}/${review.keys.length} câu` };
+    }
     const { done, total } = bank.progress(bank.select(route), store);
     return done > 0 && done < total ? { title, detail: `${done}/${total} câu` } : null;
 }

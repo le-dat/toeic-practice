@@ -6,16 +6,16 @@ import {
     parseImportedProgress,
     saveStore,
     setSavedTheme
-} from './storage.js?v=20261231b';
-import { QuestionBank } from './question-bank.js?v=20261231b';
-import { EtsLibrary } from './ets-library.js?v=20261231b';
-import { backfillHistory, createMini, createSession } from './sessions.js?v=20261231b';
-import { Player } from './player.js?v=20261231b';
-import { attemptState, getAttempt, startAttempt } from './ets-attempts.js?v=20261231b';
-import { PART_NAMES, parseRoute, routeQuery, routeTab, routeTitle } from './routes.js?v=20261231b';
-import { examSheet, miniSheet, partSheet, renderHub, settingsSheet } from './hubs.js?v=20261231b';
-import { bindDialog, closeDialogs, closeSheet, openConfirm, openSheet } from './ui.js?v=20261231b';
-import { fetchJson } from './html.js?v=20261231b';
+} from './storage.js?v=20261231c';
+import { QuestionBank } from './question-bank.js?v=20261231c';
+import { EtsLibrary } from './ets-library.js?v=20261231c';
+import { backfillHistory, createMini, createSession } from './sessions.js?v=20261231c';
+import { Player } from './player.js?v=20261231c';
+import { attemptState, getAttempt, startAttempt } from './ets-attempts.js?v=20261231c';
+import { PART_NAMES, parseRoute, routeQuery, routeTab, routeTitle } from './routes.js?v=20261231c';
+import { examSheet, miniSheet, partSheet, renderHub, settingsSheet } from './hubs.js?v=20261231c';
+import { bindDialog, closeDialogs, closeSheet, openConfirm, openSheet } from './ui.js?v=20261231c';
+import { fetchJson } from './html.js?v=20261231c';
 
 const MAX_RECENT = 8;
 
@@ -111,6 +111,12 @@ function remember(current) {
     const query = routeQuery(current);
     store.recent = [query, ...store.recent.filter(q => q !== query)].slice(0, MAX_RECENT);
     save();
+}
+
+/** Try the wrong questions of a finished session again, in its place. */
+function startReview(keys) {
+    store.review = { source: 'wrong', keys, answers: {} };
+    navigate({ mode: 'practice', source: 'wrong' }, { replace: true });
 }
 
 /* ---------- Sheets ---------- */
@@ -254,7 +260,7 @@ async function bootstrap() {
         const manifest = await fetchJson('data/manifest.json');
         bank = new QuestionBank(await fetchJson(manifest.practiceBase.path));
         library = new EtsLibrary(manifest);
-        player = new Player({ store, save, onExit: leaveSession, onRestart: () => show(route) });
+        player = new Player({ store, save, onExit: leaveSession, onRestart: () => show(route), onReview: startReview });
         bindEvents();
         show(parseRoute(location.search));
     } catch (err) {

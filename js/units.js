@@ -1,5 +1,5 @@
-import { escapeHtml } from './html.js?v=20261231b';
-import { partOf } from './ets-attempts.js?v=20261231b';
+import { escapeHtml } from './html.js?v=20261231c';
+import { partOf } from './ets-attempts.js?v=20261231c';
 
 /*
  * A unit is what is shown and heard together: one question, one conversation with its three

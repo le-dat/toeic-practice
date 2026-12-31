@@ -1,6 +1,6 @@
-import { AudioPlayer } from './audio-player.js?v=20261231b';
-import { formatClock } from './ets-attempts.js?v=20261231b';
-import { closeDialogs, closeSheet, openConfirm, openSheet, segmented, setSessionBar, BTN_SECONDARY, SELECT } from './ui.js?v=20261231b';
+import { AudioPlayer } from './audio-player.js?v=20261231c';
+import { formatClock } from './ets-attempts.js?v=20261231c';
+import { closeDialogs, closeSheet, openConfirm, openSheet, segmented, setSessionBar, BTN_PRIMARY, BTN_SECONDARY, SELECT } from './ui.js?v=20261231c';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 const SPEEDS = [[0.85, '0.85x'], [1, '1x'], [1.15, '1.15x']];
@@ -21,11 +21,12 @@ function toSteps(units) {
  * steps: what fits on screen together, moved through with the same dock everywhere.
  */
 export class Player {
-    constructor({ store, save, onExit, onRestart }) {
+    constructor({ store, save, onExit, onRestart, onReview }) {
         this.store = store;
         this.save = save;
         this.onExit = onExit;
         this.onRestart = onRestart;
+        this.onReview = onReview;
         this.session = null;
         this.autoNext = true;
         this.audio = new AudioPlayer({
