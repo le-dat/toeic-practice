@@ -26,19 +26,42 @@ let bank;
 let library;
 let player;
 let route;
+let shownDepth;
 
 /* ---------- Router: the URL decides what is on screen ---------- */
 
-/** `inApp` marks entries that have one of our own screens behind them, so "back" can use history. */
+/** How many of our own screens are behind the current history entry. */
+const historyDepth = () => history.state?.depth ?? 0;
+
 function navigate(next, { replace = false } = {}) {
-    if (replace) history.replaceState({ inApp: Boolean(history.state?.inApp) }, '', routeQuery(next));
-    else history.pushState({ inApp: true }, '', routeQuery(next));
+    shownDepth = historyDepth() + (replace ? 0 : 1);
+    if (replace) history.replaceState({ depth: shownDepth }, '', routeQuery(next));
+    else history.pushState({ depth: shownDepth }, '', routeQuery(next));
     show(next);
 }
 
 function leaveSession() {
-    if (history.state?.inApp) history.back();
+    closeDialogs();
+    if (historyDepth() > 0) history.back();
     else navigate({ tab: routeTab(route) }, { replace: true });
+}
+
+/**
+ * Going back while a sheet is open closes the sheet and returns to the screen under it.
+ * Browsers that close dialogs on "back" by themselves never get here.
+ */
+function onHistoryMove() {
+    const next = parseRoute(location.search);
+    const steps = shownDepth - historyDepth();
+    const dialog = [...document.querySelectorAll('dialog:modal')].at(-1);
+    if (dialog && steps > 0) {
+        dialog.close();
+        history.go(steps);
+        return;
+    }
+    if (steps === 0 && routeQuery(next) === routeQuery(route)) return;
+    shownDepth = historyDepth();
+    show(next);
 }
 
 async function show(next) {
@@ -245,7 +268,7 @@ function bindEvents() {
     });
     document.querySelectorAll('[data-leave]').forEach(btn => btn.addEventListener('click', leaveSession));
     byId('import-json-input').addEventListener('change', importProgress);
-    window.addEventListener('popstate', () => show(parseRoute(location.search)));
+    window.addEventListener('popstate', onHistoryMove);
     window.addEventListener('pagehide', () => saveStore(store));
     document.addEventListener('keydown', (e) => {
         if (['INPUT', 'SELECT', 'TEXTAREA'].includes(e.target.tagName) || document.querySelector('dialog:modal')) return;
@@ -262,6 +285,7 @@ async function bootstrap() {
         library = new EtsLibrary(manifest);
         player = new Player({ store, save, onExit: leaveSession, onRestart: () => show(route), onReview: startReview });
         bindEvents();
+        shownDepth = historyDepth();
         show(parseRoute(location.search));
     } catch (err) {
         console.error(err);
