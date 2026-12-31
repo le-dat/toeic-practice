@@ -1,10 +1,10 @@
 import {
     ETS_TEST_NUMBERS, KINDS, PART_RANGES,
     attemptState, countAnswers, formatClock, getAttempt, secondsLeft
-} from './ets-attempts.js?v=20261231d';
-import { MINI_SETS, PART5_SETS, PART_NAMES, parseRoute, resumeInfo, routeQuery, routeTitle } from './routes.js?v=20261231d';
-import { reviewKeys } from './sessions.js?v=20261231d';
-import { BTN_PRIMARY, BTN_SECONDARY, CARD, SELECT } from './ui.js?v=20261231d';
+} from './ets-attempts.js?v=20261231e';
+import { MINI_SETS, PART5_SETS, PART_NAMES, parseRoute, resumeInfo, routeQuery, routeTitle } from './routes.js?v=20261231e';
+import { answeredSoFar, reviewKeys } from './sessions.js?v=20261231e';
+import { BTN_PRIMARY, BTN_SECONDARY, CARD, SELECT } from './ui.js?v=20261231e';
 
 const PARTS = Object.keys(PART_NAMES).map(Number);
 const MUTED = 'text-slate-500 dark:text-slate-400';
@@ -47,15 +47,19 @@ function resumeCard({ store, bank }, accepts) {
 }
 
 function learnHub(context) {
-    const { store, bank } = context;
-    const overall = bank.progress(bank.all, store);
+    const { bank } = context;
+    const { parts, done, correct } = answeredSoFar(context);
     const row = (part) => {
-        const { done, total } = bank.progress(bank.select({ part }), store);
+        const [min, max] = PART_RANGES[part];
+        const count = (label, answered, total) => `<span class="block ${answered === total ? 'text-emerald-700 dark:text-emerald-400 font-semibold' : ''}">${label} ${answered}/${total}</span>`;
         return `
             <button data-sheet="part" data-part="${part}" class="w-full min-h-[3.5rem] px-4 py-2 flex items-center gap-3 text-left hover:bg-slate-50 dark:hover:bg-slate-800/60 transition-colors">
                 <span class="w-14 text-sm font-bold text-blue-600 dark:text-blue-400 shrink-0">Part ${part}</span>
                 <span class="flex-1 min-w-0 text-sm font-medium truncate">${PART_NAMES[part]}</span>
-                <span class="text-xs tabular-nums ${done === total ? 'text-emerald-600 dark:text-emerald-400 font-semibold' : MUTED}">${done}/${total}</span>
+                <span class="text-xs text-right tabular-nums shrink-0 ${MUTED}">
+                    ${count('Kho', parts.get(part).bank, bank.select({ part }).length)}
+                    ${count('ETS', parts.get(part).ets, (max - min + 1) * ETS_TEST_NUMBERS.length)}
+                </span>
                 <i class="fa-solid fa-chevron-right text-xs text-slate-400"></i>
             </button>
         `;
@@ -67,9 +71,9 @@ function learnHub(context) {
         </section>
     `;
     return `
-        ${heading('Luyện tập', overall.done === 0
+        ${heading('Luyện tập', done === 0
             ? 'Chọn một Part. Trả lời xong là có đáp án và giải thích ngay.'
-            : `Đã làm ${overall.done}/${overall.total} câu, đúng ${Math.round((overall.correct / overall.done) * 100)}%`)}
+            : `Đã làm ${done} câu, đúng ${Math.round((correct / done) * 100)}%`)}
         ${resumeCard(context, () => true)}
         <div class="grid gap-5 md:grid-cols-2 items-start">
             ${group('Nghe', PARTS.slice(0, 4))}

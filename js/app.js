@@ -115,11 +115,11 @@ function showHub() {
     document.title = 'TOEIC Master 2026';
     renderCurrentHub();
     window.scrollTo(0, 0);
-    if (route.tab === 'review') {
+    if (route.tab !== 'exam') {
         backfillHistory({ store, library }).then(isChanged => {
             if (!isChanged) return;
             save();
-            if (route.tab === 'review') renderCurrentHub();
+            if (route.tab) renderCurrentHub();
         }).catch(console.error);
     }
 }

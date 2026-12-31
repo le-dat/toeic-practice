@@ -1,6 +1,6 @@
 import { savedSelection, shuffleList, shuffleOptions, toDisplayedIndex, toOriginalIndex, withOrder } from './question-bank.js?v=20261231d';
 import {
-    ETS_TEST_NUMBERS, KINDS,
+    ETS_TEST_NUMBERS, KINDS, PART_RANGES,
     countAnswers, formatClock, getAttempt, gradeAttempt, partOf, secondsLeft
 } from './ets-attempts.js?v=20261231d';
 import { activeReview } from './routes.js?v=20261231d';
@@ -224,6 +224,21 @@ export function reviewKeys(source, { store, bank }) {
         if (part) byPart.set(part, [...(byPart.get(part) ?? []), key]);
     }
     return new Map([...byPart].sort(([a], [b]) => a - b));
+}
+
+/** Questions answered so far in each Part, from the question bank and from ETS tests, plus the overall result. */
+export function answeredSoFar({ store, bank }) {
+    const parts = new Map(Object.keys(PART_RANGES).map(part => [Number(part), { bank: 0, ets: 0 }]));
+    let done = 0;
+    let correct = 0;
+    for (const [key, result] of Object.entries(store.history)) {
+        const counts = parts.get(keyPart(key, bank));
+        if (!counts) continue;
+        counts[parseEtsKey(key) ? 'ets' : 'bank']++;
+        done++;
+        if (result.correct) correct++;
+    }
+    return { parts, done, correct };
 }
 
 /** Units containing any of `keys`, showing only the questions that pass `isPicked`. */
