@@ -6,16 +6,17 @@ import {
     parseImportedProgress,
     saveStore,
     setSavedTheme
-} from './storage.js?v=20261231c';
-import { QuestionBank } from './question-bank.js?v=20261231c';
-import { EtsLibrary } from './ets-library.js?v=20261231c';
-import { backfillHistory, createMini, createSession } from './sessions.js?v=20261231c';
-import { Player } from './player.js?v=20261231c';
-import { attemptState, getAttempt, startAttempt } from './ets-attempts.js?v=20261231c';
-import { PART_NAMES, parseRoute, routeQuery, routeTab, routeTitle } from './routes.js?v=20261231c';
-import { examSheet, miniSheet, partSheet, renderHub, settingsSheet } from './hubs.js?v=20261231c';
-import { bindDialog, closeDialogs, closeSheet, openConfirm, openSheet } from './ui.js?v=20261231c';
-import { fetchJson } from './html.js?v=20261231c';
+} from './storage.js?v=20261231d';
+import { QuestionBank } from './question-bank.js?v=20261231d';
+import { EtsLibrary } from './ets-library.js?v=20261231d';
+import { backfillHistory, createMini, createSession } from './sessions.js?v=20261231d';
+import { OfflineTests } from './offline.js?v=20261231d';
+import { Player } from './player.js?v=20261231d';
+import { attemptState, getAttempt, startAttempt } from './ets-attempts.js?v=20261231d';
+import { PART_NAMES, parseRoute, routeQuery, routeTab, routeTitle } from './routes.js?v=20261231d';
+import { examSheet, miniSheet, offlineSheet, partSheet, renderHub, settingsSheet } from './hubs.js?v=20261231d';
+import { bindDialog, closeDialogs, closeSheet, openConfirm, openSheet } from './ui.js?v=20261231d';
+import { fetchJson } from './html.js?v=20261231d';
 
 const MAX_RECENT = 8;
 
@@ -25,20 +26,44 @@ const save = () => saveStore(store);
 let bank;
 let library;
 let player;
+let offline;
 let route;
+let shownDepth;
 
 /* ---------- Router: the URL decides what is on screen ---------- */
 
-/** `inApp` marks entries that have one of our own screens behind them, so "back" can use history. */
+/** How many of our own screens are behind the current history entry. */
+const historyDepth = () => history.state?.depth ?? 0;
+
 function navigate(next, { replace = false } = {}) {
-    if (replace) history.replaceState({ inApp: Boolean(history.state?.inApp) }, '', routeQuery(next));
-    else history.pushState({ inApp: true }, '', routeQuery(next));
+    shownDepth = historyDepth() + (replace ? 0 : 1);
+    if (replace) history.replaceState({ depth: shownDepth }, '', routeQuery(next));
+    else history.pushState({ depth: shownDepth }, '', routeQuery(next));
     show(next);
 }
 
 function leaveSession() {
-    if (history.state?.inApp) history.back();
+    closeDialogs();
+    if (historyDepth() > 0) history.back();
     else navigate({ tab: routeTab(route) }, { replace: true });
+}
+
+/**
+ * Going back while a sheet is open closes the sheet and returns to the screen under it.
+ * Browsers that close dialogs on "back" by themselves never get here.
+ */
+function onHistoryMove() {
+    const next = parseRoute(location.search);
+    const steps = shownDepth - historyDepth();
+    const dialog = [...document.querySelectorAll('dialog:modal')].at(-1);
+    if (dialog && steps > 0) {
+        dialog.close();
+        history.go(steps);
+        return;
+    }
+    if (steps === 0 && routeQuery(next) === routeQuery(route)) return;
+    shownDepth = historyDepth();
+    show(next);
 }
 
 async function show(next) {
@@ -71,7 +96,7 @@ async function show(next) {
         session = await createSession(route, { store, bank, library });
     } catch (err) {
         console.error(err);
-        if (route === next) byId('loading-text').textContent = 'Không tải được bài. Kiểm tra mạng rồi mở lại.';
+        if (route === next) byId('loading-text').textContent = 'Không mở được bài. Đề chưa tải về máy cần có mạng để mở.';
         return;
     }
     if (route !== next) return;
@@ -100,7 +125,7 @@ function showHub() {
 }
 
 function renderCurrentHub() {
-    byId('hub-container').innerHTML = renderHub(route.tab, { store, bank });
+    byId('hub-container').innerHTML = renderHub(route.tab, { store, bank, offline });
     document.querySelectorAll('[data-tab]').forEach(btn => {
         if (btn.dataset.tab === route.tab) btn.setAttribute('aria-current', 'page');
         else btn.removeAttribute('aria-current');
@@ -185,12 +210,13 @@ function applyTheme(isDark) {
 
 function openSettings() {
     const isDark = document.documentElement.classList.contains('dark');
-    const body = openSheet('Cài đặt', settingsSheet(isDark));
+    const body = openSheet('Cài đặt', settingsSheet({ isDark, canDownload: offline.isSupported }));
     body.querySelector('#set-theme').addEventListener('click', () => {
         setSavedTheme(!isDark);
         applyTheme(!isDark);
         openSettings();
     });
+    body.querySelector('#set-offline')?.addEventListener('click', openOfflineSheet);
     body.querySelector('#set-export').addEventListener('click', () => exportProgressJson(store));
     body.querySelector('#set-import').addEventListener('click', () => byId('import-json-input').click());
     body.querySelector('#set-reset').addEventListener('click', () => openConfirm({
@@ -199,6 +225,47 @@ function openSettings() {
         confirmLabel: 'Xóa hết',
         onConfirm: () => replaceStore(createDefaultStore())
     }));
+}
+
+let offlineBody = null;
+let offlineState = '';
+
+function openOfflineSheet() {
+    offlineBody = openSheet('Tải đề về máy', '');
+    offlineBody.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-action]');
+        if (!btn) return;
+        const testNum = Number(btn.dataset.test);
+        if (btn.dataset.action === 'download') offline.download(testNum).catch(showDownloadError);
+        else if (btn.dataset.action === 'stop') offline.downloads.get(testNum)?.abort();
+        else offline.remove(testNum);
+    });
+    renderOffline();
+}
+
+function showDownloadError(err) {
+    if (err.name === 'AbortError') return;
+    console.error(err);
+    openConfirm({
+        title: 'Chưa tải xong',
+        desc: err.name === 'QuotaExceededError'
+            ? 'Máy không đủ chỗ trống. Xóa bớt đề đã tải rồi thử lại.'
+            : 'Mất kết nối giữa chừng. Bấm Tải lần nữa, app sẽ tải tiếp phần còn lại.',
+        confirmLabel: 'Đã hiểu'
+    });
+}
+
+/** Refresh whatever shows download or connection state. Progress alone does not touch the hub. */
+function renderOffline() {
+    if (offlineBody?.isConnected) {
+        const focused = document.activeElement.dataset.test;
+        offlineBody.innerHTML = offlineSheet(offline);
+        if (focused) offlineBody.querySelector(`[data-test="${focused}"]`)?.focus({ preventScroll: true });
+    }
+    const state = `${navigator.onLine} ${[...offline.saved]}`;
+    if (state === offlineState) return;
+    offlineState = state;
+    if (route?.tab) renderCurrentHub();
 }
 
 function replaceStore(next) {
@@ -245,8 +312,9 @@ function bindEvents() {
     });
     document.querySelectorAll('[data-leave]').forEach(btn => btn.addEventListener('click', leaveSession));
     byId('import-json-input').addEventListener('change', importProgress);
-    window.addEventListener('popstate', () => show(parseRoute(location.search)));
+    window.addEventListener('popstate', onHistoryMove);
     window.addEventListener('pagehide', () => saveStore(store));
+    ['online', 'offline'].forEach(type => window.addEventListener(type, renderOffline));
     document.addEventListener('keydown', (e) => {
         if (['INPUT', 'SELECT', 'TEXTAREA'].includes(e.target.tagName) || document.querySelector('dialog:modal')) return;
         if (e.ctrlKey || e.metaKey || e.altKey) return;
@@ -261,8 +329,11 @@ async function bootstrap() {
         bank = new QuestionBank(await fetchJson(manifest.practiceBase.path));
         library = new EtsLibrary(manifest);
         player = new Player({ store, save, onExit: leaveSession, onRestart: () => show(route), onReview: startReview });
+        offline = new OfflineTests({ library, onChange: renderOffline });
         bindEvents();
+        shownDepth = historyDepth();
         show(parseRoute(location.search));
+        offline.start().catch(console.error);
     } catch (err) {
         console.error(err);
         byId('hub-container').innerHTML = '<p class="text-sm text-rose-600 dark:text-rose-400">Không tải được dữ liệu. Hãy mở trang qua HTTP server (ví dụ: python3 -m http.server) rồi tải lại.</p>';

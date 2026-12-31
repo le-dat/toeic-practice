@@ -10,6 +10,7 @@
 - **Luyện**: chọn một Part (1–7), làm từ kho nền tảng hoặc từ 10 đề ETS 2026, có đáp án và giải thích ngay sau mỗi câu. Phần nghe ở kho nền tảng do trình duyệt đọc; đề ETS dùng file MP3 thật.
 - **Thi thử**: 10 đề ETS 2026, mỗi đề làm riêng **Nghe** (100 câu / 45 phút), **Đọc** (100 câu / 75 phút) hoặc **Full** (200 câu / 120 phút), cùng **Mini Test 15 phút**. Đồng hồ chỉ chạy sau khi bấm Bắt đầu, thoát ra là tạm dừng và làm tiếp được.
 - **Ôn lại**: câu làm sai và câu đánh dấu từ mọi nguồn, lọc theo Part, chia lượt khoảng 10 câu bắt đầu từ câu lâu chưa gặp nhất và làm tiếp được; đề ETS đã nộp kèm lời thoại, bản dịch, giải thích.
+- **Dùng khi mất mạng**: app, kho nền tảng và mini test tự lưu về máy sau lần mở đầu tiên. Đề ETS tải riêng trong **Cài đặt → Tải đề để học khi mất mạng** (khoảng 20 MB mỗi đề, gồm cả phần nghe).
 - **Lưu tiến độ cục bộ & Sao lưu**: Lưu tự động vào `localStorage` (`toeic_master_2026_v4`), hỗ trợ **sao lưu / khôi phục bằng file JSON** (trong Cài đặt) để giữ bản dự phòng hoặc chuyển thiết bị, cùng chế độ **Sáng / Tối** (`toeic_theme`).
 
 ---
@@ -38,8 +39,10 @@ Repo đã có sẵn `.nojekyll` và đường dẫn tương đối (`./`) trong 
 
 ```text
 toeic-practice/
-├── index.html                      # Entry point chính (Tailwind CDN, FontAwesome, ESM app.js)
+├── index.html                      # Entry point chính
 ├── manifest.webmanifest            # Cấu hình PWA
+├── sw.js                           # Service worker: lưu app và phục vụ đề đã tải khi mất mạng
+├── vendor/                         # Tailwind (bản chạy trong trình duyệt), FontAwesome, font Inter
 ├── .nojekyll                       # Tắt Jekyll khi deploy GitHub Pages
 ├── assets/
 │   └── icon.svg                    # Icon ứng dụng / PWA
@@ -54,6 +57,7 @@ toeic-practice/
 │   ├── units.js                    # Đổi dữ liệu câu hỏi của mọi nguồn về một dạng chung và dựng HTML
 │   ├── audio-player.js             # Trình phát chung cho file MP3 và giọng máy
 │   ├── ets-library.js              # Tải và giữ dữ liệu các đề ETS
+│   ├── offline.js                  # Tải, xóa và theo dõi các đề ETS lưu trên máy
 │   ├── ets-attempts.js             # Lần làm bài ETS: lưu, trạng thái, chấm điểm
 │   ├── question-bank.js            # Kho nền tảng: lọc câu, xáo đáp án, khôi phục đáp án đã lưu
 │   ├── storage.js                  # Đọc/ghi localStorage (v4 + migrate), export/import JSON, theme
@@ -106,5 +110,7 @@ python3 scripts/add_lc_crops.py
 
 ## 📝 Ghi chú phát triển
 
-- Khi cập nhật file JS/CSS, kiểm tra query cache-busting `?v=...` trong `index.html` và các câu lệnh `import ... from './...?v=...'` trong `js/` để đảm bảo trình duyệt tải bản mới.
+- Mỗi lần phát hành có sửa JS hoặc CSS, đổi mã phiên bản ở **mọi nơi**: `?v=...` trong `index.html`, trong các lệnh `import` ở `js/`, và `VERSION` trong `sw.js`. Ví dụ: `sed -i 's/20261231d/20270105a/g' index.html sw.js js/*.js`. Quên bước này thì người dùng cũ vẫn chạy bản cũ.
+- Thêm module mới vào `js/` thì thêm tên vào `MODULES` trong `sw.js`, nếu không app sẽ không mở được khi mất mạng.
+- Service worker không đăng ký trên `localhost` và `127.0.0.1`, để sửa code thấy ngay. Muốn thử chế độ mất mạng ở máy mình, mở qua `http://toeic.localhost:8080`.
 - Toàn bộ dữ liệu người dùng được lưu trên trình duyệt (`localStorage`), hãy khuyến khích người dùng chọn **Cài đặt → Sao lưu tiến độ ra file** trước khi xóa dữ liệu trình duyệt.

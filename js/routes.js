@@ -1,4 +1,4 @@
-import { KINDS, PART_RANGES, attemptState, countAnswers, formatClock, getAttempt, secondsLeft } from './ets-attempts.js?v=20261231c';
+import { KINDS, PART_RANGES, attemptState, countAnswers, formatClock, getAttempt, secondsLeft } from './ets-attempts.js?v=20261231d';
 
 export const PART_NAMES = {
     1: 'Mô tả tranh', 2: 'Hỏi đáp', 3: 'Hội thoại', 4: 'Bài nói', 5: 'Ngữ pháp', 6: 'Điền đoạn văn', 7: 'Đọc hiểu'
