@@ -148,7 +148,7 @@ export class Player {
         const isNewUnit = unit !== this.unit;
         this.unit = unit;
         if (isNewUnit) {
-            this.audio.load(unit.audio);
+            this.audio.load(unit.audio, `${this.title}, câu ${this.stepLabel()}`);
             if (unit.audio && play) this.audio.play();
         }
         const hadFocus = byId('player-panel').contains(document.activeElement);
@@ -396,7 +396,7 @@ export class Player {
                         <button data-option="${idx}" aria-pressed="${idx === chosen}" ${isRevealed ? 'aria-disabled="true"' : ''} class="w-full min-h-[2.75rem] ${isCompact ? 'px-2 py-1 items-center gap-2' : 'px-2.5 py-2 items-start gap-2.5'} flex text-left rounded-xl border ${cls} ${isRevealed ? 'cursor-default select-text' : ''}">
                             <span class="w-6 h-6 shrink-0 rounded-md flex items-center justify-center text-xs font-bold ${badge}">${mark}</span>
                             <span class="min-w-0 flex-1">
-                                <span class="block ${isCompact ? 'text-[15px] leading-5' : 'text-base leading-6'} break-words text-slate-900 dark:text-white">${en}</span>
+                                <span class="block ${isCompact ? 'text-[0.9375rem] leading-5' : 'text-base leading-6'} break-words text-slate-900 dark:text-white">${en}</span>
                                 ${isRevealed && vi ? `<span class="block text-sm text-slate-600 dark:text-slate-300">${vi}</span>` : ''}
                                 ${isRevealed && note ? `<span class="block mt-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">${note}</span>` : ''}
                             </span>
