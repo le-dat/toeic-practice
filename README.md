@@ -6,9 +6,10 @@
 
 ## ✨ Tính năng chính
 
-- **Luyện**: chọn một Part (1–7), làm từ kho nền tảng hoặc từ 10 đề ETS 2026 chấm từng câu. Part 5 lọc được theo bộ đề và chuyên đề. Đáp án được xáo trộn, trừ Part 1–2 để khớp audio.
+- **Một màn làm bài cho mọi kiểu bài**: đề hiện dạng chữ (không cần phóng to), cùng một thanh điều khiển gồm đánh dấu, câu trước, danh sách câu, câu sau. Ảnh Part 1 và biểu đồ Part 3–4 nằm cạnh câu hỏi; trang đề gốc mở từ nút ⋮.
+- **Luyện**: chọn một Part (1–7), làm từ kho nền tảng hoặc từ 10 đề ETS 2026, có đáp án và giải thích ngay sau mỗi câu. Phần nghe ở kho nền tảng do trình duyệt đọc; đề ETS dùng file MP3 thật.
 - **Thi thử**: 10 đề ETS 2026, mỗi đề làm riêng **Nghe** (100 câu / 45 phút), **Đọc** (100 câu / 75 phút) hoặc **Full** (200 câu / 120 phút), cùng **Mini Test 15 phút**. Đồng hồ chỉ chạy sau khi bấm Bắt đầu, thoát ra là tạm dừng và làm tiếp được.
-- **Ôn lại**: câu làm sai theo Part, câu đã đánh dấu, và đề ETS đã nộp kèm transcript, bản dịch, giải thích.
+- **Ôn lại**: câu làm sai và câu đánh dấu từ mọi nguồn, lọc theo Part; đề ETS đã nộp kèm lời thoại, bản dịch, giải thích.
 - **Lưu tiến độ cục bộ & Sao lưu**: Lưu tự động vào `localStorage` (`toeic_master_2026_v4`), hỗ trợ **sao lưu / khôi phục bằng file JSON** (trong Cài đặt) để giữ bản dự phòng hoặc chuyển thiết bị, cùng chế độ **Sáng / Tối** (`toeic_theme`).
 
 ---
@@ -48,18 +49,16 @@ toeic-practice/
 │   ├── app.js                      # Khởi động, router theo URL, các sheet chọn bài và cài đặt
 │   ├── routes.js                   # Đọc/ghi URL của từng màn hình, tên màn hình, thông tin "Làm tiếp"
 │   ├── hubs.js                     # HTML của 3 mục Luyện / Thi thử / Ôn lại và các sheet
-│   ├── ui.js                       # Sheet, hộp xác nhận, thanh trên cùng, nhóm nút chọn
-│   ├── storage.js                  # Đọc/ghi localStorage (v4 + migrate), export/import JSON, theme
-│   ├── question-bank.js            # Kho nền tảng: lọc câu, xáo đáp án, khôi phục đáp án đã lưu
-│   ├── practice-session.js         # Phiên làm thẻ câu hỏi: luyện tập, ôn câu sai, mini test
-│   ├── renderer-practice.js        # Render thẻ câu hỏi, đoạn văn Part 6–7, kết quả mini test
-│   ├── audio-player.js             # Trình phát audio cho Listening (theo câu/đoạn)
-│   ├── ets-session.js              # Màn làm bài ETS dùng chung cho Nghe, Đọc và Full
+│   ├── player.js                   # Màn làm bài duy nhất: hiển thị, điều hướng, trả lời, danh sách câu
+│   ├── sessions.js                 # Các kiểu phiên: kho nền tảng, mini test, đề ETS, ôn lại
+│   ├── units.js                    # Đổi dữ liệu câu hỏi của mọi nguồn về một dạng chung và dựng HTML
+│   ├── audio-player.js             # Trình phát chung cho file MP3 và giọng máy
+│   ├── ets-library.js              # Tải và giữ dữ liệu các đề ETS
 │   ├── ets-attempts.js             # Lần làm bài ETS: lưu, trạng thái, chấm điểm
-│   ├── ets-shared.js               # Wake lock, cử chỉ vuốt/zoom, dòng phiếu trả lời
-│   ├── lc-transcript.js            # Hiển thị transcript cho ETS Listening
-│   ├── rc-translation.js           # Hiển thị bản dịch / giải thích cho ETS Reading
-│   └── parallel-text.js            # Hỗ trợ hiển thị song ngữ
+│   ├── question-bank.js            # Kho nền tảng: lọc câu, xáo đáp án, khôi phục đáp án đã lưu
+│   ├── storage.js                  # Đọc/ghi localStorage (v4 + migrate), export/import JSON, theme
+│   ├── ui.js                       # Sheet, hộp xác nhận, thanh trên cùng, nhóm nút chọn
+│   └── html.js                     # Escape HTML và tải JSON
 ├── data/
 │   ├── manifest.json               # Danh mục tổng hợp practiceBase, 10 đề RC, 10 đề LC
 │   ├── practice-base.json          # Dữ liệu kho luyện tập nền tảng (Parts 1–7)
@@ -70,6 +69,7 @@ toeic-practice/
 │   └── ets-2026-rc/                # test-01..10 (ảnh đề WebP)
 ├── scripts/                        # Pipeline Python tạo data & media từ tài liệu gốc
 │   ├── build_ets_lc.py
+│   ├── add_lc_crops.py             # Tìm vùng ảnh Part 1 và biểu đồ Part 3–4 trên trang đề
 │   └── build_ets_rc.py
 └── toeic_master_2026_parts_1_5.html # Bản prototype/monolith cũ (3.993 dòng, không dùng bởi index.html)
 ```
@@ -84,7 +84,7 @@ Hai script trong `scripts/` dùng để trích xuất trang đề từ PDF gốc
 
 ### Yêu cầu công cụ hệ thống (khi chạy lại pipeline)
 
-- **Python 3.10+** (chỉ dùng thư viện chuẩn)
+- **Python 3.10+** (hai script `build_*` chỉ dùng thư viện chuẩn; `add_lc_crops.py` cần Pillow và NumPy)
 - **Poppler** (`pdftoppm`) — render PDF sang PNG
 - **ImageMagick** (`magick`) — nén PNG sang WebP
 - **FFmpeg** (`ffmpeg`) — chuyển audio sang MP3 48kbps mono (cho LC)
@@ -97,6 +97,9 @@ python3 scripts/build_ets_rc.py
 
 # Tạo lại media, audio & JSON cho ETS 2026 Listening (cần LISTENING ETS 2026.pdf, TRANSCRIPT.pdf, Audio/Audio/)
 python3 scripts/build_ets_lc.py
+
+# Chạy ngay sau lệnh trên: thêm vùng cắt ảnh vào data/ets-2026-lc/test-XX.json
+python3 scripts/add_lc_crops.py
 ```
 
 ---
