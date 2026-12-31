@@ -1,5 +1,5 @@
-import { escapeHtml } from './html.js?v=20261231d';
-import { partOf } from './ets-attempts.js?v=20261231d';
+import { escapeHtml } from './html.js?v=20261231e';
+import { partOf } from './ets-attempts.js?v=20261231e';
 
 /*
  * A unit is what is shown and heard together: one question, one conversation with its three
@@ -30,7 +30,7 @@ export function parseEtsKey(key) {
 /* ---------- Shared pieces ---------- */
 
 function cueBadges(nums) {
-    return nums.map(num => `<span class="ml-1 px-1.5 py-0.5 rounded bg-amber-200 dark:bg-amber-800 text-amber-900 dark:text-amber-100 text-[11px] font-bold whitespace-nowrap">Câu ${num}</span>`).join('');
+    return nums.map(num => `<span class="ml-1 px-1.5 py-0.5 rounded bg-amber-200 dark:bg-amber-800 text-amber-900 dark:text-amber-100 text-[0.6875rem] font-bold whitespace-nowrap">Câu ${num}</span>`).join('');
 }
 
 /**
@@ -93,7 +93,7 @@ function scriptLineHtml({ speaker, en, vi }, { cues = [], lineIdx } = {}) {
     const tag = lineIdx === undefined ? 'div' : 'button';
     return `
         <${tag} ${lineIdx === undefined ? '' : `data-line="${lineIdx}"`} class="block w-full text-left px-2 py-1.5 rounded-lg ${cues.length ? 'bg-amber-50 dark:bg-amber-950/40' : ''}">
-            <span class="block text-[15px] leading-relaxed">${speaker ? `<b class="mr-1 text-blue-700 dark:text-blue-400">${escapeHtml(speaker)}:</b>` : ''}${escapeHtml(en)}${cueBadges(cues)}</span>
+            <span class="block text-[0.9375rem] leading-relaxed">${speaker ? `<b class="mr-1 text-blue-700 dark:text-blue-400">${escapeHtml(speaker)}:</b>` : ''}${escapeHtml(en)}${cueBadges(cues)}</span>
             <span class="block text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${escapeHtml(vi)}</span>
         </${tag}>
     `;
@@ -114,7 +114,7 @@ function grammarGuide(guide) {
             <summary class="min-h-[2.75rem] flex items-center cursor-pointer font-bold text-blue-800 dark:text-blue-200">${guide.title}</summary>
             <p class="py-2">${guide.howToSpot}</p>
             <ul class="space-y-2">
-                ${guide.cases.map(c => `<li><b>${c.label}</b><br><span class="font-mono text-[13px]">${c.formula}</span><br>${c.example}</li>`).join('')}
+                ${guide.cases.map(c => `<li><b>${c.label}</b><br><span class="font-mono text-[0.8125rem]">${c.formula}</span><br>${c.example}</li>`).join('')}
             </ul>
         </details>
     `;

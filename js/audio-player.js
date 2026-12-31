@@ -42,6 +42,16 @@ export class AudioPlayer {
         ['timeupdate', 'loadedmetadata', 'emptied'].forEach(type => this.media.addEventListener(type, () => this.onChange()));
         this.media.addEventListener('ended', () => this.onEnded());
 
+        if ('mediaSession' in navigator) {
+            // Controls on the lock screen, headphones and media keys.
+            const actions = {
+                play: () => this.play(),
+                pause: () => this.pause(),
+                seekbackward: () => this.rewind(),
+                seekto: ({ seekTime }) => { this.media.currentTime = seekTime; }
+            };
+            Object.entries(actions).forEach(([action, handler]) => navigator.mediaSession.setActionHandler(action, handler));
+        }
         if ('speechSynthesis' in window) {
             const loadVoices = () => {
                 this.voices = speechSynthesis.getVoices()
@@ -65,10 +75,14 @@ export class AudioPlayer {
         return this.isSpeaking || !this.media.paused;
     }
 
-    load(source) {
+    /** `title` names the recording on the lock screen. */
+    load(source, title) {
         this.pause();
         this.source = source ?? null;
         this.line = 0;
+        if ('mediaSession' in navigator) {
+            navigator.mediaSession.metadata = source ? new MediaMetadata({ title, artist: 'TOEIC Master 2026' }) : null;
+        }
         const url = this.source && (this.source.url ?? this.fileUrl);
         if (url) {
             this.media.src = url;
@@ -144,7 +158,7 @@ export class AudioPlayer {
     useFile(file) {
         if (this.fileUrl) URL.revokeObjectURL(this.fileUrl);
         this.fileUrl = file ? URL.createObjectURL(file) : null;
-        this.load(this.source);
+        this.load(this.source, navigator.mediaSession?.metadata?.title);
     }
 
     changed() {

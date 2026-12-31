@@ -1,4 +1,4 @@
-import { fetchJson } from './html.js?v=20261231d';
+import { fetchJson } from './html.js?v=20261231e';
 
 /** Loads ETS tests on demand and keeps them for the rest of the visit. */
 export class EtsLibrary {

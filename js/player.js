@@ -1,16 +1,23 @@
-import { AudioPlayer } from './audio-player.js?v=20261231d';
-import { formatClock } from './ets-attempts.js?v=20261231d';
-import { closeDialogs, closeSheet, openConfirm, openSheet, segmented, setSessionBar, BTN_PRIMARY, BTN_SECONDARY, SELECT } from './ui.js?v=20261231d';
+import { AudioPlayer } from './audio-player.js?v=20261231e';
+import { formatClock } from './ets-attempts.js?v=20261231e';
+import { closeDialogs, closeSheet, openConfirm, openSheet, segmented, setSessionBar, BTN_PRIMARY, BTN_SECONDARY, SELECT } from './ui.js?v=20261231e';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 const SPEEDS = [[0.85, '0.85x'], [1, '1x'], [1.15, '1.15x']];
 const ADVANCE_DELAY_MS = 250;
 const TAP_GUARD_MS = 400;
 const NOTICE_MS = 7000;
-// Longest option that still fits half the width of a phone on two lines.
+const SAVE_EVERY_SECONDS = 10;
+// Longest option that fits half of a 390px screen on two lines, at the default text size.
 const HALF_WIDTH_CHARS = 26;
 
 const byId = (id) => document.getElementById(id);
+
+/** HALF_WIDTH_CHARS for this screen and the text size the user has set. */
+function halfWidthChars() {
+    const textScale = parseFloat(getComputedStyle(document.documentElement).fontSize) / 16;
+    return (HALF_WIDTH_CHARS * Math.min(1, window.innerWidth / 390)) / textScale;
+}
 
 /** Conversations show their questions together, so they can be read before listening. */
 function toSteps(units) {
@@ -113,12 +120,18 @@ export class Player {
         this.stopTimer();
         const { timer } = this.session;
         if (!timer || !this.isExamRunning) return;
+        // Ticks stop while the phone is locked or another app is open, so the clock goes by real time.
+        let countedUntil = Date.now();
         this.timer = setInterval(() => {
-            timer.left--;
+            const passed = Math.floor((Date.now() - countedUntil) / 1000);
+            if (passed <= 0) return;
+            countedUntil += passed * 1000;
+            const before = timer.left;
+            timer.left = Math.max(0, before - passed);
             timer.onTick(timer.left);
             this.renderStatus();
-            if (timer.left % 10 === 0) this.save();
-            if (timer.left <= 0) this.submit();
+            if (Math.floor(before / SAVE_EVERY_SECONDS) !== Math.floor(timer.left / SAVE_EVERY_SECONDS)) this.save();
+            if (timer.left === 0) this.submit();
         }, 1000);
     }
 
@@ -141,7 +154,7 @@ export class Player {
         const isNewUnit = unit !== this.unit;
         this.unit = unit;
         if (isNewUnit) {
-            this.audio.load(unit.audio);
+            this.audio.load(unit.audio, `${this.title}, câu ${this.stepLabel()}`);
             if (unit.audio && play) this.audio.play();
         }
         const hadFocus = byId('player-panel').contains(document.activeElement);
@@ -366,7 +379,7 @@ export class Player {
     optionList(q, chosen, isRevealed) {
         // Three questions share the screen here, so short options sit side by side.
         const isCompact = this.step.questions.length > 1 && !isRevealed;
-        const isPaired = isCompact && q.options.every(({ en }) => en.length <= HALF_WIDTH_CHARS);
+        const isPaired = isCompact && q.options.every(({ en }) => en.length <= halfWidthChars());
         return `
             <div data-options class="grid ${isPaired ? 'grid-cols-2' : 'grid-cols-1'} ${isCompact ? 'gap-1' : 'gap-1.5'}">
                 ${q.options.map(({ en, vi, note }, idx) => {
@@ -389,7 +402,7 @@ export class Player {
                         <button data-option="${idx}" aria-pressed="${idx === chosen}" ${isRevealed ? 'aria-disabled="true"' : ''} class="w-full min-h-[2.75rem] ${isCompact ? 'px-2 py-1 items-center gap-2' : 'px-2.5 py-2 items-start gap-2.5'} flex text-left rounded-xl border ${cls} ${isRevealed ? 'cursor-default select-text' : ''}">
                             <span class="w-6 h-6 shrink-0 rounded-md flex items-center justify-center text-xs font-bold ${badge}">${mark}</span>
                             <span class="min-w-0 flex-1">
-                                <span class="block ${isCompact ? 'text-[15px] leading-5' : 'text-base leading-6'} break-words text-slate-900 dark:text-white">${en}</span>
+                                <span class="block ${isCompact ? 'text-[0.9375rem] leading-5' : 'text-base leading-6'} break-words text-slate-900 dark:text-white">${en}</span>
                                 ${isRevealed && vi ? `<span class="block text-sm text-slate-600 dark:text-slate-300">${vi}</span>` : ''}
                                 ${isRevealed && note ? `<span class="block mt-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300">${note}</span>` : ''}
                             </span>
@@ -510,7 +523,7 @@ export class Player {
             const isFlagged = this.isFlagged(q);
             return `
                 <button data-key="${q.key}" ${current.has(q) ? 'aria-current="true"' : ''} aria-label="Câu ${this.labelOf(q)}, ${state[1]}${isFlagged ? ', đã đánh dấu' : ''}" class="relative h-11 rounded-xl border text-sm font-bold tabular-nums ${state[0]} ${current.has(q) ? 'ring-2 ring-blue-500 ring-offset-2 dark:ring-offset-slate-900' : ''}">
-                    ${this.labelOf(q)}${isFlagged ? '<i class="fa-solid fa-flag absolute -top-1 -right-1 text-[11px] text-amber-500"></i>' : ''}
+                    ${this.labelOf(q)}${isFlagged ? '<i class="fa-solid fa-flag absolute -top-1 -right-1 text-[0.6875rem] text-amber-500"></i>' : ''}
                 </button>
             `;
         };
