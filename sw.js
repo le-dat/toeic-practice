@@ -6,7 +6,7 @@
  * - Recordings and page images come from the tests the user downloaded (js/offline.js);
  *   otherwise they go straight to the network and are not stored.
  */
-const VERSION = '20261231d'; // same value as every `?v=` in index.html and js/
+const VERSION = '20261231e'; // same value as every `?v=` in index.html and js/
 const APP_CACHE = `toeic-app-${VERSION}`;
 const DATA_CACHE = 'toeic-data';
 const SLOW_NETWORK_MS = 4000;

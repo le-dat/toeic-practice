@@ -100,7 +100,7 @@ function examHub(context) {
                     return `
                         <button data-sheet="exam" data-kind="${kind}" data-test="${testNum}" class="min-h-[3.5rem] px-1 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-blue-400 dark:hover:border-blue-500 transition-colors">
                             <span class="block text-sm font-bold">${KINDS[kind].label}</span>
-                            <span class="block text-[11px] leading-tight tabular-nums ${cls}">${text}</span>
+                            <span class="block text-[0.6875rem] leading-tight tabular-nums ${cls}">${text}</span>
                         </button>
                     `;
                 }).join('')}
@@ -185,7 +185,7 @@ export function partSheet(part, { store }) {
                     return `
                         <button data-go="${routeAttr({ mode: 'ets', kind, testNum, practice: true, part })}" class="min-h-[3.25rem] rounded-xl border border-slate-200 dark:border-slate-700 hover:border-blue-400 transition-colors">
                             <span class="block text-sm font-bold">${testNum}</span>
-                            <span class="block text-[11px] tabular-nums ${done > 0 ? 'text-blue-600 dark:text-blue-400 font-semibold' : MUTED}">${done}/${max - min + 1}</span>
+                            <span class="block text-[0.6875rem] tabular-nums ${done > 0 ? 'text-blue-600 dark:text-blue-400 font-semibold' : MUTED}">${done}/${max - min + 1}</span>
                         </button>
                     `;
                 }).join('')}

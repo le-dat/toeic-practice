@@ -6,17 +6,17 @@ import {
     parseImportedProgress,
     saveStore,
     setSavedTheme
-} from './storage.js?v=20261231d';
-import { QuestionBank } from './question-bank.js?v=20261231d';
-import { EtsLibrary } from './ets-library.js?v=20261231d';
-import { backfillHistory, createMini, createSession } from './sessions.js?v=20261231d';
-import { OfflineTests } from './offline.js?v=20261231d';
-import { Player } from './player.js?v=20261231d';
-import { attemptState, getAttempt, startAttempt } from './ets-attempts.js?v=20261231d';
-import { PART_NAMES, parseRoute, routeQuery, routeTab, routeTitle } from './routes.js?v=20261231d';
-import { examSheet, miniSheet, offlineSheet, partSheet, renderHub, settingsSheet } from './hubs.js?v=20261231d';
-import { bindDialog, closeDialogs, closeSheet, openConfirm, openSheet } from './ui.js?v=20261231d';
-import { fetchJson } from './html.js?v=20261231d';
+} from './storage.js?v=20261231e';
+import { QuestionBank } from './question-bank.js?v=20261231e';
+import { EtsLibrary } from './ets-library.js?v=20261231e';
+import { backfillHistory, createMini, createSession } from './sessions.js?v=20261231e';
+import { OfflineTests } from './offline.js?v=20261231e';
+import { Player } from './player.js?v=20261231e';
+import { attemptState, getAttempt, startAttempt } from './ets-attempts.js?v=20261231e';
+import { PART_NAMES, parseRoute, routeQuery, routeTab, routeTitle } from './routes.js?v=20261231e';
+import { examSheet, miniSheet, offlineSheet, partSheet, renderHub, settingsSheet } from './hubs.js?v=20261231e';
+import { bindDialog, closeDialogs, closeSheet, openConfirm, openSheet } from './ui.js?v=20261231e';
+import { fetchJson } from './html.js?v=20261231e';
 
 const MAX_RECENT = 8;
 

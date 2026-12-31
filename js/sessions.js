@@ -1,10 +1,10 @@
-import { savedSelection, shuffleList, shuffleOptions, toDisplayedIndex, toOriginalIndex, withOrder } from './question-bank.js?v=20261231d';
+import { savedSelection, shuffleList, shuffleOptions, toDisplayedIndex, toOriginalIndex, withOrder } from './question-bank.js?v=20261231e';
 import {
     ETS_TEST_NUMBERS, KINDS, PART_RANGES,
     countAnswers, formatClock, getAttempt, gradeAttempt, partOf, secondsLeft
-} from './ets-attempts.js?v=20261231d';
-import { activeReview } from './routes.js?v=20261231d';
-import { bankGroupUnit, bankUnit, etsKey, etsUnits, parseEtsKey, pickQuestions } from './units.js?v=20261231d';
+} from './ets-attempts.js?v=20261231e';
+import { activeReview } from './routes.js?v=20261231e';
+import { bankGroupUnit, bankUnit, etsKey, etsUnits, parseEtsKey, pickQuestions } from './units.js?v=20261231e';
 
 /*
  * A session is what the player runs. All of them share one shape:

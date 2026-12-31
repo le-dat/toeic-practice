@@ -1,6 +1,6 @@
-import { AudioPlayer } from './audio-player.js?v=20261231d';
-import { formatClock } from './ets-attempts.js?v=20261231d';
-import { closeDialogs, closeSheet, openConfirm, openSheet, segmented, setSessionBar, BTN_PRIMARY, BTN_SECONDARY, SELECT } from './ui.js?v=20261231d';
+import { AudioPlayer } from './audio-player.js?v=20261231e';
+import { formatClock } from './ets-attempts.js?v=20261231e';
+import { closeDialogs, closeSheet, openConfirm, openSheet, segmented, setSessionBar, BTN_PRIMARY, BTN_SECONDARY, SELECT } from './ui.js?v=20261231e';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 const SPEEDS = [[0.85, '0.85x'], [1, '1x'], [1.15, '1.15x']];
@@ -12,6 +12,12 @@ const SAVE_EVERY_SECONDS = 10;
 const HALF_WIDTH_CHARS = 26;
 
 const byId = (id) => document.getElementById(id);
+
+/** HALF_WIDTH_CHARS for this screen and the text size the user has set. */
+function halfWidthChars() {
+    const textScale = parseFloat(getComputedStyle(document.documentElement).fontSize) / 16;
+    return (HALF_WIDTH_CHARS * Math.min(1, window.innerWidth / 390)) / textScale;
+}
 
 /** Conversations show their questions together, so they can be read before listening. */
 function toSteps(units) {
@@ -373,7 +379,7 @@ export class Player {
     optionList(q, chosen, isRevealed) {
         // Three questions share the screen here, so short options sit side by side.
         const isCompact = this.step.questions.length > 1 && !isRevealed;
-        const isPaired = isCompact && q.options.every(({ en }) => en.length <= HALF_WIDTH_CHARS);
+        const isPaired = isCompact && q.options.every(({ en }) => en.length <= halfWidthChars());
         return `
             <div data-options class="grid ${isPaired ? 'grid-cols-2' : 'grid-cols-1'} ${isCompact ? 'gap-1' : 'gap-1.5'}">
                 ${q.options.map(({ en, vi, note }, idx) => {
@@ -517,7 +523,7 @@ export class Player {
             const isFlagged = this.isFlagged(q);
             return `
                 <button data-key="${q.key}" ${current.has(q) ? 'aria-current="true"' : ''} aria-label="Câu ${this.labelOf(q)}, ${state[1]}${isFlagged ? ', đã đánh dấu' : ''}" class="relative h-11 rounded-xl border text-sm font-bold tabular-nums ${state[0]} ${current.has(q) ? 'ring-2 ring-blue-500 ring-offset-2 dark:ring-offset-slate-900' : ''}">
-                    ${this.labelOf(q)}${isFlagged ? '<i class="fa-solid fa-flag absolute -top-1 -right-1 text-[11px] text-amber-500"></i>' : ''}
+                    ${this.labelOf(q)}${isFlagged ? '<i class="fa-solid fa-flag absolute -top-1 -right-1 text-[0.6875rem] text-amber-500"></i>' : ''}
                 </button>
             `;
         };
