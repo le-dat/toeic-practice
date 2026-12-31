@@ -153,12 +153,12 @@ export class Player {
         this.save();
     }
 
-    /** Next at the end hands in the exam, or leaves. */
+    /** Next at the end hands in the exam, or sums up the practice. */
     move(delta) {
         const next = this.stepIdx + delta;
         if (next >= 0 && next < this.steps.length) this.goTo(next);
         else if (delta > 0 && this.isExamRunning) this.confirmSubmit();
-        else if (delta > 0) this.onExit();
+        else if (delta > 0) this.openList({ isFinished: true });
     }
 
     openQuestion(q) {
@@ -459,7 +459,33 @@ export class Player {
 
     /* ---------- Sheets ---------- */
 
-    openList() {
+    /** Result box: after an exam is handed in, or at the end of a practice. */
+    resultHtml() {
+        const { session } = this;
+        const answered = this.questions.filter(q => this.isAnswered(q));
+        const wrong = answered.filter(q => this.isWrong(q));
+        const { headline, lines } = session.isSubmitted ? session.result() : {
+            headline: `Đúng ${answered.length - wrong.length}/${answered.length} câu đã làm`,
+            lines: answered.length < this.questions.length ? [`Còn ${this.questions.length - answered.length} câu chưa làm`] : []
+        };
+        const due = session.countDue?.() ?? 0;
+        const actions = [
+            due > 0 && ['next-round', `Ôn lượt tiếp (còn ${due} câu)`],
+            wrong.length > 0 && ['retry-wrong', `Làm lại ${wrong.length} câu sai`],
+            ['leave', 'Về danh sách']
+        ].filter(Boolean);
+        return `
+            <div class="p-3 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 text-emerald-900 dark:text-emerald-200">
+                <div class="text-base font-bold">${headline}</div>
+                <div class="mt-1 text-sm grid grid-cols-2 gap-x-3">${lines.map(line => `<span>${line}</span>`).join('')}</div>
+            </div>
+            <div class="flex flex-wrap gap-2">
+                ${actions.map(([action, label], i) => `<button data-action="${action}" class="${i === 0 ? BTN_PRIMARY : BTN_SECONDARY} flex-1 whitespace-nowrap">${label}</button>`).join('')}
+            </div>
+        `;
+    }
+
+    openList({ isFinished = this.session.isSubmitted } = {}) {
         const parts = [...new Set(this.questions.map(q => q.part))];
         const filters = [
             ['all', 'Tất cả', () => true],
@@ -485,14 +511,8 @@ export class Player {
                 </button>
             `;
         };
-        const result = this.session.isSubmitted ? this.session.result() : null;
-        const body = openSheet('Danh sách câu', `
-            ${result ? `
-                <div class="p-3 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 text-emerald-900 dark:text-emerald-200">
-                    <div class="text-base font-bold">${result.headline}</div>
-                    <div class="mt-1 text-sm grid grid-cols-2 gap-x-3">${result.lines.map(line => `<span>${line}</span>`).join('')}</div>
-                </div>
-            ` : ''}
+        const body = openSheet(isFinished ? 'Kết quả' : 'Danh sách câu', `
+            ${isFinished ? this.resultHtml() : ''}
             <div class="sticky -top-4 z-10 -mx-4 px-4 py-2 flex gap-1.5 overflow-x-auto no-scrollbar bg-white dark:bg-slate-900">
                 ${filters.map(({ key, label, questions }) => `
                     <button data-filter="${key}" aria-pressed="${key === active.key}" class="h-11 px-3 shrink-0 rounded-xl border text-sm font-semibold ${key === active.key
@@ -512,13 +532,22 @@ export class Player {
         `);
         body.querySelectorAll('[data-filter]').forEach(btn => btn.addEventListener('click', () => {
             this.filter = btn.dataset.filter;
-            this.openList();
+            this.openList({ isFinished });
         }));
         body.querySelectorAll('[data-key]').forEach(btn => btn.addEventListener('click', () => {
             closeSheet();
             this.openQuestion(this.questions.find(q => q.key === btn.dataset.key));
         }));
-        if (!result) body.querySelector('[aria-current]')?.scrollIntoView({ block: 'center' });
+        const actions = {
+            'next-round': () => {
+                this.store.review = null;
+                this.onRestart();
+            },
+            'retry-wrong': () => this.onReview(this.questions.filter(q => this.isWrong(q)).map(q => q.key)),
+            leave: this.onExit
+        };
+        body.querySelectorAll('[data-action]').forEach(btn => btn.addEventListener('click', actions[btn.dataset.action]));
+        if (!isFinished) body.querySelector('[aria-current]')?.scrollIntoView({ block: 'center' });
     }
 
     hasMenu() {
