@@ -1,6 +1,7 @@
 const FEMALE_HINTS = ['aria', 'jenny', 'sonia', 'female', 'zira', 'samantha', 'victoria', 'karen'];
 const MALE_HINTS = ['guy', 'andrew', 'ryan', 'david', 'daniel', 'mark', 'uk english male'];
 const LINE_PAUSE_MS = 320;
+const REWIND_SECONDS = 5;
 
 function voiceScore({ name, lang }) {
     const lower = name.toLowerCase();
@@ -101,6 +102,16 @@ export class AudioPlayer {
     seek(value) {
         if (this.isSynthetic) this.playLine(Math.min(this.source.lines.length - 1, Math.floor(value * this.source.lines.length)));
         else if (this.media.duration > 0) this.media.currentTime = value * this.media.duration;
+    }
+
+    /** Hear the last few seconds again; the device voice can only go back by whole lines. */
+    rewind() {
+        if (this.isSynthetic) {
+            this.speakFrom(Math.max(0, this.line - 1));
+            return;
+        }
+        this.media.currentTime = Math.max(0, this.media.currentTime - REWIND_SECONDS);
+        this.play();
     }
 
     playLine(line) {

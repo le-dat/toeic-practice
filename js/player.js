@@ -430,7 +430,10 @@ export class Player {
         byId('audio-icon').className = `fa-solid ${isPlaying ? 'fa-pause' : 'fa-play'}`;
         byId('audio-seek').value = value * 1000;
         byId('audio-time').textContent = label;
-        byId('audio-voice').classList.toggle('hidden', !this.audio.isSynthetic);
+        const { isSynthetic } = this.audio;
+        byId('audio-voice').classList.toggle('hidden', !isSynthetic);
+        byId('audio-rewind').setAttribute('aria-label', isSynthetic ? 'Nghe lại câu trước' : 'Lùi 5 giây');
+        byId('audio-rewind-seconds').classList.toggle('hidden', isSynthetic);
     }
 
     stepLabel() {
@@ -634,6 +637,10 @@ export class Player {
         on('audio-toggle', 'click', () => {
             this.isListening = !this.audio.isPlaying;
             this.audio.toggle();
+        });
+        on('audio-rewind', 'click', () => {
+            this.isListening = true;
+            this.audio.rewind();
         });
         // Recordings follow the thumb; the device voice restarts its line, so it waits for the release.
         ['input', 'change'].forEach(type => on('audio-seek', type, (e) => {
