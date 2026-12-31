@@ -2,7 +2,10 @@ export const PART_RANGES = {
     1: [1, 6], 2: [7, 31], 3: [32, 70], 4: [71, 100],
     5: [101, 130], 6: [131, 146], 7: [147, 200]
 };
-export const SECTION_RANGES = { lc: [1, 100], rc: [101, 200] };
+
+export function partOf(qNum) {
+    return Number(Object.keys(PART_RANGES).find(part => qNum <= PART_RANGES[part][1]));
+}
 
 export const KINDS = {
     lc: { label: 'Nghe', sections: ['lc'], parts: [1, 2, 3, 4], total: 100, minutes: 45, bucket: 'etsLc', bestKey: 'bestScore', maxScore: 100 },
@@ -32,6 +35,8 @@ export function startAttempt(store, ref) {
     bucket[key] = {
         started: true,
         submitted: false,
+        // Answers of older attempts are not in the review history yet; see backfillHistory().
+        recorded: true,
         answers: {},
         elapsedSeconds: 0,
         [bestKey]: bucket[key]?.[bestKey] ?? null

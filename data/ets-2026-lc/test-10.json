@@ -99,7 +99,13 @@
         1
       ],
       "page": 2,
-      "audio": "media/ets-2026-lc/audio/test-10/01.mp3"
+      "audio": "media/ets-2026-lc/audio/test-10/01.mp3",
+      "crop": [
+        309,
+        96,
+        470,
+        659
+      ]
     },
     {
       "id": "02",
@@ -109,7 +115,13 @@
         2
       ],
       "page": 2,
-      "audio": "media/ets-2026-lc/audio/test-10/02.mp3"
+      "audio": "media/ets-2026-lc/audio/test-10/02.mp3",
+      "crop": [
+        192,
+        865,
+        716,
+        516
+      ]
     },
     {
       "id": "03",
@@ -119,7 +131,13 @@
         3
       ],
       "page": 3,
-      "audio": "media/ets-2026-lc/audio/test-10/03.mp3"
+      "audio": "media/ets-2026-lc/audio/test-10/03.mp3",
+      "crop": [
+        364,
+        95,
+        470,
+        660
+      ]
     },
     {
       "id": "04",
@@ -129,7 +147,13 @@
         4
       ],
       "page": 3,
-      "audio": "media/ets-2026-lc/audio/test-10/04.mp3"
+      "audio": "media/ets-2026-lc/audio/test-10/04.mp3",
+      "crop": [
+        225,
+        844,
+        718,
+        514
+      ]
     },
     {
       "id": "05",
@@ -139,7 +163,13 @@
         5
       ],
       "page": 4,
-      "audio": "media/ets-2026-lc/audio/test-10/05.mp3"
+      "audio": "media/ets-2026-lc/audio/test-10/05.mp3",
+      "crop": [
+        201,
+        104,
+        715,
+        509
+      ]
     },
     {
       "id": "06",
@@ -149,7 +179,13 @@
         6
       ],
       "page": 4,
-      "audio": "media/ets-2026-lc/audio/test-10/06.mp3"
+      "audio": "media/ets-2026-lc/audio/test-10/06.mp3",
+      "crop": [
+        205,
+        723,
+        715,
+        513
+      ]
     },
     {
       "id": "07",
@@ -531,7 +567,13 @@
         64
       ],
       "page": 8,
-      "audio": "media/ets-2026-lc/audio/test-10/62-64.mp3"
+      "audio": "media/ets-2026-lc/audio/test-10/62-64.mp3",
+      "crop": [
+        631,
+        96,
+        359,
+        237
+      ]
     },
     {
       "id": "65-67",
@@ -543,7 +585,13 @@
         67
       ],
       "page": 9,
-      "audio": "media/ets-2026-lc/audio/test-10/65-67.mp3"
+      "audio": "media/ets-2026-lc/audio/test-10/65-67.mp3",
+      "crop": [
+        227,
+        93,
+        307,
+        282
+      ]
     },
     {
       "id": "68-70",
@@ -555,7 +603,13 @@
         70
       ],
       "page": 9,
-      "audio": "media/ets-2026-lc/audio/test-10/68-70.mp3"
+      "audio": "media/ets-2026-lc/audio/test-10/68-70.mp3",
+      "crop": [
+        706,
+        102,
+        295,
+        135
+      ]
     },
     {
       "id": "71-73",
@@ -663,7 +717,13 @@
         97
       ],
       "page": 12,
-      "audio": "media/ets-2026-lc/audio/test-10/95-97.mp3"
+      "audio": "media/ets-2026-lc/audio/test-10/95-97.mp3",
+      "crop": [
+        124,
+        96,
+        425,
+        358
+      ]
     },
     {
       "id": "98-100",
@@ -675,7 +735,13 @@
         100
       ],
       "page": 12,
-      "audio": "media/ets-2026-lc/audio/test-10/98-100.mp3"
+      "audio": "media/ets-2026-lc/audio/test-10/98-100.mp3",
+      "crop": [
+        650,
+        94,
+        348,
+        160
+      ]
     }
   ],
   "answers": {
@@ -779,5 +845,9 @@
     "98": "A",
     "99": "B",
     "100": "B"
-  }
+  },
+  "pageSize": [
+    1190,
+    1540
+  ]
 }

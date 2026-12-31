@@ -1,4 +1,4 @@
-import { KINDS, PART_RANGES, attemptState, countAnswers, formatClock, getAttempt, secondsLeft } from './ets-attempts.js?v=20261231a';
+import { KINDS, PART_RANGES, attemptState, countAnswers, formatClock, getAttempt, secondsLeft } from './ets-attempts.js?v=20261231b';
 
 export const PART_NAMES = {
     1: 'Mô tả tranh', 2: 'Hỏi đáp', 3: 'Hội thoại', 4: 'Bài nói', 5: 'Ngữ pháp', 6: 'Điền đoạn văn', 7: 'Đọc hiểu'
@@ -16,7 +16,8 @@ const TABS = ['learn', 'exam', 'review'];
 /**
  * The URL query is the only source of the current screen:
  *   { tab }                                              a hub
- *   { mode: 'practice', source, part, set, topic }       question cards
+ *   { mode: 'practice', source, part, set, topic }       the question bank ('bank'), or review
+ *                                                        of 'wrong' and 'flagged' questions
  *   { mode: 'test' }                                     the running mini test
  *   { mode: 'ets', kind, testNum, practice, part }       an ETS test
  */
@@ -65,7 +66,7 @@ export function routeTitle(route) {
         return route.practice && route.part ? `${name}, Part ${route.part}` : `${name} ${KINDS[route.kind].label}`;
     }
     if (route.source === 'wrong') return route.part ? `Câu sai Part ${route.part}` : 'Câu làm sai';
-    if (route.source === 'flagged') return 'Câu đánh dấu';
+    if (route.source === 'flagged') return route.part ? `Đánh dấu Part ${route.part}` : 'Câu đánh dấu';
     return route.set ? `Part ${route.part}, Đề ${route.set}` : `Part ${route.part}`;
 }
 
@@ -88,6 +89,6 @@ export function resumeInfo(route, store, bank) {
         return { title, detail: `${countAnswers(attempt)}/${KINDS[route.kind].total} câu, còn ${formatClock(secondsLeft(route.kind, attempt))}` };
     }
     if (route.mode !== 'practice' || route.source !== 'bank') return null;
-    const { done, total } = bank.progress(bank.select(route, store), store);
+    const { done, total } = bank.progress(bank.select(route), store);
     return done > 0 && done < total ? { title, detail: `${done}/${total} câu` } : null;
 }

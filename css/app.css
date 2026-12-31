@@ -15,24 +15,6 @@ button, select, label, [role="button"] {
     padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
 }
 
-.omr-rows-clickable [data-omr-row] {
-    cursor: pointer;
-}
-
-.omr-bubble {
-    transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease;
-}
-
-.omr-bubble:active {
-    transform: scale(0.94);
-}
-
-.ets-page-stage {
-    -webkit-overflow-scrolling: touch;
-    touch-action: pan-x pan-y pinch-zoom;
-    overscroll-behavior: contain;
-}
-
 /* ---------- Dialog sheets: bottom sheet on phones, centred on wide screens ---------- */
 .sheet {
     position: fixed;
@@ -56,10 +38,6 @@ button, select, label, [role="button"] {
     background: rgb(15 23 42 / 0.5);
 }
 
-.sheet.omr-pane {
-    height: 85dvh;
-}
-
 @media (min-width: 768px) {
     .sheet {
         inset: 0;
@@ -68,36 +46,61 @@ button, select, label, [role="button"] {
         height: fit-content;
         border-radius: 1rem;
     }
-
-    /* The answer sheet is never opened as a dialog here: it is a permanent side pane. */
-    .sheet.omr-pane {
-        position: static;
-        display: flex;
-        flex-direction: column;
-        flex: 0 0 min(26rem, 40%);
-        height: auto;
-        max-height: none;
-        margin: 0;
-        border: 1px solid rgb(226 232 240);
-    }
-
-    .dark .sheet.omr-pane {
-        border-color: rgb(30 41 59);
-    }
 }
 
-/* ---------- Screens: `data-view` on <body> is 'hub', 'card' or 'ets' ---------- */
+/* ---------- Screens: `data-view` on <body> is 'hub', 'loading' or 'player' ---------- */
 body:not([data-view='hub']) .hub-only,
-body[data-view='hub'] .session-only,
-body:not([data-view='card']) .card-only,
-body:not([data-view='ets']) .ets-only {
+body:not([data-view='loading']) .loading-only,
+body:not([data-view='player']) .player-only {
     display: none !important;
 }
 
-body[data-view='ets'] {
+body[data-view='player'] {
     height: 100dvh;
     min-height: 0;
     overflow: hidden;
+}
+
+/* ---------- Player: 'single' is one scrolling column, 'split' keeps the questions beside what they are about ---------- */
+#player-body {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+#player-stage,
+#player-panel {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+
+#player-body[data-layout='single'] #player-panel,
+#player-body[data-layout='split'] #player-stage {
+    flex: 1;
+    min-height: 0;
+}
+
+#player-body[data-layout='split'] #player-panel {
+    flex-shrink: 0;
+    max-height: 58%;
+    border-top: 2px solid rgb(37 99 235);
+}
+
+@media (min-width: 768px) {
+    #player-body[data-layout='split'] {
+        flex-direction: row;
+        width: 100%;
+        max-width: 80rem;
+        margin-inline: auto;
+    }
+
+    #player-body[data-layout='split'] #player-panel {
+        flex: 0 0 44%;
+        max-height: none;
+        border-top: 0;
+        border-left: 1px solid rgb(148 163 184 / 0.35);
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
