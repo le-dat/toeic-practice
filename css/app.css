@@ -63,6 +63,7 @@ body[data-view='player'] {
 
 /* ---------- Player: 'single' is one scrolling column, 'split' keeps the questions beside what they are about ---------- */
 #player-body {
+    position: relative;
     flex: 1;
     min-height: 0;
     display: flex;

@@ -67,7 +67,11 @@
     </div>
     <main id="player-body" class="player-only">
         <div id="player-stage" class="px-4 py-4"></div>
-        <div id="player-panel" tabindex="-1" class="px-4 py-4 focus:outline-none"></div>
+        <div id="player-panel" tabindex="-1" class="px-4 py-3 focus:outline-none"></div>
+        <div id="player-notice" role="status" class="hidden absolute bottom-2 inset-x-3 z-10 mx-auto max-w-md pl-4 pr-1.5 h-14 flex items-center justify-between gap-3 rounded-xl bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 shadow-lg">
+            <span id="notice-text" class="text-sm font-medium"></span>
+            <button id="notice-action" class="h-11 px-3 shrink-0 rounded-lg text-sm font-bold text-blue-300 dark:text-blue-700"></button>
+        </div>
     </main>
     <nav class="player-only shrink-0 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800" aria-label="Chuyển câu">
         <div class="max-w-2xl mx-auto px-3 pt-2 pb-safe flex items-center gap-2">

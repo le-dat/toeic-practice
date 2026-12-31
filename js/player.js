@@ -6,6 +6,9 @@ const LETTERS = ['A', 'B', 'C', 'D'];
 const SPEEDS = [[0.85, '0.85x'], [1, '1x'], [1.15, '1.15x']];
 const ADVANCE_DELAY_MS = 250;
 const TAP_GUARD_MS = 400;
+const NOTICE_MS = 7000;
+// Longest option that still fits half the width of a phone on two lines.
+const HALF_WIDTH_CHARS = 26;
 
 const byId = (id) => document.getElementById(id);
 
@@ -57,6 +60,7 @@ export class Player {
         if (!this.session) return;
         this.stopTimer();
         clearTimeout(this.advanceTimer);
+        this.hideNotice();
         this.audio.load(null);
         this.session = null;
         this.save();
@@ -126,6 +130,8 @@ export class Player {
 
     goTo(idx, { play = this.isListening } = {}) {
         clearTimeout(this.advanceTimer);
+        this.hideNotice();
+        this.isPanelFolded = false;
         this.guardUntil = 0;
         this.stepIdx = idx;
         const { unit, questions } = this.step;
@@ -168,7 +174,18 @@ export class Player {
 
     onAudioEnded() {
         this.renderAudio();
-        if (this.isExamRunning && this.autoNext) this.advance();
+        if (!this.isExamRunning || !this.autoNext) return;
+        const { stepIdx } = this;
+        const blanks = this.step.questions.filter(q => !this.isAnswered(q));
+        const label = this.stepLabel();
+        this.advance();
+        if (blanks.length > 0 && this.stepIdx !== stepIdx) {
+            this.showNotice(
+                this.steps[stepIdx].questions.length > 1 ? `Câu ${label} còn ${blanks.length} câu trống.` : `Câu ${label} chưa trả lời.`,
+                'Quay lại',
+                () => this.goTo(stepIdx, { play: false })
+            );
+        }
     }
 
     scrollToBlank() {
@@ -182,9 +199,16 @@ export class Player {
         if (this.isRevealed(q) || Date.now() < this.guardUntil) return;
         const isFirstAnswer = !this.isAnswered(q);
         const hadFocus = document.activeElement.matches('[data-option]');
-        this.session.setAnswer(q, idx);
+        const undo = this.session.setAnswer(q, idx);
         this.save();
         this.render();
+        if (undo) {
+            this.showNotice(idx === q.correct ? 'Đúng rồi.' : 'Chưa đúng.', 'Hoàn tác', () => {
+                undo();
+                this.save();
+                this.render();
+            });
+        }
         if (hadFocus) document.querySelector(`[data-question="${q.key}"] [data-option="${idx}"]`).focus({ preventScroll: true });
 
         const isStepDone = this.step.questions.every(item => this.isAnswered(item));
@@ -221,6 +245,7 @@ export class Player {
     submit() {
         this.stopTimer();
         clearTimeout(this.advanceTimer);
+        this.hideNotice();
         this.guardUntil = 0;
         this.audio.pause();
         closeDialogs();
@@ -228,6 +253,26 @@ export class Player {
         this.save();
         this.render();
         this.openList();
+    }
+
+    /* ---------- Notice: one short message with a way to act on it ---------- */
+
+    showNotice(text, actionLabel, onAction) {
+        clearTimeout(this.noticeTimer);
+        byId('notice-text').textContent = text;
+        const btn = byId('notice-action');
+        btn.textContent = actionLabel;
+        btn.onclick = () => {
+            this.hideNotice();
+            onAction();
+        };
+        byId('player-notice').classList.remove('hidden');
+        this.noticeTimer = setTimeout(() => this.hideNotice(), NOTICE_MS);
+    }
+
+    hideNotice() {
+        clearTimeout(this.noticeTimer);
+        byId('player-notice').classList.add('hidden');
     }
 
     /* ---------- Rendering ---------- */
@@ -376,13 +421,17 @@ export class Player {
         byId('audio-voice').classList.toggle('hidden', !this.audio.isSynthetic);
     }
 
+    stepLabel() {
+        const { questions } = this.step;
+        const first = this.labelOf(questions[0]);
+        return questions.length > 1 ? `${first}–${this.labelOf(questions.at(-1))}` : String(first);
+    }
+
     renderDock() {
         const { questions } = this.step;
         const isLast = this.stepIdx === this.steps.length - 1;
         const isFlagged = questions.some(q => this.isFlagged(q));
-        const labels = questions.length > 1
-            ? `${this.labelOf(questions[0])}–${this.labelOf(questions.at(-1))}`
-            : this.labelOf(questions[0]);
+        const labels = this.stepLabel();
 
         const flag = byId('dock-flag');
         flag.setAttribute('aria-pressed', isFlagged);
