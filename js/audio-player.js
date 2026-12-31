@@ -10,14 +10,15 @@ export class AudioPlayer {
         this.playbackToken = 0;
         this.availableVoices = [];
         this.selectedVoiceMode = 'auto_neural';
+        this.rate = 0.95;
         this.currentQuestion = null;
         this.customObjectUrl = null;
     }
 
     initVoices() {
         if (!('speechSynthesis' in window)) return;
-        this.populateVoiceSelector();
-        window.speechSynthesis.onvoiceschanged = () => this.populateVoiceSelector();
+        this.loadVoices();
+        window.speechSynthesis.onvoiceschanged = () => this.loadVoices();
     }
 
     getVoiceQualityScore(voice) {
@@ -32,31 +33,15 @@ export class AudioPlayer {
         return score;
     }
 
-    populateVoiceSelector() {
-        if (!('speechSynthesis' in window)) return;
-        const voices = window.speechSynthesis.getVoices();
-        this.availableVoices = voices
+    loadVoices() {
+        this.availableVoices = window.speechSynthesis.getVoices()
             .filter(v => (v.lang || '').toLowerCase().startsWith('en'))
             .sort((a, b) => this.getVoiceQualityScore(b) - this.getVoiceQualityScore(a));
+    }
 
-        const select = document.getElementById('select-voice-engine');
-        if (!select) return;
-
-        const currentVal = select.value || 'auto_neural';
-        select.innerHTML = '<option value="auto_neural">Tự động (Neural tự nhiên)</option>';
-        this.availableVoices.forEach((v, idx) => {
-            const opt = document.createElement('option');
-            opt.value = String(idx);
-            opt.textContent = `${v.name} (${v.lang})`;
-            select.appendChild(opt);
-        });
-        select.value = currentVal;
-
-        const badge = document.getElementById('voice-quality-badge');
-        if (badge && this.availableVoices.length > 0) {
-            const topScore = this.getVoiceQualityScore(this.availableVoices[0]);
-            badge.textContent = topScore >= 85 ? 'Neural Online chuẩn thi' : 'Giọng đọc tiêu chuẩn';
-        }
+    setRate(rate) {
+        this.rate = rate;
+        if (this.isPlaying) this.restart();
     }
 
     setVoiceMode(mode) {
@@ -174,8 +159,6 @@ export class AudioPlayer {
         this.currentLineIndex = startIdx;
         this.onStateChange?.();
 
-        const rate = parseFloat(document.getElementById('select-speech-rate')?.value || '0.95');
-
         const speakNext = (idx) => {
             if (token !== this.playbackToken || idx >= q.transcript.length) {
                 if (token === this.playbackToken) {
@@ -199,7 +182,7 @@ export class AudioPlayer {
             } else {
                 utter.lang = 'en-US';
             }
-            utter.rate = rate;
+            utter.rate = this.rate;
 
             utter.onend = () => {
                 if (token !== this.playbackToken) return;

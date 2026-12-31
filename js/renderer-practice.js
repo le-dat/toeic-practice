@@ -1,13 +1,13 @@
+import { escapeHtml } from './parallel-text.js?v=20261231a';
+
 const LETTERS = ['A', 'B', 'C', 'D'];
 
 export function updateAudioControlsUI(audioPlayer, currentQuestion) {
     const icon = document.getElementById('audio-play-icon');
-    const mobIcon = document.getElementById('mob-audio-icon');
     const wave = document.getElementById('audio-wave');
     const lineInd = document.getElementById('audio-line-indicator');
 
     if (icon) icon.className = audioPlayer.isPlaying ? 'fa-solid fa-pause text-sm' : 'fa-solid fa-play text-sm';
-    if (mobIcon) mobIcon.className = audioPlayer.isPlaying ? 'fa-solid fa-pause text-sm' : 'fa-solid fa-volume-high text-sm';
     if (wave && currentQuestion?.transcript) {
         if (audioPlayer.isPlaying) {
             wave.classList.remove('hidden');
@@ -35,11 +35,9 @@ export function renderPracticeQuestionCard({
     onSelectOption,
     onNavigate,
     onConfirmSubmit,
-    onResetToFirst
+    onFinish
 }) {
     const total = state.filteredQuestions.length;
-    if (total === 0) return;
-
     const q = state.filteredQuestions[state.currentIndex];
     const selectedIdx = state.userAnswers[q.id];
     const isAnswered = selectedIdx !== undefined;
@@ -48,8 +46,7 @@ export function renderPracticeQuestionCard({
     document.getElementById('hdr-q-counter').textContent = `${state.currentIndex + 1}/${total}`;
     const mobCounter = document.getElementById('mob-q-counter');
     if (mobCounter) mobCounter.textContent = `${state.currentIndex + 1} / ${total}`;
-    document.getElementById('q-index-label').textContent = `Câu ${state.currentIndex + 1}/${total} • Part ${q.part}`;
-    document.getElementById('current-topic-label').textContent = baseData.TOPIC_NAMES[q.topic] || `Part ${q.part}`;
+    document.getElementById('q-index-label').textContent = baseData.TOPIC_NAMES[q.topic] || `Part ${q.part}`;
     document.getElementById('card-progress-bar').style.width = `${((state.currentIndex + 1) / total) * 100}%`;
 
     const flagBtn = document.getElementById('btn-flag');
@@ -61,23 +58,18 @@ export function renderPracticeQuestionCard({
     renderListeningSection({ state, q, showFeedback, baseData, audioPlayer });
     renderPromptAndOptions({ q, selectedIdx, showFeedback, onSelectOption });
     renderAnalysisSection({ q, selectedIdx, showFeedback, baseData });
-    updateCardNavigationButtons({ state, total, onNavigate, onConfirmSubmit, onResetToFirst });
+    updateCardNavigationButtons({ state, total, onNavigate, onConfirmSubmit, onFinish });
 }
 
 function renderListeningSection({ state, q, showFeedback, baseData, audioPlayer }) {
     const isListening = q.part >= 1 && q.part <= 4;
     const audioBox = document.getElementById('listening-audio-box');
-    const mobAudioBtn = document.getElementById('mob-btn-audio');
     const photoStage = document.getElementById('part1-photo-stage');
     const graphicBox = document.getElementById('listening-graphic-box');
     const transcriptBox = document.getElementById('listening-transcript-box');
 
     if (!isListening) {
         audioBox.classList.add('hidden');
-        if (mobAudioBtn) {
-            mobAudioBtn.classList.add('hidden');
-            mobAudioBtn.classList.remove('flex');
-        }
         photoStage.classList.add('hidden');
         graphicBox.classList.add('hidden');
         transcriptBox.classList.add('hidden');
@@ -85,13 +77,7 @@ function renderListeningSection({ state, q, showFeedback, baseData, audioPlayer 
     }
 
     audioBox.classList.remove('hidden');
-    if (mobAudioBtn) {
-        mobAudioBtn.classList.remove('hidden');
-        mobAudioBtn.classList.add('flex');
-    }
 
-    const titleEl = document.getElementById('audio-title');
-    if (titleEl) titleEl.textContent = `Audio • Part ${q.part}`;
     updateAudioControlsUI(audioPlayer, q);
 
     if (q.part === 1 && q.scene && baseData.PART1_SCENES[q.scene]) {
@@ -322,7 +308,7 @@ function renderAnalysisSection({ q, selectedIdx, showFeedback, baseData }) {
     analysisPanel.classList.remove('hidden');
 }
 
-function updateCardNavigationButtons({ state, total, onNavigate, onConfirmSubmit, onResetToFirst }) {
+function updateCardNavigationButtons({ state, total, onNavigate, onConfirmSubmit, onFinish }) {
     document.getElementById('btn-prev').disabled = state.currentIndex === 0;
     const mobPrev = document.getElementById('mob-btn-prev');
     if (mobPrev) mobPrev.disabled = state.currentIndex === 0;
@@ -334,31 +320,25 @@ function updateCardNavigationButtons({ state, total, onNavigate, onConfirmSubmit
         if (state.mode === 'test' && !state.testSubmitted) {
             nextBtn.innerHTML = '<span>Nộp bài</span> <i class="fa-solid fa-paper-plane"></i>';
             nextBtn.onclick = onConfirmSubmit;
-            if (mobNext) {
-                mobNext.innerHTML = '<span>Nộp bài</span> <i class="fa-solid fa-paper-plane"></i>';
-                mobNext.onclick = onConfirmSubmit;
-            }
+            mobNext.innerHTML = nextBtn.innerHTML;
+            mobNext.onclick = onConfirmSubmit;
         } else {
-            nextBtn.innerHTML = '<span>Về câu đầu</span> <i class="fa-solid fa-rotate-left"></i>';
-            nextBtn.onclick = onResetToFirst;
-            if (mobNext) {
-                mobNext.innerHTML = '<span>Câu đầu</span> <i class="fa-solid fa-rotate-left"></i>';
-                mobNext.onclick = onResetToFirst;
-            }
+            nextBtn.innerHTML = '<span>Xong</span> <i class="fa-solid fa-check"></i>';
+            nextBtn.onclick = onFinish;
+            mobNext.innerHTML = nextBtn.innerHTML;
+            mobNext.onclick = onFinish;
         }
     } else {
         nextBtn.innerHTML = '<span>Câu tiếp</span> <i class="fa-solid fa-arrow-right"></i>';
         nextBtn.onclick = () => onNavigate(1);
-        if (mobNext) {
-            mobNext.innerHTML = '<span>Câu tiếp</span> <i class="fa-solid fa-arrow-right"></i>';
-            mobNext.onclick = () => onNavigate(1);
-        }
+        mobNext.innerHTML = nextBtn.innerHTML;
+        mobNext.onclick = nextBtn.onclick;
     }
 }
 
-export function renderReadingJsonSplit({ group, store, onSelectGroupOption }) {
+/** Part 6-7 sample: passages next to their questions. */
+export function renderReadingGroup({ group, selectionOf, onSelect }) {
     const container = document.getElementById('reading-json-split-container');
-    if (!container || !group) return;
 
     const passagesHtml = group.passages.map((p) => `
         <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 sm:p-5 space-y-2.5 shadow-2xs">
@@ -368,8 +348,7 @@ export function renderReadingJsonSplit({ group, store, onSelectGroupOption }) {
     `).join('');
 
     const questionsHtml = group.questions.map((q) => {
-        const saved = store.history[q.id];
-        const selectedIdx = saved?.selected;
+        const selectedIdx = selectionOf(q);
         const isAnswered = selectedIdx !== undefined;
 
         const optsHtml = q.options.map((opt, idx) => {
@@ -410,12 +389,6 @@ export function renderReadingJsonSplit({ group, store, onSelectGroupOption }) {
     }).join('');
 
     container.innerHTML = `
-        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 py-3 flex flex-wrap items-center justify-between gap-2">
-            <div class="text-sm font-bold text-slate-900 dark:text-white">Part ${group.part} • ${escapeHtml(group.title)}</div>
-            <button id="btn-jump-ets-rc" class="px-3 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold transition-colors">
-                Mở 10 đề ETS Đọc <i class="fa-solid fa-arrow-right ml-1"></i>
-            </button>
-        </div>
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
             <div class="lg:col-span-7 space-y-3 lg:sticky lg:top-20">${passagesHtml}</div>
             <div class="lg:col-span-5 space-y-3">${questionsHtml}</div>
@@ -424,14 +397,41 @@ export function renderReadingJsonSplit({ group, store, onSelectGroupOption }) {
 
     container.querySelectorAll('[data-rq-id]').forEach(btn => {
         btn.addEventListener('click', () => {
-            onSelectGroupOption(parseInt(btn.dataset.rqId, 10), parseInt(btn.dataset.rqIdx, 10));
+            onSelect(group.questions.find(q => q.id === Number(btn.dataset.rqId)), Number(btn.dataset.rqIdx));
         });
     });
 }
 
-function escapeHtml(str) {
-    return String(str)
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;');
+export function renderTestResult({ questions, userAnswers, topicNames, elapsed }) {
+    const topics = new Map();
+    let correct = 0;
+    for (const q of questions) {
+        const isRight = userAnswers[q.id] === q.correct;
+        const name = topicNames[q.topic] || q.topic;
+        const topic = topics.get(name) ?? { total: 0, right: 0 };
+        topic.total++;
+        if (isRight) {
+            topic.right++;
+            correct++;
+        }
+        topics.set(name, topic);
+    }
+
+    document.getElementById('res-score').textContent = `${correct}/${questions.length}`;
+    document.getElementById('res-accuracy').textContent = `${Math.round((correct / questions.length) * 100)}%`;
+    document.getElementById('res-time').textContent = elapsed;
+    document.getElementById('res-topic-breakdown').innerHTML = [...topics].map(([name, { total, right }]) => {
+        const pct = Math.round((right / total) * 100);
+        return `
+            <div class="space-y-1">
+                <div class="flex justify-between text-xs font-semibold">
+                    <span class="text-slate-700 dark:text-slate-200">${name}</span>
+                    <span class="text-slate-500 dark:text-slate-400">${right}/${total} (${pct}%)</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+                    <div class="h-full bg-blue-600 rounded-full" style="width: ${pct}%"></div>
+                </div>
+            </div>
+        `;
+    }).join('');
 }
