@@ -19,18 +19,6 @@ export function scrollToQuestion(stageId, qNum, block = 'center') {
     document.querySelector(`#${stageId} [data-tr-question="${qNum}"]`)?.scrollIntoView({ block });
 }
 
-/** Doc-pane tab that stays locked until its content may be shown. */
-export function renderLockableTabButton({ id, label, active, locked }) {
-    const cls = active
-        ? 'bg-blue-600 text-white'
-        : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700';
-    return `
-        <button id="${id}" ${locked ? `disabled title="Mở sau khi nộp bài" aria-label="${label}, mở sau khi nộp bài"` : ''} class="px-2.5 py-1 rounded-lg text-[11px] font-bold disabled:opacity-50 disabled:cursor-not-allowed ${cls}">
-            ${locked ? '<i class="fa-solid fa-lock mr-1"></i>' : ''}${label}
-        </button>
-    `;
-}
-
 function renderOption(option, letter, { chosen, correct, revealed }) {
     let cls = 'border-slate-200 dark:border-slate-700';
     if (revealed && letter === correct) {

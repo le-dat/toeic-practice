@@ -1,28 +1,22 @@
-import { estimateRcPage } from './ets-shared.js?v=20261227c';
-import { escapeHtml, fetchJson, optionText, renderCueBadges, renderQuestion } from './parallel-text.js?v=20261227c';
+import { escapeHtml, fetchJson, optionText, renderCueBadges, renderQuestion } from './parallel-text.js?v=20261231a';
 
-/**
- * Load an ETS Reading test. `translation` lists EN/VI question groups in page order and
- * `explanations` maps question number -> explanation; either is null when the test has none.
- */
+/** Load an ETS Reading test with its EN/VI question groups (in page order) and its explanations. */
 export async function loadRcTest(meta) {
-    const [test, translation, explanation] = await Promise.all([
+    const [test, { groups }, { questions }] = await Promise.all([
         fetchJson(meta.path),
-        meta.translationPath ? fetchJson(meta.translationPath) : null,
-        meta.explanationPath ? fetchJson(meta.explanationPath) : null
+        fetchJson(meta.translationPath),
+        fetchJson(meta.explanationPath)
     ]);
-    return { ...test, translation: translation?.groups ?? null, explanations: explanation?.questions ?? null };
+    return { ...test, translation: groups, explanations: questions };
 }
 
 /** Index of the group printed on `page`; a group can span two pages. */
-export function findGroupIndex(groups, page) {
+export function groupIndexOnPage(groups, page) {
     return groups.findLastIndex(g => g.page <= page);
 }
 
-/** Page to open for a question: exact group page in the translation, estimated page in the scan. */
-export function rcPageForQuestion(test, qNum, isTranslation) {
-    if (!isTranslation) return estimateRcPage(qNum);
-    return test.translation.find(g => g.questions.some(q => q.q === qNum)).page;
+export function groupIndexOfQuestion(groups, qNum) {
+    return groups.findLastIndex(g => g.questions[0].q <= qNum);
 }
 
 /**

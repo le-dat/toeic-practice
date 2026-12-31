@@ -2,8 +2,8 @@
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#2563eb">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#ffffff">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -19,6 +19,7 @@
     <script>
         tailwind.config = {
             darkMode: 'class',
+            future: { hoverOnlyWhenSupported: true },
             theme: {
                 extend: {
                     fontFamily: { sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'] },
@@ -27,164 +28,44 @@
             }
         };
     </script>
-    <link rel="stylesheet" href="css/app.css?v=20261227c">
+    <link rel="stylesheet" href="css/app.css?v=20261231a">
 </head>
-<body class="bg-[#f8fafc] text-slate-800 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased transition-colors duration-200 min-h-screen flex flex-col overflow-x-hidden pb-28 md:pb-0">
+<body data-view="hub" class="bg-[#f8fafc] text-slate-800 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased min-h-[100dvh] flex flex-col">
 
-    <!-- ==================== TOP NAVIGATION BAR ==================== -->
-    <header class="md:sticky md:top-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800">
-        <div class="max-w-7xl mx-auto px-3 sm:px-6 py-1.5 sm:py-0 sm:h-16 flex flex-wrap sm:flex-nowrap items-center justify-between gap-1.5 sm:gap-3">
-            <div class="flex items-center gap-2 sm:gap-3 min-w-0 flex-1 sm:flex-initial">
-                <div class="w-7 h-7 sm:w-9 sm:h-9 rounded-lg sm:rounded-xl bg-blue-600 flex items-center justify-center text-white font-bold text-[10px] sm:text-xs shadow-sm shrink-0">
-                    P1–7
-                </div>
-                <div class="leading-tight min-w-0">
-                    <span class="font-bold text-xs sm:text-base text-slate-900 dark:text-white tracking-tight block truncate">
-                        TOEIC Master <span class="text-blue-600 dark:text-blue-400">2026</span>
-                    </span>
-                    <span class="text-[10px] sm:text-[11px] text-slate-500 dark:text-slate-400 block truncate">
-                        <span class="hidden sm:inline">Nền tảng </span><strong id="hdr-done" class="text-slate-700 dark:text-slate-200">0/144</strong> (<strong id="hdr-acc" class="text-emerald-600 dark:text-emerald-400">0%</strong>) • ETS <strong id="hdr-ets-done" class="text-blue-600 dark:text-blue-400">0/20</strong> • Full <strong id="hdr-full-done" class="text-amber-600 dark:text-amber-400">0/10</strong>
-                    </span>
-                </div>
-            </div>
+    <!-- ==================== APP HEADER (hubs) ==================== -->
+    <header class="hub-only sticky top-0 z-30 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800">
+        <div class="max-w-5xl mx-auto h-14 pl-4 pr-1.5 flex items-center justify-between gap-3">
+            <span class="text-base font-bold text-slate-900 dark:text-white">TOEIC Master <span class="text-blue-600 dark:text-blue-400">2026</span></span>
+            <nav class="hidden sm:flex items-center gap-1" aria-label="Điều hướng chính">
+                <button data-tab="learn" class="h-11 px-4 rounded-xl text-sm font-semibold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white aria-[current=page]:bg-blue-50 dark:aria-[current=page]:bg-blue-950/60 aria-[current=page]:text-blue-700 dark:aria-[current=page]:text-blue-300">Luyện</button>
+                <button data-tab="exam" class="h-11 px-4 rounded-xl text-sm font-semibold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white aria-[current=page]:bg-blue-50 dark:aria-[current=page]:bg-blue-950/60 aria-[current=page]:text-blue-700 dark:aria-[current=page]:text-blue-300">Thi thử</button>
+                <button data-tab="review" class="h-11 px-4 rounded-xl text-sm font-semibold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white aria-[current=page]:bg-blue-50 dark:aria-[current=page]:bg-blue-950/60 aria-[current=page]:text-blue-700 dark:aria-[current=page]:text-blue-300">Ôn lại</button>
+            </nav>
+            <button data-sheet="settings" class="w-11 h-11 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label="Cài đặt"><i class="fa-solid fa-gear"></i></button>
+        </div>
+    </header>
 
-            <!-- Utilities -->
-            <div class="flex items-center gap-1 sm:gap-1.5 shrink-0 sm:order-3">
-                <button id="btn-export-json" title="Xuất file tiến độ (Sao lưu)" aria-label="Xuất tiến độ JSON" class="flex w-7 h-7 sm:w-9 sm:h-9 rounded-lg sm:rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-750 transition-colors">
-                    <i class="fa-solid fa-download text-[11px] sm:text-xs"></i>
-                </button>
-                <label title="Nhập file tiến độ đã lưu" aria-label="Nhập tiến độ JSON" class="flex w-7 h-7 sm:w-9 sm:h-9 rounded-lg sm:rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-750 transition-colors cursor-pointer">
-                    <i class="fa-solid fa-upload text-[11px] sm:text-xs"></i>
-                    <input type="file" id="import-json-input" accept="application/json" class="hidden">
-                </label>
-                <button id="btn-mobile-filters" class="sm:hidden w-7 h-7 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300" aria-label="Mở bộ lọc">
-                    <i class="fa-solid fa-sliders text-[11px]"></i>
-                </button>
-                <button id="btn-palette-desktop" class="hidden sm:flex px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-50 text-xs font-semibold text-slate-700 dark:text-slate-200 transition-colors items-center gap-1.5" title="Danh sách câu hỏi">
-                    <i class="fa-solid fa-grip text-slate-400"></i>
-                    <span id="hdr-q-counter">1/6</span>
-                </button>
-                <button id="btn-theme" aria-label="Đổi giao diện Sáng/Tối" class="w-7 h-7 sm:w-9 sm:h-9 rounded-lg sm:rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-50 transition-colors">
-                    <i id="theme-icon" class="fa-solid fa-moon text-xs sm:text-sm"></i>
-                </button>
-            </div>
-
-            <!-- Mode Switcher (Full-width row 2 on mobile, centered on desktop) -->
-            <div class="w-full sm:w-auto sm:order-2 grid grid-cols-5 sm:flex items-center bg-slate-100 dark:bg-slate-800 p-0.5 sm:p-1 rounded-xl border border-slate-200/60 dark:border-slate-700/60 shrink-0">
-                <button id="tab-practice" class="justify-center px-1 sm:px-3 py-1.5 rounded-lg text-[10px] sm:text-sm font-semibold transition-all bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm flex items-center gap-1">
-                    <span class="sm:hidden">Ôn tập</span>
-                    <span class="hidden sm:inline">Luyện tập</span>
-                </button>
-                <button id="tab-ets-lc" class="justify-center px-1 sm:px-3 py-1.5 rounded-lg text-[10px] sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white flex items-center gap-1">
-                    <i class="fa-solid fa-headphones text-[10px] sm:text-xs text-blue-600 dark:text-blue-400"></i>
-                    <span class="sm:hidden">Nghe</span>
-                    <span class="hidden sm:inline">ETS Nghe</span>
-                </button>
-                <button id="tab-ets-rc" class="justify-center px-1 sm:px-3 py-1.5 rounded-lg text-[10px] sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white flex items-center gap-1">
-                    <i class="fa-solid fa-book-open text-[10px] sm:text-xs text-blue-600 dark:text-blue-400"></i>
-                    <span class="sm:hidden">Đọc</span>
-                    <span class="hidden sm:inline">ETS Đọc</span>
-                </button>
-                <button id="tab-ets-full" class="justify-center px-1 sm:px-3 py-1.5 rounded-lg text-[10px] sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white flex items-center gap-1">
-                    <i class="fa-solid fa-award text-[10px] sm:text-xs text-amber-500"></i>
-                    <span class="sm:hidden">Full</span>
-                    <span class="hidden sm:inline">Full 200</span>
-                </button>
-                <button id="tab-test" class="justify-center px-1 sm:px-3 py-1.5 rounded-lg text-[10px] sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white flex items-center gap-1">
-                    <i class="fa-regular fa-clock text-[10px] sm:text-xs"></i>
-                    <span>15p</span>
-                </button>
+    <!-- ==================== SESSION BAR (any test or practice in progress) ==================== -->
+    <header class="session-only sticky top-0 z-30 shrink-0 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto h-[3.25rem] px-1 flex items-center gap-1.5">
+            <button id="session-back" class="w-11 h-11 shrink-0 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label="Thoát ra danh sách"><i class="fa-solid fa-arrow-left"></i></button>
+            <h1 id="session-title" class="min-w-0 text-sm font-bold truncate"></h1>
+            <div id="session-tabs" class="flex items-center gap-1.5 shrink-0"></div>
+            <div class="ml-auto flex items-center gap-1.5 shrink-0">
+                <span id="session-timer" role="timer" class="hidden font-mono font-bold text-sm tabular-nums text-amber-700 dark:text-amber-400"></span>
+                <button id="session-action" class="hidden h-11 px-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold"></button>
+                <button id="session-menu" class="hidden w-11 h-11 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label="Tùy chọn"><i class="fa-solid fa-ellipsis-vertical"></i></button>
             </div>
         </div>
     </header>
 
-    <!-- ==================== PART SELECTOR & FILTER BAR ==================== -->
-    <div id="practice-subbar-shell" class="bg-white dark:bg-slate-900 border-b border-slate-200/70 dark:border-slate-800/80">
-        <div id="part-tabs-row" class="max-w-7xl mx-auto px-3.5 sm:px-6 pt-2.5 pb-2 flex items-center gap-1.5 overflow-x-auto no-scrollbar snap-x">
-            <button id="part-btn-1" class="part-pill snap-start px-3 py-2 sm:py-1.5 rounded-xl text-xs font-semibold transition-all shrink-0">Part 1 • Tranh (6)</button>
-            <button id="part-btn-2" class="part-pill snap-start px-3 py-2 sm:py-1.5 rounded-xl text-xs font-semibold transition-all shrink-0">Part 2 • Hỏi-Đáp (25)</button>
-            <button id="part-btn-3" class="part-pill snap-start px-3 py-2 sm:py-1.5 rounded-xl text-xs font-semibold transition-all shrink-0">Part 3 • Hội thoại (8)</button>
-            <button id="part-btn-4" class="part-pill snap-start px-3 py-2 sm:py-1.5 rounded-xl text-xs font-semibold transition-all shrink-0">Part 4 • Bài nói (8)</button>
-            <button id="part-btn-5" class="part-pill snap-start px-3 py-2 sm:py-1.5 rounded-xl text-xs font-semibold transition-all shrink-0">Part 5 • Ngữ pháp (90)</button>
-            <button id="part-btn-6" class="part-pill snap-start px-3 py-2 sm:py-1.5 rounded-xl text-xs font-semibold transition-all shrink-0">Part 6 • Đoạn văn</button>
-            <button id="part-btn-7" class="part-pill snap-start px-3 py-2 sm:py-1.5 rounded-xl text-xs font-semibold transition-all shrink-0">Part 7 • Đọc hiểu</button>
-        </div>
+    <div id="hub-container" class="hub-only w-full max-w-5xl mx-auto px-4 pt-5 pb-28 sm:pb-10 space-y-5"><p class="text-sm text-slate-500 dark:text-slate-400">Đang tải...</p></div>
 
-        <div id="sub-filter-wrapper" class="hidden sm:flex max-w-7xl mx-auto px-3.5 sm:px-6 py-2.5 sm:py-2 border-t sm:border-t-0 border-slate-100 dark:border-slate-800/80 flex-wrap items-center justify-between gap-2.5">
-            <div id="practice-filter-bar" class="grid grid-cols-1 sm:flex sm:flex-wrap items-center gap-2 w-full sm:w-auto">
-                <select id="select-dataset" aria-label="Chọn bộ đề" class="w-full sm:w-auto rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 sm:py-1.5 text-xs sm:text-sm font-medium text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-blue-500 cursor-pointer">
-                    <option value="set_1">Đề 1: Chuẩn Quốc Tế (30 câu)</option>
-                    <option value="set_2">Đề 2: Kinh Doanh & AI 4.0 (30 câu)</option>
-                    <option value="set_3">Đề 3: Bẫy Ngữ Pháp 850+ (30 câu)</option>
-                    <option value="all">Tất cả 90 câu Part 5</option>
-                    <option value="wrong" id="opt-wrong-count">Ôn lại câu làm sai (0)</option>
-                </select>
+    <!-- One ETS test: Listening, Reading or Full (ets-session.js) -->
+    <div id="ets-container" class="ets-only flex-1 min-h-0 flex flex-col"></div>
 
-                <select id="select-topic" aria-label="Chọn chuyên đề" class="w-full sm:w-auto rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 sm:py-1.5 text-xs sm:text-sm font-medium text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-blue-500 cursor-pointer">
-                    <option value="all">Tất cả 7 chuyên đề</option>
-                    <option value="word_forms">Từ loại (Word Forms)</option>
-                    <option value="tenses_sva">Thì & Hòa hợp Chủ - Vị</option>
-                    <option value="inversion_cond">Câu đảo ngữ & Điều kiện</option>
-                    <option value="prep_conj">Giới từ & Liên từ</option>
-                    <option value="pronouns_det">Đại từ & Từ hạn định</option>
-                    <option value="relative_part">Mệnh đề quan hệ & Rút gọn</option>
-                    <option value="vocab_2026">Từ vựng & Collocations 2026</option>
-                </select>
-
-                <select id="select-listening-filter" aria-label="Lọc câu nghe" class="hidden w-full sm:w-auto rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 sm:py-1.5 text-xs sm:text-sm font-medium text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-blue-500 cursor-pointer">
-                    <option value="all">Tất cả câu hỏi trong Part</option>
-                    <option value="wrong" id="opt-listening-wrong">Ôn lại câu nghe làm sai (0)</option>
-                </select>
-
-                <div id="audio-speed-control" class="hidden flex items-center justify-between sm:justify-start gap-2 text-xs text-slate-500 dark:text-slate-400 bg-slate-50 dark:bg-slate-800 px-3 py-2 sm:px-2.5 sm:py-1 rounded-xl border border-slate-200 dark:border-slate-700 w-full sm:w-auto">
-                    <div class="flex items-center gap-1.5 min-w-0">
-                        <i class="fa-solid fa-microphone-lines text-blue-500 shrink-0"></i>
-                        <select id="select-voice-engine" aria-label="Chọn giọng đọc" class="bg-transparent font-semibold text-slate-800 dark:text-slate-100 focus:outline-none cursor-pointer max-w-[175px] sm:max-w-[165px] truncate">
-                            <option value="auto_neural">Giọng Neural tự nhiên</option>
-                        </select>
-                    </div>
-                    <span class="text-slate-300 dark:text-slate-600">|</span>
-                    <div class="flex items-center gap-1.5 shrink-0">
-                        <i class="fa-solid fa-gauge-high text-blue-500"></i>
-                        <select id="select-speech-rate" aria-label="Chọn tốc độ đọc" class="bg-transparent font-semibold text-slate-800 dark:text-slate-100 focus:outline-none cursor-pointer">
-                            <option value="0.8">0.8x</option>
-                            <option value="0.95" selected>1.0x</option>
-                            <option value="1.15">1.15x</option>
-                        </select>
-                    </div>
-                </div>
-            </div>
-
-            <div id="test-status-bar" class="hidden flex flex-wrap items-center justify-between gap-2 w-full">
-                <div class="flex items-center gap-2 flex-1 min-w-0">
-                    <select id="select-test-set" aria-label="Chọn đề thi thử 15 phút" class="flex-1 sm:flex-initial min-w-0 truncate rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-2.5 sm:px-3 py-2 sm:py-1.5 text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-100 focus:outline-none">
-                        <option value="mini_mix">Mini Test Parts 1–5 (25 câu)</option>
-                        <option value="1">Part 5 — Đề 1 (30 câu)</option>
-                        <option value="2">Part 5 — Đề 2 (30 câu)</option>
-                        <option value="3">Part 5 — Đề 3 (30 câu)</option>
-                        <option value="random">Part 5 — Đề Trộn (30 câu)</option>
-                    </select>
-                    <span id="test-timer" class="font-mono font-bold text-xs sm:text-base text-amber-600 dark:text-amber-400 px-2.5 py-1.5 sm:py-1 rounded-lg bg-amber-50 dark:bg-amber-950/50 border border-amber-200/70 dark:border-amber-800/60 shrink-0">
-                        15:00
-                    </span>
-                </div>
-                <button id="btn-submit-test" class="px-3.5 sm:px-4 py-2 sm:py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold transition-colors shadow-sm shrink-0">
-                    Nộp bài
-                </button>
-            </div>
-
-            <div id="practice-meta-right" class="flex items-center justify-between sm:justify-end gap-3 text-xs text-slate-400 w-full sm:w-auto pt-1 sm:pt-0">
-                <span id="current-topic-label" class="font-medium text-slate-500 dark:text-slate-400 truncate">Part 1 • Mô tả tranh</span>
-                <span class="hidden md:inline">•</span>
-                <button id="btn-reset-progress" class="hover:text-rose-500 transition-colors shrink-0" title="Xóa lịch sử đã làm">
-                    Đặt lại tiến độ
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- ==================== MAIN WORKSPACE ==================== -->
-    <main class="flex-grow max-w-7xl w-full mx-auto px-3 sm:px-6 py-4 sm:py-6">
+    <!-- ==================== QUESTION CARDS (practice-session.js) ==================== -->
+    <main class="card-only flex-grow max-w-7xl w-full mx-auto px-3 sm:px-6 pt-4 pb-28 sm:py-6">
 
         <!-- 1. PRACTICE / MINI TEST CARD (Parts 1-5) -->
         <div id="workspace-container" class="max-w-5xl mx-auto space-y-4 sm:space-y-5">
@@ -194,9 +75,9 @@
                 </div>
 
                 <div class="p-4 sm:p-8 lg:p-10">
-                    <div class="flex items-center justify-between text-xs text-slate-400 dark:text-slate-500 mb-4 sm:mb-5">
-                        <span id="q-index-label" class="font-semibold tracking-wide uppercase text-slate-500 dark:text-slate-400">Đang tải dữ liệu...</span>
-                        <button id="btn-flag" class="py-1 px-2 -mr-2 rounded-lg hover:text-amber-500 transition-colors flex items-center gap-1.5 font-medium">
+                    <div class="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 mb-4 sm:mb-5">
+                        <span id="q-index-label" class="font-semibold"></span>
+                        <button id="btn-flag" class="h-11 px-2 -my-3 -mr-2 rounded-lg hover:text-amber-500 transition-colors flex items-center gap-1.5 font-medium">
                             <i class="fa-regular fa-flag"></i> <span>Đánh dấu</span>
                         </button>
                     </div>
@@ -205,34 +86,26 @@
                         <div class="flex flex-wrap items-center justify-between gap-2">
                             <div class="flex items-center gap-2 min-w-0">
                                 <div class="flex items-center gap-1 shrink-0">
-                                    <button id="btn-audio-prev" title="Lùi lại 1 câu" class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg sm:rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-100 text-slate-700 dark:text-slate-200 flex items-center justify-center">
+                                    <button id="btn-audio-prev" title="Lùi lại 1 câu" class="w-11 h-11 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-100 text-slate-700 dark:text-slate-200 flex items-center justify-center">
                                         <i class="fa-solid fa-backward-step text-xs"></i>
                                     </button>
-                                    <button id="btn-play-audio" title="Phát / Tạm dừng (Space)" class="w-9 h-9 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-blue-600 hover:bg-blue-700 text-white flex items-center justify-center shadow-sm shrink-0">
+                                    <button id="btn-play-audio" title="Phát / Tạm dừng (Space)" class="w-11 h-11 rounded-xl bg-blue-600 hover:bg-blue-700 text-white flex items-center justify-center shadow-sm shrink-0">
                                         <i id="audio-play-icon" class="fa-solid fa-play text-xs sm:text-sm"></i>
                                     </button>
-                                    <button id="btn-audio-next" title="Qua câu tiếp theo" class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg sm:rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-100 text-slate-700 dark:text-slate-200 flex items-center justify-center">
+                                    <button id="btn-audio-next" title="Qua câu tiếp theo" class="w-11 h-11 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-100 text-slate-700 dark:text-slate-200 flex items-center justify-center">
                                         <i class="fa-solid fa-forward-step text-xs"></i>
                                     </button>
-                                    <button id="btn-audio-restart" title="Phát lại từ đầu" class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg sm:rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-100 text-slate-700 dark:text-slate-200 flex items-center justify-center">
+                                    <button id="btn-audio-restart" title="Phát lại từ đầu" class="w-11 h-11 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-100 text-slate-700 dark:text-slate-200 flex items-center justify-center">
                                         <i class="fa-solid fa-rotate-right text-xs"></i>
                                     </button>
                                 </div>
-                                <div class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white flex items-center gap-1.5 min-w-0">
-                                    <span id="audio-title" class="truncate">Audio</span>
-                                    <span id="audio-wave" class="hidden inline-flex items-center gap-1 text-blue-600 dark:text-blue-400 text-[11px] font-semibold shrink-0">
+                                <span id="audio-wave" class="hidden inline-flex items-center gap-1 text-blue-600 dark:text-blue-400 text-[11px] font-semibold shrink-0">
                                         <i class="fa-solid fa-volume-high animate-pulse"></i> <span id="audio-line-indicator">1/4</span>
                                     </span>
-                                </div>
                             </div>
 
                             <div class="flex items-center gap-2 text-xs shrink-0">
-                                <label class="cursor-pointer py-0.5 text-[11px] sm:text-xs font-semibold text-slate-500 hover:text-blue-600 dark:text-slate-400 flex items-center gap-1">
-                                    <i class="fa-solid fa-file-audio"></i> <span>MP3</span>
-                                    <input type="file" id="custom-mp3-input" accept="audio/*" class="hidden">
-                                </label>
-                                <span class="text-slate-300 dark:text-slate-700">|</span>
-                                <button id="btn-toggle-script" class="py-0.5 text-[11px] sm:text-xs font-semibold text-slate-500 hover:text-blue-600 dark:text-slate-400 flex items-center gap-1 shrink-0">
+                                <button id="btn-toggle-script" class="h-11 px-1 text-xs font-semibold text-slate-500 hover:text-blue-600 dark:text-slate-400 flex items-center gap-1 shrink-0">
                                     <i class="fa-regular fa-file-lines"></i> <span id="script-toggle-label">Lời thoại</span>
                                 </button>
                             </div>
@@ -241,7 +114,7 @@
                         <div id="custom-mp3-player-wrap" class="hidden pt-2 border-t border-slate-200/80 dark:border-slate-700/80 flex items-center gap-2">
                             <span id="custom-mp3-name" class="text-xs font-semibold text-blue-600 dark:text-blue-400 truncate max-w-[140px]">audio.mp3</span>
                             <audio id="custom-mp3-audio" controls class="w-full h-8"></audio>
-                            <button id="btn-clear-mp3" title="Đóng file MP3" class="w-8 h-8 flex items-center justify-center text-xs text-slate-400 hover:text-rose-500">
+                            <button id="btn-clear-mp3" title="Đóng file MP3" aria-label="Đóng file MP3" class="w-11 h-11 shrink-0 flex items-center justify-center text-xs text-slate-400 hover:text-rose-500">
                                 <i class="fa-solid fa-xmark"></i>
                             </button>
                         </div>
@@ -254,7 +127,7 @@
                     <div id="listening-transcript-box" class="hidden mb-5 sm:mb-6 p-3.5 sm:p-5 rounded-2xl bg-blue-50/40 dark:bg-blue-950/20 border border-blue-200/70 dark:border-blue-900/50 space-y-2.5"></div>
 
                     <div id="question-prompt-wrapper" class="mb-5 sm:mb-7">
-                        <h1 id="q-sentence" class="text-base sm:text-2xl font-medium text-slate-900 dark:text-white leading-relaxed">Đang tải...</h1>
+                        <h2 id="q-sentence" class="text-base sm:text-2xl font-medium text-slate-900 dark:text-white leading-relaxed"></h2>
                         <p id="q-translation-inline" class="hidden mt-3 pt-3 border-t border-dashed border-slate-200/80 dark:border-slate-800 text-xs sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed"></p>
                     </div>
 
@@ -270,6 +143,9 @@
                     <button id="btn-prev" class="px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-35 disabled:pointer-events-none transition-colors flex items-center gap-2">
                         <i class="fa-solid fa-arrow-left"></i> <span>Câu trước</span>
                     </button>
+                    <button id="btn-palette-desktop" class="h-11 px-4 rounded-xl text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center gap-2">
+                        <i class="fa-solid fa-grip text-slate-400"></i> <span id="hdr-q-counter" class="tabular-nums"></span>
+                    </button>
                     <button id="btn-next" class="px-5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold transition-colors shadow-xs flex items-center gap-2">
                         <span>Câu tiếp</span> <i class="fa-solid fa-arrow-right"></i>
                     </button>
@@ -277,19 +153,10 @@
             </article>
         </div>
 
-        <!-- 2. JSON READING SPLIT-VIEW (Part 6 & Part 7 Samples) -->
+        <!-- 2. PASSAGES + QUESTIONS (Parts 6-7) -->
         <div id="reading-json-split-container" class="hidden space-y-4"></div>
 
-        <!-- 3. ETS 2026 READING HYBRID SPLIT-VIEW (10 Real Tests) -->
-        <div id="ets-rc-container" class="hidden space-y-4"></div>
-
-        <!-- 4. ETS 2026 LISTENING HYBRID PLAYER + OMR (10 Real Tests + MP3 + Transcript) -->
-        <div id="ets-lc-container" class="hidden space-y-4"></div>
-
-        <!-- 5. ETS 2026 FULL TEST 200 QUESTIONS (120 MIN) -->
-        <div id="ets-full-container" class="hidden space-y-4"></div>
-
-        <!-- 4. MINI TEST RESULT SUMMARY -->
+        <!-- 3. MINI TEST RESULT SUMMARY -->
         <div id="result-container" class="hidden max-w-4xl mx-auto">
             <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 sm:p-10 shadow-sm space-y-6">
                 <div class="text-center max-w-lg mx-auto space-y-2">
@@ -316,53 +183,45 @@
                 <div id="res-topic-breakdown" class="max-w-xl mx-auto space-y-2.5 pt-2"></div>
                 <div class="flex flex-wrap items-center justify-center gap-3 pt-4">
                     <button id="btn-review-test" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold transition-colors">Xem lại đáp án & giải thích</button>
-                    <button id="btn-back-practice" class="px-5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-sm font-semibold text-slate-700 dark:text-slate-200 transition-colors">Quay về Luyện tập</button>
+                    <button id="btn-leave-result" class="px-5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-sm font-semibold text-slate-700 dark:text-slate-200 transition-colors">Về danh sách</button>
                 </div>
             </div>
         </div>
     </main>
 
-    <!-- ==================== QUESTION PALETTE DRAWER ==================== -->
-    <div id="palette-drawer" class="fixed inset-0 z-50 hidden">
-        <div id="palette-backdrop" class="fixed inset-0 bg-slate-900/40 backdrop-blur-xs"></div>
-        <div class="fixed right-0 top-0 bottom-0 w-full max-w-sm bg-white dark:bg-slate-900 border-l border-slate-200 dark:border-slate-800 p-5 flex flex-col shadow-xl">
-            <div class="flex items-center justify-between pb-4 border-b border-slate-200 dark:border-slate-800">
-                <div>
-                    <h3 class="font-bold text-base text-slate-900 dark:text-white">Danh sách câu hỏi</h3>
-                </div>
-                <button id="btn-close-palette" class="w-8 h-8 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 flex items-center justify-center text-slate-500">
-                    <i class="fa-solid fa-xmark"></i>
-                </button>
-            </div>
-            <div id="palette-grid" class="grid grid-cols-5 gap-2 py-4 overflow-y-auto content-start flex-grow"></div>
-            <div class="pt-3 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between text-[11px] text-slate-500">
-                <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span> Đúng</span>
-                <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span> Sai</span>
-                <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span> Đánh dấu</span>
-            </div>
+    <!-- ==================== DIALOGS ==================== -->
+    <dialog id="sheet" class="sheet bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-100" aria-labelledby="sheet-title">
+        <div class="shrink-0 pl-4 pr-1.5 h-14 flex items-center justify-between gap-3 border-b border-slate-100 dark:border-slate-800">
+            <h2 id="sheet-title" class="text-base font-bold truncate"></h2>
+            <button data-close class="w-11 h-11 shrink-0 rounded-xl text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label="Đóng"><i class="fa-solid fa-xmark"></i></button>
         </div>
-    </div>
+        <div id="sheet-body" class="min-h-0 overflow-y-auto overscroll-contain p-4 pb-safe"></div>
+    </dialog>
 
-    <!-- ==================== CONFIRMATION MODAL ==================== -->
-    <div id="confirm-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
-        <div id="modal-backdrop" class="fixed inset-0 bg-slate-900/50 backdrop-blur-xs"></div>
-        <div class="relative bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 max-w-sm w-full p-6 shadow-xl space-y-4">
-            <h3 id="modal-title" class="text-lg font-bold text-slate-900 dark:text-white">Xác nhận</h3>
+    <dialog id="confirm-modal" class="m-auto w-[calc(100%-2rem)] max-w-sm rounded-2xl p-0 bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-100 backdrop:bg-slate-900/50" aria-labelledby="modal-title" aria-describedby="modal-desc">
+        <div class="p-5 space-y-3">
+            <h2 id="modal-title" class="text-lg font-bold"></h2>
             <p id="modal-desc" class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed"></p>
-            <div class="flex items-center justify-end gap-2.5 pt-2">
-                <button id="btn-modal-cancel" class="px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">Hủy</button>
-                <button id="modal-confirm-btn" class="px-4 py-2 rounded-xl text-sm font-semibold bg-blue-600 hover:bg-blue-700 text-white transition-colors">Đồng ý</button>
+            <div class="flex justify-end gap-2 pt-2">
+                <button data-close class="h-11 px-4 rounded-xl text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">Hủy</button>
+                <button id="modal-confirm-btn" class="h-11 px-4 rounded-xl text-sm font-semibold bg-blue-600 hover:bg-blue-700 text-white">Đồng ý</button>
             </div>
         </div>
-    </div>
+    </dialog>
+    <input type="file" id="import-json-input" accept="application/json" class="hidden">
+    <input type="file" id="custom-mp3-input" accept="audio/*" class="hidden">
 
-    <!-- ==================== MOBILE BOTTOM BAR ==================== -->
-    <nav id="mobile-bottom-bar" class="sm:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-3 pt-2.5 pb-safe flex items-center justify-between gap-2 shadow-lg">
+    <!-- ==================== MOBILE TAB BAR (hubs) ==================== -->
+    <nav class="hub-only sm:hidden fixed bottom-0 inset-x-0 z-30 flex bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 pb-[env(safe-area-inset-bottom)]" aria-label="Điều hướng chính">
+        <button data-tab="learn" class="flex-1 h-14 flex flex-col items-center justify-center gap-1 text-[11px] font-semibold text-slate-500 dark:text-slate-400 aria-[current=page]:text-blue-600 dark:aria-[current=page]:text-blue-400"><i class="fa-solid fa-graduation-cap text-base"></i>Luyện</button>
+        <button data-tab="exam" class="flex-1 h-14 flex flex-col items-center justify-center gap-1 text-[11px] font-semibold text-slate-500 dark:text-slate-400 aria-[current=page]:text-blue-600 dark:aria-[current=page]:text-blue-400"><i class="fa-solid fa-stopwatch text-base"></i>Thi thử</button>
+        <button data-tab="review" class="flex-1 h-14 flex flex-col items-center justify-center gap-1 text-[11px] font-semibold text-slate-500 dark:text-slate-400 aria-[current=page]:text-blue-600 dark:aria-[current=page]:text-blue-400"><i class="fa-solid fa-rotate-left text-base"></i>Ôn lại</button>
+    </nav>
+
+    <!-- ==================== MOBILE BOTTOM BAR (question cards) ==================== -->
+    <nav id="mobile-bottom-bar" aria-label="Chuyển câu" class="card-only sm:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-3 pt-2.5 pb-safe flex items-center justify-between gap-2 shadow-lg">
         <button id="mob-btn-prev" class="h-11 px-3.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-200 font-semibold text-xs disabled:opacity-35 flex items-center gap-1.5 shrink-0">
             <i class="fa-solid fa-arrow-left"></i> <span>Trước</span>
-        </button>
-        <button id="mob-btn-audio" class="hidden h-11 w-11 rounded-xl bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-800 text-blue-600 dark:text-blue-400 flex items-center justify-center shrink-0" aria-label="Phát/Dừng Audio">
-            <i id="mob-audio-icon" class="fa-solid fa-volume-high text-sm"></i>
         </button>
         <button id="btn-palette-mobile" class="h-11 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-bold text-slate-700 dark:text-slate-200 flex items-center justify-center gap-1.5 flex-1">
             <i class="fa-solid fa-grip text-slate-400"></i>
@@ -373,6 +232,6 @@
         </button>
     </nav>
 
-    <script type="module" src="js/app.js?v=20261227c"></script>
+    <script type="module" src="js/app.js?v=20261231a"></script>
 </body>
 </html>

@@ -1,37 +1,12 @@
-import { fetchJson, renderCueBadges, renderQuestion } from './parallel-text.js?v=20261227c';
+import { fetchJson, renderCueBadges, renderQuestion } from './parallel-text.js?v=20261231a';
 
-/**
- * Load an ETS Listening test. `transcript` maps track id -> EN/VI segment, or is null
- * when the test only has scanned transcript pages.
- */
+/** Load an ETS Listening test; `transcript` maps track id -> EN/VI segment. */
 export async function loadLcTest(meta) {
-    const [test, transcript] = await Promise.all([
+    const [test, { segments }] = await Promise.all([
         fetchJson(meta.path),
-        meta.transcriptPath ? fetchJson(meta.transcriptPath) : null
+        fetchJson(meta.transcriptPath)
     ]);
-    return { ...test, transcript: transcript?.segments ?? null };
-}
-
-/**
- * Estimate the scanned transcript page where a track starts (can be off by one page).
- */
-export function estimateTranscriptPage(track, pageCount) {
-    const q = track.questions[0];
-    if (track.part === 1) return q <= 3 ? 1 : 2;
-    if (track.part === 2) return q === 7 ? 2 : 3 + Math.floor((q - 8) / 5);
-    if (track.part === 3) return 7 + (q - 32) / 3;
-    return pageCount - 9 + Math.round((((q - 71) / 3) * 8) / 9);
-}
-
-export function renderTranscriptPartPills(tracks, currentTrackIdx, dataAttr) {
-    const activePart = tracks[currentTrackIdx].part;
-    return [1, 2, 3, 4].map(part => {
-        const firstTrackNum = tracks.findIndex(t => t.part === part) + 1;
-        const cls = part === activePart
-            ? 'bg-slate-800 text-white dark:bg-slate-200 dark:text-slate-900'
-            : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700';
-        return `<button ${dataAttr}="${firstTrackNum}" class="px-2 py-1 rounded-lg text-[11px] font-bold ${cls}">P${part}</button>`;
-    }).join('');
+    return { ...test, transcript: segments };
 }
 
 function renderLine(line, isRevealed) {

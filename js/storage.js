@@ -2,39 +2,60 @@ const STORAGE_KEY = 'toeic_master_2026_v4';
 const LEGACY_STORAGE_KEY = 'toeic_master_2026_v3';
 const THEME_KEY = 'toeic_theme';
 
-function createDefaultStore() {
+export function createDefaultStore() {
     return {
         version: 4,
         history: {},
         etsRc: {},
         etsLc: {},
         etsFull: {},
+        etsPractice: {},
+        mini: null,
+        recent: [],
         flagged: []
     };
+}
+
+/**
+ * Older saves kept exam and question-by-question practice in one record, told apart by `mode`,
+ * and created that record as soon as a test was opened. Split them, and only keep an exam
+ * running when it has answers.
+ */
+function migrateAttempts(store) {
+    for (const bucket of [store.etsLc, store.etsRc, store.etsFull]) {
+        for (const [id, saved] of Object.entries(bucket)) {
+            const { mode, lastPage, lastTrackIdx, ...attempt } = saved;
+            const hasAnswers = Object.keys(attempt.answers || {}).length > 0;
+            if (mode === 'practice' && !attempt.submitted) {
+                if (hasAnswers) store.etsPractice[id] ??= { started: true, submitted: false, answers: attempt.answers };
+                bucket[id] = { ...attempt, started: false, answers: {}, elapsedSeconds: 0 };
+            } else {
+                bucket[id] = { ...attempt, started: attempt.started ?? hasAnswers };
+            }
+        }
+    }
+    return store;
+}
+
+function normalizeStore(saved) {
+    const store = createDefaultStore();
+    for (const key of ['history', 'etsRc', 'etsLc', 'etsFull', 'etsPractice', 'mini']) {
+        if (saved?.[key] && typeof saved[key] === 'object') store[key] = saved[key];
+    }
+    for (const key of ['recent', 'flagged']) {
+        if (Array.isArray(saved?.[key])) store[key] = saved[key];
+    }
+    return migrateAttempts(store);
 }
 
 export function loadStore() {
     try {
         const raw = localStorage.getItem(STORAGE_KEY);
-        if (raw) {
-            const parsed = JSON.parse(raw);
-            return {
-                version: 4,
-                history: parsed?.history || {},
-                etsRc: parsed?.etsRc || {},
-                etsLc: parsed?.etsLc || {},
-                etsFull: parsed?.etsFull || {},
-                flagged: Array.isArray(parsed?.flagged) ? parsed.flagged : []
-            };
-        }
+        if (raw) return normalizeStore(JSON.parse(raw));
 
         const legacyRaw = localStorage.getItem(LEGACY_STORAGE_KEY);
         if (legacyRaw) {
-            const legacy = JSON.parse(legacyRaw);
-            const migrated = createDefaultStore();
-            if (legacy && typeof legacy.history === 'object') {
-                migrated.history = legacy.history;
-            }
+            const migrated = normalizeStore({ history: JSON.parse(legacyRaw)?.history });
             saveStore(migrated);
             return migrated;
         }
@@ -76,14 +97,7 @@ export async function parseImportedProgress(file) {
     if (!incoming || (typeof incoming.history !== 'object' && typeof incoming.etsRc !== 'object' && typeof incoming.etsLc !== 'object' && typeof incoming.etsFull !== 'object')) {
         throw new Error('File JSON không đúng định dạng sao lưu TOEIC Master.');
     }
-    return {
-        version: 4,
-        history: incoming.history || {},
-        etsRc: incoming.etsRc || {},
-        etsLc: incoming.etsLc || {},
-        etsFull: incoming.etsFull || {},
-        flagged: Array.isArray(incoming.flagged) ? incoming.flagged : []
-    };
+    return normalizeStore(incoming);
 }
 
 export function getSavedTheme() {
